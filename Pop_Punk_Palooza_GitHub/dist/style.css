@@ -169,3 +169,8 @@ nav a.nav-news:focus-visible {outline-color:var(--pink)}
 @media (max-width:700px) {
   .bar nav {--nav-gap:clamp(.35rem,1.7vw,1rem)}
 }
+
+@media (max-width:400px) {
+  .bar nav a {font-size:clamp(.625rem,2.8vw,.72rem)}
+  .bar nav a.nav-news {padding-inline:.375rem}
+}
