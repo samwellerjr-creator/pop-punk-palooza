@@ -114,3 +114,15 @@ nav a[aria-current="page"],.recap-link {color:var(--lime)}
 .news-copy h2 {font-size:clamp(2rem,4vw,3.25rem)}
 .news-source {display:block;width:fit-content;margin-top:1rem;font:.875rem/1.5 var(--mono)}
 @media(max-width:640px) {.news-grid {grid-template-columns:1fr}}
+
+nav a.nav-news {
+  background:var(--pink);
+  color:var(--ink);
+  padding:.45rem .65rem;
+  line-height:1.25;
+}
+nav a.nav-news:hover, nav a.nav-news[aria-current="page"] {
+  color:var(--ink);
+  text-decoration:underline;
+}
+nav a.nav-news:focus-visible {outline-color:var(--pink)}
