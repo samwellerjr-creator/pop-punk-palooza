@@ -130,3 +130,13 @@ nav a.nav-news:focus-visible {outline-color:var(--pink)}
 .news-callout {margin-top:2rem;transform:none}
 .news-callout h2 {font-size:clamp(2rem,4vw,3.25rem)}
 .news-callout-links {display:flex;flex-wrap:wrap;gap:1rem}
+
+@media (max-width:700px) {
+  .bar nav {flex-wrap:nowrap;gap:clamp(.35rem,1.7vw,1rem)}
+  .bar nav a {white-space:nowrap;font-size:clamp(.72rem,2.7vw,.875rem)}
+  .strip {white-space:nowrap;padding-inline:.35rem;font-size:clamp(.52rem,2.65vw,.875rem);letter-spacing:0}
+  .strip span {margin-inline:clamp(.08rem,1vw,.5rem)}
+}
+@media (max-width:520px) {
+  .bar {flex-direction:column;align-items:flex-start;gap:.65rem}
+}
