@@ -149,3 +149,23 @@ nav a.nav-news:focus-visible {outline-color:var(--pink)}
     padding-inline:.5rem;
   }
 }
+
+.bar nav {
+  --nav-gap:clamp(.7rem,3vw,2.5rem);
+  gap:var(--nav-gap);
+}
+.bar nav a:is([href="/2026/"],[href="/contact/"]) {position:relative}
+.bar nav a:is([href="/2026/"],[href="/contact/"])::before {
+  content:"";
+  position:absolute;
+  inset-inline-start:calc(var(--nav-gap) / -2);
+  top:50%;
+  width:3px;
+  height:3px;
+  background:var(--lime);
+  transform:translate(-50%,-50%) rotate(45deg);
+  pointer-events:none;
+}
+@media (max-width:700px) {
+  .bar nav {--nav-gap:clamp(.35rem,1.7vw,1rem)}
+}
