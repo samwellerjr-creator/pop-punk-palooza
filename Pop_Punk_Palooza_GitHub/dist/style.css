@@ -126,3 +126,7 @@ nav a.nav-news:hover, nav a.nav-news[aria-current="page"] {
   text-decoration:underline;
 }
 nav a.nav-news:focus-visible {outline-color:var(--pink)}
+
+.news-callout {margin-top:2rem;transform:none}
+.news-callout h2 {font-size:clamp(2rem,4vw,3.25rem)}
+.news-callout-links {display:flex;flex-wrap:wrap;gap:1rem}
