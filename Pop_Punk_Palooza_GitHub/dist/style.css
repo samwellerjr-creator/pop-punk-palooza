@@ -151,26 +151,27 @@ nav a.nav-news:focus-visible {outline-color:var(--pink)}
 }
 
 .bar nav {
-  --nav-gap:clamp(.7rem,3vw,2.5rem);
-  gap:var(--nav-gap);
+  gap:clamp(.4rem,1.25vw,1rem);
 }
-.bar nav a:is([href="/2026/"],[href="/contact/"]) {position:relative}
-.bar nav a:is([href="/2026/"],[href="/contact/"])::before {
-  content:"";
-  position:absolute;
-  inset-inline-start:calc(var(--nav-gap) / -2);
-  top:50%;
-  width:3px;
-  height:3px;
-  background:var(--lime);
-  transform:translate(-50%,-50%) rotate(45deg);
-  pointer-events:none;
+.bar nav a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:2.75rem;
+  line-height:1.2;
 }
-@media (max-width:700px) {
-  .bar nav {--nav-gap:clamp(.35rem,1.7vw,1rem)}
+.bar nav a:not(.nav-news) {
+  border:1px solid #68686a;
+  padding:.35rem .65rem;
 }
-
+.bar nav a:not(.nav-news):is(:hover,[aria-current="page"]) {
+  border-color:var(--lime);
+  color:var(--lime);
+}
+.bar nav a.nav-news {margin-inline-start:.25rem}
 @media (max-width:400px) {
-  .bar nav a {font-size:clamp(.625rem,2.8vw,.72rem)}
-  .bar nav a.nav-news {padding-inline:.375rem}
+  .bar nav {gap:.3rem}
+  .bar nav a {font:700 .72rem/1.2 system-ui,sans-serif}
+  .bar nav a:not(.nav-news), .bar nav a.nav-news {padding-inline:.35rem}
+  .bar nav a.nav-news {margin-inline-start:.15rem}
 }
