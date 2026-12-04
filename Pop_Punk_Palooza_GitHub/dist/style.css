@@ -188,7 +188,14 @@ nav a.nav-news:focus-visible {outline-color:var(--pink)}
 
 .hero-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem}
 .hero-recap {margin-top:1.25rem}
-.hero .tag {white-space:normal}
+.hero .tag {white-space:nowrap}
+@media (max-width:520px) {
+  .hero .tag {
+    font-size:clamp(.45rem,2.5vw,.75rem);
+    letter-spacing:0;
+    padding-inline:.4rem;
+  }
+}
 .venue-address {margin:.55rem 0 .2rem}
 .flyer dd a {display:inline-block;font:700 .9rem/1.4 system-ui,sans-serif}
 
