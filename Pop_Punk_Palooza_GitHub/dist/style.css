@@ -225,8 +225,8 @@ body:has(.site-footer) {--footer-height:3.75rem;padding-bottom:calc(var(--footer
 /* Dreamflight and contact refinements */
 .cause-grid {grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem)}
 .cause-copy h2 {margin-bottom:1.4rem}
-.cause-logo-panel {display:grid;place-items:center;padding:clamp(1rem,3vw,2.5rem);background:var(--paper);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
-.cause-logo-panel .dreamflight-logo {width:min(100%,16rem);height:auto;margin:0}
+.cause-logo-panel {display:grid;place-items:center;padding:clamp(.5rem,1.5vw,1rem);background:var(--paper);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.cause-logo-panel .dreamflight-logo {width:min(100%,24rem);height:auto;margin:0}
 .contact-venue {margin-top:clamp(3rem,7vw,5rem);padding-top:2rem;border-top:1px solid #68686a}
 .contact-venue h2 {font-size:clamp(2.75rem,6vw,5rem)}
 .contact-venue-map {display:block;width:100%;height:auto;background:var(--ink);border:1px solid #68686a;overflow:hidden}
