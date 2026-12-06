@@ -48,6 +48,38 @@
   }
 }
 </script>
+<style>
+.event-poster {display:grid;grid-template-columns:1.15fr minmax(0, .85fr);align-items:center;gap:clamp(2rem,6vw,5rem);padding-block:clamp(3rem,7vw,6rem)}
+.event-poster h1 {font-size:clamp(3.1rem,8.7vw,7.8rem);line-height:.83;text-wrap:balance;margin-bottom:1.2rem}
+.event-poster h1 span {display:inline}
+.event-poster p {max-width:44ch}
+.event-poster .eyebrow {color:var(--pink)}
+.event-pass {margin:0;color:var(--ink);background:var(--lime);border:2px solid var(--ink);box-shadow:7px 7px 0 var(--pink);transform:rotate(-2deg)}
+.event-pass > div {padding:clamp(.85rem,2.4vw,1.6rem)}
+.event-pass > div + div {border-top:2px dashed var(--ink)}
+.event-pass dt {font:700 .78rem/1.4 var(--mono);text-transform:uppercase}
+.event-pass dd {margin:0;font:900 clamp(1.8rem,4.2vw,3.5rem)/1 var(--display)}
+.event-jumps {display:flex;flex-wrap:wrap;gap:.75rem 1.4rem;padding:1rem 0;border-block:1px solid #565659;font:700 .87rem/1.5 var(--mono)}
+.event-2027 h2 {font-size:clamp(2.6rem,6.5vw,5.3rem)}
+.event-2027 .section {padding-block:clamp(2.8rem,6vw,5rem)}
+.event-2027 section[id] {scroll-margin-top:1rem}
+.event-2027 .event-split {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,5vw,3.75rem);align-items:center}
+.event-bill {background:var(--pink);color:var(--ink);padding:clamp(1rem,4vw,2.5rem)}
+.event-bill .eyebrow {color:inherit}
+.event-bill .button {box-shadow:4px 4px 0 var(--ink)}
+.event-bill p {max-width:55ch}
+.event-archive {margin:0}
+.event-archive img {display:block;width:100%;height:auto;border:2px solid var(--paper);box-shadow:5px 5px 0 var(--pink)}
+.event-archive figcaption {margin-top:.85rem;font:.8rem/1.5 var(--mono)}
+.event-faq details {border-top:1px solid #565659;padding:.9rem 0}
+.event-faq details:last-child {border-bottom:1px solid #565659}
+.event-faq summary {cursor:pointer;font-weight:700}
+.event-faq details p {margin:.65rem 0 0;max-width:60ch}
+@media (max-width:720px) {
+  .event-poster,.event-2027 .event-split {grid-template-columns:1fr}
+  .event-pass {transform:none;margin-right:7px}
+}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -58,22 +90,40 @@
     <a class="nav-news" href="/news/">UK Pop Punk News</a>
   </nav>
 </header>
-<main id="main">
-  <section class="wrap section" aria-labelledby="event-title">
-    <p class="eyebrow">SATURDAY 17 APRIL 2027</p>
-    <h1 class="contact-title" id="event-title">POP PUNK PALOOZA <span>2027</span></h1>
-    <p>A Southampton pop-punk all-dayer at The Hobbit, raising money for Dreamflight. We’re making room for eight local pop-punk bands, with live music from 3pm to 11pm.</p>
-    <p>We’ll share ticket and line-up details when they’re ready.</p>
-    <a class="button" href="#apply">Apply to Play</a>
-  </section>
-  <section class="wrap section event" id="event">
+<main id="main" class="event-2027">
+  <section class="wrap event-poster" aria-labelledby="event-title">
     <div>
-      <p class="eyebrow">THE VENUE</p>
-      <h2>THE HOBBIT, SOUTHAMPTON</h2>
-      <p>Come down to The Hobbit in Southampton for a day of loud guitars, big singalongs and local bands. Every band is giving their time to raise money for Dreamflight.</p>
-      <a class="recap-link" href="/2026/">Look back at 2026</a>
-      <div style="margin-top:1.5rem">
-        <svg viewBox="0 0 400 280" role="img" aria-labelledby="venue-map-title" style="display:block;width:100%;height:auto;background:#111113;border:1px solid #68686a">
+      <p class="eyebrow">SOUTHAMPTON’S DIY POP-PUNK ALL-DAYER</p>
+      <h1 id="event-title">POP PUNK PALOOZA <span>2027</span></h1>
+      <p>We’re taking Palooza to The Hobbit. Come for a band you love, get in early for one you’ve never heard and help us raise money for Dreamflight along the way.</p>
+      <a class="button" href="#line-up">Line-up &amp; ticket updates</a>
+    </div>
+    <dl class="event-pass">
+      <div><dt>Date</dt><dd><time datetime="2027-04-17">Saturday 17 April 2027</time></dd></div>
+      <div><dt>Venue</dt><dd>The Hobbit, Southampton</dd></div>
+      <div><dt>Live music</dt><dd>3pm to 11pm</dd></div>
+    </dl>
+  </section>
+  <nav class="wrap event-jumps" aria-label="On this event page">
+    <a href="#line-up">Line-up &amp; tickets</a><a href="#event">Find the venue</a><a href="#apply">Apply to play</a><a href="#questions">FAQs</a>
+  </nav>
+  <section class="wrap section" id="line-up" aria-labelledby="line-up-title">
+    <div class="event-bill">
+      <p class="eyebrow">THE 2027 BILL</p>
+      <h2 id="line-up-title">Who’s playing?</h2>
+      <p>We’ve got eight slots for local pop-punk bands. We’ll add the names here as they’re announced, followed by the running order once it’s ready.</p>
+      <p><strong>Tickets are coming soon.</strong> We’ll put the official booking link here when they go on sale.</p>
+      <a class="button" href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer">Follow announcements on Instagram</a>
+    </div>
+  </section>
+  <section class="wrap section event-split" id="event" aria-labelledby="venue-title">
+    <div>
+      <p class="eyebrow">PLAN YOUR VISIT</p>
+      <h2 id="venue-title">Find The Hobbit</h2>
+      <p class="venue-address">134 Bevois Valley Road, Southampton SO14 0JZ</p>
+      <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Hobbit%20Pub%2C%20134%20Bevois%20Valley%20Road%2C%20Southampton%20SO14%200JZ" target="_blank" rel="noopener noreferrer">Get directions</a>
+    </div>
+    <div><svg viewBox="0 0 400 280" role="img" aria-labelledby="venue-map-title" style="display:block;width:100%;height:auto;background:#111113;border:1px solid #68686a">
         <title id="venue-map-title">The Hobbit on Bevois Valley Road, Southampton</title>
         <g fill="none" stroke-linecap="round" stroke-linejoin="round">
         <polyline points="90.7,349.6 96.4,322.2 96.3,315.1 63.0,211.7 33.8,125.9" stroke="#777e42" stroke-width="2"/>
@@ -105,31 +155,29 @@
         <circle cx="200" cy="143" r="7" fill="#ff6098" stroke="#111113" stroke-width="2"/>
         <text x="212" y="148" fill="#ff6098" stroke="#111113" stroke-width="4" paint-order="stroke" font-family="system-ui,sans-serif" font-weight="800" font-size="16">The Hobbit</text>
         </svg>
-        <small style="display:block;margin-top:.25rem">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></small>
-        <p class="venue-address">134 Bevois Valley Road, Southampton SO14 0JZ</p>
-        <a class="recap-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Hobbit%20Pub%2C%20134%20Bevois%20Valley%20Road%2C%20Southampton%20SO14%200JZ" target="_blank" rel="noopener noreferrer">Get directions to The Hobbit</a>
-      </div>
-    </div>
-    <aside class="flyer" aria-labelledby="event-heading">
-      <h3 id="event-heading">THE 2027 EDITION</h3>
-      <dl>
-        <div><dt>Date</dt><dd><time datetime="2027-04-17">Saturday 17 April 2027</time></dd></div>
-        <div><dt>Time</dt><dd>3pm to 11pm</dd></div>
-        <div><dt>Venue</dt><dd>The Hobbit, Southampton</dd></div>
-        <div><dt>Line-up</dt><dd>TBC</dd></div>
-        <div><dt>Tickets</dt><dd>Details coming soon<br><a href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer">Follow for ticket and line-up updates</a></dd></div>
-      </dl>
-    </aside>
+        <small style="display:block;margin-top:.25rem">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></small></div>
   </section>
-  <section class="wrap section involved" id="apply">
-    <h2>APPLY TO PLAY.</h2>
-    <p>Fancy playing The Hobbit on 17 April? We’ve got eight slots for local pop-punk bands. It’s a Dreamflight fundraiser and all sets are voluntary.</p>
+  <section class="wrap section event-split" aria-labelledby="charity-heading">
+    <figure class="event-archive">
+      <img src="/2026/photos/from-the-crowd.webp" width="1300" height="976" alt="Stickerbook playing under blue lights at Heartbreakers, seen from the crowd" loading="lazy" decoding="async">
+      <figcaption>Stickerbook at Pop Punk Palooza 2026, Heartbreakers</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">WHY WE PUT IT ON</p>
+      <h2 id="charity-heading">A gig for Dreamflight</h2>
+      <p>We wanted to get more people out to see local bands and raise money for a charity we care about. The first Palooza raised around £800 for Dreamflight, which takes children with serious illnesses or disabilities on a holiday to Orlando.</p>
+      <p><a href="/2026/">See the photos and bands from 2026</a> · <a href="/#dreamflight">More about Dreamflight</a></p>
+    </div>
+  </section>
+  <section class="wrap section involved" id="apply" aria-labelledby="apply-title">
+    <h2 id="apply-title">Fancy playing?</h2>
+    <p>If you’re in a local pop-punk band, tell us where you’re from and send us something to listen to. All sets are voluntary in support of Dreamflight.</p>
     <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdcTWkUsluZQicJdTWAdeQ-EzkwZTRHAE2u-erjKvR9YJbs5Q/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Band application form</a>
   </section>
-  <section class="wrap section involved" aria-labelledby="charity-heading">
-    <h2 id="charity-heading">IN AID OF DREAMFLIGHT</h2>
-    <p>Dreamflight helps children with serious illnesses or disabilities experience a holiday of a lifetime in Orlando. Our first Palooza raised around £800 for the charity.</p>
-    <p><a href="/#dreamflight">More about Dreamflight</a> · <a href="/2026/">See the 2026 recap</a></p>
+  <section class="wrap section event-faq" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Good to know</h2>
+    <details><summary>Where will the running order be?</summary><p>We’ll publish set times in the <a href="#line-up">line-up section</a> once they’re confirmed.</p></details>
+    <details><summary>Who can I ask about age restrictions or accessibility?</summary><p><a href="/contact/">Get in touch before the event</a> so we can help you check the arrangements at The Hobbit.</p></details>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap footer"><a href="/" class="brand" aria-label="Pop Punk Palooza home">POP PUNK<span>PALOOZA</span></a><p class="footer-location">Southampton, UK</p><a class="footer-instagram" href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></div></footer>
