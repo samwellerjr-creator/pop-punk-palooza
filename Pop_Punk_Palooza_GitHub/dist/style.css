@@ -234,3 +234,35 @@ body:has(.site-footer) {--footer-height:3.75rem;padding-bottom:calc(var(--footer
 .contact-venue-details {display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.25rem;flex-wrap:wrap}
 .contact-venue-links {display:flex;align-items:center;flex-wrap:wrap;gap:1rem}
 @media(max-width:700px){.cause-grid{grid-template-columns:1fr}.cause-logo-panel{max-width:19rem;width:100%;justify-self:center}.contact-venue-map{min-height:180px}}
+
+/* Decorative Palooza symbols stay out of the reading and tab order. */
+#event h2::after,
+#apply h2::after {
+  content:"";
+  display:inline-block;
+  width:.7em;
+  height:.7em;
+  margin-inline-start:.25em;
+  vertical-align:.05em;
+  pointer-events:none;
+  mask:var(--accent-shape) center / contain no-repeat;
+}
+#event h2::after {
+  --accent-shape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M70 6 22 65H55L43 115 100 49H67L83 6Z'/%3E%3C/svg%3E");
+  background:var(--lime);
+  transform:rotate(10deg);
+}
+#apply h2::after {
+  --accent-shape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M30 94C16 94 7 85 7 73s9-22 22-23c5-15 17-24 32-24 16 0 28 9 33 22 13 1 22 10 22 23 0 14-10 23-25 23Z' fill='none' stroke='black' stroke-width='8' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background:var(--pink);
+}
+@media (prefers-reduced-motion:no-preference) {
+  #event h2:hover::after {animation:bolt-nudge .45s ease-in-out}
+  #apply h2::after {animation:cloud-drift 3s ease-in-out 1}
+}
+@keyframes bolt-nudge {
+  50% {transform:translateY(-.1em) rotate(-7deg)}
+}
+@keyframes cloud-drift {
+  50% {transform:translate(.09em,-.09em)}
+}
