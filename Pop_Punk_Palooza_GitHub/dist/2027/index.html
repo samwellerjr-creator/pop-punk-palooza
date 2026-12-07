@@ -59,6 +59,7 @@
 .event-pass > div + div {border-top:2px dashed var(--ink)}
 .event-pass dt {font:700 .78rem/1.4 var(--mono);text-transform:uppercase}
 .event-pass dd {margin:0;font:900 clamp(1.8rem,4.2vw,3.5rem)/1 var(--display)}
+.event-pass .event-pass-single-line {font-size:clamp(1.5rem,3.65vw,3.2rem);white-space:nowrap}
 .event-jumps {display:flex;flex-wrap:wrap;gap:.75rem 1.4rem;padding:1rem 0;border-block:1px solid #565659;font:700 .87rem/1.5 var(--mono)}
 .event-2027 h2 {font-size:clamp(2.6rem,6.5vw,5.3rem)}
 .event-2027 .section {padding-block:clamp(2.8rem,6vw,5rem)}
@@ -99,9 +100,9 @@
       <a class="button" href="#line-up">Line-up &amp; ticket updates</a>
     </div>
     <dl class="event-pass">
-      <div><dt>Date</dt><dd><time datetime="2027-04-17">Saturday 17 April 2027</time></dd></div>
+      <div><dt>Date · Saturday</dt><dd class="event-pass-single-line"><time datetime="2027-04-17">17th April 2027</time></dd></div>
       <div><dt>Venue</dt><dd>The Hobbit, Southampton</dd></div>
-      <div><dt>Live music</dt><dd>3pm to 11pm</dd></div>
+      <div><dt>Live music</dt><dd class="event-pass-single-line">3pm to 11pm</dd></div>
     </dl>
   </section>
   <nav class="wrap event-jumps" aria-label="On this event page">
