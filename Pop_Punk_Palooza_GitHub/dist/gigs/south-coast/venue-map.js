@@ -24,6 +24,7 @@ if (window.L && venueMapElement) {
     const name = document.createElement('strong');
     name.textContent = venue.name;
     popup.append(name, document.createElement('br'), venue.area, document.createElement('br'));
+    if (venue.approximate) popup.append('Approximate postcode location', document.createElement('br'));
     if (venue.url) addLink(popup, venue.url, 'What’s on');
     addLink(popup, venue.directions, 'Directions');
     const marker = L.marker([venue.lat, venue.lng], { icon, title: venue.name, alt: venue.name });
