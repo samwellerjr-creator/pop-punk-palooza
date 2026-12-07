@@ -31,20 +31,19 @@
 }
 @keyframes home-bolt-wobble {
   0%, 17%, 100% {transform:rotate(10deg)}
-  5% {transform:translateY(-.08em) rotate(-8deg)}
+  5% {transform:rotate(-8deg)}
   11% {transform:rotate(18deg)}
 }
-.home-scene {position:relative;isolation:isolate}
-.home-scene::before {
-  content:"";position:absolute;z-index:-2;inset:0;background:url('/palooza-2026-stage.jpg') center 46% / cover no-repeat;filter:grayscale(1)
+.home-apply {position:relative;isolation:isolate}
+.home-apply::before {
+  content:"";position:absolute;z-index:-2;inset:0;background:url('/palooza-2026-stage.jpg') center 15% / cover no-repeat;filter:grayscale(1)
 }
-.home-scene::after {
-  content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#111113fa 0%,#111113c9 52%,#111113a6 100%)
+.home-apply::after {
+  content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#111113a6,#111113df 50%,#111113a6)
 }
-.home-scene .home-scene-grid > div {background:var(--ink)}
+#event .next-palooza-title::after {vertical-align:-.1em;transform-origin:center}
 .home-crowd {margin:clamp(2rem,5vw,4rem) auto}
-.home-crowd img {display:block;width:100%;height:clamp(13rem,34vw,24rem);object-fit:cover;object-position:center 46%;border-block:2px solid var(--pink)}
-.home-crowd figcaption {margin-top:.7rem;font:.8rem/1.5 var(--mono)}
+.home-crowd img {display:block;width:100%;height:clamp(15rem,34vw,42rem);object-fit:cover;object-position:center 12%;border-block:2px solid var(--pink)}
 </style>
 <link rel="canonical" href="https://www.poppunkpalooza.co.uk/">
 <meta property="og:type" content="website">
@@ -91,8 +90,7 @@
     </div>
   </section>
   <div class="strip">DIY POP-PUNK <span aria-hidden="true">✦</span> LIVE MUSIC <span aria-hidden="true">✦</span> SUPPORTING DREAMFLIGHT</div>
-  <section class="home-scene" aria-labelledby="home-scene">
-    <div class="wrap section">
+  <section class="wrap section" aria-labelledby="home-scene">
     <h2 id="home-scene">Get into the scene.</h2>
     <p>We started Palooza in Southampton to get people out to see local bands and raise money for Dreamflight. This is where we share what’s going on around the UK, from bands putting out their first single to the gigs you might only hear about from a flyer.</p>
     <div class="home-scene-grid">
@@ -112,7 +110,6 @@
         <a href="/contact/">Send us your music, news or gig →</a>
       </div>
     </div>
-  </div>
   </section>
   <section class="wrap section event" id="event">
     <div>
@@ -172,10 +169,12 @@
       </aside>
     </div>
   </section>
-  <section class="wrap section involved" id="apply">
-    <h2>APPLY TO PLAY.</h2>
-    <p>Fancy playing The Hobbit on 17 April? We’ve got eight slots for local pop-punk bands. It’s a Dreamflight fundraiser and all sets are voluntary.</p>
-    <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdcTWkUsluZQicJdTWAdeQ-EzkwZTRHAE2u-erjKvR9YJbs5Q/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Band application form</a>
+  <section class="home-apply" id="apply">
+    <div class="wrap section involved">
+      <h2>APPLY TO PLAY.</h2>
+      <p>Fancy playing The Hobbit on 17 April? We’ve got eight slots for local pop-punk bands. It’s a Dreamflight fundraiser and all sets are voluntary.</p>
+      <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdcTWkUsluZQicJdTWAdeQ-EzkwZTRHAE2u-erjKvR9YJbs5Q/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Band application form</a>
+    </div>
   </section>
   <section class="cause" id="dreamflight">
     <div class="wrap section cause-grid">
@@ -187,9 +186,8 @@
       <div class="cause-logo-panel"><img class="dreamflight-logo" src="/dreamflight-logo.png" width="435" height="369" alt="Dreamflight" loading="lazy"></div>
     </div>
   </section>
-  <figure class="wrap home-crowd">
+  <figure class="home-crowd">
     <img src="/palooza-2026-crowd.jpg" width="799" height="600" alt="Fans in Dreamflight shirts watching the band at Heartbreakers under red and blue stage lights" loading="lazy" decoding="async">
-    <figcaption><a href="/2026/">Pop Punk Palooza 2026 at Heartbreakers · See the photo diary</a></figcaption>
   </figure>
   <section class="wrap section involved" id="involved">
     <p class="eyebrow">BE PART OF THE NEXT ONE</p>
