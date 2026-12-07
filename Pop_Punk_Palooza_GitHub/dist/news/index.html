@@ -18,6 +18,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Pop Punk Palooza over a black-and-white live gig photo">
 <meta name="twitter:card" content="summary_large_image">
+<style>
+.gig-guide-links {display:flex;flex-wrap:wrap;gap:.9rem;margin:1.25rem 4px 1.5rem 0}
+.gig-guide-links .button {max-width:100%}
+.gig-guide-links .gig-guide-local {background:var(--pink);border-color:var(--pink);box-shadow:4px 4px 0 var(--lime)}
+@media (max-width:560px) {
+  .gig-guide-links {align-items:stretch;flex-direction:column}
+}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -30,8 +38,10 @@
 <main id="main" class="wrap section">
   <h1 class="contact-title">UK POP PUNK <span>NEWS</span></h1>
   <p>UK pop-punk releases, gigs and merch, plus new band spotlights, videos and roundups from the DIY scene.</p>
-  <p><a class="button" href="/gigs/">Upcoming Gigs →</a></p>
-  <p><a href="/gigs/south-coast/">Southampton &amp; South Coast Gig Guide</a></p>
+  <nav class="gig-guide-links" aria-label="Gig guides">
+    <a class="button" href="/gigs/">National Gig Guide <span aria-hidden="true">→</span></a>
+    <a class="button gig-guide-local" href="/gigs/south-coast/">Southampton &amp; South Coast Gig Guide <span aria-hidden="true">→</span></a>
+  </nav>
   <p class="eyebrow">2026–27 NEWS &amp; GIG GUIDE</p>
   <section class="flyer news-callout" aria-labelledby="feature-your-band">
     <h2 id="feature-your-band">Want to feature your band?</h2>
