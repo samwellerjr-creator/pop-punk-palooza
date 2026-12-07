@@ -15,6 +15,9 @@
   #faq summary:focus-visible {outline:2px solid var(--lime);outline-offset:2px}
   #faq details[open] summary {color:var(--lime)}
   #faq details p {margin:0 .35rem .85rem}
+.next-palooza-title span {font-size:.54em;color:var(--pink)}
+.event-venue-flyer {min-width:0}
+.event-venue-logo {display:block;width:min(75%,20rem);height:auto;margin:0 auto 1.65rem;filter:brightness(0) invert(1)}
 </style>
 <link rel="canonical" href="https://www.poppunkpalooza.co.uk/">
 <meta property="og:type" content="website">
@@ -83,8 +86,7 @@
   </section>
   <section class="wrap section event" id="event">
     <div>
-      <p class="eyebrow">THE NEXT ALL-DAYER</p>
-      <h2>SEE YOU IN<br>THE PIT.</h2>
+      <h2 class="next-palooza-title"><span>The Next</span><br>POP PUNK PALOOZA</h2>
       <p>Come down to The Hobbit in Southampton for a day of loud guitars, big singalongs and local bands. Every band is giving their time to raise money for Dreamflight.</p>
       <a class="recap-link" href="/2026/">Look back at 2026</a>
       <div style="margin-top:1.5rem">
@@ -125,7 +127,9 @@
         <a class="recap-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=The%20Hobbit%20Pub%2C%20134%20Bevois%20Valley%20Road%2C%20Southampton%20SO14%200JZ" target="_blank" rel="noopener noreferrer">Get directions to The Hobbit</a>
       </div>
     </div>
-    <aside class="flyer" aria-labelledby="event-heading">
+    <div class="event-venue-flyer">
+      <img class="event-venue-logo" src="/the-hobbit-pub.png" width="2048" height="642" alt="The Hobbit Pub" loading="lazy" decoding="async">
+      <aside class="flyer" aria-labelledby="event-heading">
       <h3 id="event-heading">THE 2027 EDITION</h3>
       <p><a href="/2027/">Full 2027 event details</a></p>
       <dl>
@@ -135,7 +139,8 @@
         <div><dt>Line-up</dt><dd>TBC</dd></div>
         <div><dt>Tickets</dt><dd>Details coming soon<br><a href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer">Follow for ticket and line-up updates</a></dd></div>
       </dl>
-    </aside>
+      </aside>
+    </div>
   </section>
   <section class="wrap section involved" id="apply">
     <h2>APPLY TO PLAY.</h2>
