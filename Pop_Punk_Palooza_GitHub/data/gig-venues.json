@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -8952,10 +8952,16 @@
           "kind": "venue",
           "url": "https://norwichartscentre.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/directory/norwich",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Norwich Arts Centre Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Norwich%20Arts%20Centre%20Norwich%20UK%20live%20music%20upcoming%20events",
       "county": "Norfolk",
@@ -8971,6 +8977,21 @@
         "lng": 1.287821,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigxchange.app/gigs/directory/norwich",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-24",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigxchange.app/gigs/directory/norwich",
+        "note": "Gans listed at Norwich Arts Centre (2027-03-24).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -8984,17 +9005,38 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Epic Studios Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Epic%20Studios%20Norwich%20UK%20live%20music%20upcoming%20events",
       "capacity": 1000,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Norfolk",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Wildhearts",
+          "eventDate": "2026-12-03",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+        "note": "The Wildhearts listed at Epic Studios (2026-12-03).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "norwich-voodoo-daddy-s-showroom",
@@ -9002,13 +9044,35 @@
       "area": "Norwich",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Voodoo Daddy's Showroom Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Voodoo%20Daddy's%20Showroom%20Norwich%20UK%20live%20music%20upcoming%20events",
       "county": "Norfolk",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Chuck Ragan",
+          "eventDate": "2027-01-21",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+        "note": "Chuck Ragan listed at Voodoo Daddy's Showroom (2027-01-21).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "king-s-lynn-the-rathskeller",
@@ -9056,10 +9120,16 @@
           "kind": "venue",
           "url": "https://www.theportlandarms.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/green-mind",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Portland Arms Cambridge UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Portland%20Arms%20Cambridge%20UK%20live%20music%20upcoming%20events",
       "county": "Cambridgeshire",
@@ -9072,6 +9142,21 @@
         "lng": 0.124715,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Green Mind",
+          "url": "https://evenitto.com/gb/en/organizers/green-mind",
+          "kind": "dated-original-band-event",
+          "artist": "Martial Arts",
+          "eventDate": "2027-01-27",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/green-mind",
+        "note": "Martial Arts listed at The Portland Arms (2027-01-27).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -14092,10 +14177,16 @@
           "kind": "venue",
           "url": "https://www.thejacaranda.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Jacaranda Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Jacaranda%20Liverpool%20UK%20live%20music%20upcoming%20events",
       "county": "Merseyside",
@@ -14113,6 +14204,21 @@
         "lng": -2.979569,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Yee Loi",
+          "eventDate": "2027-01-15",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "Yee Loi listed at The Jacaranda (2027-01-15).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -14236,6 +14342,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "District Liverpool UK",
@@ -14256,6 +14368,14 @@
           "kind": "dated-original-band-event",
           "artist": "Gen and the Degenerates",
           "eventDate": "2027-04-14",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Snayx",
+          "eventDate": "2027-03-16",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -15268,17 +15388,46 @@
           "url": "https://gigxchange.app/gigs/venues/newcastle/the-grove",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grove Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Grove%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "capacity": 350,
       "capacitySource": "https://venues.gigantic.com/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Worry Club",
+          "eventDate": "2026-12-10",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Haywire",
+          "eventDate": "2027-01-06",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+        "note": "Worry Club listed at The Grove (2026-12-10).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "newcastle-upon-tyne-the-cluny",
@@ -15292,14 +15441,35 @@
           "url": "https://gigxchange.app/gigs/venues/newcastle/the-cluny",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cluny Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Cluny%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Chelsea / Red London / Hi-Fi Spitfires",
+          "eventDate": "2027-07-10",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+        "note": "Chelsea / Red London / Hi-Fi Spitfires listed at The Cluny (2027-07-10).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "newcastle-upon-tyne-the-lubber-fiend",
@@ -15313,6 +15483,12 @@
           "url": "https://gigxchange.app/gigs/venues/newcastle/the-lubber-fiend",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lubber Fiend Newcastle upon Tyne UK",
@@ -15320,7 +15496,17 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Lubber%20Fiend%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "newcastle-upon-tyne-the-cumberland-arms",
@@ -15334,14 +15520,35 @@
           "url": "https://gigxchange.app/gigs/venues/newcastle/the-cumberland-arms",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cumberland Arms Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Cumberland%20Arms%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "dated-original-band-event",
+          "artist": "British Birds",
+          "eventDate": "2027-02-25",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+        "note": "British Birds listed at The Cumberland Arms (2027-02-25).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "newcastle-upon-tyne-think-tank-underground",
@@ -15349,13 +15556,35 @@
       "area": "Newcastle upon Tyne",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Think Tank Underground Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Think%20Tank%20Underground%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "BEX",
+          "eventDate": "2027-02-18",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+        "note": "BEX listed at Think Tank (2027-02-18).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "newcastle-upon-tyne-nx-newcastle",
@@ -16607,10 +16836,16 @@
           "kind": "venue",
           "url": "https://www.kingtuts.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "King Tut's Wah Wah Hut Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=King%20Tut's%20Wah%20Wah%20Hut%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "capacity": 300,
@@ -16628,6 +16863,21 @@
         "lng": -4.264975,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Deadlians",
+          "eventDate": "2026-12-15",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "The Deadlians listed at King Tut's Wah Wah Hut (2026-12-15).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -16892,10 +17142,16 @@
           "kind": "venue",
           "url": "https://audioglasgow.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Audio Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Audio%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "capacity": 200,
@@ -16914,6 +17170,21 @@
         "lng": -4.257961,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Calling All Captains / Chief State",
+          "eventDate": "2027-02-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "Calling All Captains / Chief State listed at Audio (2027-02-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17047,13 +17318,35 @@
       "area": "Glasgow",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Garage Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Garage%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "county": "Glasgow City",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Meffs",
+          "eventDate": "2027-03-03",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "The Meffs listed at The Garage (2027-03-03).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "glasgow-saint-luke-s",
@@ -17073,10 +17366,16 @@
           "kind": "venue",
           "url": "https://www.stlukesglasgow.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Saint Luke's Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Saint%20Luke's%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "county": "Glasgow City",
@@ -17092,6 +17391,21 @@
         "lng": -4.234692,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Andrew Cushin",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "Andrew Cushin listed at Saint Luke's (2026-12-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17112,10 +17426,16 @@
           "kind": "venue",
           "url": "https://barrowland.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Barrowland Ballroom Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Barrowland%20Ballroom%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "county": "Glasgow City",
@@ -17131,6 +17451,21 @@
         "lng": -4.236675,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Del Amitri",
+          "eventDate": "2026-12-08",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "Del Amitri listed at Barrowland Ballroom (2026-12-08).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17151,10 +17486,16 @@
           "kind": "venue",
           "url": "https://oran-mor.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Oran Mor Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Oran%20Mor%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "county": "Glasgow City",
@@ -17170,6 +17511,21 @@
         "lng": -4.28976,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "China Crisis",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "China Crisis listed at Oran Mor (2026-12-11).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17502,13 +17858,30 @@
       "area": "Edinburgh",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://linktr.ee/fuzzbatgigs",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Leith Depot Edinburgh UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Leith%20Depot%20Edinburgh%20UK%20live%20music%20upcoming%20events",
       "county": "City of Edinburgh",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "promoterEvidence": [
+        {
+          "promoter": "Fuzz Bat Gigs",
+          "url": "https://linktr.ee/fuzzbatgigs",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2027-01-07/09",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "aberdeen-the-lemon-tree",
@@ -18492,17 +18865,52 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Voodoo Belfast Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Voodoo%20Belfast%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 200,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Antrim",
-      "nation": "Northern Ireland"
+      "nation": "Northern Ireland",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Dead Pioneers",
+          "eventDate": "2027-03-22",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "The Distortion Project",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+        "note": "Dead Pioneers listed at Voodoo Belfast (2027-03-22).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "belfast-oh-yeah-music-centre",
@@ -18583,6 +18991,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Black Box Belfast UK",
@@ -18617,6 +19031,14 @@
           "kind": "dated-original-band-event",
           "artist": "Deer Tick",
           "eventDate": "2027-01-22",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Table It! Promotions",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
           "checkedOn": "2026-12-08"
         }
       ],
@@ -18672,10 +19094,16 @@
           "kind": "venue",
           "url": "https://pavilionbelfast.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Pavilion Bar Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Pavilion%20Bar%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 160,
@@ -18694,6 +19122,21 @@
         "lng": -5.917358,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Bright Green Octopus (BGO Productions)",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://musicconnections.com/gig-promoters/",
+        "note": "Local artists showcase.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -18719,10 +19162,16 @@
           "kind": "venue",
           "url": "http://ulstersportsclub.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ulster Sports Club Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Ulster%20Sports%20Club%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 595,
@@ -18744,6 +19193,21 @@
         "lng": -5.925134,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Bedroom Community",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://musicconnections.com/gig-promoters/",
+        "note": "Local original music lineups.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -18775,6 +19239,18 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Mandela Hall Belfast UK",
@@ -18805,6 +19281,22 @@
           "kind": "dated-original-band-event",
           "artist": "Zebrahead",
           "eventDate": "2027-02-25",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Cowboy Hunters",
+          "eventDate": "2027-02-17",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "LEVELS",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
           "checkedOn": "2026-12-08"
         }
       ],
@@ -18916,17 +19408,38 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Sunflower Public House Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Sunflower%20Public%20House%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 60,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Antrim",
-      "nation": "Northern Ireland"
+      "nation": "Northern Ireland",
+      "promoterEvidence": [
+        {
+          "promoter": "Table It! Promotions",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://musicconnections.com/gig-promoters/",
+        "note": "Independent shows.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "bangor-northern-ireland-the-court-house",
@@ -19521,10 +20034,16 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ayr Pavilion Ayr UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Directory lists rock and tribute acts; original-band bills need checking",
       "discoveryUrl": "https://www.google.com/search?q=Ayr%20Pavilion%20Ayr%20live%20music%20events",
       "postcode": "KA7 1EQ",
@@ -19541,6 +20060,21 @@
         "lng": -4.640316,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-12-10",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "Skids / Theatre of Hate listed at Ayr Pavilion (2026-12-10).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -20538,10 +21072,16 @@
           "kind": "venue",
           "url": "https://www.theunion.bar/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Union Bar Belfast Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "BT9 6AZ",
       "discoveryGenres": [
@@ -20556,6 +21096,21 @@
         "lng": -5.93793,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Mucker EP launch",
+          "eventDate": "2027-02-20",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+        "note": "Mucker EP launch listed at The Union Bar Belfast (2027-02-20).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -25570,10 +26125,16 @@
           "kind": "venue",
           "url": "https://www.weeredbar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/edinburgh/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Wee Red Bar Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EH3 9DF",
       "discoveryGenres": [
@@ -25586,6 +26147,21 @@
         "lng": -3.197843,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/edinburgh/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Oozes",
+          "eventDate": "2027-01-25",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/edinburgh/genre/punk/",
+        "note": "The Oozes listed at The Wee Red Bar (2027-01-25).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -26867,10 +27443,16 @@
           "kind": "venue",
           "url": "http://www.qmunion.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Queen Margaret Union Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "G12 8QN",
       "discoveryGenres": [
@@ -26883,6 +27465,21 @@
         "lng": -4.291396,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Mickey 9s / The Fear",
+          "eventDate": "2027-02-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "Mickey 9s / The Fear listed at Queen Margaret Union (2027-02-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -27104,10 +27701,16 @@
           "kind": "venue",
           "url": "https://www.theartschool.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Art School Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "G3 6PE",
       "discoveryGenres": [
@@ -27121,6 +27724,21 @@
         "lng": -4.263693,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Cowboy Hunters",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "Cowboy Hunters listed at The Art School (2026-12-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -27293,10 +27911,16 @@
           "kind": "venue",
           "url": "https://www.glasgowlife.org.uk/arts-music-and-culture/venues/old-fruitmarket",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Old Fruitmarket Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "G1 1NQ",
       "discoveryGenres": [
@@ -27312,6 +27936,21 @@
         "lng": -4.245153,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Silencers",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "The Silencers listed at The Old Fruitmarket (2026-12-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -30739,10 +31378,16 @@
           "kind": "venue",
           "url": "https://www.archiveliverpool.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Archive Liverpool Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L8 5XJ",
       "discoveryGenres": [
@@ -30757,6 +31402,21 @@
         "lng": -2.977828,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Los Fastidios",
+          "eventDate": "2027-04-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "Los Fastidios listed at Archive Liverpool (2027-04-05).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -31090,10 +31750,16 @@
           "kind": "venue",
           "url": "https://www.jacarandarecords.com/jacaranda-baltic",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Jacaranda Baltic Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L8 5XJ",
       "discoveryGenres": [
@@ -31108,6 +31774,21 @@
         "lng": -2.978596,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-01",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "Gans listed at Jacaranda Baltic (2027-03-01).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -31130,10 +31811,16 @@
           "kind": "venue",
           "url": "https://www.liverpoololympia.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Liverpool Olympia Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L6 9BY",
       "discoveryGenres": [
@@ -31146,6 +31833,21 @@
         "lng": -2.957708,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Viagra Boys",
+          "eventDate": "2026-08-28",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
+        "note": "Viagra Boys listed at Liverpool Olympia (2026-08-28).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -31334,10 +32036,16 @@
           "kind": "venue",
           "url": "http://quarrysound.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Quarry Liverpool Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L1 9AS",
       "discoveryGenres": [
@@ -31352,7 +32060,25 @@
         "lng": -2.970866,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Oakwood",
+          "eventDate": "2027-05-26",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "Oakwood listed at Quarry Liverpool (2027-05-26).",
+        "checkedOn": "2026-12-08"
+      },
+      "capacity": 250,
+      "capacitySource": "https://quarrysound.co.uk/about-us/",
+      "capacityNote": "Official venue figure; old address and potential duplicate require follow-up."
     },
     {
       "id": "liverpool-red-dog-saloon-liverpool-restaurant",
@@ -37198,10 +37924,16 @@
           "kind": "venue",
           "url": "https://www.ueasu.org/whats-on/waterfront/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Adrian Flux Waterfront Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NR1 1QH",
       "discoveryGenres": [
@@ -37214,6 +37946,29 @@
         "lng": 1.302731,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Wednesday 13 / The Birthday Massacre",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Zebrahead",
+          "eventDate": "2027-02-22",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+        "note": "Wednesday 13 / The Birthday Massacre listed at The Waterfront (2026-12-11).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -37236,10 +37991,16 @@
           "kind": "venue",
           "url": "http://www.ueaticketbookings.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Nick Rayns LCR, UEA Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NR4 7TJ",
       "discoveryGenres": [
@@ -37252,6 +38013,21 @@
         "lng": 1.241831,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Fat Dog",
+          "eventDate": "2027-01-28",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+        "note": "Fat Dog listed at The Nick Rayns LCR, UEA (2027-01-28).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -38310,10 +39086,16 @@
           "kind": "venue",
           "url": "https://www.perththeatreandconcerthall.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Perth Concert Hall Perth UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "PH1 5HZ",
       "discoveryGenres": [
@@ -38329,6 +39111,21 @@
         "lng": -3.429356,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Proclaimers",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "The Proclaimers listed at Perth Concert Hall (2026-12-11).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -45602,6 +46399,12 @@
           "url": "https://www.mcchuillsbar.com/gigs",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "McChuill's Glasgow UK",
@@ -45612,7 +46415,17 @@
         "note": "Official calendar includes X-SLF and recent emerging original bands.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Official calendar includes X-SLF and recent emerging original bands."
+      "notes": "Official calendar includes X-SLF and recent emerging original bands.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "X-SLF",
+          "eventDate": "2026-12-13",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "glasgow-the-audio-lounge",
@@ -47415,6 +48228,868 @@
           "checkedOn": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "newcastle-upon-tyne-anarchy-brew-co",
+      "name": "Anarchy Brew Co",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Anarchy Brew Co Newcastle upon Tyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Skints",
+          "eventDate": "2027-02-14",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+        "note": "The Skints listed at Anarchy Brew Co (2027-02-14).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "newcastle-upon-tyne-the-globe-newcastle",
+      "name": "The Globe Newcastle",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Globe Newcastle Newcastle upon Tyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Headsticks",
+          "eventDate": "2027-04-09",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+        "note": "Headsticks listed at The Globe Newcastle (2027-04-09).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "newcastle-upon-tyne-o2-city-hall-newcastle",
+      "name": "O2 City Hall Newcastle",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "O2 City Hall Newcastle Newcastle upon Tyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Public Image Ltd",
+          "eventDate": "2027-11-20",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
+        "note": "Public Image Ltd listed at O2 City Hall Newcastle (2027-11-20).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "newcastle-upon-tyne-the-cluny-2",
+      "name": "The Cluny 2",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Cluny 2 Newcastle upon Tyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "dated-original-band-event",
+          "artist": "Seamus Fogarty",
+          "eventDate": "2027-01-30",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "dated-original-band-event",
+          "artist": "Meryl Streek",
+          "eventDate": "2027-03-25",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "dated-original-band-event",
+          "artist": "Acid Mothers Temple",
+          "eventDate": "2027-04-07",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+        "note": "Seamus Fogarty listed at The Cluny 2 (2027-01-30).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "newcastle-upon-tyne-the-common-room-of-the-great-north",
+      "name": "The Common Room Of The Great North",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Common Room Of The Great North Newcastle upon Tyne UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "newcastle-upon-tyne-gosforth-civic-theatre",
+      "name": "Gosforth Civic Theatre",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Gosforth Civic Theatre Newcastle upon Tyne UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "newcastle-upon-tyne-star-and-shadow-cinema",
+      "name": "Star And Shadow Cinema",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Star And Shadow Cinema Newcastle upon Tyne UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "sunderland-pop-recs",
+      "name": "Pop Recs",
+      "area": "Sunderland",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Pop Recs Sunderland UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Wandering Oak",
+          "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "glasgow-galvanizers-swg3",
+      "name": "Galvanizers SWG3",
+      "area": "Glasgow",
+      "county": "Glasgow City",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Galvanizers SWG3 Glasgow UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Menzingers",
+          "eventDate": "2027-03-07",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
+        "note": "The Menzingers listed at Galvanizers SWG3 (2027-03-07).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "dundee-caird-hall",
+      "name": "Caird Hall",
+      "area": "Dundee",
+      "county": "Dundee City",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Caird Hall Dundee UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Tide Lines",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Proclaimers",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "Tide Lines listed at Caird Hall (2026-12-11).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "dumfries-easterbrook-hall",
+      "name": "Easterbrook Hall",
+      "area": "Dumfries",
+      "county": "Dumfries and Galloway",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://regularmusic.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Easterbrook Hall Dumfries UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Regular Music",
+          "url": "https://regularmusic.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Tide Lines",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://regularmusic.com/",
+        "note": "Tide Lines listed at Easterbrook Hall (2026-12-12).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "edinburgh-home-bar",
+      "name": "Home Bar",
+      "area": "Edinburgh",
+      "county": "City of Edinburgh",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://linktr.ee/fuzzbatgigs",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Home Bar Edinburgh UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Fuzz Bat Gigs",
+          "url": "https://linktr.ee/fuzzbatgigs",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2027-01-07/09",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "edinburgh-leith-cricket-club",
+      "name": "Leith Cricket Club",
+      "area": "Edinburgh",
+      "county": "City of Edinburgh",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://linktr.ee/fuzzbatgigs",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Leith Cricket Club Edinburgh UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Fuzz Bat Gigs",
+          "url": "https://linktr.ee/fuzzbatgigs",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2027-01-07/09",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "belfast-the-limelight-1",
+      "name": "The Limelight 1",
+      "area": "Belfast",
+      "county": "Antrim",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Limelight 1 Belfast UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Cardinals",
+          "eventDate": "2027-05-01",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/belfast/genre/punk/",
+        "note": "Cardinals listed at The Limelight 1 (2027-05-01).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "newry-nan-rice-s",
+      "name": "Nan Rice's",
+      "area": "Newry",
+      "county": "Down",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Nan Rice's Newry UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Yew Tree Promotions",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "newry-finegan-son-s",
+      "name": "Finegan & Son's",
+      "area": "Newry",
+      "county": "Down",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Finegan & Son's Newry UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Yew Tree Promotions",
+          "url": "https://musicconnections.com/gig-promoters/",
+          "kind": "promoter-venue-directory",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-the-hold-the-shipping-forecast",
+      "name": "The Hold The Shipping Forecast",
+      "area": "Liverpool",
+      "county": "Merseyside",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Hold The Shipping Forecast Liverpool UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Big Condo Records",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "The Reminisce",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "The Reminisce listed at The Hold The Shipping Forecast (2026-12-11).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "liverpool-81-renshaw",
+      "name": "81 Renshaw",
+      "area": "Liverpool",
+      "county": "Merseyside",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "81 Renshaw Liverpool UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Mexican Dogs",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Dead Raze",
+          "eventDate": "2027-02-27",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "Mexican Dogs listed at 81 Renshaw (2026-12-11).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "liverpool-the-tunnel",
+      "name": "The Tunnel",
+      "area": "Liverpool",
+      "county": "Merseyside",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Tunnel Liverpool UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Big Condo Records",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "promoter-event-series",
+          "artist": "Arrhythmia 13",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-rough-trade-liverpool",
+      "name": "Rough Trade Liverpool",
+      "area": "Liverpool",
+      "county": "Merseyside",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Rough Trade Liverpool Liverpool UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Jamie Lenman",
+          "eventDate": "2027-03-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
+        "note": "Jamie Lenman listed at Rough Trade Liverpool (2027-03-12).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "liverpool-o2-academy-2-liverpool",
+      "name": "O2 Academy 2 Liverpool",
+      "area": "Liverpool",
+      "county": "Merseyside",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "O2 Academy 2 Liverpool Liverpool UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Crapsons / Dead Raze",
+          "eventDate": "2026-08-30",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
+        "note": "Crapsons / Dead Raze listed at O2 Academy 2 Liverpool (2026-08-30).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "northwich-the-salty-dog",
+      "name": "The Salty Dog",
+      "area": "Northwich",
+      "county": "Cheshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://laststopsounds.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Salty Dog Northwich UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://laststopsounds.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Janus Stark / The Yacht Club / Pageant Mum / Boi Toi",
+          "eventDate": "2026-11-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://laststopsounds.com/",
+        "note": "Janus Stark / The Yacht Club / Pageant Mum / Boi Toi listed at The Salty Dog (2026-11-12).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "blackpool-underground-alt",
+      "name": "Underground ALT",
+      "area": "Blackpool",
+      "county": "Lancashire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/locations/preston/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Underground ALT Blackpool UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/locations/preston/",
+          "kind": "dated-original-band-event",
+          "artist": "Thaumblast / Call of Fenrir / ThunarWulf",
+          "eventDate": "2026-11-28",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/locations/preston/",
+        "note": "Thaumblast / Call of Fenrir / ThunarWulf listed at Underground ALT (2026-11-28).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "norwich-the-waterfront-studio",
+      "name": "The Waterfront Studio",
+      "area": "Norwich",
+      "county": "Norfolk",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Waterfront Studio Norwich UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+          "kind": "dated-original-band-event",
+          "artist": "Matt Embree / Vinnie Caruana",
+          "eventDate": "2027-01-10",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
+        "note": "Matt Embree / Vinnie Caruana listed at The Waterfront Studio (2027-01-10).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "norwich-b2-at-the-brickmakers",
+      "name": "B2 at The Brickmakers",
+      "area": "Norwich",
+      "county": "Norfolk",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/gig-guide/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "B2 at The Brickmakers Norwich UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Searchlight Promotions",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/gig-guide/",
+          "kind": "original-music-policy-evidence",
+          "artist": null,
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://brickmakersnorwich.co.uk/home/b2/gig-guide/",
+        "note": "Venue's own guide lists grassroots rock/metal bands; separate B2 room.",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -49207,7 +50882,7 @@
       "towns": [
         {
           "name": "Norwich",
-          "venueCount": 13,
+          "venueCount": 15,
           "sourceRecordsReviewed": 32,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -50316,7 +51991,7 @@
       "towns": [
         {
           "name": "Liverpool",
-          "venueCount": 34,
+          "venueCount": 39,
           "sourceRecordsReviewed": 99,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -50386,7 +52061,7 @@
         },
         {
           "name": "Northwich",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 3,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -50426,7 +52101,7 @@
         },
         {
           "name": "Blackpool",
-          "venueCount": 5,
+          "venueCount": 6,
           "sourceRecordsReviewed": 11,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -50590,7 +52265,7 @@
       "towns": [
         {
           "name": "Newcastle upon Tyne",
-          "venueCount": 12,
+          "venueCount": 19,
           "sourceRecordsReviewed": 19,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -50602,7 +52277,7 @@
         },
         {
           "name": "Sunderland",
-          "venueCount": 3,
+          "venueCount": 4,
           "sourceRecordsReviewed": 19,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -51479,7 +53154,7 @@
       "towns": [
         {
           "name": "Glasgow",
-          "venueCount": 45,
+          "venueCount": 46,
           "sourceRecordsReviewed": 115,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -51491,7 +53166,7 @@
       "towns": [
         {
           "name": "Edinburgh",
-          "venueCount": 29,
+          "venueCount": 31,
           "sourceRecordsReviewed": 92,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -51515,7 +53190,7 @@
       "towns": [
         {
           "name": "Dundee",
-          "venueCount": 8,
+          "venueCount": 9,
           "sourceRecordsReviewed": 20,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -51985,7 +53660,7 @@
       "towns": [
         {
           "name": "Dumfries",
-          "venueCount": 3,
+          "venueCount": 4,
           "sourceRecordsReviewed": 2,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -52593,7 +54268,7 @@
       "towns": [
         {
           "name": "Belfast",
-          "venueCount": 21,
+          "venueCount": 22,
           "sourceRecordsReviewed": 68,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -52671,7 +54346,7 @@
         },
         {
           "name": "Newry",
-          "venueCount": 1,
+          "venueCount": 3,
           "sourceRecordsReviewed": 3,
           "researchStatus": "source-reviewed; independent verification pending"
         },
