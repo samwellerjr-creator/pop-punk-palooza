@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -1914,7 +1914,10 @@
         "note": "Millie Manders and The Shutup listed at this venue (2024-10-24); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 275,
+      "capacitySource": "https://patternsbrighton.com/",
+      "capacityNote": "Upstairs event space: 275 standing or 180 seated. The venue publishes 400 across the building. Basement gig capacity requires separate confirmation."
     },
     {
       "id": "brighton-and-hove-chalk",
@@ -2349,7 +2352,10 @@
         "note": "GANS advertised for 2027-04-25.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 100,
+      "capacitySource": "https://www.hastingscomedyfestival.com/the-piper",
+      "capacityNote": "Upstairs room: 70–100 seated for Hastings Comedy Festival. Standing capacity is higher and unconfirmed."
     },
     {
       "id": "hastings-the-brass",
@@ -2515,7 +2521,10 @@
         "note": "GBH / Violent Solution advertised for 2027-03-27.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 100,
+      "capacitySource": "https://www.lewesconclub.com/function-room/",
+      "capacityNote": "Function room: up to 100 seated. Stage, house PA and lighting available with an engineer. Standing limit unconfirmed."
     },
     {
       "id": "winchester-the-railway-inn",
@@ -7739,7 +7748,10 @@
         "url": "https://www.daltonsbrighton.com/contact",
         "production": "Confirm usable stage footprint, PA inputs and support availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 150,
+      "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/daltons-brighton",
+      "capacityNote": "Main Stage: 150 standing or 90 seated in the Brighton Fringe configuration."
     },
     {
       "id": "brighton-and-hove-the-pipeline",
@@ -7945,7 +7957,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Folklore%20Rooms%20Brighton%20and%20Hove%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 75,
+      "capacitySource": "https://www.thefolklorerooms.co.uk/venue",
+      "capacityNote": "Performance room above The Quadrant: venue quotes 65–75. Shows can be seated or standing; confirm the layout for the date."
     },
     {
       "id": "brighton-and-hove-the-rose-hill",
@@ -8067,7 +8082,10 @@
         "url": "https://www.bandslate.com/band/the-jb-conspiracy",
         "note": "The JB Conspiracy listed at this venue; listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 150,
+      "capacitySource": "https://www.tagvenue.com/venues/hastings/64026/the-pig",
+      "capacityNote": "Main Bar: host lists 150 standing or 100 seated. Stage measures 2.5 m × 3.5 m; PA and lighting provided."
     },
     {
       "id": "hastings-the-brass-monkey",
@@ -35981,7 +35999,10 @@
         "lng": 0.59156,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 130,
+      "capacitySource": "https://hastings.moderngov.co.uk/documents/g5261/Public%20reports%20pack%2016th-Nov-2023%2018.00%20Charity%20Committee.pdf?T=10#page=15",
+      "capacityNote": "Indoor Stade Hall: council tender gives 130 people in total. Show layout and sellable tickets require confirmation."
     },
     {
       "id": "hatfield-hatfield-park",
@@ -52844,7 +52865,10 @@
         "hip-hop"
       ],
       "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "capacity": 130,
+      "capacitySource": "https://www.brightonfringe.org/venues/a-l-p-h-a-b-e-t/",
+      "capacityNote": "Live Room: 130 standing or 85 seated. PA and lighting available."
     },
     {
       "id": "brighton-and-hove-corn-exchange-brighton",
@@ -52900,7 +52924,10 @@
         "soul"
       ],
       "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "capacity": 215,
+      "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/dead-wax-social",
+      "capacityNote": "Brighton Fringe lists 215 for the venue space; layout unspecified."
     },
     {
       "id": "brighton-and-hove-dust",
@@ -52931,7 +52958,10 @@
         "rnb"
       ],
       "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "capacity": 200,
+      "capacitySource": "https://mutationsfestival.com/venues",
+      "capacityNote": "Basement live room: Mutations Festival lists 200. Layout unspecified."
     },
     {
       "id": "brighton-and-hove-preston-park",
@@ -52986,7 +53016,10 @@
         "pop"
       ],
       "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "capacity": 700,
+      "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/quarters",
+      "capacityNote": "Main Space: Brighton Fringe lists 700 in its standard configuration."
     },
     {
       "id": "brighton-and-hove-tge-beach-the-deep-end",
@@ -53067,7 +53100,10 @@
         "pop"
       ],
       "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "capacity": 5532,
+      "capacitySource": "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf#page=4",
+      "capacityNote": "Main auditorium: up to 5,532 for a standing concert or 4,270 fully seated. The Wing is a separate room."
     },
     {
       "id": "brighton-and-hove-the-lewes-road-inn",

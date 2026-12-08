@@ -25,6 +25,7 @@ if (window.L && venueMapElement) {
     name.textContent = venue.name;
     popup.append(name, document.createElement('br'), venue.area, document.createElement('br'));
     popup.append(venue.capacity ? 'Capacity: '+venue.capacity.toLocaleString('en-GB')+' (published figure)' : 'Capacity unknown', document.createElement('br'));
+    if (venue.capacity && venue.capacityNote) popup.append(venue.capacityNote, document.createElement('br'));
     if (venue.capacitySource) addLink(popup, venue.capacitySource, 'Capacity source');
     if (venue.approximate) popup.append('Approximate postcode location', document.createElement('br'));
     if (venue.url) addLink(popup, venue.url, 'What’s on');
