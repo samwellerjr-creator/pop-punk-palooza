@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -801,7 +801,10 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 300,
+      "capacitySource": "https://papillon-southampton.co.uk/wp-content/uploads/2025/10/Papillon-Events-Summer-2025-Aug.pdf#page=8",
+      "capacityNote": "Published ground-floor standing layout; 100 seated. Whole-venue private hire figure is separate."
     },
     {
       "id": "southampton-o2-guildhall-southampton",
@@ -6937,7 +6940,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Civic%20Trowbridge%20UK%20live%20music%20upcoming%20events",
       "county": "Wiltshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 900,
+      "capacitySource": "https://thecivictrowbridge.co.uk/whats-on-trowbridge/promotors-event-venue/",
+      "capacityNote": "Operator’s published standing-only gig layout; other event layouts differ."
     },
     {
       "id": "chippenham-the-constitutional-club",
@@ -6965,7 +6971,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Neeld%20Chippenham%20UK%20live%20music%20upcoming%20events",
       "county": "Wiltshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 250,
+      "capacitySource": "https://neeld.co.uk/venue-hire/",
+      "capacityNote": "Standing capacity; retractable tiered seating seats 217."
     },
     {
       "id": "devizes-long-street-blues-club",
@@ -47990,7 +47999,10 @@
         "lng": -1.8003,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1255,
+      "capacitySource": "https://www.salisburycityhall.co.uk/venue-hire/",
+      "capacityNote": "Main auditorium standing; 953 theatre-style seated, 500 cabaret."
     },
     {
       "id": "salisbury-the-chapel",
@@ -49334,7 +49346,10 @@
         "lng": -1.486312,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://theatticsouthampton.co.uk/pages/southampton-live-music-comedy-venue-hire-rental",
+      "capacityNote": "Specific main-stage standing hire layout (150 seated). Homepage lists a larger configuration; confirm applicable setup with operator. Alias totton-the-attic not counted twice."
     },
     {
       "id": "southampton-the-dolphin",
@@ -49539,7 +49554,10 @@
         "lng": -1.405149,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 150,
+      "capacitySource": "https://thestagedoor.org.uk/article.php/32/venue-hire",
+      "capacityNote": "Published maximum standing. Older venue tech drawing shows a 5 m × 3.8 m stage; verify current setup."
     },
     {
       "id": "southampton-vibrant-forest-brewery",
@@ -51327,7 +51345,10 @@
         "lng": -1.315952,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://www.arcwinchester.org.uk/sites/default/files/ARC_TECH%20SPECS%202023_0.pdf#page=2",
+      "capacityNote": "Performance Hall standing; 175 seated. Stage 9 m wide × 4 m deep."
     },
     {
       "id": "woking-dramatize-community-centre",
@@ -52248,7 +52269,10 @@
       },
       "notes": "December 2026 touring album act The Dodge Brothers.",
       "seatedCapacity": 127,
-      "seatedCapacitySource": "https://www.forest-arts.co.uk/about-us/venue-info"
+      "seatedCapacitySource": "https://www.forest-arts.co.uk/about-us/venue-info",
+      "capacity": 146,
+      "capacitySource": "https://www.visit-hampshire.co.uk/things-to-do/forest-arts-centre-p1525471",
+      "capacityNote": "Theatre capacity from regional tourism listing; not a standing capacity."
     },
     {
       "id": "cowes-sounds-grounds",
@@ -52579,7 +52603,10 @@
         "note": "Official programme includes emerging artists alongside tribute acts; check recent original-band bills.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Official programme includes emerging artists alongside tribute acts; check recent original-band bills."
+      "notes": "Official programme includes emerging artists alongside tribute acts; check recent original-band bills.",
+      "capacity": 600,
+      "capacitySource": "https://www.thebarnringwood.co.uk/about-us/",
+      "capacityNote": "Auditorium standing; up to 500 seated."
     },
     {
       "id": "totton-the-attic",
@@ -59423,7 +59450,10 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 100,
+      "capacitySource": "https://poundarts.org.uk/",
+      "capacityNote": "Seated auditorium."
     },
     {
       "id": "south-petherton-david-hall",
@@ -60692,7 +60722,10 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence",
-      "notes": "Original folk programming verified. Punk suitability, capacity, stage space and PA remain unverified."
+      "notes": "Original folk programming verified. Punk suitability, capacity, stage space and PA remain unverified.",
+      "capacity": 222,
+      "capacitySource": "https://www.thespring.co.uk/about-us/hire/",
+      "capacityNote": "Theatre mixed seated-and-standing layout; 137 or 147 seated only."
     },
     {
       "id": "newhaven-the-sidings",
