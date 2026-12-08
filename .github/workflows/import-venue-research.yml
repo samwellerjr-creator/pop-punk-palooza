@@ -1,0 +1,28 @@
+name: Import UK venue research
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Pop_Punk_Palooza_GitHub/scripts/import-venue-research.py'
+      - '.github/workflows/import-venue-research.yml'
+permissions:
+  contents: write
+concurrency:
+  group: venue-research-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 Pop_Punk_Palooza_GitHub/scripts/import-venue-research.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Pop_Punk_Palooza_GitHub/data/gig-venues.json Pop_Punk_Palooza_GitHub/data/venue-research-progress.json Pop_Punk_Palooza_GitHub/data/venue-discovery-backlog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Import licensed nationwide venue research candidates"
+            git push origin HEAD:main
+          fi
