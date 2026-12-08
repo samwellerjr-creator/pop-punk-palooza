@@ -1,0 +1,36 @@
+.gig-guide-navigation {margin:1.25rem 0 1.6rem}
+.gig-guide-jump,.gig-guide-region {display:flex;flex-wrap:wrap;gap:.5rem}
+.gig-guide-jump a,.gig-guide-region a,.venue-map-panel summary,.venue-town summary,.gig-weekend {min-height:44px}
+.gig-guide-jump a,.gig-guide-region a {display:inline-flex;align-items:center;padding:.55rem .9rem;border:1px solid currentColor;border-radius:.3rem;text-decoration:none;font-weight:700}
+.gig-guide-jump a:first-child {color:var(--ink);background:var(--lime);border-color:var(--lime)}
+.gig-guide-jump a:nth-child(2) {color:var(--paper);border-color:var(--pink)}
+.gig-guide-region {margin-top:.7rem}
+.gig-guide-region a {font-size:.9rem;color:var(--paper)}
+.gig-guide-region a[aria-current=page] {border-color:var(--lime);color:var(--lime)}
+#upcoming-gigs,#national-venues,#south-coast-venues {scroll-margin-top:7rem}
+#gig-search .gig-weekend {display:flex;align-items:center;gap:.5rem;width:fit-content;margin-top:.3rem;cursor:pointer}
+.gig-weekend input {width:1.15rem;height:1.15rem;accent-color:var(--lime)}
+.venue-search {margin:1.1rem 0 .3rem}.venue-search label {display:block;font-weight:750;margin-bottom:.35rem}
+.venue-search-input {display:flex;gap:.5rem;align-items:center;max-width:35rem}
+.venue-search-input input {min-width:0;flex:1;min-height:44px;font:inherit;padding:.55rem .7rem;border:1px solid #89898b;border-radius:.3rem;background:#242426;color:#fff}
+.venue-search-input button {min-height:44px;font:inherit;padding:.4rem .65rem;border:1px solid currentColor;border-radius:.3rem;background:transparent;color:var(--paper);cursor:pointer}
+#venue-search-status:empty {display:none}
+.venue-map-panel {margin:1rem 0 1.25rem;border:1px solid #565659;border-radius:.35rem;padding:.2rem .8rem}
+.venue-map-panel summary,.venue-town summary {cursor:pointer;color:var(--lime);font-weight:750;padding:.65rem 0}
+.venue-map-panel summary:focus-visible,.venue-town summary:focus-visible,.gig-guide-navigation a:focus-visible {outline:2px solid var(--pink);outline-offset:3px}
+.venue-other-area {font-size:.9rem;margin:.65rem 0}
+.venue-inline-capacity {display:block;font-size:.83em;margin:.2rem 0}
+.venue-capacity-unknown {display:none}
+.venue-is-filtering .venue-capacity-unknown {display:block}
+.venue-map-panel #venue-map {height:clamp(18rem,51vw,32rem)}
+.venue-directory [hidden],.venue-region[hidden],.venue-search [hidden],[data-map-venue][hidden] {display:none!important}
+.venue-directory li {overflow-wrap:anywhere}
+.venue-directory li [data-map-venue] {display:inline-flex;align-items:center;min-height:36px;padding:.25rem .5rem;margin:.2rem 0}
+.venue-town > ul {margin-bottom:.5rem}
+@media (max-width:600px) {
+  .gig-guide-jump>a {flex:1 1 8rem;justify-content:center;text-align:center}
+  .venue-directory {grid-template-columns:1fr;gap:.45rem}
+  .venue-directory>div {padding:.4rem .65rem}
+  .venue-directory li [data-map-venue] {min-height:44px}
+  .venue-map-panel #venue-map {height:17.5rem}
+}
