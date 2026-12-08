@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -88,6 +88,18 @@
           "kind": "venue",
           "url": "https://heartbreakers.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Heartbreakers Southampton",
@@ -108,7 +120,29 @@
         "metal",
         "alternative"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-07-12",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Royals",
+          "eventDate": "2026-07-10",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-07-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "southampton-the-joiners",
@@ -676,6 +710,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Portsmouth Guildhall Portsmouth and Southsea",
@@ -711,7 +751,16 @@
         "note": "The Fratellis listed at Portsmouth Guildhall (2027-03-05).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-04-05",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "portsmouth-and-southsea-staggeringly-good-brewery",
@@ -787,6 +836,12 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Anvil Bournemouth and Poole",
@@ -806,7 +861,22 @@
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Harker",
+          "eventDate": "2026-09-12",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/harker",
+        "note": "Harker listed in tour history at this venue (2026-09-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bournemouth-and-poole-the-old-fire-station",
@@ -1286,6 +1356,12 @@
           "kind": "venue",
           "url": "https://www.princealbertbrighton.co.uk/",
           "initialAccess": "needs_follow_up"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Prince Albert Brighton and Hove",
@@ -1301,7 +1377,22 @@
       "capacitySource": "https://produser.io/venues/lists/punk-venues-uk/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Harker",
+          "eventDate": "2026-10-09",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/harker",
+        "note": "Harker listed in tour history at this venue (2026-10-09); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "brighton-and-hove-brighton-dome",
@@ -1628,6 +1719,12 @@
           "url": "https://evenitto.com/gb/en/organizers/gravy-train",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Exchange Bristol",
@@ -1685,7 +1782,16 @@
         "note": "Black Gold listed at this venue (2025-09-17).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2025-06-17",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bristol-the-fleece",
@@ -1846,6 +1952,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Louisiana Bristol",
@@ -1889,7 +2001,16 @@
         "note": "The Briefs listed at this venue (2026-11-07).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-08-28",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bristol-the-croft",
@@ -2686,6 +2807,12 @@
           "kind": "venue",
           "url": "https://www.theunderworldcamden.co.uk/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Underworld Camden London",
@@ -2693,7 +2820,22 @@
       "capacitySource": "https://produser.io/venues/lists/punk-venues-uk/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-12-13",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://bethefirst.com/artist/slackrr/",
+        "note": "Slackrr announced at this venue (2026-12-13); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-new-cross-inn",
@@ -2717,6 +2859,12 @@
         {
           "kind": "evidence",
           "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
         }
@@ -2758,7 +2906,16 @@
         "note": "Restraining Order listed at this venue (2026-11-30).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-08-25",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-signature-brew-haggerston",
@@ -2787,6 +2944,24 @@
         {
           "kind": "evidence",
           "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://events.musicofourdesire.com/artist/lucky-hit",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
         }
@@ -2821,7 +2996,30 @@
         "note": "The Restarts / Grail Guard listed at this venue (2026-12-13).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2027-02-12",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Modern Shakes",
+          "eventDate": "2025-09-23",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Lucky Hit",
+          "eventDate": "2026-09-10",
+          "url": "https://events.musicofourdesire.com/artist/lucky-hit",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-signature-brew-blackhorse-road",
@@ -2846,6 +3044,12 @@
           "kind": "venue",
           "url": "https://www.signaturebrew.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://events.musicofourdesire.com/artist/shackleford",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Signature Brew Blackhorse Road London",
@@ -2866,7 +3070,22 @@
         "lng": -0.042895,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Shackleford",
+          "eventDate": "2026-12-04",
+          "url": "https://events.musicofourdesire.com/artist/shackleford",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://events.musicofourdesire.com/artist/shackleford",
+        "note": "Shackleford listed in tour history at this venue (2026-12-04); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-the-dome",
@@ -3324,6 +3543,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Garage London",
@@ -3356,7 +3581,16 @@
         "note": "Covenant listed at this venue (2026-12-06).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Popes of Chillitown",
+          "eventDate": "2026-07-03",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-black-heart",
@@ -3380,6 +3614,18 @@
         {
           "kind": "evidence",
           "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
         }
@@ -3422,7 +3668,30 @@
         "note": "JUNIOR / Vampire Slumber Party listed at this venue (2026-12-08).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Royals",
+          "eventDate": "2026-04-17",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Modern Shakes",
+          "eventDate": "2025-09-19",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "JUNIOR",
+          "eventDate": "2026-12-08",
+          "url": "https://www.punx.co.uk/gigs/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-hope-anchor",
@@ -3435,11 +3704,32 @@
           "kind": "discovery",
           "url": "https://www.wegottickets.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hope & Anchor London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Harker",
+          "eventDate": "2026-11-13",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/harker",
+        "note": "Harker listed in tour history at this venue (2026-11-13); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-the-lexington",
@@ -3519,11 +3809,45 @@
           "url": "https://gigxchange.app/gigs/venues/epsom/kingston-upon-thames/the-fighting-cocks",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fighting Cocks London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2025-05-18",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Modern Shakes",
+          "eventDate": "2025-06-07",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2025-05-18); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-blondies",
@@ -3946,6 +4270,12 @@
           "kind": "venue",
           "url": "http://www.thecobblestones.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cobblestones Bridgwater",
@@ -3965,7 +4295,22 @@
         "lng": -2.997418,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-02-22",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-02-22); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "northampton-the-black-prince",
@@ -4041,11 +4386,32 @@
           "kind": "ticketing",
           "url": "https://www.skiddle.com/whats-on/Milton-Keynes/MK11-LIVE-MUSIC-VENUE/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "MK11 Kiln Farm Milton Keynes",
       "county": "Buckinghamshire",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Popes of Chillitown",
+          "eventDate": "2026-10-09",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+        "note": "Popes of Chillitown listed in tour history at this venue (2026-10-09); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "coventry-the-arches",
@@ -5693,11 +6059,17 @@
           "kind": "venue",
           "url": "https://www.thebritbar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Brit Bar Weston-super-Mare UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Brit%20Bar%20Weston-super-Mare%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
       "nation": "England",
@@ -5709,6 +6081,20 @@
         "lng": -2.979155,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-09-12",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-09-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -6207,13 +6593,34 @@
       "area": "Cheltenham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Frog & Fiddle Cheltenham UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Frog%20%26%20Fiddle%20Cheltenham%20UK%20live%20music%20upcoming%20events",
       "county": "Gloucestershire",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-05-04",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-05-04); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "cheltenham-the-2-pigs",
@@ -6249,13 +6656,34 @@
       "area": "Gloucester",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Gloucester Guildhall Gloucester UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=Gloucester%20Guildhall%20Gloucester%20UK%20live%20music%20upcoming%20events",
       "county": "Gloucestershire",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-03-28",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2026-03-28); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "gloucester-the-dick-whittington",
@@ -6880,11 +7308,17 @@
           "kind": "venue",
           "url": "https://www.thewaterratsvenue.london/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Water Rats London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Water%20Rats%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
       "nation": "England",
@@ -6901,6 +7335,20 @@
         "lng": -0.119541,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-09-19/21",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-09-19/21); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -7219,11 +7667,17 @@
           "kind": "venue",
           "url": "https://thewaitingroomn16.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Waiting Room London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Waiting%20Room%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
       "nation": "England",
@@ -7235,7 +7689,21 @@
         "americana",
         "country"
       ],
-      "sourceVerification": "unverified"
+      "sourceVerification": "unverified",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-06-12",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2026-06-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "london-oslo",
@@ -7714,10 +8182,16 @@
           "kind": "venue",
           "url": "http://www.whiskersnewquay.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Whiskers Newquay UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Whiskers%20Newquay%20UK%20live%20music%20upcoming%20events",
       "county": "Cornwall",
@@ -7732,6 +8206,20 @@
         "lng": -5.086112,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-08-22",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-08-22); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -7897,6 +8385,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast?date=past&page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Junction Plymouth UK",
@@ -7934,7 +8428,16 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Gans listed at The Junction (2027-03-17).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2025-04-29",
+          "url": "https://www.concertarchives.org/bands/downcast?date=past&page=2",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "plymouth-the-dep",
@@ -8177,10 +8680,16 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Palladium Club Bideford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Palladium%20Club%20Bideford%20UK%20live%20music%20upcoming%20events",
       "county": "Devon",
@@ -8196,6 +8705,20 @@
         "lng": -4.2073,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-08-01",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2026-08-01); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -8248,13 +8771,34 @@
       "area": "Canterbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Lady Luck Canterbury UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Lady%20Luck%20Canterbury%20UK%20live%20music%20upcoming%20events",
       "county": "Kent",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Harker",
+          "eventDate": "2026-11-17",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/harker",
+        "note": "Harker listed in tour history at this venue (2026-11-17); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "canterbury-the-ballroom",
@@ -8958,6 +9502,12 @@
           "url": "https://gigxchange.app/gigs/directory/norwich",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Norwich Arts Centre Norwich UK",
@@ -8992,7 +9542,16 @@
         "url": "https://gigxchange.app/gigs/directory/norwich",
         "note": "Gans listed at Norwich Arts Centre (2027-03-24).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Popes of Chillitown",
+          "eventDate": "2026-07-10",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "norwich-epic-studios",
@@ -9614,6 +10173,18 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Flapper Birmingham UK",
@@ -9640,7 +10211,23 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "Chuck Ragan listed at this venue (2027-01-13).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Royals",
+          "eventDate": "2026-04-18",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-05-22",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "birmingham-the-asylum",
@@ -9721,10 +10308,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/stay-safe?date=past",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Sunflower Lounge Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Sunflower%20Lounge%20Birmingham%20UK%20live%20music%20upcoming%20events",
       "county": "West Midlands",
@@ -9747,7 +10340,21 @@
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Stay Safe",
+          "eventDate": "2025-07-19",
+          "url": "https://www.concertarchives.org/bands/stay-safe?date=past",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/stay-safe?date=past",
+        "note": "Stay Safe listed in tour history at this venue (2025-07-19); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "birmingham-hare-hounds",
@@ -10644,6 +11251,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hairy Dog Derby UK",
@@ -10684,7 +11297,16 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "The Wildhearts listed at this venue (2026-12-01).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Popes of Chillitown",
+          "eventDate": "2026-05-01",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "derby-the-flowerpot",
@@ -11067,10 +11689,22 @@
           "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grove Nottingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Grove%20Nottingham%20UK%20live%20music%20upcoming%20events",
       "county": "Nottinghamshire",
@@ -11096,7 +11730,28 @@
           "eventDate": "2026-10-25",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-07-05",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-03-27",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-07-05); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "nottingham-the-old-bus-depot",
@@ -11417,13 +12072,34 @@
       "area": "Lincoln",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Southside Lincoln UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Southside%20Lincoln%20UK%20live%20music%20upcoming%20events",
       "county": "Lincolnshire",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Harker",
+          "eventDate": "2027-03-13",
+          "url": "https://www.concertarchives.org/bands/harker",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/harker",
+        "note": "Harker listed in tour history at this venue (2027-03-13); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "lincoln-the-engine-shed",
@@ -11600,10 +12276,16 @@
           "kind": "venue",
           "url": "http://www.corporation.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Corporation Sheffield UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Corporation%20Sheffield%20UK%20live%20music%20upcoming%20events",
       "county": "South Yorkshire",
@@ -11622,6 +12304,20 @@
         "lng": -1.475949,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-08-09",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-08-09); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -11750,10 +12446,16 @@
           "kind": "venue",
           "url": "https://thewashington.pub/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Washington Sheffield UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Washington%20Sheffield%20UK%20live%20music%20upcoming%20events",
       "county": "South Yorkshire",
@@ -11771,6 +12473,20 @@
         "lng": -1.478114,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-10-30",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-10-30); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -12037,6 +12753,18 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brudenell Social Club Leeds UK",
@@ -12085,7 +12813,23 @@
         "url": "https://www.gigtotem.com/promoters/divergent-promotions",
         "note": "Starbenders listed at this venue (2026-06-05).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-07-18",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Slackrr",
+          "eventDate": "2027-07-24",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "leeds-the-key-club",
@@ -12510,10 +13254,16 @@
           "kind": "venue",
           "url": "http://nightrain.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Nightrain Bradford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Nightrain%20Bradford%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
@@ -12526,6 +13276,20 @@
         "lng": -1.753727,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-02-28",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-02-28); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -12723,10 +13487,16 @@
           "kind": "venue",
           "url": "https://www.theparishhuddersfield.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Parish Huddersfield UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Parish%20Huddersfield%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
@@ -12744,6 +13514,20 @@
         "lng": -1.780081,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-08-07",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-08-07); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -13357,6 +14141,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rebellion Manchester UK",
@@ -13398,7 +14188,16 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "Faintest Idea listed at this venue (2026-12-18).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Popes of Chillitown",
+          "eventDate": "2026-05-02",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "manchester-the-star-garter",
@@ -14613,10 +15412,16 @@
           "kind": "venue",
           "url": "https://www.theliverooms.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Live Rooms Chester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Live%20Rooms%20Chester%20UK%20live%20music%20upcoming%20events",
       "county": "Cheshire",
@@ -14634,6 +15439,20 @@
         "lng": -2.882284,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Royals",
+          "eventDate": "2026-07-12",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/a/15525244-royals",
+        "note": "Royals listed in tour history at this venue (2026-07-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -15017,10 +15836,16 @@
           "kind": "venue",
           "url": "https://www.thebrickyardonline.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Brickyard Carlisle UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Brickyard%20Carlisle%20UK%20live%20music%20upcoming%20events",
       "county": "Cumbria",
@@ -15038,6 +15863,20 @@
         "lng": -2.939031,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Royals",
+          "eventDate": "2026-05-03",
+          "url": "https://www.bandsintown.com/a/15525244-royals",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/a/15525244-royals",
+        "note": "Royals listed in tour history at this venue (2026-05-03); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -15359,17 +16198,37 @@
           "url": "https://gigxchange.app/gigs/venues/newcastle/trillians-rock-bar",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.splitbox.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Trillians Rock Bar Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Trillians%20Rock%20Bar%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "capacity": 150,
       "capacitySource": "https://gigxchange.app/gigs/newcastle",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Splitbox",
+          "eventDate": "2026-10-04",
+          "url": "https://www.splitbox.uk/",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.splitbox.uk/",
+        "note": "Splitbox listed in tour history at this venue (2026-10-04); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "newcastle-upon-tyne-the-grove",
@@ -16324,10 +17183,16 @@
           "kind": "venue",
           "url": "https://www.lepublicspace.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Le Pub Newport UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Le%20Pub%20Newport%20UK%20live%20music%20upcoming%20events",
       "capacity": 140,
@@ -16348,6 +17213,20 @@
         "lng": -2.996925,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-06-13",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2026-06-13); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17053,10 +17932,16 @@
           "kind": "venue",
           "url": "https://www.bloc.ru/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bloc+ Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Bloc%2B%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "capacity": 183,
@@ -17078,6 +17963,20 @@
         "lng": -4.259403,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-02-27",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-02-27); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17148,6 +18047,12 @@
           "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Audio Glasgow UK",
@@ -17185,7 +18090,16 @@
         "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
         "note": "Calling All Captains / Chief State listed at Audio (2027-02-12).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-07-17",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "glasgow-cathouse",
@@ -17689,10 +18603,16 @@
           "kind": "venue",
           "url": "https://la-belleangele.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "La Belle Angele Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=La%20Belle%20Angele%20Edinburgh%20UK%20live%20music%20upcoming%20events",
       "capacity": 600,
@@ -17716,6 +18636,20 @@
         "lng": -3.187572,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-07-19",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-07-19); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -21702,10 +22636,16 @@
           "kind": "venue",
           "url": "http://www.subsidebar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Subside Bar Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "B5 6DA",
       "discoveryGenres": [
@@ -21718,6 +22658,27 @@
         "lng": -1.889573,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-08-26",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Downcast",
+          "eventDate": "2025-05-15",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2026-08-26); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -30690,10 +31651,16 @@
           "kind": "venue",
           "url": "https://www.thefentonleeds.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fenton Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS2 3ED",
       "discoveryGenres": [
@@ -30708,6 +31675,20 @@
         "lng": -1.549542,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-03-26",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-03-26); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -30772,10 +31753,16 @@
           "kind": "venue",
           "url": "https://www.craftunionpubs.com/pack-horse-briggate-leeds?utm_source=gmb&utm_medium=organic&utm_campaign=homepage",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Pack Horse Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS2 9DX",
       "discoveryGenres": [
@@ -30791,6 +31778,20 @@
         "lng": -1.555742,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Young Hearts",
+          "eventDate": "2026-08-01",
+          "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
+        "note": "The Young Hearts listed in tour history at this venue (2026-08-01); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -34394,10 +35395,16 @@
           "kind": "venue",
           "url": "https://www.thejagodalston.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://events.musicofourdesire.com/artist/lucky-hit",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Jago London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "E8 4AA",
       "discoveryGenres": [
@@ -34414,6 +35421,20 @@
         "lng": -0.075586,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Lucky Hit",
+          "eventDate": "2026-08-05",
+          "url": "https://events.musicofourdesire.com/artist/lucky-hit",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://events.musicofourdesire.com/artist/lucky-hit",
+        "note": "Lucky Hit listed in tour history at this venue (2026-08-05); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -35880,10 +36901,16 @@
           "kind": "venue",
           "url": "http://linktr.ee/lionsdenmcr",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/vgy2vkh7/stay-safe-downcast-summer-uk-tour-2026-manchester",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lions Den Manchester Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M3 4EN",
       "discoveryGenres": [
@@ -35896,6 +36923,20 @@
         "lng": -2.250013,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Downcast / Stay Safe",
+          "eventDate": "2026-08-29",
+          "url": "https://www.fatsoma.com/e/vgy2vkh7/stay-safe-downcast-summer-uk-tour-2026-manchester",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.fatsoma.com/e/vgy2vkh7/stay-safe-downcast-summer-uk-tour-2026-manchester",
+        "note": "Downcast / Stay Safe listed in tour history at this venue (2026-08-29); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -38806,10 +39847,16 @@
           "kind": "venue",
           "url": "https://m.facebook.com/TheSalNotts/?locale2=en_GB",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ye Olde Salutation Inn Nottingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NG1 7AA",
       "discoveryGenres": [
@@ -38823,6 +39870,20 @@
         "lng": -1.151798,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-08-12",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-08-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -46622,6 +47683,12 @@
           "url": "https://www.thefinsbury.co.uk/listings",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Finsbury London UK",
@@ -46632,7 +47699,16 @@
         "note": "Official September 2026 original post-punk single launch by Raw Milk Conspiracy; active December calendar.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Official September 2026 original post-punk single launch by Raw Milk Conspiracy; active December calendar."
+      "notes": "Official September 2026 original post-punk single launch by Raw Milk Conspiracy; active December calendar.",
+      "tourEvidence": [
+        {
+          "artist": "The Young Hearts",
+          "eventDate": "2026-05-09",
+          "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "newcastle-upon-tyne-the-head-of-steam",
@@ -47405,6 +48481,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Slay Glasgow Glasgow UK",
@@ -47425,7 +48507,16 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "Covenant / Black Nail Cabaret listed at this venue (2026-12-03).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2027-07-27",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "shipley-kirkgate-community-centre",
@@ -47888,6 +48979,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Exchange Basement Bristol UK",
@@ -47907,7 +49004,16 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Your Mate's Ex listed at Exchange Basement (2027-03-11).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-06-14",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "manchester-the-rat-pigeon",
@@ -49090,6 +50196,542 @@
         "note": "Venue's own guide lists grassroots rock/metal bands; separate B2 room.",
         "checkedOn": "2026-12-08"
       }
+    },
+    {
+      "id": "coalville-the-victoria-bikers-pub",
+      "name": "The Victoria Bikers Pub",
+      "area": "Coalville",
+      "county": "Leicestershire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.vicbikerspub.co.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Victoria Bikers Pub Coalville UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-08-28",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-08-28); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "newcastle-upon-tyne-digital",
+      "name": "Digital",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Digital Newcastle upon Tyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2026-07-16",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Slackrr",
+          "eventDate": "2027-07-23",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+        "note": "Slackrr listed in tour history at this venue (2026-07-16); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "lancaster-ye-olde-john-o-gaunt",
+      "name": "Ye Olde John O'Gaunt",
+      "area": "Lancaster",
+      "county": "Lancashire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://gigxchange.app/gigs/venues/blackpool/lancaster/ye-olde-john-ogaunt",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Ye Olde John O'Gaunt Lancaster UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "capacity": 150,
+      "capacitySource": "https://gigxchange.app/gigs/venues/blackpool/lancaster/ye-olde-john-ogaunt",
+      "capacityNote": "Approximate third-party standing capacity.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-08-25",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Popes of Chillitown",
+          "eventDate": "2026-05-03",
+          "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-08-25); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "london-o2-academy-islington",
+      "name": "O2 Academy Islington",
+      "area": "London",
+      "county": "Greater London",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "O2 Academy Islington London UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-08-03",
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-08-03); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "leeds-the-fox-newt",
+      "name": "The Fox & Newt",
+      "area": "Leeds",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Fox & Newt Leeds UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-05-16",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-05-16); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "shrewsbury-the-wheatsheaf-frankwell",
+      "name": "The Wheatsheaf (Frankwell)",
+      "area": "Shrewsbury",
+      "county": "Shropshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://loopfest.co.uk/wheatsheaf-frankwell/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Wheatsheaf (Frankwell) Shrewsbury UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2025-05-03",
+          "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
+        "note": "Slackrr listed in tour history at this venue (2025-05-03); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "bathgate-purple-orange",
+      "name": "Purple Orange",
+      "area": "Bathgate",
+      "county": "West Lothian",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/Purple-Orange/Slackrr/42704254/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Purple Orange Bathgate UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr",
+          "eventDate": "2027-03-06",
+          "url": "https://bethefirst.com/artist/slackrr/",
+          "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://bethefirst.com/artist/slackrr/",
+        "note": "Slackrr announced at this venue (2027-03-06); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "glasgow-room-2",
+      "name": "Room 2",
+      "area": "Glasgow",
+      "county": "Glasgow City",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Room 2 Glasgow UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2026-09-12",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2026-09-12); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "bristol-moor-beer-co",
+      "name": "Moor Beer Co",
+      "area": "Bristol",
+      "county": "Bristol",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://moorbeer.co.uk/pages/visit-us",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/moor-beer-co/sat-21-nov-burnt-tapes-wes-hoffman-and-friends-support-161442",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Moor Beer Co Bristol UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2025-05-14",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Modern Shakes",
+          "eventDate": "2026-11-21",
+          "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Burnt Tapes / Modern Shakes",
+          "eventDate": "2026-11-21",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/moor-beer-co/sat-21-nov-burnt-tapes-wes-hoffman-and-friends-support-161442",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2025-05-14); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "manchester-retro-bar",
+      "name": "Retro Bar",
+      "area": "Manchester",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Retro Bar Manchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Downcast",
+          "eventDate": "2025-05-07",
+          "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/downcast",
+        "note": "Downcast listed in tour history at this venue (2025-05-07); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "leeds-grindhouse",
+      "name": "Grindhouse",
+      "area": "Leeds",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.splitbox.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Grindhouse Leeds UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Splitbox",
+          "eventDate": "2026-09-03",
+          "url": "https://www.splitbox.uk/",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.splitbox.uk/",
+        "note": "Splitbox listed in tour history at this venue (2026-09-03); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "sunderland-the-saltgrass",
+      "name": "The Saltgrass",
+      "area": "Sunderland",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.splitbox.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Saltgrass Sunderland UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "tourEvidence": [
+        {
+          "artist": "Splitbox",
+          "eventDate": "2026-09-05",
+          "url": "https://www.splitbox.uk/",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.splitbox.uk/",
+        "note": "Splitbox listed in tour history at this venue (2026-09-05); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "sunderland-the-ship-isis",
+      "name": "The Ship Isis",
+      "area": "Sunderland",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://gigxchange.app/gigs/venues/sunderland/the-ship-isis",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.splitbox.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Ship Isis Sunderland UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "capacity": 80,
+      "capacitySource": "https://gigxchange.app/gigs/venues/sunderland/the-ship-isis",
+      "capacityNote": "Approximate third-party standing capacity.",
+      "tourEvidence": [
+        {
+          "artist": "Splitbox",
+          "eventDate": "2026-11-28",
+          "url": "https://www.splitbox.uk/",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.splitbox.uk/",
+        "note": "Splitbox listed in tour history at this venue (2026-11-28); not an assurance of event occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -50066,7 +51708,7 @@
       "towns": [
         {
           "name": "Bristol",
-          "venueCount": 45,
+          "venueCount": 46,
           "sourceRecordsReviewed": 80,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -50286,7 +51928,7 @@
       "towns": [
         {
           "name": "London",
-          "venueCount": 122,
+          "venueCount": 123,
           "sourceRecordsReviewed": 304,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -51342,7 +52984,7 @@
       "towns": [
         {
           "name": "Shrewsbury",
-          "venueCount": 5,
+          "venueCount": 6,
           "sourceRecordsReviewed": 11,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -51573,7 +53215,7 @@
         },
         {
           "name": "Coalville",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 3,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -51737,7 +53379,7 @@
       "towns": [
         {
           "name": "Leeds",
-          "venueCount": 33,
+          "venueCount": 35,
           "sourceRecordsReviewed": 66,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -51925,7 +53567,7 @@
       "towns": [
         {
           "name": "Manchester",
-          "venueCount": 50,
+          "venueCount": 51,
           "sourceRecordsReviewed": 108,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -52107,7 +53749,7 @@
         },
         {
           "name": "Lancaster",
-          "venueCount": 3,
+          "venueCount": 4,
           "sourceRecordsReviewed": 12,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -52265,7 +53907,7 @@
       "towns": [
         {
           "name": "Newcastle upon Tyne",
-          "venueCount": 19,
+          "venueCount": 20,
           "sourceRecordsReviewed": 19,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -52277,7 +53919,7 @@
         },
         {
           "name": "Sunderland",
-          "venueCount": 4,
+          "venueCount": 6,
           "sourceRecordsReviewed": 19,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -53154,7 +54796,7 @@
       "towns": [
         {
           "name": "Glasgow",
-          "venueCount": 46,
+          "venueCount": 47,
           "sourceRecordsReviewed": 115,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -53516,7 +55158,7 @@
         },
         {
           "name": "Bathgate",
-          "venueCount": 1,
+          "venueCount": 2,
           "sourceRecordsReviewed": 2,
           "researchStatus": "source-reviewed; independent verification pending"
         },
