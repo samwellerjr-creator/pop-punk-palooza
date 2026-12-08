@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -365,15 +365,21 @@
           "url": "https://www.skiddle.com/whats-on/Southampton/EngineRooms/Malevolence/43052128/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/southampton/enginerooms-southampton",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
         }
       ],
       "ticketSearch": "EngineRooms Southampton",
       "location": {
-        "lat": 50.901029,
-        "lng": -1.41236,
-        "postcode": "SO15 1GZ",
-        "source": "Postcodes.io",
-        "approximate": true
+        "lat": 50.90129,
+        "lng": -1.41166,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "county": "Hampshire",
       "nation": "England",
@@ -430,6 +436,16 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
+      ],
+      "postcode": "SO15 1GZ",
+      "discoveryGenres": [
+        "pop",
+        "punk rock",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "aliases": [
+        "EngineRooms Southampton"
       ]
     },
     {
@@ -895,6 +911,12 @@
           "url": "https://www.ents24.com/portsmouth-events/the-edge-of-the-wedge/the-new-cut/7569228",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.wedgewood-rooms.co.uk/get-a-gig-and-venue-hire",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Edge of the Wedge Portsmouth and Southsea",
@@ -920,7 +942,16 @@
         "note": "The New Cut advertised for 2027-03-25.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "bookingResearch": {
+        "route": "Local promoter route: The Management (punk/garage rock). Venue hire: info@wedgewood-rooms.co.uk.",
+        "production": "Ask promoter about stage space and house PA.",
+        "url": "https://www.wedgewood-rooms.co.uk/get-a-gig-and-venue-hire",
+        "checkedOn": "2026-12-08"
+      },
+      "capacity": 100,
+      "capacitySource": "https://www.wedgewood-rooms.co.uk/get-a-gig-and-venue-hire",
+      "capacityNote": "Venue publishes 100 standing or 60 seated for the Edge."
     },
     {
       "id": "portsmouth-and-southsea-kola-basement",
@@ -1533,6 +1564,12 @@
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.fatsoma.com/e/eh84rads/barbee-aneiva-free-entry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hope & Ruin Brighton and Hove",
@@ -1571,7 +1608,16 @@
         "note": "All Better listed at this venue; listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "ticketEventEvidence": [
+        {
+          "artist": "BARBEE / ANEIVA",
+          "eventDate": "2026-12-09",
+          "url": "https://www.fatsoma.com/e/eh84rads/barbee-aneiva-free-entry",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-green-door-store",
@@ -1977,6 +2023,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hybryd.band/gigs",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Factory Live Worthing",
@@ -1997,7 +2049,22 @@
         "tribute",
         "post-punk"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "datedListingEvidence": [
+        {
+          "artist": "Hybryd",
+          "eventDate": "2026-11-11",
+          "url": "https://hybryd.band/gigs",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://hybryd.band/gigs",
+        "note": "Hybryd advertised for 2026-11-11.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "eastbourne-printers-playhouse",
@@ -2106,6 +2173,18 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.stringsbarandvenue.com/events",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.stringsbarandvenue.com/contact-us",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Strings Bar & Venue Isle of Wight",
@@ -2129,7 +2208,28 @@
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "datedListingEvidence": [
+        {
+          "artist": "Doug Alldred & The Silver Lining",
+          "eventDate": "2027-01-21",
+          "url": "https://www.stringsbarandvenue.com/events",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.stringsbarandvenue.com/events",
+        "note": "Doug Alldred & The Silver Lining advertised for 2027-01-21.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "bookingResearch": {
+        "route": "Venue enquiries: info@stringsbarandvenue.com.",
+        "production": "Capacity already recorded; confirm stage and PA for the proposed lineup.",
+        "url": "https://www.stringsbarandvenue.com/contact-us",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "isle-of-wight-ventnor-exchange",
@@ -2198,6 +2298,18 @@
           "kind": "venue",
           "url": "http://www.railwayinn.pub/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://songkick.com/concerts/43227251-dakka-skanks-at-railway-inn",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://railwayinn.pub/contact/artists",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Railway Inn Winchester",
@@ -2219,7 +2331,28 @@
         "acoustic",
         "various"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "ticketEventEvidence": [
+        {
+          "artist": "Dakka Skanks / Everyone Lies",
+          "eventDate": "2027-02-19",
+          "url": "https://songkick.com/concerts/43227251-dakka-skanks-at-railway-inn",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://songkick.com/concerts/43227251-dakka-skanks-at-railway-inn",
+        "note": "Dakka Skanks / Everyone Lies advertised for 2027-02-19.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "bookingResearch": {
+        "route": "Use the venue’s artist enquiry form.",
+        "production": "Capacity already recorded; confirm performance room, stage space and PA.",
+        "url": "https://railwayinn.pub/contact/artists",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "bristol-exchange",
@@ -5221,6 +5354,18 @@
           "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://wegottickets.com/event/690668",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://thewinchestergate.com/our-spaces/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Winchester Gate Salisbury",
@@ -5259,7 +5404,22 @@
         "note": "Everyone Lies listed at this venue; historical listing, not current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "ticketEventEvidence": [
+        {
+          "artist": "Gaz Brookfield",
+          "eventDate": "2026-11-13",
+          "url": "https://wegottickets.com/event/690668",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "bookingResearch": {
+        "route": "Venue enquiries: thewinnigate@gmail.com.",
+        "production": "Music Room has stage, sound and lighting. Confirm stage dimensions and Music Room capacity.",
+        "url": "https://thewinchestergate.com/our-spaces/",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "eastleigh-the-point",
@@ -5508,7 +5668,17 @@
         "note": "Be N!ce advertised for 2027-01-28.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "bookingResearch": {
+        "route": "Venue enquiries: info@the-underground.co.uk. Falkeøje Events presents original-band nights here.",
+        "production": "Confirm stage dimensions and house PA.",
+        "url": "https://the-underground.co.uk/",
+        "checkedOn": "2026-12-08"
+      },
+      "capacity": 200,
+      "capacitySource": "https://the-underground.co.uk/",
+      "capacityNote": "Venue publishes 200 capacity.",
+      "postcode": "BH1 4BH"
     },
     {
       "id": "southampton-northam-fan-zone",
@@ -48380,45 +48550,6 @@
       }
     },
     {
-      "id": "southampton-enginerooms-southampton",
-      "name": "EngineRooms Southampton",
-      "area": "Southampton",
-      "county": "Hampshire",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/southampton/enginerooms-southampton",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.engineroomssouthampton.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "EngineRooms Southampton Southampton UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "SO15 1GZ",
-      "discoveryGenres": [
-        "pop",
-        "punk rock",
-        "rock"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 50.90129,
-        "lng": -1.41166,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "southampton-planet-sounds",
       "name": "Planet Sounds",
       "area": "Southampton",
@@ -59525,6 +59656,12 @@
           "url": "https://wegottickets.com/f/32865",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.eastbournemusic.co.uk/contact",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pur-Pulse Eastbourne UK",
@@ -59544,7 +59681,22 @@
         "note": "Shark Belly / King of Vandals / Bella Frau advertised for 2026-12-18.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "datedListingEvidence": [
+        {
+          "artist": "Ruins / Axphoria / Strain",
+          "eventDate": "2026-12-12",
+          "url": "https://www.eastbournemusic.co.uk/contact",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "bookingResearch": {
+        "route": "Eastbourne Music Collective asks people to speak to them at a gig.",
+        "production": "Capacity, stage dimensions and house PA unverified.",
+        "url": "https://www.eastbournemusic.co.uk/contact",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -59555,7 +59707,7 @@
       "towns": [
         {
           "name": "Southampton",
-          "venueCount": 22,
+          "venueCount": 21,
           "sourceRecordsReviewed": 27,
           "researchStatus": "source-reviewed; independent verification pending"
         },
