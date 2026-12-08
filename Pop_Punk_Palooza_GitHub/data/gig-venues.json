@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -263,6 +263,12 @@
           "url": "https://divergentpromotions.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The 1865 Southampton",
@@ -289,6 +295,15 @@
           "kind": "dated-original-band-event",
           "artist": "Allegaeon",
           "eventDate": "2026-09",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "source": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Askylitdrive",
+          "eventDate": "2026-09-20",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -866,6 +881,18 @@
           "url": "https://gigxchange.app/gigs/venues/bournemouth/bearcave",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bear Cave Bears Bar & Venue Bournemouth",
@@ -877,7 +904,31 @@
         "approximate": true
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "source": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Snayx",
+          "eventDate": "2027-03-21",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Snayx listed at this venue (2027-03-21).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bournemouth-and-poole-o2-academy-bournemouth",
@@ -1345,6 +1396,12 @@
           "kind": "venue",
           "url": "https://www.stringsbarandvenue.com/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Strings Bar & Venue Isle of Wight",
@@ -1359,7 +1416,16 @@
       "capacitySource": "https://venues.gigantic.com/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Isle of Wight",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "isle-of-wight-ventnor-exchange",
@@ -1474,6 +1540,12 @@
           "kind": "venue",
           "url": "https://www.exchangebristol.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Exchange Bristol",
@@ -1498,7 +1570,24 @@
         "lng": -2.582797,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "source": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Black Gold",
+          "eventDate": "2025-09-17",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+        "note": "Black Gold listed at this venue (2025-09-17).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-the-fleece",
@@ -1518,6 +1607,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fleece Bristol",
@@ -1540,7 +1635,24 @@
         "lng": -2.589478,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "source": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Discharge / GBH / Subhumans",
+          "eventDate": "2027-01-09",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+        "note": "Discharge / GBH / Subhumans listed at this venue (2027-01-09).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-thekla",
@@ -1610,6 +1722,12 @@
           "kind": "venue",
           "url": "https://www.thelouisiana.net",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Louisiana Bristol",
@@ -1628,7 +1746,24 @@
         "lng": -2.596388,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "source": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "The Briefs",
+          "eventDate": "2026-11-07",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+        "note": "The Briefs listed at this venue (2026-11-07).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-the-croft",
@@ -2040,6 +2175,12 @@
           "kind": "venue",
           "url": "http://www.thebullingdon.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bullingdon Oxford",
@@ -2058,7 +2199,24 @@
         "lng": -1.235978,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-12-03",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Skids / Theatre of Hate listed at this venue (2026-12-03).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "oxford-jericho-tavern",
@@ -2335,6 +2493,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "New Cross Inn London",
@@ -2357,7 +2521,24 @@
         "lng": -0.037173,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Restraining Order",
+          "eventDate": "2026-11-30",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Restraining Order listed at this venue (2026-11-30).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-signature-brew-haggerston",
@@ -2382,6 +2563,12 @@
           "kind": "venue",
           "url": "https://www.signaturebrew.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Signature Brew Haggerston London",
@@ -2397,7 +2584,24 @@
         "lng": -0.075849,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "The Restarts / Grail Guard",
+          "eventDate": "2026-12-13",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "The Restarts / Grail Guard listed at this venue (2026-12-13).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-signature-brew-blackhorse-road",
@@ -2467,6 +2671,12 @@
           "kind": "venue",
           "url": "https://www.domelondon.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Dome London",
@@ -2485,7 +2695,24 @@
         "lng": -0.138414,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-12-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Skids / Theatre of Hate listed at this venue (2026-12-05).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-electric-ballroom",
@@ -2529,11 +2756,34 @@
           "kind": "venue",
           "url": "https://www.roundhouse.org.uk/whats-on/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Roundhouse London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "New Model Army / Chameleons",
+          "eventDate": "2026-12-13",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "New Model Army / Chameleons listed at this venue (2026-12-13).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-o2-forum-kentish-town",
@@ -2577,11 +2827,47 @@
           "kind": "venue",
           "url": "https://www.academymusicgroup.com/o2academybrixton/events",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Academy Brixton London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "The Pogues",
+          "eventDate": "2026-12-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "The Pogues listed at this venue (2026-12-05).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-alexandra-palace",
@@ -2611,11 +2897,34 @@
           "kind": "venue",
           "url": "https://www.ovoarena.co.uk/events",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "OVO Arena Wembley London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Placebo",
+          "eventDate": "2026-12-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Placebo listed at this venue (2026-12-05).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-the-o2",
@@ -2775,6 +3084,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Garage London",
@@ -2790,7 +3105,24 @@
         "lng": -0.103739,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Covenant",
+          "eventDate": "2026-12-06",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Covenant listed at this venue (2026-12-06).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-the-black-heart",
@@ -2810,6 +3142,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Black Heart London",
@@ -2833,7 +3171,24 @@
         "lng": -0.141786,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "JUNIOR / Vampire Slumber Party",
+          "eventDate": "2026-12-08",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "JUNIOR / Vampire Slumber Party listed at this venue (2026-12-08).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-hope-anchor",
@@ -2870,6 +3225,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lexington London",
@@ -2888,7 +3249,24 @@
         "lng": -0.111416,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Bathing Suits / 1000 Rabbits / Wyatt",
+          "eventDate": "2026-12-03",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Bathing Suits / 1000 Rabbits / Wyatt listed at this venue (2026-12-03).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-the-fighting-cocks",
@@ -3711,11 +4089,17 @@
           "kind": "venue",
           "url": "https://thevicswindon.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Victoria Swindon UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Victoria%20Swindon%20UK%20live%20music%20upcoming%20events",
       "county": "Wiltshire",
       "nation": "England",
@@ -3732,6 +4116,22 @@
         "lng": -1.777024,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "source": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Subhumans / Bozos",
+          "eventDate": "2027-01-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+        "note": "Subhumans / Bozos listed at this venue (2027-01-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -5320,11 +5720,17 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Golden Lion Bristol UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Golden%20Lion%20Bristol%20UK%20live%20music%20upcoming%20events",
       "county": "Bristol",
       "nation": "England",
@@ -5340,6 +5746,22 @@
         "lng": -2.589509,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "source": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Wonk Unit",
+          "eventDate": "2027-01-30",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+        "note": "Wonk Unit listed at this venue (2027-01-30).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -7098,10 +7520,16 @@
           "kind": "venue",
           "url": "https://exetercavern.net/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Cavern Exeter UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Cavern%20Exeter%20UK%20live%20music%20upcoming%20events",
       "capacity": 220,
@@ -7122,6 +7550,22 @@
         "lng": -3.531699,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "source": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Spitalfield",
+          "eventDate": "2026-10-09",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+        "note": "Spitalfield listed at this venue (2026-10-09).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -7334,13 +7778,52 @@
       "area": "Torquay",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/ticket-listings/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Arena Torquay UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Arena%20Torquay%20UK%20live%20music%20upcoming%20events",
       "county": "Devon",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/ticket-listings/",
+          "source": "https://www.allotment.live/ticket-listings/",
+          "kind": "dated-original-band-event",
+          "artist": "Tom McRae",
+          "eventDate": "2026-10-21",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/ticket-listings/",
+        "note": "Tom McRae listed at this venue (2026-10-21).",
+        "checkedOn": "2026-12-08"
+      },
+      "capacity": 1200,
+      "capacitySource": "https://www.arenatorquay.com/venue",
+      "capacityNote": "Official standing capacity."
     },
     {
       "id": "barnstaple-the-factory",
@@ -8742,17 +9225,39 @@
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/birmingham/birmingham-flapper",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Flapper Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Flapper%20Birmingham%20UK%20live%20music%20upcoming%20events",
       "capacity": 180,
       "capacitySource": "https://gigxchange.app/gigs/venues/birmingham/birmingham-flapper",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "West Midlands",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Chuck Ragan",
+          "eventDate": "2027-01-13",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Chuck Ragan listed at this venue (2027-01-13).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "birmingham-the-asylum",
@@ -8772,6 +9277,12 @@
           "kind": "venue",
           "url": "https://www.theasylumvenue.co.uk/about-us/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Asylum Birmingham UK",
@@ -8792,7 +9303,16 @@
         "lng": -1.902387,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "birmingham-the-sunflower-lounge",
@@ -8852,13 +9372,36 @@
       "area": "Birmingham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Hare & Hounds Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Hare%20%26%20Hounds%20Birmingham%20UK%20live%20music%20upcoming%20events",
       "county": "West Midlands",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "The Schemers",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "The Schemers listed at this venue (2026-12-11).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "birmingham-actress-bishop",
@@ -8959,13 +9502,36 @@
       "area": "Birmingham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Castle & Falcon Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Castle%20%26%20Falcon%20Birmingham%20UK%20live%20music%20upcoming%20events",
       "county": "West Midlands",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-12-04",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Skids / Theatre of Hate listed at this venue (2026-12-04).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "birmingham-the-victoria",
@@ -9653,10 +10219,16 @@
           "kind": "venue",
           "url": "https://www.hairydogvenue.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hairy Dog Derby UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Hairy%20Dog%20Derby%20UK%20live%20music%20upcoming%20events",
       "capacity": 500,
@@ -9677,6 +10249,22 @@
         "lng": -1.480667,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "The Wildhearts",
+          "eventDate": "2026-12-01",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "The Wildhearts listed at this venue (2026-12-01).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -9803,10 +10391,16 @@
           "kind": "venue",
           "url": "https://www.rock-city.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rock City Nottingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Rock%20City%20Nottingham%20UK%20live%20music%20upcoming%20events",
       "county": "Nottinghamshire",
@@ -9824,6 +10418,22 @@
         "lng": -1.154078,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "New Model Army",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "New Model Army listed at this venue (2026-12-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -10250,17 +10860,39 @@
           "kind": "directory",
           "url": "https://venues.gigantic.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Drill Lincoln UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Drill%20Lincoln%20UK%20live%20music%20upcoming%20events",
       "capacity": 500,
       "capacitySource": "https://venues.gigantic.com/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Lincolnshire",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-12-13",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Skids / Theatre of Hate listed at this venue (2026-12-13).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "lincoln-southside",
@@ -10820,10 +11452,16 @@
           "kind": "venue",
           "url": "http://www.brudenellsocialclub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brudenell Social Club Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Brudenell%20Social%20Club%20Leeds%20UK%20live%20music%20upcoming%20events",
       "capacity": 400,
@@ -10844,6 +11482,22 @@
         "lng": -1.57074,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "source": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Starbenders",
+          "eventDate": "2026-06-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+        "note": "Starbenders listed at this venue (2026-06-05).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -10868,10 +11522,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Key Club Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Key%20Club%20Leeds%20UK%20live%20music%20upcoming%20events",
       "capacity": 300,
@@ -10900,8 +11560,22 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Kath & The Kicks / Syteria",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Kath & The Kicks / Syteria listed at this venue (2026-12-12).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "leeds-hyde-park-book-club",
@@ -11285,10 +11959,16 @@
           "kind": "venue",
           "url": "https://www.undergroundbradford.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Underground Bradford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Underground%20Bradford%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
@@ -11307,6 +11987,22 @@
         "lng": -1.754306,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Ruination Festival",
+          "eventDate": "2027-01-29",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Ruination Festival listed at this venue (2027-01-29).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -11571,10 +12267,16 @@
           "kind": "venue",
           "url": "https://www.thefulfordarms.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fulford Arms York UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Fulford%20Arms%20York%20UK%20live%20music%20upcoming%20events",
       "county": "North Yorkshire",
@@ -11589,6 +12291,22 @@
         "lng": -1.073602,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Retsu / Agoniser",
+          "eventDate": "2026-12-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Retsu / Agoniser listed at this venue (2026-12-05).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -12025,10 +12743,16 @@
           "kind": "venue",
           "url": "https://www.rebellion.club/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rebellion Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Rebellion%20Manchester%20UK%20live%20music%20upcoming%20events",
       "capacity": 500,
@@ -12050,6 +12774,22 @@
         "lng": -2.250502,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Faintest Idea",
+          "eventDate": "2026-12-18",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Faintest Idea listed at this venue (2026-12-18).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -12337,10 +13077,16 @@
           "kind": "venue",
           "url": "http://www.thepeerhat.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Peer Hat Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Peer%20Hat%20Manchester%20UK%20live%20music%20upcoming%20events",
       "county": "Greater Manchester",
@@ -12359,6 +13105,22 @@
         "lng": -2.232965,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Petrol Bastard",
+          "eventDate": "2026-12-19",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Petrol Bastard listed at this venue (2026-12-19).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -12373,10 +13135,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Manchester Academy Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Manchester%20Academy%20Manchester%20UK%20live%20music%20upcoming%20events",
       "county": "Greater Manchester",
@@ -12387,8 +13155,22 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Green Lung",
+          "eventDate": "2026-12-18",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Green Lung listed at this venue (2026-12-18).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "salford-the-eagle-inn",
@@ -12606,10 +13388,16 @@
           "kind": "venue",
           "url": "http://www.boulevard-wigan.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Boulevard Wigan UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Boulevard%20Wigan%20UK%20live%20music%20upcoming%20events",
       "county": "Greater Manchester",
@@ -12627,6 +13415,22 @@
         "lng": -2.632159,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Wonk Unit",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Wonk Unit listed at this venue (2026-12-12).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -14177,10 +14981,16 @@
           "kind": "venue",
           "url": "https://www.clwb.net",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Clwb Ifor Bach Cardiff UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Clwb%20Ifor%20Bach%20Cardiff%20UK%20live%20music%20upcoming%20events",
       "capacity": 250,
@@ -14202,6 +15012,22 @@
         "lng": -3.181416,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "source": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "UK Subs / The Meffs",
+          "eventDate": "2027-02-26",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
+        "note": "UK Subs / The Meffs listed at this venue (2027-02-26).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -25020,10 +25846,16 @@
           "kind": "venue",
           "url": "https://www.ents24.com/glasgow-events/ivory-blacks",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ivory Blacks Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "G1 4PL",
       "discoveryGenres": [
@@ -25038,6 +25870,22 @@
         "lng": -4.259571,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Fire Exit / The Fragz",
+          "eventDate": "2026-12-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Fire Exit / The Fragz listed at this venue (2026-12-05).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -25764,6 +26612,12 @@
           "kind": "venue",
           "url": "https://swg3.tv/our-spaces/the-poetry-club/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Poetry Club SWG3 Glasgow UK",
@@ -25780,7 +26634,16 @@
         "lng": -4.299682,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "glasgow-the-record-factory",
@@ -27662,11 +28525,17 @@
           "kind": "venue",
           "url": "https://www.boomleeds.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.dirtyotter.co.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Boom Leeds UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently. Current address updated; old pin and capacity withheld pending re-verification.",
       "postcode": "LS12 2DU",
       "discoveryGenres": [
         "punk",
@@ -27674,7 +28543,25 @@
         "metal"
       ],
       "sourceVerification": "verified",
-      "location": {
+      "promoterEvidence": [
+        {
+          "promoter": "Dirty Otter",
+          "url": "https://www.dirtyotter.co.uk/",
+          "source": "https://www.dirtyotter.co.uk/",
+          "kind": "dated-original-band-event",
+          "artist": "RAEIN",
+          "eventDate": "2027-02-14",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.dirtyotter.co.uk/",
+        "note": "RAEIN listed at this venue (2027-02-14).",
+        "checkedOn": "2026-12-08"
+      },
+      "address": "Canalside Community Music Space, 5 Canal Place, Leeds",
+      "addressSource": "https://linktr.ee/boomleeds",
+      "previousLocation": {
         "lat": 53.795579,
         "lng": -1.56494,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
@@ -33053,10 +33940,16 @@
           "kind": "venue",
           "url": "https://www.alberthallmanchester.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Albert Hall Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M2 5QR",
       "discoveryGenres": [
@@ -33069,6 +33962,22 @@
         "lng": -2.247927,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Ash",
+          "eventDate": "2026-12-08",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Ash listed at this venue (2026-12-08).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -34443,10 +35352,16 @@
           "kind": "venue",
           "url": "https://www.drillshedmargate.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Drill Shed Margate UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "CT9 1RX",
       "discoveryGenres": [
@@ -34465,6 +35380,22 @@
         "lng": 1.390574,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "source": "https://www.gigtotem.com/promoters/divergent-promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Reef",
+          "eventDate": "2026-10-10",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigtotem.com/promoters/divergent-promotions",
+        "note": "Reef listed at this venue (2026-10-10).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -35861,10 +36792,16 @@
           "kind": "venue",
           "url": "https://theangelmicrobrewery.co.uk/thechapel/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Chapel, The Angel Microbrewery Nottingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NG1 1LG",
       "discoveryGenres": [
@@ -35876,6 +36813,22 @@
         "lng": -1.143379,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Auger",
+          "eventDate": "2026-12-04",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Auger listed at this venue (2026-12-04).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -40223,10 +41176,16 @@
           "kind": "venue",
           "url": "https://www.thefoundrytorquay.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://divergentpromotions.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Foundry Torquay Torquay UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "TQ1 1ED",
       "discoveryGenres": [
@@ -40241,6 +41200,22 @@
         "lng": -3.522837,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://divergentpromotions.com/",
+          "source": "https://divergentpromotions.com/",
+          "kind": "dated-original-band-event",
+          "artist": "10 Years",
+          "eventDate": "2026-10",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://divergentpromotions.com/",
+        "note": "10 Years listed at this venue (2026-10).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -44515,6 +45490,558 @@
         "checkedOn": "2026-12-08"
       },
       "notes": "Original-music promoter lists Henshaw full-band gig and Du Glas at this pub; year not explicit on excerpt, local tourism listing also identifies original-song performances."
+    },
+    {
+      "id": "cambridge-mash-cambridge",
+      "name": "MASH Cambridge",
+      "area": "Cambridge",
+      "county": "Cambridgeshire",
+      "nation": "England",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://mashcambridge.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bandgroupeez.com/venues/mash",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "MASH Cambridge Cambridge UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "capacity": 480,
+      "capacitySource": "https://gigxchange.app/gigs/venues/cambridge/mash",
+      "capacityNote": "Published figure; layout may vary.",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://bandgroupeez.com/venues/mash",
+          "source": "https://bandgroupeez.com/venues/mash",
+          "kind": "dated-original-band-event",
+          "artist": "Din of Celestial Birds",
+          "eventDate": "2026-10-24",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://bandgroupeez.com/venues/mash",
+        "note": "Din of Celestial Birds listed at this venue (2026-10-24).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "frome-the-tree-house",
+      "name": "The Tree House",
+      "area": "Frome",
+      "county": "Somerset",
+      "nation": "England",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.cheeseandgrain.com/events/sumo-cycle/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Tree House Frome UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "capacity": 110,
+      "capacitySource": "https://www.cheeseandgrain.com/hire/",
+      "capacityNote": "Published figure; layout may vary.",
+      "postcode": "BA11 2EH",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "source": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Sumo Cyco",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Sumo Cyco listed at this venue (2026-12-12).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "manchester-o2-ritz-manchester",
+      "name": "O2 Ritz Manchester",
+      "area": "Manchester",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "type": "music-venue",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.academymusicgroup.com/o2ritzmanchester/about-us",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "O2 Ritz Manchester Manchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Alestorm",
+          "eventDate": "2027-01-21",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Alestorm listed at this venue (2027-01-21).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "oxford-o2-academy2-oxford",
+      "name": "O2 Academy2 Oxford",
+      "area": "Oxford",
+      "county": "Oxfordshire",
+      "nation": "England",
+      "type": "music-venue",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://crescat.io/venues/o2-academy-oxford",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "O2 Academy2 Oxford Oxford UK",
+      "verificationStatus": "research-lead",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "source": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "margate-dreamland-ballroom",
+      "name": "Dreamland Ballroom",
+      "area": "Margate",
+      "county": "Kent",
+      "nation": "England",
+      "type": "music-venue",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.dreamland.co.uk/event/soil-finger-eleven-adema/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://divergentpromotions.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Dreamland Ballroom Margate UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://divergentpromotions.com/",
+          "source": "https://divergentpromotions.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Adema",
+          "eventDate": "2026-11",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": null,
+          "url": "https://www.dreamland.co.uk/event/soil-finger-eleven-adema/",
+          "source": "https://www.dreamland.co.uk/event/soil-finger-eleven-adema/",
+          "kind": "dated-original-band-event",
+          "artist": "Soil / Adema",
+          "eventDate": "2026-11-15",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://divergentpromotions.com/",
+        "note": "Adema listed at this venue (2026-11).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "glasgow-slay-glasgow",
+      "name": "Slay Glasgow",
+      "area": "Glasgow",
+      "county": "Glasgow City",
+      "nation": "Scotland",
+      "type": "music-venue",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Slay Glasgow Glasgow UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Covenant / Black Nail Cabaret",
+          "eventDate": "2026-12-03",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Covenant / Black Nail Cabaret listed at this venue (2026-12-03).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "shipley-kirkgate-community-centre",
+      "name": "Kirkgate Community Centre",
+      "area": "Shipley",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "type": "community-centre",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/venues/kirkgate-community-centre/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Kirkgate Community Centre Shipley UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Rupcha Farms / Vazon / Queer of Hearts",
+          "eventDate": "2026-12-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Rupcha Farms / Vazon / Queer of Hearts listed at this venue (2026-12-05).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "shipley-beehive",
+      "name": "Beehive",
+      "area": "Shipley",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "type": "pub",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Beehive Shipley UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Nutty Skunk / Kamikaze Taxis",
+          "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Nutty Skunk / Kamikaze Taxis listed at this venue (2026-12-11).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "oldham-the-bank-top-tavern",
+      "name": "The Bank Top Tavern",
+      "area": "Oldham",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "type": "pub",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Bank Top Tavern Oldham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "The Crash Mats",
+          "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "The Crash Mats listed at this venue (2026-12-12).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "london-biddle-bros",
+      "name": "Biddle Bros",
+      "area": "London",
+      "county": "Greater London",
+      "nation": "England",
+      "type": "bar",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Biddle Bros London UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Rites of Hadda / Hagar the Womb",
+          "eventDate": "2026-12-19",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Rites of Hadda / Hagar the Womb listed at this venue (2026-12-19).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "ashton-under-lyne-the-station-hotel",
+      "name": "The Station Hotel",
+      "area": "Ashton-under-Lyne",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "type": "pub",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Station Hotel Ashton-under-Lyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Hospital Food / The Mad Badgers",
+          "eventDate": "2026-12-19",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Hospital Food / The Mad Badgers listed at this venue (2026-12-19).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "blackpool-scream-shake-horror-bar",
+      "name": "Scream & Shake Horror Bar",
+      "area": "Blackpool",
+      "county": "Lancashire",
+      "nation": "England",
+      "type": "bar",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Scream & Shake Horror Bar Blackpool UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "The Papashangos / Hot Pink Sewage",
+          "eventDate": "2026-12-19",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "The Papashangos / Hot Pink Sewage listed at this venue (2026-12-19).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "birmingham-the-tower-of-song",
+      "name": "The Tower of Song",
+      "area": "Birmingham",
+      "county": "West Midlands",
+      "nation": "England",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Tower of Song Birmingham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Promoter or dated event discovery; room identity and location need further checking.",
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "source": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Stax Pistols / The Friendly Campaign",
+          "eventDate": "2026-12-20",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Stax Pistols / The Friendly Campaign listed at this venue (2026-12-20).",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -45379,7 +46906,7 @@
         },
         {
           "name": "Frome",
-          "venueCount": 2,
+          "venueCount": 3,
           "sourceRecordsReviewed": 6,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -45571,7 +47098,7 @@
       "towns": [
         {
           "name": "Oxford",
-          "venueCount": 9,
+          "venueCount": 10,
           "sourceRecordsReviewed": 30,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -45711,7 +47238,7 @@
       "towns": [
         {
           "name": "London",
-          "venueCount": 121,
+          "venueCount": 122,
           "sourceRecordsReviewed": 304,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -46073,7 +47600,7 @@
         },
         {
           "name": "Margate",
-          "venueCount": 5,
+          "venueCount": 6,
           "sourceRecordsReviewed": 9,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -46353,7 +47880,7 @@
       "towns": [
         {
           "name": "Cambridge",
-          "venueCount": 6,
+          "venueCount": 7,
           "sourceRecordsReviewed": 28,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -46601,7 +48128,7 @@
       "towns": [
         {
           "name": "Birmingham",
-          "venueCount": 29,
+          "venueCount": 30,
           "sourceRecordsReviewed": 64,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -47350,7 +48877,7 @@
       "towns": [
         {
           "name": "Manchester",
-          "venueCount": 46,
+          "venueCount": 47,
           "sourceRecordsReviewed": 108,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -47380,7 +48907,7 @@
         },
         {
           "name": "Oldham",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 3,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -47398,7 +48925,7 @@
         },
         {
           "name": "Ashton-under-Lyne",
-          "venueCount": 1,
+          "venueCount": 2,
           "sourceRecordsReviewed": 4,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -47526,7 +49053,7 @@
         },
         {
           "name": "Blackpool",
-          "venueCount": 4,
+          "venueCount": 5,
           "sourceRecordsReviewed": 11,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -48579,7 +50106,7 @@
       "towns": [
         {
           "name": "Glasgow",
-          "venueCount": 44,
+          "venueCount": 45,
           "sourceRecordsReviewed": 115,
           "researchStatus": "source-reviewed; independent verification pending"
         }
