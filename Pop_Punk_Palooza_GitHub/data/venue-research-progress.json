@@ -3546,6 +3546,63 @@
           "southCoastWithCapacity": 18
         },
         "notes": "Prioritise published room capacity for South Coast venues with existing map pins and original music evidence. Treat Alton's ticketing figure as provisional."
+      },
+      {
+        "id": "capacity-first-02",
+        "date": "2026-12-08",
+        "capacitiesAdded": [
+          {
+            "venueId": "southampton-enginerooms",
+            "capacity": 800,
+            "url": "https://www.engineroomssouthampton.co.uk/venue-hire",
+            "note": "Largest published standing configuration. A separate standing layout holds 500."
+          },
+          {
+            "venueId": "bournemouth-and-poole-o2-academy-bournemouth",
+            "capacity": 1800,
+            "url": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+            "note": "Published maximum for standing gigs; 700 seated."
+          },
+          {
+            "venueId": "worthing-the-factory-live",
+            "capacity": 285,
+            "url": "https://www.thefactorylive.co.uk/contact-/-hire",
+            "note": "Published standing-only layout; 250 with VIP tables or 210 mixed seated and standing."
+          },
+          {
+            "venueId": "salisbury-salisbury-arts-centre",
+            "capacity": 300,
+            "url": "https://www.wiltshirecreative.co.uk/venue-hire/hire-us-sac",
+            "note": "Main space: 300 standing, 276 seated."
+          }
+        ],
+        "coverage": {
+          "total": 1425,
+          "withCapacity": 121,
+          "southCoast": 141,
+          "southCoastWithCapacity": 22
+        },
+        "pending": [
+          {
+            "venueId": "brighton-and-hove-the-hope-ruin",
+            "note": "Venue advertises 150 for private hire; CAMRA lists upstairs live room at 100. Confirm layout before changing the pin.",
+            "urls": [
+              "https://www.hope.pub/getting-hitched/",
+              "https://www.brighton.camra.org.uk/viewnode.php?id=139689"
+            ]
+          },
+          {
+            "venueId": "southampton-suburbia",
+            "note": "Secondary listings disagree between 200 and 250.",
+            "url": "https://www.onthesesh.com/venue/suburbia-southampton/"
+          },
+          {
+            "venueId": "hastings-the-piper",
+            "note": "Festival lists a seated range only; standing figure unverified.",
+            "url": "https://www.hastingscomedyfestival.com/the-piper"
+          }
+        ],
+        "notes": "14 mapped South Coast venues with original-music evidence reviewed, four operator-published figures added. Remaining figures require clearer room or layout evidence."
       }
     ],
     "previousQueue": {

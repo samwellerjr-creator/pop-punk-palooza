@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -446,7 +446,10 @@
       "sourceVerification": "verified",
       "aliases": [
         "EngineRooms Southampton"
-      ]
+      ],
+      "capacity": 800,
+      "capacitySource": "https://www.engineroomssouthampton.co.uk/venue-hire",
+      "capacityNote": "Largest published standing configuration. A separate standing layout holds 500."
     },
     {
       "id": "southampton-the-1865",
@@ -1608,7 +1611,10 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 1800,
+      "capacitySource": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+      "capacityNote": "Published maximum for standing gigs; 700 seated."
     },
     {
       "id": "bournemouth-and-poole-bournemouth-international-centre",
@@ -2220,7 +2226,10 @@
         "note": "Hybryd advertised for 2026-11-11.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 285,
+      "capacitySource": "https://www.thefactorylive.co.uk/contact-/-hire",
+      "capacityNote": "Published standing-only layout; 250 with VIP tables or 210 mixed seated and standing."
     },
     {
       "id": "eastbourne-printers-playhouse",
@@ -6630,7 +6639,10 @@
         "url": "https://www.skiddle.com/whats-on/Salisbury/Salisbury-Arts-Centre/Carsick/42606532/",
         "note": "Carsick advertised for 2026-12-05; listing not proof of event occurrence.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://www.wiltshirecreative.co.uk/venue-hire/hire-us-sac",
+      "capacityNote": "Main space: 300 standing, 276 seated."
     },
     {
       "id": "swindon-the-victoria",
