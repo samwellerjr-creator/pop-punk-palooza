@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -670,6 +670,12 @@
           "url": "https://gigxchange.app/gigs/venues/portsmouth/portsmouth-guildhall",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Portsmouth Guildhall Portsmouth and Southsea",
@@ -689,7 +695,23 @@
       "capacitySource": "https://dotlive.live/southampton/biggest-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Fratellis",
+          "eventDate": "2027-03-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Fratellis listed at Portsmouth Guildhall (2027-03-05).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "portsmouth-and-southsea-staggeringly-good-brewery",
@@ -953,6 +975,12 @@
           "url": "https://www.allotment.live/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Academy Bournemouth Bournemouth and Poole",
@@ -976,6 +1004,14 @@
           "kind": "dated-original-band-event",
           "artist": "Black Stone Cherry",
           "eventDate": "2027-01-14",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Cat Empire",
+          "eventDate": "2027-05-06",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -1075,6 +1111,12 @@
           "url": "https://gigxchange.app/gigs/venues/brighton/green-door-store",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "venue",
+          "url": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Green Door Store Brighton and Hove",
@@ -1088,7 +1130,15 @@
       "capacitySource": "https://produser.io/venues/lists/punk-venues-uk/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "bookingEmail": "info@thegreendoorstore.co.uk",
+      "bookingSource": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+      "originalMusicEvidence": {
+        "url": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+        "note": "Official GDS Presents local new bands booking policy.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-music-policy-evidence"
     },
     {
       "id": "brighton-and-hove-concorde-2",
@@ -1158,6 +1208,12 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "CHALK Brighton and Hove",
@@ -1174,8 +1230,22 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Left To Die",
+          "eventDate": "2027-05-09",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Left To Die listed at Chalk (2027-05-09).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "brighton-and-hove-komedia-brighton",
@@ -1546,6 +1616,18 @@
           "url": "https://www.gigtotem.com/promoters/divergent-promotions",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Exchange Bristol",
@@ -1580,6 +1662,22 @@
           "artist": "Black Gold",
           "eventDate": "2025-09-17",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Tramhaus",
+          "eventDate": "2027-02-28",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Gravy Train",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "kind": "dated-original-band-event",
+          "artist": "Colossal Squid",
+          "eventDate": "2027-02-18",
+          "checkedOn": "2026-12-08"
         }
       ],
       "originalMusicEvidence": {
@@ -1613,6 +1711,12 @@
           "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Fleece Bristol",
@@ -1644,6 +1748,14 @@
           "kind": "dated-original-band-event",
           "artist": "Discharge / GBH / Subhumans",
           "eventDate": "2027-01-09",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "She Wants Revenge",
+          "eventDate": "2027-02-10",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -1728,6 +1840,12 @@
           "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Louisiana Bristol",
@@ -1756,6 +1874,14 @@
           "artist": "The Briefs",
           "eventDate": "2026-11-07",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "True Mountain Laurel",
+          "eventDate": "2027-02-10",
+          "checkedOn": "2026-12-08"
         }
       ],
       "originalMusicEvidence": {
@@ -1783,6 +1909,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Croft Bristol",
@@ -1800,7 +1932,31 @@
         "lng": -2.589975,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Gravy Train",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "kind": "dated-original-band-event",
+          "artist": "Youth Sector",
+          "eventDate": "2027-02-18",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Gravy Train",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "kind": "dated-original-band-event",
+          "artist": "Orchards",
+          "eventDate": "2027-02-24",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+        "note": "Youth Sector listed at The Croft (2027-02-18).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-the-lanes",
@@ -1846,11 +2002,33 @@
           "kind": "venue",
           "url": "https://www.trinitybristol.org.uk/whats-on",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Trinity Centre Bristol",
       "county": "Bristol",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Mother Vulture",
+          "eventDate": "2026-12-18",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Mother Vulture listed at Trinity Centre (2026-12-18).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-electric-bristol",
@@ -1931,6 +2109,12 @@
           "kind": "venue",
           "url": "https://www.o2academybristol.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Academy Bristol Bristol",
@@ -1948,7 +2132,23 @@
         "lng": -2.600265,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Cat Empire",
+          "eventDate": "2027-05-13",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Cat Empire listed at O2 Academy Bristol (2027-05-13).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-bristol-beacon",
@@ -2441,6 +2641,12 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Boileroom Guildford",
@@ -2452,8 +2658,22 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-21",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gans listed at The Boileroom (2027-03-21).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "london-the-underworld-camden",
@@ -2762,6 +2982,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Roundhouse London",
@@ -2775,6 +3001,14 @@
           "kind": "dated-original-band-event",
           "artist": "New Model Army / Chameleons",
           "eventDate": "2026-12-13",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Ash",
+          "eventDate": "2026-12-17",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -5937,13 +6171,35 @@
       "area": "Bristol",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Prospect Building Bristol UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Prospect%20Building%20Bristol%20UK%20live%20music%20upcoming%20events",
       "county": "Bristol",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Lambrini Girls",
+          "eventDate": "2027-03-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Lambrini Girls listed at The Prospect Building (2027-03-05).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "cheltenham-the-frog-fiddle",
@@ -7341,10 +7597,16 @@
           "kind": "venue",
           "url": "https://thecornishbank.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Cornish Bank Falmouth UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Cornish%20Bank%20Falmouth%20UK%20live%20music%20upcoming%20events",
       "county": "Cornwall",
@@ -7362,6 +7624,21 @@
         "lng": -5.067778,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-18",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gans listed at The Cornish Bank (2027-03-18).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -7614,10 +7891,16 @@
           "kind": "venue",
           "url": "https://www.thejunctionplymouth.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Junction Plymouth UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Junction%20Plymouth%20UK%20live%20music%20upcoming%20events",
       "county": "Devon",
@@ -7636,6 +7919,21 @@
         "lng": -4.133719,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-17",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gans listed at The Junction (2027-03-17).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -9378,6 +9676,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hare & Hounds Birmingham UK",
@@ -9394,6 +9698,14 @@
           "kind": "dated-original-band-event",
           "artist": "The Schemers",
           "eventDate": "2026-12-11",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Rialto",
+          "eventDate": "2027-02-04",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -9448,13 +9760,35 @@
       "area": "Birmingham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Crossing Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Crossing%20Birmingham%20UK%20live%20music%20upcoming%20events",
       "county": "West Midlands",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Felice Brothers",
+          "eventDate": "2027-02-20",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Felice Brothers listed at The Crossing (2027-02-20).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "birmingham-o2-institute-birmingham",
@@ -10397,6 +10731,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Rock City Nottingham UK",
@@ -10427,6 +10767,14 @@
           "kind": "dated-original-band-event",
           "artist": "New Model Army",
           "eventDate": "2026-12-12",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Fratellis",
+          "eventDate": "2027-02-04",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -10508,10 +10856,22 @@
           "kind": "venue",
           "url": "https://www.bodeganottingham.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bodega Nottingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Bodega%20Nottingham%20UK%20live%20music%20upcoming%20events",
       "county": "Nottinghamshire",
@@ -10528,6 +10888,29 @@
         "lng": -1.145959,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gen and the Degenerates",
+          "eventDate": "2027-04-11",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "The Hustle Collective",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gen and the Degenerates listed at The Bodega (2027-04-11).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -10550,13 +10933,30 @@
       "area": "Nottingham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Billy Bootleggers Nottingham UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Billy%20Bootleggers%20Nottingham%20UK%20live%20music%20upcoming%20events",
       "county": "Nottinghamshire",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Buttonpusher / Tuna Can",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "nottingham-the-grove",
@@ -10576,6 +10976,12 @@
           "kind": "venue",
           "url": "https://thegrovenotts.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Grove Nottingham UK",
@@ -10595,7 +11001,17 @@
         "lng": -1.137685,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "The Grove",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "nottingham-the-old-bus-depot",
@@ -10651,6 +11067,12 @@
           "kind": "venue",
           "url": "http://www.theangelmicrobrewery.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Angel Microbrewery Nottingham UK",
@@ -10672,7 +11094,17 @@
         "lng": -1.143441,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "I'm Not From London",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "mansfield-the-black-market-venue-warsop",
@@ -10926,10 +11358,16 @@
           "kind": "venue",
           "url": "https://engineshed.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Engine Shed Lincoln UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Engine%20Shed%20Lincoln%20UK%20live%20music%20upcoming%20events",
       "county": "Lincolnshire",
@@ -10947,6 +11385,21 @@
         "lng": -0.545017,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Fratellis",
+          "eventDate": "2027-02-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Fratellis listed at Engine Shed (2027-02-05).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -11109,10 +11562,22 @@
           "kind": "venue",
           "url": "http://www.sidneyandmatilda.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Sidney & Matilda Sheffield UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Sidney%20%26%20Matilda%20Sheffield%20UK%20live%20music%20upcoming%20events",
       "capacity": 150,
@@ -11134,6 +11599,29 @@
         "lng": -1.468733,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gen and the Degenerates",
+          "eventDate": "2027-04-08",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Strange Days",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "kind": "dated-original-band-event",
+          "artist": "Another Country $$$$",
+          "eventDate": "2027-03-12",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gen and the Degenerates listed at Sidney & Matilda (2027-04-08).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -11458,6 +11946,12 @@
           "url": "https://www.gigtotem.com/promoters/divergent-promotions",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Brudenell Social Club Leeds UK",
@@ -11491,6 +11985,14 @@
           "kind": "dated-original-band-event",
           "artist": "Starbenders",
           "eventDate": "2026-06-05",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Boy Kill Boy",
+          "eventDate": "2027-02-18",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -12327,10 +12829,16 @@
           "kind": "venue",
           "url": "https://thecrescentyork.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.punx.co.uk/gigs/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Crescent York UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Crescent%20York%20UK%20live%20music%20upcoming%20events",
       "county": "North Yorkshire",
@@ -12350,6 +12858,21 @@
         "lng": -1.093612,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": null,
+          "url": "https://www.punx.co.uk/gigs/",
+          "kind": "dated-original-band-event",
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-12-09",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/",
+        "note": "Skids / Theatre of Hate listed at The Crescent Community Venue (2026-12-09).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -12839,10 +13362,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Deaf Institute Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Deaf%20Institute%20Manchester%20UK%20live%20music%20upcoming%20events",
       "county": "Greater Manchester",
@@ -12865,8 +13394,21 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Boy Kill Boy",
+          "eventDate": "2027-02-20",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Boy Kill Boy listed at The Deaf Institute (2027-02-20).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "manchester-night-day-cafe",
@@ -12982,10 +13524,16 @@
           "kind": "venue",
           "url": "https://thecastlehotel.info",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Castle Hotel Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Castle%20Hotel%20Manchester%20UK%20live%20music%20upcoming%20events",
       "county": "Greater Manchester",
@@ -13003,6 +13551,21 @@
         "lng": -2.233807,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Strange Days",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "kind": "dated-original-band-event",
+          "artist": "Film Noir",
+          "eventDate": "2027-03-18",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/strange-days",
+        "note": "Film Noir listed at The Castle Hotel (2027-03-18).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -13667,10 +14230,16 @@
           "kind": "venue",
           "url": "https://bit.ly/3gux9C7",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "District Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=District%20Liverpool%20UK%20live%20music%20upcoming%20events",
       "county": "Merseyside",
@@ -13679,7 +14248,22 @@
       "discoveryGenres": [
         "pop"
       ],
-      "sourceVerification": "unverified"
+      "sourceVerification": "unverified",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gen and the Degenerates",
+          "eventDate": "2027-04-14",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gen and the Degenerates listed at District (2027-04-14).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "liverpool-the-kazimier-stockroom",
@@ -14779,13 +15363,35 @@
       "area": "Newcastle upon Tyne",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "NX Newcastle Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=NX%20Newcastle%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Fratellis",
+          "eventDate": "2027-02-26",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Fratellis listed at NX (2027-02-26).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "gateshead-downcast-studios",
@@ -14987,6 +15593,12 @@
           "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Clwb Ifor Bach Cardiff UK",
@@ -15021,6 +15633,14 @@
           "kind": "dated-original-band-event",
           "artist": "UK Subs / The Meffs",
           "eventDate": "2027-02-26",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "British Birds",
+          "eventDate": "2027-03-04",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -15096,10 +15716,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Globe Cardiff UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Globe%20Cardiff%20UK%20live%20music%20upcoming%20events",
       "county": "Cardiff",
@@ -15123,8 +15749,21 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Corella",
+          "eventDate": "2027-02-21",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Corella listed at The Globe (2027-02-21).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "cardiff-tramshed",
@@ -15150,10 +15789,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Tramshed Cardiff UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Tramshed%20Cardiff%20UK%20live%20music%20upcoming%20events",
       "county": "Cardiff",
@@ -15176,8 +15821,21 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Brian Jonestown Massacre",
+          "eventDate": "2027-04-11",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Brian Jonestown Massacre listed at Tramshed (2027-04-11).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "cardiff-the-gate",
@@ -16338,10 +16996,16 @@
           "kind": "venue",
           "url": "https://stereocafebar.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Stereo Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Stereo%20Glasgow%20UK%20live%20music%20upcoming%20events",
       "county": "Glasgow City",
@@ -16360,6 +17024,21 @@
         "lng": -4.257891,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Rialto",
+          "eventDate": "2027-02-06",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Rialto listed at Stereo (2027-02-06).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17898,10 +18577,16 @@
           "kind": "venue",
           "url": "http://www.blackboxbelfast.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Black Box Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Black%20Box%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 240,
@@ -17924,6 +18609,21 @@
         "lng": -5.927042,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Deer Tick",
+          "eventDate": "2027-01-22",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Deer Tick listed at Black Box (2027-01-22).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -18069,10 +18769,16 @@
           "kind": "venue",
           "url": "https://www.mandelahall.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Mandela Hall Belfast UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Mandela%20Hall%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 950,
@@ -18091,6 +18797,21 @@
         "lng": -5.937762,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Zebrahead",
+          "eventDate": "2027-02-25",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Zebrahead listed at Mandela Hall (2027-02-25).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -20092,10 +20813,16 @@
           "kind": "venue",
           "url": "https://www.deadwaxdigbeth.pub/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://linktr.ee/0121queercore",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Deadwax Digbeth Birmingham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "B9 4ED",
       "discoveryGenres": [
@@ -20111,6 +20838,21 @@
         "lng": -1.879685,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "0121 Queercore",
+          "url": "https://linktr.ee/0121queercore",
+          "kind": "named-original-band-event",
+          "artist": "Dry Socket / Flesh Creep / Demeanour / Shrive",
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://linktr.ee/0121queercore",
+        "note": "Dry Socket / Flesh Creep / Demeanour / Shrive listed at Dead Wax Digbeth.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -24951,10 +25693,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Exeter Phoenix Exeter UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EX4 3LS",
       "discoveryGenres": [
@@ -24978,8 +25726,21 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-19",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gans listed at Exeter Phoenix (2027-03-19).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "exeter-old-fire-house",
@@ -31810,10 +32571,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Islington Assembly Hall London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "N1 2UD",
       "discoveryGenres": [
@@ -31832,8 +32599,21 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Clap Your Hands Say Yeah",
+          "eventDate": "2027-02-20",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Clap Your Hands Say Yeah listed at Islington Assembly Hall (2027-02-20).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "london-king-s-hall",
@@ -33946,6 +34726,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Albert Hall Manchester UK",
@@ -33971,6 +34757,14 @@
           "kind": "dated-original-band-event",
           "artist": "Ash",
           "eventDate": "2026-12-08",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Fratellis",
+          "eventDate": "2027-01-29",
           "checkedOn": "2026-12-08"
         }
       ],
@@ -42431,6 +43225,12 @@
           "url": "https://gigxchange.app/gigs/venues/hastings/bexhill-on-sea/de-la-warr-pavilion-hastings",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "De La Warr Pavilion Bexhill UK",
@@ -42440,7 +43240,17 @@
         "note": "2027 listing for The New Cut, original post-punk band.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "2027 listing for The New Cut, original post-punk band."
+      "notes": "2027 listing for The New Cut, original post-punk band.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Belle & Sebastian",
+          "eventDate": "2026-12-16",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "new-milton-forest-arts-centre",
@@ -45683,10 +46493,16 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Academy2 Oxford Oxford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or dated event discovery; room identity and location need further checking.",
       "promoterEvidence": [
         {
@@ -45695,8 +46511,21 @@
           "source": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Gans",
+          "eventDate": "2027-03-23",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Gans listed at O2 Academy2 Oxford (2027-03-23).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "margate-dreamland-ballroom",
@@ -46042,6 +46871,550 @@
         "note": "Stax Pistols / The Friendly Campaign listed at this venue (2026-12-20).",
         "checkedOn": "2026-12-08"
       }
+    },
+    {
+      "id": "bristol-lantern-hall-at-bristol-beacon",
+      "name": "Lantern Hall at Bristol Beacon",
+      "area": "Bristol",
+      "county": "Bristol",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Lantern Hall at Bristol Beacon Bristol UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Los Bitchos",
+          "eventDate": "2027-02-04",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Gravy Train",
+          "url": "https://evenitto.com/gb/en/organizers/gravy-train",
+          "kind": "dated-original-band-event",
+          "artist": "Pigeon",
+          "eventDate": "2027-01-21",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Los Bitchos listed at Lantern Hall at Bristol Beacon (2027-02-04).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "manchester-yes-pink-room",
+      "name": "YES Pink Room",
+      "area": "Manchester",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "YES Pink Room Manchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Rialto",
+          "eventDate": "2027-02-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Rialto listed at YES Pink Room (2027-02-05).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "sheffield-octagon-centre",
+      "name": "Octagon Centre",
+      "area": "Sheffield",
+      "county": "South Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Octagon Centre Sheffield UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "DMA's",
+          "eventDate": "2027-02-15",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "DMA's listed at Octagon Centre (2027-02-15).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "cardiff-great-hall",
+      "name": "Great Hall",
+      "area": "Cardiff",
+      "county": "Cardiff",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Great Hall Cardiff UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "The Fratellis",
+          "eventDate": "2027-03-06",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "The Fratellis listed at Great Hall (2027-03-06).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "cardiff-y-plas",
+      "name": "Y Plas",
+      "area": "Cardiff",
+      "county": "Cardiff",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Y Plas Cardiff UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Django Django",
+          "eventDate": "2027-03-09",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Django Django listed at Y Plas (2027-03-09).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "bristol-exchange-basement",
+      "name": "Exchange Basement",
+      "area": "Bristol",
+      "county": "Bristol",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Exchange Basement Bristol UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Your Mate's Ex",
+          "eventDate": "2027-03-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Your Mate's Ex listed at Exchange Basement (2027-03-11).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "manchester-the-rat-pigeon",
+      "name": "The Rat & Pigeon",
+      "area": "Manchester",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Rat & Pigeon Manchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Strange Days",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "kind": "dated-original-band-event",
+          "artist": "L'objectif",
+          "eventDate": "2026-12-16",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/strange-days",
+        "note": "L'objectif listed at The Rat & Pigeon (2026-12-16).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "manchester-the-talleyrand",
+      "name": "The Talleyrand",
+      "area": "Manchester",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Talleyrand Manchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Strange Days",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "kind": "dated-original-band-event",
+          "artist": "Burglar",
+          "eventDate": "2027-03-26",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/strange-days",
+        "note": "Burglar listed at The Talleyrand (2027-03-26).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "birmingham-centrala",
+      "name": "Centrala",
+      "area": "Birmingham",
+      "county": "West Midlands",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://linktr.ee/wakethedeadpromotions",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Centrala Birmingham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Wake The Dead Promotions",
+          "url": "https://linktr.ee/wakethedeadpromotions",
+          "kind": "dated-original-band-event",
+          "artist": "Keep Flying",
+          "eventDate": "2026-10-15",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://linktr.ee/wakethedeadpromotions",
+        "note": "Keep Flying listed at Centrala (2026-10-15).",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "nottingham-jt-soar",
+      "name": "JT Soar",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://wegottickets.com/f/16608/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "JT Soar Nottingham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Coffee Beat / Sonic Masala",
+          "url": "https://wegottickets.com/f/16608/",
+          "kind": "named-original-band-event",
+          "artist": "Real Farmer",
+          "eventDate": null,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/16608/",
+        "note": "Real Farmer listed at JT Soar.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "nottingham-fisher-gate-point",
+      "name": "Fisher Gate Point",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Fisher Gate Point Nottingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "2026 festival band-stage evidence; year-round booking not established.",
+      "promoterEvidence": [
+        {
+          "promoter": "Fisher Gate Point",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-fox-grapes",
+      "name": "Fox & Grapes",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Fox & Grapes Nottingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "2026 festival band-stage evidence; year-round booking not established.",
+      "promoterEvidence": [
+        {
+          "promoter": "I'm Not From London",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-rough-trade-nottingham",
+      "name": "Rough Trade Nottingham",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Rough Trade Nottingham Nottingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "2026 festival band-stage evidence; year-round booking not established.",
+      "promoterEvidence": [
+        {
+          "promoter": "Rough Trade / LeftLion",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-six-barrel-drafthouse",
+      "name": "Six Barrel Drafthouse",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Six Barrel Drafthouse Nottingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "2026 festival band-stage evidence; year-round booking not established.",
+      "promoterEvidence": [
+        {
+          "promoter": "Playback",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-the-kilpin-beer-cafe",
+      "name": "The Kilpin Beer Cafe",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Kilpin Beer Cafe Nottingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "2026 festival band-stage evidence; year-round booking not established.",
+      "promoterEvidence": [
+        {
+          "promoter": "The Kilpin Beer Cafe",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "nottingham-the-king-billy",
+      "name": "The King Billy",
+      "area": "Nottingham",
+      "county": "Nottinghamshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The King Billy Nottingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "2026 festival band-stage evidence; year-round booking not established.",
+      "promoterEvidence": [
+        {
+          "promoter": "The King Billy",
+          "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
+          "kind": "festival-band-stage",
+          "artist": null,
+          "eventDate": "2026-10-25",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     }
   ],
   "updatedOn": "2026-12-08",
@@ -47018,7 +48391,7 @@
       "towns": [
         {
           "name": "Bristol",
-          "venueCount": 43,
+          "venueCount": 45,
           "sourceRecordsReviewed": 80,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -48128,7 +49501,7 @@
       "towns": [
         {
           "name": "Birmingham",
-          "venueCount": 30,
+          "venueCount": 31,
           "sourceRecordsReviewed": 64,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -48441,7 +49814,7 @@
       "towns": [
         {
           "name": "Nottingham",
-          "venueCount": 26,
+          "venueCount": 33,
           "sourceRecordsReviewed": 70,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -48659,7 +50032,7 @@
       "towns": [
         {
           "name": "Sheffield",
-          "venueCount": 31,
+          "venueCount": 32,
           "sourceRecordsReviewed": 71,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -48877,7 +50250,7 @@
       "towns": [
         {
           "name": "Manchester",
-          "venueCount": 47,
+          "venueCount": 50,
           "sourceRecordsReviewed": 108,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -49366,7 +50739,7 @@
       "towns": [
         {
           "name": "Cardiff",
-          "venueCount": 13,
+          "venueCount": 15,
           "sourceRecordsReviewed": 42,
           "researchStatus": "source-reviewed; independent verification pending"
         }
