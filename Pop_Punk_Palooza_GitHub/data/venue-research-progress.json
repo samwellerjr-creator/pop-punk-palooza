@@ -1574,5 +1574,110 @@
       "festivalSites": 2,
       "checkedOn": "2026-12-08"
     }
+  },
+  "masterResearchPlan": {
+    "updatedOn": "2026-12-08",
+    "baseline": {
+      "venueLeads": 1286,
+      "originalMusicEvidence": 110,
+      "capacity": 75,
+      "coordinates": 914
+    },
+    "targets": {
+      "venueLeads": 2000,
+      "originalMusicEvidence": 1000,
+      "capacity": 1000,
+      "mappedShare": 0.95,
+      "promoters": 250,
+      "bookingContacts": 1000
+    },
+    "priorities": [
+      {
+        "id": "P1",
+        "title": "Build national independent promoter database",
+        "status": "in-progress"
+      },
+      {
+        "id": "P2",
+        "title": "Extract promoter event venues and archives",
+        "status": "in-progress"
+      },
+      {
+        "id": "P3",
+        "title": "Reverse-engineer band tours",
+        "status": "pending"
+      },
+      {
+        "id": "P4",
+        "title": "Cross-reference grassroots networks",
+        "status": "pending"
+      },
+      {
+        "id": "P5",
+        "title": "Extract ticketing-platform venues",
+        "status": "pending"
+      },
+      {
+        "id": "P6",
+        "title": "Independent festivals and venues",
+        "status": "pending"
+      },
+      {
+        "id": "P7",
+        "title": "Geographical gaps",
+        "status": "pending"
+      },
+      {
+        "id": "P8",
+        "title": "Verify original-band genre suitability",
+        "status": "pending"
+      },
+      {
+        "id": "P9",
+        "title": "Capacity and stage facilities",
+        "status": "pending"
+      },
+      {
+        "id": "P10",
+        "title": "Booking contacts and socials",
+        "status": "pending"
+      },
+      {
+        "id": "P11",
+        "title": "Addresses and coordinates",
+        "status": "pending"
+      },
+      {
+        "id": "P12",
+        "title": "Remove duplicates and closed/unsuitable venues",
+        "status": "pending"
+      },
+      {
+        "id": "P13",
+        "title": "Integrate automated gig discovery",
+        "status": "pending"
+      },
+      {
+        "id": "P14",
+        "title": "Ongoing maintenance",
+        "status": "pending"
+      }
+    ],
+    "passes": [
+      {
+        "id": "promoter-01",
+        "date": "2026-12-08",
+        "promoters": 63,
+        "venueSourceRecords": 65,
+        "uniqueVenueNames": 54,
+        "matchedVenues": 40,
+        "newOriginalEvidence": 12,
+        "unmatchedRecords": 16
+      }
+    ],
+    "previousQueue": {
+      "remaining": 167,
+      "status": "deferred; retain for later review"
+    }
   }
 }
