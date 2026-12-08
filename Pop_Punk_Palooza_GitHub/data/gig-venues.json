@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -3619,7 +3619,10 @@
         "lng": -2.359302,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 100,
+      "capacitySource": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bell-inn",
+      "capacityNote": "Venue profile in the Musicians’ Union Fair Play directory gives 100; configuration unspecified."
     },
     {
       "id": "frome-cheese-grain",
@@ -3712,7 +3715,10 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 835,
+      "capacitySource": "https://www.cheeseandgrain.com/invitation-to-tender-sound-light-engineering/",
+      "capacityNote": "Main hall: operator states 835 standing or 500 seated, corroborated by Frome Town Council. Tree House and bar are separate."
     },
     {
       "id": "oxford-o2-academy-oxford",
@@ -8409,7 +8415,10 @@
         "url": "https://wonkunit.com/wonk-gigs/",
         "note": "Wonk Unit listed at venue (2026-06-13); current operation unverified.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 130,
+      "capacitySource": "https://www.thekingarthurglastonbury.com/venue-hire",
+      "capacityNote": "Operator lists 130 for the hire hall. A festival listing gives a different figure; verify the show layout."
     },
     {
       "id": "glastonbury-assembly-rooms",
@@ -8563,7 +8572,10 @@
         "lng": -3.100232,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 100,
+      "capacitySource": "https://www.creativeinnovationcentre.co.uk/sound-equipment-at-ciccic-loading-parking/",
+      "capacityNote": "Performance venue: operator gives 100 and lists its PA and mixing desk. There is no dedicated house engineer; check required staffing."
     },
     {
       "id": "taunton-the-brewhouse",
@@ -8577,7 +8589,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Brewhouse%20Taunton%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 350,
+      "capacitySource": "https://www.tauntonbrewhouse.co.uk/wp-content/uploads/2026/03/Taunton-Brewhouse-Summer-Brochure-2026.pdf#page=36",
+      "capacityNote": "Operator’s 2026 hire brochure: 350-seat main auditorium. Standing layout not verified."
     },
     {
       "id": "bristol-the-gryphon",
@@ -27721,7 +27736,10 @@
         "lng": -2.353878,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1400,
+      "capacitySource": "https://www.bathpavilion.org/hire-bath-pavilion",
+      "capacityNote": "Venue’s standing music-concert configuration; seated and ceremony layouts differ."
     },
     {
       "id": "bath-widcombe-social-club",
@@ -27761,7 +27779,10 @@
         "lng": -2.352751,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://www.widcombesocialclub.co.uk/booking-form",
+      "capacityNote": "Upstairs Wharf Room hire maximum. Seating and ticket allocation depend on layout."
     },
     {
       "id": "bedford-bedford-corn-exchange",
@@ -35669,7 +35690,10 @@
         "lng": -2.735887,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 350,
+      "capacitySource": "https://www.redbrickbuilding.co.uk/hirespaces/event-space/",
+      "capacityNote": "Event Space: 350 standing-only, 80–100 theatre-style. Smaller hire rooms are separate."
     },
     {
       "id": "glenrothes-the-ciswo-glenrothes",
@@ -51928,7 +51952,10 @@
         "lng": -2.650682,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1000,
+      "capacitySource": "https://www.westlandsyeovil.co.uk/conferencing-and-events/ballroom/",
+      "capacityNote": "Ballroom: up to 1,000 standing for the operator's current hire layout. House PA, lighting and stage; do not use older complex-wide plans to determine sellable capacity."
     },
     {
       "id": "york-dusk",
@@ -59578,7 +59605,10 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 160,
+      "capacitySource": "https://octagon-theatre.co.uk/media/7667/somerset-dance-brochure.pdf#page=23",
+      "capacityNote": "Performance venue brochure published by a regional arts partner gives 160 seated; not standing and should be reconfirmed for a particular event."
     },
     {
       "id": "stanley-white-room-music-cafe",
