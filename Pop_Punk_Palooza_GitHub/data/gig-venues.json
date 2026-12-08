@@ -286,7 +286,7 @@
     },
     {
       "id": "portsmouth-and-southsea-kola-basement",
-      "name": "KOLA Basement",
+      "name": "KOLA / KOLA Basement",
       "area": "Portsmouth and Southsea",
       "type": "club",
       "guide": "south-coast",
@@ -295,9 +295,14 @@
           "kind": "promoter",
           "url": "https://www.allotment.live/ticket-listings",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.gigantic.com/venue/portsmouth/kola",
+          "initialAccess": "reachable"
         }
       ],
-      "ticketSearch": "KOLA Basement Portsmouth and Southsea",
+      "ticketSearch": "KOLA KOLA Basement Portsmouth Southsea",
       "location": {
         "lat": 50.781106,
         "lng": -1.077915,
@@ -429,7 +434,7 @@
     },
     {
       "id": "bournemouth-and-poole-bear-cave",
-      "name": "Bear Cave",
+      "name": "Bear Cave (Bears Bar & Venue)",
       "area": "Bournemouth and Poole",
       "type": "grassroots",
       "guide": "south-coast",
@@ -438,9 +443,14 @@
           "kind": "promoter",
           "url": "https://www.allotment.live/ticket-listings",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "discovery",
+          "url": "https://www.visitbournemouth.com/whats-on/venues/bear-cave-bears-bar-venue-basement",
+          "initialAccess": "reachable"
         }
       ],
-      "ticketSearch": "Bear Cave Bournemouth and Poole",
+      "ticketSearch": "Bear Cave Bears Bar & Venue Bournemouth",
       "location": {
         "lat": 50.722738,
         "lng": -1.865216,
@@ -1644,6 +1654,196 @@
         "source": "UK postcode centroid",
         "approximate": true
       }
+    },
+    {
+      "id": "bournemouth-and-poole-chaplins-cellar-bar",
+      "name": "Chaplin's & The Cellar Bar",
+      "area": "Bournemouth and Poole",
+      "type": "grassroots",
+      "guide": "south-coast",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.chaplins-bar.co.uk/chaplins-1-1",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "discovery",
+          "url": "https://www.visitbournemouth.com/whats-on",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "Chaplin's Cellar Bar Bournemouth Boscombe",
+      "location": {
+        "lat": 50.725571,
+        "lng": -1.842548,
+        "postcode": "BH1 4AG",
+        "source": "UK postcode centroid",
+        "approximate": true
+      }
+    },
+    {
+      "id": "bournemouth-and-poole-the-underground",
+      "name": "The Underground",
+      "area": "Bournemouth and Poole",
+      "type": "grassroots",
+      "guide": "south-coast",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://the-underground.co.uk/",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://wegottickets.com/location/30007",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "The Underground Bournemouth Boscombe",
+      "location": {
+        "lat": 50.726692,
+        "lng": -1.839881,
+        "postcode": "BH1 4BH",
+        "source": "UK postcode centroid",
+        "approximate": true
+      }
+    },
+    {
+      "id": "southampton-northam-fan-zone",
+      "name": "Northam Fan Zone (St Mary's Stadium)",
+      "area": "Southampton",
+      "type": "hall",
+      "guide": "south-coast",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.southamptonfc.com/en/matchday-music",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "organiser",
+          "url": "https://www.southamptonfc.com/en/matchday-information-saints-vs-derby-county-2627",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "Southampton FC Northam Fan Zone live music",
+      "notes": "Check current matchday information for named live acts; matchday access may require a match ticket. Do not assume all performances are pop punk.",
+      "location": {
+        "lat": 50.906521,
+        "lng": -1.390814,
+        "postcode": "SO14 5FP",
+        "source": "UK postcode centroid",
+        "approximate": true
+      }
+    },
+    {
+      "id": "basingstoke-the-forge",
+      "name": "The Forge (Anvil Arts)",
+      "area": "Basingstoke",
+      "type": "arts centre",
+      "guide": "south-coast",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.anvilarts.org.uk/",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.skiddle.com/whats-on/Basingstoke/The-Forge-%28at-The-Anvil%29/",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "The Forge Anvil Arts Basingstoke",
+      "location": {
+        "lat": 51.266989,
+        "lng": -1.089594,
+        "postcode": "RG21 7QR",
+        "source": "UK postcode centroid",
+        "approximate": true
+      }
+    },
+    {
+      "id": "bridgwater-the-cobblestones",
+      "name": "The Cobblestones",
+      "area": "Bridgwater",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.thecobblestonesmusic.co.uk/events",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "The Cobblestones Bridgwater"
+    },
+    {
+      "id": "northampton-the-black-prince",
+      "name": "The Black Prince",
+      "area": "Northampton",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.theblackprincenn.com/events",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.skiddle.com/g/sbd-promotions/",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://wegottickets.com/location/17410",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "The Black Prince Northampton"
+    },
+    {
+      "id": "milton-keynes-mk11",
+      "name": "MK11 Live Music Venue",
+      "area": "Milton Keynes",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.mk11kilnfarm.com/",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.skiddle.com/whats-on/Milton-Keynes/MK11-LIVE-MUSIC-VENUE/",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "MK11 Kiln Farm Milton Keynes"
+    },
+    {
+      "id": "coventry-the-arches",
+      "name": "The Arches Venue",
+      "area": "Coventry",
+      "type": "grassroots",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "discovery",
+          "url": "https://www.lemonrock.com/archesvenuecoventry",
+          "initialAccess": "reachable"
+        },
+        {
+          "kind": "discovery",
+          "url": "https://onthedoor.uk/venues/arches-venue-coventry",
+          "initialAccess": "reachable"
+        }
+      ],
+      "ticketSearch": "The Arches Venue Coventry",
+      "notes": "No official calendar verified; cross-check listings with event-specific official or promoter sources."
     }
   ]
 }
