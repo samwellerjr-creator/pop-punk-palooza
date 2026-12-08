@@ -184,17 +184,17 @@ nav a.nav-news:focus-visible {outline-color:var(--pink)}
   }
   .bar nav a:not(.nav-news), .bar nav a.nav-news {padding-inline:.2rem}
   .bar nav a.nav-news {margin-inline-start:0}
-  .bar nav:has(> a[href="/fta/"]) {
+  .bar nav:has(> .fta-preview) {
     display:flex;
     flex-wrap:nowrap;
     gap:clamp(2px,.7vw,4px);
     overflow-x:auto;
   }
-  .bar nav:has(> a[href="/fta/"]) > a {
+  .bar nav:has(> .fta-preview) > a {
     flex:1 1 auto;
     min-width:min-content;
   }
-  .bar nav a[href="/fta/"] {white-space:nowrap}
+  .bar nav .fta-preview {white-space:nowrap}
 }
 
 .hero-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem}
@@ -277,4 +277,20 @@ body:has(.site-footer) {--footer-height:3.75rem;padding-bottom:calc(var(--footer
 }
 @keyframes cloud-drift {
   50% {transform:translate(.09em,-.09em)}
+}
+
+.bar nav .fta-preview {
+  display:inline-flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  min-height:2.75rem;
+  padding:.2rem .65rem;
+  border:1px dashed var(--pink);
+  font:700 .875rem/1.2 var(--mono);
+  white-space:nowrap;
+}
+.fta-preview small {color:var(--pink);font-size:.7rem}
+@media (max-width:520px) {
+  .bar nav .fta-preview {flex:1 0 auto;padding-inline:.2rem;font:700 clamp(.72rem,2.6vw,.875rem)/1.2 system-ui,sans-serif}
 }
