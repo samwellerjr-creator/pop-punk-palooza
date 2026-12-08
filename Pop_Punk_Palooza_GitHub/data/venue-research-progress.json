@@ -4,7 +4,7 @@
     "title": "Complete nationwide venue research",
     "status": "in-progress",
     "targetRelevantVenues": 1500,
-    "totalVenueLeads": 1419,
+    "totalVenueLeads": 1423,
     "populationCentres": 508,
     "populationCentresWithLeads": 331,
     "unreviewedByBulkSource": [
@@ -1620,12 +1620,12 @@
       {
         "id": "P6",
         "title": "Independent festivals and venues",
-        "status": "in-progress"
+        "status": "initial-four-passes-complete"
       },
       {
         "id": "P7",
         "title": "Geographical gaps",
-        "status": "pending"
+        "status": "in-progress"
       },
       {
         "id": "P8",
@@ -3207,6 +3207,35 @@
           }
         ],
         "notes": "Festival tracker updated. Host addresses verified independently; room-level gig evidence and venue directory reconciliation remain to be checked."
+      },
+      {
+        "id": "geographical-gaps-01",
+        "date": "2026-12-08",
+        "venuesAdded": 4,
+        "newOriginalEvidence": 1,
+        "p6HostReconciliation": [
+          "bristol-to-the-moon",
+          "bristol-wiper-and-true-old-market-taproom",
+          "torquay-the-attic",
+          "torquay-the-apple-parrot"
+        ],
+        "towns": [
+          {
+            "name": "Andover",
+            "result": "Dated original rock-and-roll programme at The Lights",
+            "venueId": "andover-the-lights",
+            "url": "https://www.thelights.org.uk/WhatsOn/15274/5379/mary-wilde-and-the-wildcats"
+          },
+          {
+            "name": "Alton",
+            "result": "The Lounge Bar already has original-music evidence; no new lead added."
+          },
+          {
+            "name": "Romsey",
+            "result": "Beggars Fair archive confirms festival activity; room-level original-band evidence remains outstanding.",
+            "url": "https://beggarsfair.org.uk/"
+          }
+        ]
       }
     ],
     "previousQueue": {

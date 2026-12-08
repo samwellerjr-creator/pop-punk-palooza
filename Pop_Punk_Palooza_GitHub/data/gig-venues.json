@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -6288,13 +6288,24 @@
       "area": "Andover",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.thelights.org.uk/WhatsOn/15274/5379/mary-wilde-and-the-wildcats",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "The Lights Andover UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Lights%20Andover%20UK%20live%20music%20upcoming%20events",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "originalMusicEvidence": {
+        "url": "https://www.thelights.org.uk/WhatsOn/15274/5379/mary-wilde-and-the-wildcats",
+        "note": "Marty Wilde and the Wildcats advertised in the main auditorium for 20 June 2027; rock-and-roll programme evidence.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "alton-the-lounge-bar",
@@ -60229,6 +60240,121 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence"
+    },
+    {
+      "id": "bristol-to-the-moon",
+      "name": "To The Moon",
+      "area": "Bristol",
+      "county": "Bristol",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "address": "27–29 Midland Road, Bristol",
+      "postcode": "BS2 0JT",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://ratings.food.gov.uk/business/873966",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.outertownfest.com/venues",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "To The Moon Bristol UK",
+      "verificationStatus": "research-lead",
+      "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification."
+    },
+    {
+      "id": "bristol-wiper-and-true-old-market-taproom",
+      "name": "Wiper and True Old Market Taproom",
+      "area": "Bristol",
+      "county": "Bristol",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "address": "Unit 11, City Business Park, Easton Road, Bristol BS5 0SP",
+      "postcode": "BS5 0SP",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://wiperandtrue.com/pages/getting-to-the-taproom",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.outertownfest.com/venues",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Wiper and True Old Market Taproom Bristol UK",
+      "verificationStatus": "research-lead",
+      "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification."
+    },
+    {
+      "id": "torquay-the-attic",
+      "name": "The Attic",
+      "area": "Torquay",
+      "county": "Devon",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "address": "13 Torwood Street, Torquay TQ1 1ED",
+      "postcode": "TQ1 1ED",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.atticlive.com/",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/festivals/burn-it-down-festival/",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Attic Torquay UK",
+      "verificationStatus": "research-lead",
+      "notes": "Advertised Burn It Down Festival host. Room-level original-band bills, capacity and stage fit need verification."
+    },
+    {
+      "id": "torquay-the-apple-parrot",
+      "name": "The Apple & Parrot",
+      "area": "Torquay",
+      "county": "Devon",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "address": "17 The Strand, Torquay TQ1 2AA",
+      "postcode": "TQ1 2AA",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.appleandparrot.com/",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/festivals/burn-it-down-festival/",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/964/Detail?APP_ID=9664",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Apple & Parrot Torquay UK",
+      "verificationStatus": "research-lead",
+      "notes": "Advertised Burn It Down Festival host. Room-level original-band bills, capacity and stage fit need verification.",
+      "bookingResearch": {
+        "route": "Official Submit Your Band form.",
+        "production": "Ask about stage dimensions, PA and capacity.",
+        "url": "https://www.appleandparrot.com/",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -61205,7 +61331,7 @@
       "towns": [
         {
           "name": "Bristol",
-          "venueCount": 46,
+          "venueCount": 48,
           "sourceRecordsReviewed": 80,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -61707,7 +61833,7 @@
         },
         {
           "name": "Torquay",
-          "venueCount": 3,
+          "venueCount": 5,
           "sourceRecordsReviewed": 8,
           "researchStatus": "source-reviewed; independent verification pending"
         },
