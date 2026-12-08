@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -1688,6 +1688,12 @@
           "url": "https://gigxchange.app/gigs/venues/brighton/komedia",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Komedia Brighton Brighton and Hove",
@@ -1697,7 +1703,17 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 400,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "brighton-and-hove-the-prince-albert",
@@ -2155,6 +2171,12 @@
           "url": "https://www.setlist.fm/setlists/the-menstrual-cramps-3f64def.html",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Exchange Bristol",
@@ -2249,6 +2271,13 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
+      ],
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
       ]
     },
     {
@@ -2293,6 +2322,12 @@
           "url": "https://guestpectacular.com/artists/wonk-unit",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Fleece Bristol",
@@ -2356,6 +2391,13 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
+      ],
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
       ]
     },
     {
@@ -2399,6 +2441,12 @@
           "url": "https://guestpectacular.com/artists/the-hype-theory",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Thekla Bristol",
@@ -2448,7 +2496,14 @@
         "note": "Millie Manders and The Shutup listed at this venue (2026-04-10); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bristol-the-louisiana",
@@ -2503,6 +2558,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Louisiana Bristol",
@@ -2569,6 +2630,11 @@
           "edition": 2025,
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -2855,6 +2921,12 @@
           "kind": "venue",
           "url": "https://bristolbeacon.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Bristol Beacon Bristol",
@@ -2874,7 +2946,14 @@
         "lng": -2.598495,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bath-komedia-bath",
@@ -3126,11 +3205,27 @@
           "kind": "venue",
           "url": "https://www.thejerichooxford.co.uk/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Jericho Tavern Oxford",
       "county": "Oxfordshire",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 150,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "oxford-the-library",
@@ -6870,6 +6965,12 @@
           "url": "https://gigxchange.app/gigs/venues/brighton/waterbear-venue",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "WaterBear Venue Brighton and Hove UK",
@@ -6877,7 +6978,17 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=WaterBear%20Venue%20Brighton%20and%20Hove%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 150,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "brighton-and-hove-the-folklore-rooms",
@@ -8247,6 +8358,12 @@
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Craufurd Arms Milton Keynes UK",
@@ -8291,7 +8408,17 @@
         "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
         "note": "Millie Manders and The Shutup listed at this venue (2025-04-23); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 300,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "milton-keynes-the-stables",
@@ -9539,13 +9666,27 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Trinity Bar London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Trinity%20Bar%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-bush-hall",
@@ -9571,6 +9712,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Bush Hall London UK",
@@ -9597,8 +9744,16 @@
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 400,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "london-the-bread-roses",
@@ -9763,6 +9918,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Peckham Levels London UK",
@@ -9792,8 +9953,16 @@
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 450,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "london-the-sound-lounge",
@@ -10177,6 +10346,13 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
+      ],
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
       ]
     },
     {
@@ -10304,13 +10480,27 @@
       "area": "Plymouth",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The DEPØ Plymouth UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20DEP%C3%98%20Plymouth%20UK%20live%20music%20upcoming%20events",
       "county": "Devon",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "plymouth-the-underground",
@@ -10394,7 +10584,14 @@
         "lng": -4.153865,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "plymouth-the-nowhere-inn",
@@ -11122,6 +11319,11 @@
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
         }
       ]
     },
@@ -11616,6 +11818,13 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
+      ],
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
       ]
     },
     {
@@ -11636,6 +11845,12 @@
           "url": "https://guestpectacular.com/artists/wonk-unit",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Voodoo Daddy's Showroom Norwich UK",
@@ -11667,7 +11882,17 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 150,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "king-s-lynn-the-rathskeller",
@@ -11727,6 +11952,12 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Portland Arms Cambridge UK",
@@ -11767,7 +11998,17 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 200,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "cambridge-the-blue-moon",
@@ -11933,6 +12174,12 @@
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Bedford Esquires Bedford UK",
@@ -11954,7 +12201,17 @@
         "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
         "note": "Millie Manders and The Shutup listed at this venue (2024-10-27); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 280,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "luton-the-castle-live",
@@ -12008,6 +12265,12 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Horn St Albans UK",
@@ -12045,7 +12308,14 @@
         "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
         "note": "The Chisel listed at venue (2024-02-10); current operation unverified.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "watford-the-horns",
@@ -14141,13 +14411,27 @@
       "area": "Nottingham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Metronome Nottingham UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Metronome%20Nottingham%20UK%20live%20music%20upcoming%20events",
       "county": "Nottinghamshire",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "nottingham-billy-bootleggers",
@@ -15203,6 +15487,11 @@
           "edition": 2025,
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -18451,13 +18740,27 @@
       "area": "Liverpool",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "QUARRY Liverpool UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=QUARRY%20Liverpool%20UK%20live%20music%20upcoming%20events",
       "county": "Merseyside",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "liverpool-artefact",
@@ -18480,7 +18783,14 @@
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Merseyside",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "liverpool-the-jacaranda",
@@ -19500,7 +19810,14 @@
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Lancashire",
-      "nation": "England"
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "carlisle-the-brickyard",
@@ -20999,7 +21316,14 @@
         "lng": -3.177473,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "swansea-the-bunkhouse",
@@ -21268,7 +21592,14 @@
         "url": "https://www.concertarchives.org/bands/downcast",
         "note": "Downcast listed in tour history at this venue (2026-06-13); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "wrexham-the-rockin-chair",
@@ -22086,6 +22417,12 @@
           "kind": "venue",
           "url": "https://www.thegladcafe.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Glad Cafe Glasgow UK",
@@ -22105,7 +22442,14 @@
         "lng": -4.27825,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "glasgow-audio",
@@ -23554,6 +23898,12 @@
           "kind": "venue",
           "url": "https://stirlingevents.org/tolbooth/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tolbooth Stirling UK",
@@ -23575,7 +23925,14 @@
         "lng": -3.942928,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "falkirk-behind-the-wall",
@@ -24154,6 +24511,11 @@
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
         }
       ]
     },
@@ -24241,7 +24603,14 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Deer Tick listed at Black Box (2027-01-22).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "belfast-the-deer-s-head-music-hall",
@@ -24264,7 +24633,14 @@
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Antrim",
-      "nation": "Northern Ireland"
+      "nation": "Northern Ireland",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "belfast-the-pavilion-bar",
@@ -24332,7 +24708,14 @@
         "url": "https://musicconnections.com/gig-promoters/",
         "note": "Local artists showcase.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "belfast-ulster-sports-club",
@@ -24403,7 +24786,14 @@
         "url": "https://musicconnections.com/gig-promoters/",
         "note": "Local original music lineups.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "belfast-mandela-hall",
@@ -24685,7 +25075,14 @@
       "nation": "Northern Ireland",
       "postcode": "BT20 5ED",
       "discoveryGenres": [],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "derry-nerve-centre",
@@ -24729,7 +25126,14 @@
         "lng": -7.323059,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "derry-new-gate-arts-culture-centre",
@@ -24752,7 +25156,14 @@
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Londonderry",
-      "nation": "Northern Ireland"
+      "nation": "Northern Ireland",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "derry-sandinos",
@@ -28536,6 +28947,12 @@
           "kind": "venue",
           "url": "https://www.artsclubcambridge.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Arts Club Cambridge Cambridge UK",
@@ -28558,7 +28975,17 @@
         "lng": 0.118478,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 150,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "cambridge-the-junction",
@@ -50233,6 +50660,12 @@
           "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-etsome-arms",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Etsome Arms Somerton UK",
@@ -50242,7 +50675,17 @@
         "note": "Venue explicitly welcomes original songs alongside covers; small bar.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Venue explicitly welcomes original songs alongside covers; small bar."
+      "notes": "Venue explicitly welcomes original songs alongside covers; small bar.",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 80,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
       "id": "corby-the-steel-bar-venue",
@@ -52686,6 +53129,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hebden Bridge Trades Club Hebden Bridge UK",
@@ -52715,6 +53164,11 @@
           "edition": 2025,
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -57817,6 +58271,36 @@
           "checkedOn": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "widnes-the-studio-widnes",
+      "name": "The Studio Widnes",
+      "area": "Widnes",
+      "county": "Cheshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Studio Widnes Widnes UK",
+      "verificationStatus": "research-lead",
+      "notes": "Musicians' Union directory listing; genre and booking suitability unverified.",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 300,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+      "capacityNote": "MU directory published capacity; room configuration may vary."
     }
   ],
   "updatedOn": "2026-12-08",
@@ -60794,7 +61278,7 @@
         },
         {
           "name": "Widnes",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 1,
           "researchStatus": "source-reviewed; independent verification pending"
         },
