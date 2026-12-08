@@ -4,7 +4,7 @@
     "title": "Complete nationwide venue research",
     "status": "in-progress",
     "targetRelevantVenues": 1500,
-    "totalVenueLeads": 1424,
+    "totalVenueLeads": 1425,
     "populationCentres": 508,
     "populationCentresWithLeads": 331,
     "unreviewedByBulkSource": [
@@ -1625,12 +1625,12 @@
       {
         "id": "P7",
         "title": "Geographical gaps",
-        "status": "in-progress"
+        "status": "initial-three-passes-complete; remaining geographical gaps deferred"
       },
       {
         "id": "P8",
         "title": "Verify original-band genre suitability",
-        "status": "pending"
+        "status": "in-progress"
       },
       {
         "id": "P9",
@@ -3273,6 +3273,67 @@
             "result": "Search surfaced the already-listed Barn at Ringwood and results outside Fordingbridge."
           }
         ]
+      },
+      {
+        "id": "geographical-gaps-03",
+        "date": "2026-12-08",
+        "venuesAdded": 1,
+        "newOriginalEvidence": 1,
+        "towns": [
+          {
+            "name": "Newhaven",
+            "venueId": "newhaven-the-sidings",
+            "url": "https://www.tickettailor.com/events/portofcool/2244032",
+            "result": "Dated festival host confirmed; recurring room-level activity unverified."
+          },
+          {
+            "name": "Shoreham-by-Sea",
+            "venueId": "shoreham-by-sea-ropetackle-arts-centre",
+            "url": "https://work.ropetacklecentre.co.uk/events/queen-of-english-folk-eliza-carthy/",
+            "result": "Original folk bill verified."
+          },
+          {
+            "name": "Bognor Regis",
+            "url": "https://www.rockawaybeach.co.uk/",
+            "result": "Rockaway Beach festival lead retained pending exact performance room."
+          },
+          {
+            "name": "Littlehampton",
+            "url": "https://www.bucklersreel.com/event-info/bucklers-reel-the-dolphin-6",
+            "result": "Dolphin live-music lead; qualifying original repertoire unverified."
+          }
+        ]
+      },
+      {
+        "id": "original-band-fit-01",
+        "date": "2026-12-08",
+        "shortlist": [
+          {
+            "venueId": "winchester-the-railway-inn",
+            "artist": "Dakka Skanks / Everyone Lies",
+            "eventDate": "2027-02-19",
+            "url": "https://songkick.com/concerts/43227251-dakka-skanks-at-railway-inn",
+            "note": "Direct stylistic fit and local date",
+            "stageFit": "unverified"
+          },
+          {
+            "venueId": "bournemouth-and-poole-the-underground",
+            "artist": "Be N!ce",
+            "eventDate": "2027-01-28",
+            "url": "https://wegottickets.com/f/29846",
+            "note": "Grassroots punk promoter lead",
+            "stageFit": "unverified"
+          },
+          {
+            "venueId": "portsmouth-and-southsea-edge-of-the-wedge",
+            "artist": "The New Cut",
+            "eventDate": "2027-03-25",
+            "url": "https://www.ents24.com/portsmouth-events/the-edge-of-the-wedge/the-new-cut/7569228",
+            "note": "Alternative bill and local punk promoter route",
+            "stageFit": "unverified"
+          }
+        ],
+        "notes": "Initial We Know John booking shortlist from existing dated evidence. Confirm stage space, PA and support availability."
       }
     ],
     "previousQueue": {

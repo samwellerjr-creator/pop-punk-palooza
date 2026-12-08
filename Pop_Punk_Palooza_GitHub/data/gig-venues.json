@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -7423,13 +7423,33 @@
       "area": "Shoreham-by-Sea",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://work.ropetacklecentre.co.uk/events/queen-of-english-folk-eliza-carthy/",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "Ropetackle Arts Centre Shoreham-by-Sea UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=Ropetackle%20Arts%20Centre%20Shoreham-by-Sea%20UK%20live%20music%20upcoming%20events",
       "county": "West Sussex",
-      "nation": "England"
+      "nation": "England",
+      "datedListingEvidence": [
+        {
+          "artist": "Eliza Carthy",
+          "eventDate": "2027-02-19",
+          "url": "https://work.ropetacklecentre.co.uk/events/queen-of-english-folk-eliza-carthy/",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://work.ropetacklecentre.co.uk/events/queen-of-english-folk-eliza-carthy/",
+        "note": "Eliza Carthy advertises a self-written album project on 19 February 2027.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "bognor-regis-venue-24",
@@ -60402,6 +60422,36 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "notes": "Original folk programming verified. Punk suitability, capacity, stage space and PA remain unverified."
+    },
+    {
+      "id": "newhaven-the-sidings",
+      "name": "The Sidings",
+      "area": "Newhaven",
+      "county": "East Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "postcode": "BN9 0DF",
+      "sources": [
+        {
+          "kind": "ticketing",
+          "url": "https://www.tickettailor.com/events/portofcool/2244032",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Sidings Newhaven UK",
+      "verificationStatus": "research-lead",
+      "notes": "Host site for the advertised Port of Cool festival. Year-round booking and exact performance room unverified.",
+      "festivalEvidence": [
+        {
+          "name": "Port of Cool",
+          "startDate": "2026-07-25",
+          "endDate": "2026-07-25",
+          "url": "https://www.tickettailor.com/events/portofcool/2244032",
+          "status": "past-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     }
   ],
   "updatedOn": "2026-12-08",
@@ -61106,7 +61156,7 @@
         },
         {
           "name": "Newhaven",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
           "researchStatus": "local-source-reviewed; further verification pending",
           "localResearch": {
