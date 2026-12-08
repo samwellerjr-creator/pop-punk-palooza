@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -231,6 +231,18 @@
           "url": "https://gigvault.app/artists/random-hand",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/southampton/southampton-joiners",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://joinerslive.co.uk/",
+          "initialAccess": "pending"
         }
       ],
       "ticketSearch": "The Joiners Southampton",
@@ -316,7 +328,23 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "aliases": [
+        {
+          "id": "southampton-southampton-joiners",
+          "area": "Southampton",
+          "name": "Southampton Joiners"
+        }
+      ],
+      "postcode": "SO14 1NS",
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "metal",
+        "punk",
+        "alternative"
+      ],
+      "sourceVerification": "verified"
     },
     {
       "id": "southampton-enginerooms",
@@ -1053,6 +1081,25 @@
           "kind": "ticketing",
           "url": "https://www.gigantic.com/venue/portsmouth/kola",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/kola",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "KOLA KOLA Basement Portsmouth Southsea",
@@ -1064,7 +1111,47 @@
         "approximate": true
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "aliases": [
+        {
+          "id": "portsmouth-and-southsea-kola",
+          "area": "Portsmouth and Southsea",
+          "name": "KOLA"
+        }
+      ],
+      "postcode": "PO4 0RD",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Big Ass Truck",
+          "eventDate": "2027-01-29",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Big Ass Truck at this venue (2027-01-29).",
+        "checkedOn": "2026-12-08"
+      },
+      "discoveryGenres": [
+        "rock",
+        "metal",
+        "indie",
+        "punk",
+        "drum and bass",
+        "house"
+      ],
+      "capacity": 300,
+      "capacityNote": "Live venue configuration: 300; nightclub configuration: 400. The sound supplier gives no separate figure for a Basement-only show.",
+      "capacitySource": "https://audio-feed.co.uk/our-work/kola-portsmouth/"
     },
     {
       "id": "portsmouth-and-southsea-portsmouth-guildhall",
@@ -1658,6 +1745,13 @@
           "kind": "venue",
           "url": "https://www.lighthousepoole.co.uk/whats-on/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/bournemouth/poole/lighthouse-poole-s-centre-for-the-arts",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
         }
       ],
       "ticketSearch": "Lighthouse Poole Bournemouth and Poole",
@@ -1670,7 +1764,19 @@
       "nation": "England",
       "capacity": 1476,
       "capacitySource": "https://www.lighthousepoole.co.uk/venue/concert-hall/",
-      "capacityNote": "Published Concert Hall capacity. Layout unspecified."
+      "capacityNote": "Published Concert Hall capacity. Layout unspecified.",
+      "aliases": [
+        {
+          "id": "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts",
+          "area": "Bournemouth and Poole",
+          "name": "Lighthouse, Poole's Centre for the Arts"
+        }
+      ],
+      "postcode": "BH15 1UG",
+      "discoveryGenres": [
+        "pop",
+        "rock"
+      ]
     },
     {
       "id": "brighton-and-hove-the-hope-ruin",
@@ -2084,6 +2190,13 @@
           "url": "https://princealbertbrighton.co.uk/contact-us/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/brighton/the-prince-albert",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
         }
       ],
       "ticketSearch": "The Prince Albert Brighton and Hove",
@@ -2164,7 +2277,23 @@
         "url": "https://princealbertbrighton.co.uk/contact-us/",
         "production": "Confirm usable stage footprint, PA inputs and support availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "aliases": [
+        {
+          "id": "brighton-and-hove-the-prince-albert-brighton",
+          "area": "Brighton and Hove",
+          "name": "The Prince Albert, Brighton"
+        }
+      ],
+      "postcode": "BN1 4ED",
+      "discoveryGenres": [
+        "alternative",
+        "rock",
+        "punk",
+        "indie",
+        "folk",
+        "jazz"
+      ]
     },
     {
       "id": "brighton-and-hove-brighton-dome",
@@ -5963,7 +6092,10 @@
         "approximate": true
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 100,
+      "capacityNote": "Downstairs Cellar Bar: 100 for original music. The venue asks bands to include music or website links with their enquiry.",
+      "capacitySource": "https://www.chaplins-bar.co.uk/chaplins-1-1"
     },
     {
       "id": "bournemouth-and-poole-the-underground",
@@ -6532,7 +6664,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Four%20Horsemen%20Bournemouth%20and%20Poole%20UK%20live%20music%20upcoming%20events",
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 80,
+      "capacityNote": "Basement: the Shared Space promoter lists 80 for its DJ setup. Confirm available space for a full band.",
+      "capacitySource": "https://ra.co/events/2371231"
     },
     {
       "id": "weymouth-the-belvedere",
@@ -7473,20 +7608,6 @@
       "nation": "England"
     },
     {
-      "id": "worthing-audioactive",
-      "name": "AudioActive",
-      "area": "Worthing",
-      "type": "unclassified",
-      "guide": "south-coast",
-      "sources": [],
-      "ticketSearch": "AudioActive Worthing UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
-      "discoveryUrl": "https://www.google.com/search?q=AudioActive%20Worthing%20UK%20live%20music%20upcoming%20events",
-      "county": "West Sussex",
-      "nation": "England"
-    },
-    {
       "id": "worthing-the-venue",
       "name": "The Venue",
       "area": "Worthing",
@@ -8017,7 +8138,10 @@
         "lng": 0.581718,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacityNote": "Function room: maximum 200 for hire. The venue does not specify a layout or the main bar’s gig capacity.",
+      "capacitySource": "https://carlislehastings.com/pages/function-room"
     },
     {
       "id": "hastings-the-crypt",
@@ -49288,47 +49412,6 @@
       }
     },
     {
-      "id": "southampton-southampton-joiners",
-      "name": "Southampton Joiners",
-      "area": "Southampton",
-      "county": "Hampshire",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/southampton/southampton-joiners",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://joinerslive.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "Southampton Joiners Southampton UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "SO14 1NS",
-      "discoveryGenres": [
-        "indie",
-        "rock",
-        "metal",
-        "punk",
-        "alternative"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 50.90456,
-        "lng": -1.396512,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "southampton-the-attic-southampton",
       "name": "The Attic Southampton",
       "area": "Southampton",
@@ -51636,7 +51719,14 @@
         "lng": -0.373827,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "aliases": [
+        {
+          "id": "worthing-audioactive",
+          "area": "Worthing",
+          "name": "AudioActive"
+        }
+      ]
     },
     {
       "id": "worthing-pavilion-worthing",
@@ -53134,36 +53224,6 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
     },
     {
-      "id": "brighton-and-hove-the-prince-albert-brighton",
-      "name": "The Prince Albert, Brighton",
-      "area": "Brighton and Hove",
-      "county": "East Sussex",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/brighton/the-prince-albert",
-          "initialAccess": "pending",
-          "credit": "GigXchange",
-          "licence": "CC BY 4.0"
-        }
-      ],
-      "postcode": "BN1 4ED",
-      "ticketSearch": "The Prince Albert, Brighton Brighton UK",
-      "discoveryGenres": [
-        "alternative",
-        "rock",
-        "punk",
-        "indie",
-        "folk",
-        "jazz"
-      ],
-      "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
-    },
-    {
       "id": "brighton-and-hove-the-west-hill-tavern",
       "name": "The West Hill Tavern",
       "area": "Brighton and Hove",
@@ -53196,32 +53256,6 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
     },
     {
-      "id": "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts",
-      "name": "Lighthouse, Poole's Centre for the Arts",
-      "area": "Bournemouth and Poole",
-      "county": "Dorset",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/bournemouth/poole/lighthouse-poole-s-centre-for-the-arts",
-          "initialAccess": "pending",
-          "credit": "GigXchange",
-          "licence": "CC BY 4.0"
-        }
-      ],
-      "postcode": "BH15 1UG",
-      "ticketSearch": "Lighthouse, Poole's Centre for the Arts Poole UK",
-      "discoveryGenres": [
-        "pop",
-        "rock"
-      ],
-      "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
-    },
-    {
       "id": "portsmouth-and-southsea-the-loft",
       "name": "The Loft",
       "area": "Portsmouth and Southsea",
@@ -53248,69 +53282,6 @@
       ],
       "verificationStatus": "research-lead",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
-    },
-    {
-      "id": "portsmouth-and-southsea-kola",
-      "name": "KOLA",
-      "area": "Portsmouth and Southsea",
-      "county": "Hampshire",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/kola",
-          "initialAccess": "pending",
-          "credit": "GigXchange",
-          "licence": "CC BY 4.0"
-        },
-        {
-          "kind": "promoter",
-          "url": "https://www.allotment.live/venues",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed"
-        },
-        {
-          "kind": "promoter",
-          "url": "https://www.allotment.live/",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "postcode": "PO4 0RD",
-      "ticketSearch": "KOLA Southsea UK",
-      "discoveryGenres": [
-        "rock",
-        "metal",
-        "indie",
-        "punk",
-        "drum and bass",
-        "house"
-      ],
-      "verificationStatus": "original-band-event-evidence",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
-      "promoterEvidence": [
-        {
-          "promoter": "Allotment Live",
-          "url": "https://www.allotment.live/venues",
-          "kind": "promoter-venue-directory",
-          "checkedOn": "2026-12-08"
-        },
-        {
-          "promoter": "Allotment Live",
-          "url": "https://www.allotment.live/",
-          "kind": "dated-original-band-event",
-          "artist": "Big Ass Truck",
-          "eventDate": "2027-01-29",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://www.allotment.live/",
-        "note": "Allotment Live lists Big Ass Truck at this venue (2027-01-29).",
-        "checkedOn": "2026-12-08"
-      }
     },
     {
       "id": "grantham-edward-s-bar-lounge",
@@ -60004,7 +59975,7 @@
     {
       "id": "bournemouth-wight-bear",
       "name": "Wight Bear",
-      "area": "Bournemouth",
+      "area": "Bournemouth and Poole",
       "county": "Dorset",
       "nation": "England",
       "guide": "south-coast",
@@ -60034,7 +60005,10 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 50,
+      "capacityNote": "Pub performance space: the venue reports 50 at capacity, with performers on the floor.",
+      "capacitySource": "https://www.nme.com/news/music/independent-venue-week-2026-venues-speak-out-survive-why-to-go-3925499"
     },
     {
       "id": "swansea-ty-tawe",
@@ -60596,7 +60570,10 @@
         "note": "Ragdoll / Enabling Behaviour / Distress Call advertised for 2026-09-19.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 50,
+      "capacityNote": "Main Space: 50 in the standard Brighton Fringe configuration.",
+      "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/pink-moon"
     },
     {
       "id": "bristol-to-the-moon",
@@ -60791,7 +60768,10 @@
           "status": "past-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 200,
+      "capacityNote": "Outdoor evening event: 200 under the summer 2026 fund’s two-steward arrangement. Confirm staffing and layout for a new event.",
+      "capacitySource": "https://www.lookagainnewhaven.co.uk/community-event-fund"
     }
   ],
   "updatedOn": "2026-12-08",
@@ -60802,13 +60782,13 @@
       "towns": [
         {
           "name": "Southampton",
-          "venueCount": 21,
+          "venueCount": 20,
           "sourceRecordsReviewed": 27,
           "researchStatus": "source-reviewed; independent verification pending"
         },
         {
           "name": "Portsmouth and Southsea",
-          "venueCount": 10,
+          "venueCount": 9,
           "sourceRecordsReviewed": 0,
           "researchStatus": "bulk-source-alias-reviewed; independent verification pending",
           "aliasSourceRecordsReviewed": 24
@@ -61378,7 +61358,7 @@
       "towns": [
         {
           "name": "Worthing",
-          "venueCount": 7,
+          "venueCount": 6,
           "sourceRecordsReviewed": 15,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -61454,7 +61434,7 @@
       "towns": [
         {
           "name": "Brighton and Hove",
-          "venueCount": 29,
+          "venueCount": 28,
           "sourceRecordsReviewed": 0,
           "researchStatus": "bulk-source-alias-reviewed; independent verification pending",
           "aliasSourceRecordsReviewed": 72
@@ -66309,6 +66289,195 @@
         "note": "Closure reported in 2025.",
         "checkedOn": "2026-12-08"
       }
+    },
+    {
+      "id": "southampton-southampton-joiners",
+      "name": "Southampton Joiners",
+      "area": "Southampton",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/southampton/southampton-joiners",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://joinerslive.co.uk/",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "Southampton Joiners Southampton UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "SO14 1NS",
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "metal",
+        "punk",
+        "alternative"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 50.90456,
+        "lng": -1.396512,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "mergedInto": "southampton-the-joiners",
+      "archiveReason": "Duplicate venue record",
+      "archivedOn": "2026-12-08"
+    },
+    {
+      "id": "brighton-and-hove-the-prince-albert-brighton",
+      "name": "The Prince Albert, Brighton",
+      "area": "Brighton and Hove",
+      "county": "East Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/brighton/the-prince-albert",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
+        }
+      ],
+      "postcode": "BN1 4ED",
+      "ticketSearch": "The Prince Albert, Brighton Brighton UK",
+      "discoveryGenres": [
+        "alternative",
+        "rock",
+        "punk",
+        "indie",
+        "folk",
+        "jazz"
+      ],
+      "verificationStatus": "research-lead",
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "mergedInto": "brighton-and-hove-the-prince-albert",
+      "archiveReason": "Duplicate venue record",
+      "archivedOn": "2026-12-08"
+    },
+    {
+      "id": "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts",
+      "name": "Lighthouse, Poole's Centre for the Arts",
+      "area": "Bournemouth and Poole",
+      "county": "Dorset",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/bournemouth/poole/lighthouse-poole-s-centre-for-the-arts",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
+        }
+      ],
+      "postcode": "BH15 1UG",
+      "ticketSearch": "Lighthouse, Poole's Centre for the Arts Poole UK",
+      "discoveryGenres": [
+        "pop",
+        "rock"
+      ],
+      "verificationStatus": "research-lead",
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "mergedInto": "bournemouth-and-poole-lighthouse-poole",
+      "archiveReason": "Duplicate venue record",
+      "archivedOn": "2026-12-08"
+    },
+    {
+      "id": "portsmouth-and-southsea-kola",
+      "name": "KOLA",
+      "area": "Portsmouth and Southsea",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/kola",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "postcode": "PO4 0RD",
+      "ticketSearch": "KOLA Southsea UK",
+      "discoveryGenres": [
+        "rock",
+        "metal",
+        "indie",
+        "punk",
+        "drum and bass",
+        "house"
+      ],
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Big Ass Truck",
+          "eventDate": "2027-01-29",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Big Ass Truck at this venue (2027-01-29).",
+        "checkedOn": "2026-12-08"
+      },
+      "mergedInto": "portsmouth-and-southsea-kola-basement",
+      "archiveReason": "Duplicate venue record",
+      "archivedOn": "2026-12-08"
+    },
+    {
+      "id": "worthing-audioactive",
+      "name": "AudioActive",
+      "area": "Worthing",
+      "type": "unclassified",
+      "guide": "south-coast",
+      "sources": [],
+      "ticketSearch": "AudioActive Worthing UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "research-lead",
+      "discoveryUrl": "https://www.google.com/search?q=AudioActive%20Worthing%20UK%20live%20music%20upcoming%20events",
+      "county": "West Sussex",
+      "nation": "England",
+      "mergedInto": "worthing-audioactive-worthing",
+      "archiveReason": "Duplicate venue record",
+      "archivedOn": "2026-12-08"
     }
   ]
 }

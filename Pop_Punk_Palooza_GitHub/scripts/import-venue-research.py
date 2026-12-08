@@ -25,6 +25,9 @@ def main():
         raise ValueError('Unexpected source structure or incomplete snapshot')
     coverage={norm(t['name']):(c,t) for c in db['coverage'] for t in c['towns']}
     existing={(norm(v['area']),norm(v['name'])):v for v in db['venues']}
+    for venue in db['venues']:
+        for alias in venue.get('aliases', []):
+            existing.setdefault((norm(alias['area']), norm(alias['name'])), venue)
     ids={v['id'] for v in db['venues']}
     imported=[]; other=[]; matched=0; added=0; reviewed=collections.Counter()
     for r in rows:
