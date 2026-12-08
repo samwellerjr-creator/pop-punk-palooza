@@ -4,7 +4,7 @@
     "title": "Complete nationwide venue research",
     "status": "in-progress",
     "targetRelevantVenues": 1500,
-    "totalVenueLeads": 1412,
+    "totalVenueLeads": 1416,
     "populationCentres": 508,
     "populationCentresWithLeads": 331,
     "unreviewedByBulkSource": [
@@ -1610,12 +1610,12 @@
       {
         "id": "P4",
         "title": "Cross-reference grassroots networks",
-        "status": "in-progress"
+        "status": "four-initial-passes-complete; remaining directory gaps deferred"
       },
       {
         "id": "P5",
         "title": "Extract ticketing-platform venues",
-        "status": "pending"
+        "status": "in-progress"
       },
       {
         "id": "P6",
@@ -2787,6 +2787,38 @@
           }
         ],
         "notes": "Page 3 and selected missed records from pages 1–2; excludes specialist jazz/cabaret entries; aliases left unresolved where uncertain."
+      },
+      {
+        "id": "ticketing-01",
+        "date": "2026-12-08",
+        "platforms": [
+          "Skiddle",
+          "WeGotTickets",
+          "Ents24",
+          "Fatsoma"
+        ],
+        "eventRecords": 23,
+        "matchedRecords": 21,
+        "venuesAdded": 4,
+        "newOriginalEvidence": 11,
+        "venuesEnriched": 21,
+        "pending": [
+          {
+            "name": "The DEPO",
+            "area": "Plymouth",
+            "artist": "The Wildhearts",
+            "date": "2026-12-08",
+            "url": "https://www.skiddle.com/whats-on/Plymouth/THE-DEPO/The-Wildhearts/42727027/"
+          },
+          {
+            "name": "Hope & Anchor",
+            "area": "London",
+            "artist": "Punk Roth",
+            "date": null,
+            "url": "https://www.ents24.com/london-events/hope-and-anchor-and-the-hope-theatre"
+          }
+        ],
+        "notes": "Selected public search results, not exhaustive platform extraction. Tribute-only shows excluded."
       }
     ],
     "previousQueue": {
