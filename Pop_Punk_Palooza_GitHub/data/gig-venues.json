@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -121,6 +121,18 @@
           "kind": "venue",
           "url": "https://joiners.vticket.co.uk/",
           "initialAccess": "needs_follow_up"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Joiners Southampton",
@@ -140,7 +152,29 @@
       "capacitySource": "https://dotlive.live/southampton/biggest-venues",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Viscera",
+          "eventDate": "2027-03-10",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Viscera at this venue (2027-03-10).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "southampton-enginerooms",
@@ -153,6 +187,18 @@
           "kind": "venue",
           "url": "https://www.engineroomssouthampton.co.uk/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "EngineRooms Southampton",
@@ -164,7 +210,29 @@
         "approximate": true
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "PeelingFlesh",
+          "eventDate": "2027-03-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists PeelingFlesh at this venue (2027-03-11).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "southampton-the-1865",
@@ -189,6 +257,12 @@
           "kind": "venue",
           "url": "https://www.the1865.live/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://divergentpromotions.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The 1865 Southampton",
@@ -207,7 +281,23 @@
         "rock",
         "garage"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://divergentpromotions.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Allegaeon",
+          "eventDate": "2026-09",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://divergentpromotions.com/",
+        "note": "Divergent Promotions lists Allegaeon at this venue (2026-09).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "southampton-the-brook",
@@ -232,6 +322,18 @@
           "kind": "venue",
           "url": "http://www.the-brook.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Brook Southampton",
@@ -252,7 +354,29 @@
         "reggae",
         "metal"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Signs Of The Swarm",
+          "eventDate": "2027-03-06",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Signs Of The Swarm at this venue (2027-03-06).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "southampton-papillon",
@@ -282,6 +406,24 @@
           "kind": "venue",
           "url": "https://papillon-southampton.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://divergentpromotions.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Papillon Southampton",
@@ -298,7 +440,37 @@
         "rock",
         "pop"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Ingested",
+          "eventDate": "2027-02-05",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://divergentpromotions.com/",
+          "kind": "dated-original-band-event",
+          "artist": "A.A. Williams",
+          "eventDate": "2026-02",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Ingested at this venue (2027-02-05).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "southampton-o2-guildhall-southampton",
@@ -379,6 +551,12 @@
           "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/wedgewood-rooms",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Wedgewood Rooms Portsmouth and Southsea",
@@ -398,7 +576,15 @@
       "capacitySource": "https://www.wedgewood-rooms.co.uk/venue-info",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "portsmouth-and-southsea-edge-of-the-wedge",
@@ -558,6 +744,12 @@
           "url": "https://gigxchange.app/gigs/venues/bournemouth/the-anvil",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Anvil Bournemouth and Poole",
@@ -569,7 +761,15 @@
         "approximate": true
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bournemouth-and-poole-the-old-fire-station",
@@ -593,6 +793,18 @@
           "url": "https://gigxchange.app/gigs/venues/bournemouth/old-fire-station-bournemouth",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old Fire Station Bournemouth and Poole",
@@ -608,7 +820,29 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Florence Black",
+          "eventDate": "2027-02-26",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Florence Black at this venue (2027-02-26).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bournemouth-and-poole-bear-cave",
@@ -656,6 +890,18 @@
           "kind": "venue",
           "url": "https://www.academymusicgroup.com/o2academybournemouth/events",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Academy Bournemouth Bournemouth and Poole",
@@ -665,7 +911,29 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Black Stone Cherry",
+          "eventDate": "2027-01-14",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Black Stone Cherry at this venue (2027-01-14).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bournemouth-and-poole-bournemouth-international-centre",
@@ -833,6 +1101,12 @@
           "kind": "venue",
           "url": "https://chalkvenue.com/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "CHALK Brighton and Hove",
@@ -842,7 +1116,15 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-komedia-brighton",
@@ -1663,6 +1945,18 @@
           "kind": "venue",
           "url": "https://www.cheeseandgrain.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cheese & Grain Frome",
@@ -1682,7 +1976,29 @@
         "lng": -2.320234,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Black Stone Cherry",
+          "eventDate": "2027-01-16",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Black Stone Cherry at this venue (2027-01-16).",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "oxford-o2-academy-oxford",
@@ -1961,11 +2277,25 @@
           "kind": "venue",
           "url": "https://www.theboileroom.net/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Boileroom Guildford",
       "county": "Surrey",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-underworld-camden",
@@ -2168,11 +2498,25 @@
           "kind": "venue",
           "url": "https://electricballroom.co.uk/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Electric Ballroom London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-roundhouse",
@@ -2202,11 +2546,25 @@
           "kind": "venue",
           "url": "https://www.academymusicgroup.com/o2forumkentishtown/events",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Forum Kentish Town London",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-o2-academy-brixton",
@@ -2367,6 +2725,12 @@
           "kind": "venue",
           "url": "https://scala.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Scala London",
@@ -2383,7 +2747,15 @@
         "lng": -0.120722,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-garage",
@@ -5337,6 +5709,12 @@
           "kind": "venue",
           "url": "http://www.thecraufurdarms.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Craufurd Arms Milton Keynes UK",
@@ -5359,7 +5737,15 @@
         "lng": -0.81451,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "milton-keynes-the-stables",
@@ -5886,13 +6272,28 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Lower Third London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Lower%20Third%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-social",
@@ -8411,6 +8812,12 @@
           "kind": "venue",
           "url": "https://www.thesunflowerlounge.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Sunflower Lounge Birmingham UK",
@@ -8429,7 +8836,15 @@
         "lng": -1.897519,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "birmingham-hare-hounds",
@@ -9429,6 +9844,12 @@
           "kind": "venue",
           "url": "https://www.rescuerooms.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Rescue Rooms Nottingham UK",
@@ -9449,7 +9870,15 @@
         "lng": -1.153516,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "nottingham-the-bodega",
@@ -10433,6 +10862,12 @@
           "kind": "venue",
           "url": "https://www.thekeyclubleeds.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Key Club Leeds UK",
@@ -10458,7 +10893,15 @@
         "lng": -1.543555,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "leeds-hyde-park-book-club",
@@ -10687,10 +11130,16 @@
           "kind": "venue",
           "url": "https://wharfchambers.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.dirtyotter.co.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Wharf Chambers Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Wharf%20Chambers%20Leeds%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
@@ -10705,6 +11154,21 @@
         "lng": -1.537876,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Dirty Otter",
+          "url": "https://www.dirtyotter.co.uk/",
+          "kind": "dated-original-band-event",
+          "artist": "Pancho & Inventory",
+          "eventDate": "2027-02-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.dirtyotter.co.uk/",
+        "note": "Dirty Otter lists Pancho & Inventory at this venue (2027-02-11).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -10725,10 +11189,16 @@
           "kind": "venue",
           "url": "https://www.socialpubandkitchen.co.uk/library-leeds/lending-room-leeds",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.dirtyotter.co.uk/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Lending Room Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Lending%20Room%20Leeds%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
@@ -10744,6 +11214,21 @@
         "lng": -1.556824,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Dirty Otter",
+          "url": "https://www.dirtyotter.co.uk/",
+          "kind": "dated-original-band-event",
+          "artist": "SADNESS",
+          "eventDate": "2027-04-18",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.dirtyotter.co.uk/",
+        "note": "Dirty Otter lists SADNESS at this venue (2027-04-18).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -11434,6 +11919,12 @@
           "kind": "venue",
           "url": "https://www.socialhumberstreet.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Social Hull UK",
@@ -11457,7 +11948,15 @@
         "lng": -0.334535,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "hull-the-dive",
@@ -11594,6 +12093,12 @@
           "kind": "venue",
           "url": "https://www.thedeafinstitute.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Deaf Institute Manchester UK",
@@ -11613,7 +12118,15 @@
         "lng": -2.236514,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "manchester-night-day-cafe",
@@ -11854,13 +12367,28 @@
       "area": "Manchester",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Manchester Academy Manchester UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Manchester%20Academy%20Manchester%20UK%20live%20music%20upcoming%20events",
       "county": "Greater Manchester",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "salford-the-eagle-inn",
@@ -12238,6 +12766,12 @@
           "kind": "venue",
           "url": "https://www.arts-club-liverpool.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Arts Club Liverpool UK",
@@ -12260,7 +12794,15 @@
         "lng": -2.97785,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "liverpool-the-zanzibar",
@@ -12773,6 +13315,12 @@
           "kind": "venue",
           "url": "http://bootlegsocial.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Bootleg Social Blackpool UK",
@@ -12796,7 +13344,15 @@
         "lng": -3.050061,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "lancaster-kanteena",
@@ -13012,13 +13568,28 @@
       "area": "Carlisle",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Old Fire Station Carlisle UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Old%20Fire%20Station%20Carlisle%20UK%20live%20music%20upcoming%20events",
       "county": "Cumbria",
-      "nation": "England"
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "barrow-in-furness-the-forum",
@@ -13693,6 +14264,12 @@
           "kind": "venue",
           "url": "https://www.globecardiff.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Globe Cardiff UK",
@@ -13713,7 +14290,15 @@
         "lng": -3.165191,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "cardiff-tramshed",
@@ -13733,6 +14318,12 @@
           "kind": "venue",
           "url": "http://tramshedcardiff.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Tramshed Cardiff UK",
@@ -13752,7 +14343,15 @@
         "lng": -3.18693,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "cardiff-the-gate",
@@ -14856,6 +15455,12 @@
           "kind": "venue",
           "url": "https://cathouse.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cathouse Glasgow UK",
@@ -14879,7 +15484,15 @@
         "lng": -4.257007,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "glasgow-stereo",
@@ -16672,6 +17285,12 @@
           "kind": "venue",
           "url": "https://www.limelightbelfast.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Limelight Belfast UK",
@@ -16691,7 +17310,15 @@
         "lng": -5.928556,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "belfast-the-empire-music-hall",
@@ -23492,6 +24119,12 @@
           "kind": "venue",
           "url": "https://exeterphoenix.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Exeter Phoenix Exeter UK",
@@ -23512,7 +24145,15 @@
         "lng": -3.531457,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "exeter-old-fire-house",
@@ -24802,6 +25443,12 @@
           "kind": "venue",
           "url": "https://swg3.tv/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "SWG3 Glasgow UK",
@@ -24818,7 +25465,15 @@
         "lng": -4.299706,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "glasgow-the-art-school",
@@ -27524,10 +28179,16 @@
           "kind": "venue",
           "url": "https://www.luu.org.uk/eat-drink-shop/stylus/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://divergentpromotions.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Stylus Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS2 9JZ",
       "discoveryGenres": [
@@ -27544,6 +28205,21 @@
         "lng": -1.555922,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Divergent Promotions",
+          "url": "https://divergentpromotions.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Alien Ant Farm",
+          "eventDate": "2026-11",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://divergentpromotions.com/",
+        "note": "Divergent Promotions lists Alien Ant Farm at this venue (2026-11).",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -27850,6 +28526,12 @@
           "kind": "venue",
           "url": "https://vinylwhistle.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Vinyl Whistle Leeds UK",
@@ -27869,7 +28551,15 @@
         "lng": -1.577036,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "leeds-the-warehouse-leeds",
@@ -29405,6 +30095,12 @@
           "kind": "venue",
           "url": "https://blondiesbar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Blondies Brewery London UK",
@@ -29420,7 +30116,15 @@
         "lng": -0.024216,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-cadogan-hall",
@@ -30213,6 +30917,12 @@
           "kind": "venue",
           "url": "https://islingtonassemblyhall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Islington Assembly Hall London UK",
@@ -30228,7 +30938,15 @@
         "lng": -0.102564,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-king-s-hall",
@@ -32846,6 +33564,12 @@
           "kind": "venue",
           "url": "https://www.manchesteracademy.net/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Manchester Academy 3 Manchester UK",
@@ -32863,7 +33587,15 @@
         "lng": -2.231457,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "manchester-mulligans",
@@ -41676,6 +42408,18 @@
           "initialAccess": "pending",
           "credit": "GigXchange",
           "licence": "CC BY 4.0"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/venues",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://www.allotment.live/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "postcode": "PO4 0RD",
@@ -41688,8 +42432,29 @@
         "drum and bass",
         "house"
       ],
-      "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "promoterEvidence": [
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/venues",
+          "kind": "promoter-venue-directory",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Allotment Live",
+          "url": "https://www.allotment.live/",
+          "kind": "dated-original-band-event",
+          "artist": "Big Ass Truck",
+          "eventDate": "2027-01-29",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.allotment.live/",
+        "note": "Allotment Live lists Big Ass Truck at this venue (2027-01-29).",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "grantham-edward-s-bar-lounge",
