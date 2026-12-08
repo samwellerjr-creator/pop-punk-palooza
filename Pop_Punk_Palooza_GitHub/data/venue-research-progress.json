@@ -1635,7 +1635,7 @@
       {
         "id": "P9",
         "title": "Capacity and stage facilities",
-        "status": "pending"
+        "status": "in-progress"
       },
       {
         "id": "P10",
@@ -3440,6 +3440,53 @@
         ],
         "venuesEnriched": 5,
         "notes": "Verified five Friday/Saturday original bills and three public enquiry routes. Dates are programming evidence, not slots on offer. Daltons and The Prince Albert are the best Brighton genre leads. P9 should check seven-piece stage footprint and PA; P12 should reconcile the existing Prince Albert alias."
+      },
+      {
+        "id": "room-technical-01",
+        "date": "2026-12-08",
+        "roomsReviewed": 4,
+        "roomsWithPublishedDimensions": 1,
+        "roomsWithConfirmedSevenPieceFit": 0,
+        "rooms": [
+          {
+            "venueId": "winchester-the-railway-inn",
+            "room": "Platform 1",
+            "standingCapacity": 120,
+            "stageMetres": {
+              "width": 5.5,
+              "depth": 3,
+              "height": 0.3,
+              "clearance": 2.24
+            },
+            "housePA": "NEXO PS15 system with 18-inch subs; Allen & Heath SQ6",
+            "monitorMixes": 4,
+            "source": "https://railwayinn.pub/venue-details",
+            "nextCheck": "Confirm seven-piece stage plot and engineer provision."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-edge-of-the-wedge",
+            "room": "The Edge",
+            "standingCapacity": 100,
+            "seatedCapacity": 60,
+            "capacitySource": "https://www.wedgewood-rooms.co.uk/hire",
+            "technicalSource": "https://www.wedgewood-rooms.co.uk/tech-specs",
+            "nextCheck": "Venue links a room-specific tech PDF; dimensions and PA could not be retrieved. Request a readable copy."
+          },
+          {
+            "venueId": "bournemouth-and-poole-the-underground",
+            "room": "The Underground",
+            "capacity": 200,
+            "source": "https://the-underground.co.uk/",
+            "nextCheck": "Confirm usable stage dimensions, PA, monitor mixes and engineer."
+          },
+          {
+            "venueId": "salisbury-the-winchester-gate",
+            "room": "Music Room",
+            "housePA": "Venue advertises full sound and lighting.",
+            "source": "https://thewinchestergate.com/our-spaces/",
+            "nextCheck": "Confirm Music Room capacity, usable stage dimensions, monitor mixes and engineer."
+          }
+        ]
       }
     ],
     "previousQueue": {
