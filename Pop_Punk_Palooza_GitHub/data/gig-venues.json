@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -858,6 +858,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.gigantic.com/gans-tickets/portsmouth-wedgewood-rooms/2027-03-15-19-30",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Wedgewood Rooms Portsmouth and Southsea",
@@ -892,7 +898,22 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "ticketEventEvidence": [
+        {
+          "artist": "GANS",
+          "eventDate": "2027-03-15",
+          "url": "https://www.gigantic.com/gans-tickets/portsmouth-wedgewood-rooms/2027-03-15-19-30",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/gans-tickets/portsmouth-wedgewood-rooms/2027-03-15-19-30",
+        "note": "GANS advertised for 2027-03-15.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "portsmouth-and-southsea-edge-of-the-wedge",
@@ -2122,6 +2143,12 @@
           "url": "https://gigxchange.app/gigs/venues/hastings/saint-leonards-on-sea/the-piper-hastings",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.gigantic.com/gans-tickets/hastings-the-piper/2027-04-25-19-30",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Piper Hastings",
@@ -2131,7 +2158,22 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "ticketEventEvidence": [
+        {
+          "artist": "GANS",
+          "eventDate": "2027-04-25",
+          "url": "https://www.gigantic.com/gans-tickets/hastings-the-piper/2027-04-25-19-30",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/gans-tickets/hastings-the-piper/2027-04-25-19-30",
+        "note": "GANS advertised for 2027-04-25.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "hastings-the-brass",
@@ -2264,6 +2306,12 @@
           "kind": "venue",
           "url": "https://www.lewesconclub.com/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.lewesconclub.com/events/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lewes Con Club Lewes",
@@ -2273,7 +2321,22 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "datedListingEvidence": [
+        {
+          "artist": "GBH / Violent Solution",
+          "eventDate": "2027-03-27",
+          "url": "https://www.lewesconclub.com/events/",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.lewesconclub.com/events/",
+        "note": "GBH / Violent Solution advertised for 2027-03-27.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "winchester-the-railway-inn",
@@ -3322,6 +3385,12 @@
           "url": "https://www.allotment.live/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://wegottickets.com/f/22497",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Cheese & Grain Frome",
@@ -3363,7 +3432,16 @@
         "note": "Allotment Live lists Black Stone Cherry at this venue (2027-01-16).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "ticketEventEvidence": [
+        {
+          "artist": "Skids / Theatre of Hate",
+          "eventDate": "2026-11-13",
+          "url": "https://wegottickets.com/f/22497",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "oxford-o2-academy-oxford",
@@ -10916,6 +10994,12 @@
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.gigantic.com/gans-tickets/plymouth-the-junction/2027-03-17-19-30",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Junction Plymouth UK",
@@ -10967,6 +11051,15 @@
           "eventDate": "2025-12-13",
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketEventEvidence": [
+        {
+          "artist": "GANS",
+          "eventDate": "2027-03-17",
+          "url": "https://www.gigantic.com/gans-tickets/plymouth-the-junction/2027-03-17-19-30",
+          "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -27869,6 +27962,12 @@
           "url": "https://guestpectacular.com/artists/the-bottom-line",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.gigantic.com/gans-tickets/birmingham-dead-wax/2027-02-24-19-00",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Deadwax Digbeth Birmingham UK",
@@ -27910,6 +28009,15 @@
           "eventDate": "2022-06-22",
           "url": "https://guestpectacular.com/artists/the-bottom-line",
           "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketEventEvidence": [
+        {
+          "artist": "GANS",
+          "eventDate": "2027-02-24",
+          "url": "https://www.gigantic.com/gans-tickets/birmingham-dead-wax/2027-02-24-19-00",
+          "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -59697,6 +59805,86 @@
         "url": "https://www.eastbournemusic.co.uk/contact",
         "checkedOn": "2026-12-08"
       }
+    },
+    {
+      "id": "frome-archangel",
+      "name": "Archangel",
+      "area": "Frome",
+      "county": "Somerset",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.frometowncouncil.gov.uk/directory/archangel/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://wegottickets.com/f/27858",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Archangel Frome UK",
+      "notes": "Night River presents intimate indie-folk shows here. Stage size and suitability for a seven-piece are unverified.",
+      "ticketEventEvidence": [
+        {
+          "artist": "Dekker / Blackaby",
+          "eventDate": "2027-02-25",
+          "url": "https://wegottickets.com/f/27858",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/27858",
+        "note": "Dekker / Blackaby advertised for 2027-02-25.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
+    },
+    {
+      "id": "oxford-truck-store",
+      "name": "Truck Store",
+      "area": "Oxford",
+      "county": "Oxfordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://feverup.com/m/863576",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.gigantic.com/gans-tickets/oxford-truck/2027-03-02-18-00",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Truck Store Oxford UK",
+      "notes": "Record-shop in-store performance. Stage, PA and general booking availability are unverified.",
+      "ticketEventEvidence": [
+        {
+          "artist": "GANS",
+          "eventDate": "2027-03-02",
+          "url": "https://www.gigantic.com/gans-tickets/oxford-truck/2027-03-02-18-00",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/gans-tickets/oxford-truck/2027-03-02-18-00",
+        "note": "GANS advertised for 2027-03-02.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     }
   ],
   "updatedOn": "2026-12-08",
@@ -60561,7 +60749,7 @@
         },
         {
           "name": "Frome",
-          "venueCount": 3,
+          "venueCount": 4,
           "sourceRecordsReviewed": 6,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -60753,7 +60941,7 @@
       "towns": [
         {
           "name": "Oxford",
-          "venueCount": 10,
+          "venueCount": 11,
           "sourceRecordsReviewed": 30,
           "researchStatus": "source-reviewed; independent verification pending"
         },
