@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -29297,10 +29297,16 @@
           "kind": "venue",
           "url": "https://www.barbican.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.barbican.org.uk/whats-on/2026/event/spiritualized-acoustic-mainlines",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
         }
       ],
       "ticketSearch": "Barbican Centre London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EC2Y 8DS",
       "discoveryGenres": [
@@ -29313,6 +29319,11 @@
         "lng": -0.093786,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.barbican.org.uk/whats-on/2026/event/spiritualized-acoustic-mainlines",
+        "note": "Official Spiritualized original music concert on 12 December 2026; large touring venue.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -42816,6 +42827,102 @@
       "capacity": 300,
       "capacitySource": "https://gigxchange.app/gigs/venues/hull/orileys-live-music-venue",
       "capacityNote": "Third-party approximate capacity."
+    },
+    {
+      "id": "wellingborough-the-castle-theatre",
+      "name": "The Castle Theatre",
+      "area": "Wellingborough",
+      "county": "Northamptonshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigspot.co.uk/venues/castle-theatre-wellingborough/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Castle Theatre Wellingborough UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://gigspot.co.uk/venues/castle-theatre-wellingborough/",
+        "note": "Touring Bay City Rollers show listed alongside tribute acts; original repertoire and configuration not checked.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "monmouth-savoy-theatre",
+      "name": "Savoy Theatre",
+      "area": "Monmouth",
+      "county": "Monmouthshire",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://monmouth-savoy.co.uk/whats-on/live/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Savoy Theatre Monmouth UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://monmouth-savoy.co.uk/whats-on/live/",
+        "note": "Official live programme lists Tom Meighan, solo recording artist; current touring theatre.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "dumbarton-inn-defence",
+      "name": "Inn Defence",
+      "area": "Dumbarton",
+      "county": "West Dunbartonshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Inn Defence Dumbarton UK",
+      "verificationStatus": "historical-original-music-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/",
+        "note": "2024 reporting documents intimate independent gigs and alternative music links; current operation needs checking.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "dumbarton-denny-civic-theatre",
+      "name": "Denny Civic Theatre",
+      "area": "Dumbarton",
+      "county": "West Dunbartonshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/whats-on/rocktoberfest",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Denny Civic Theatre Dumbarton UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/whats-on/rocktoberfest",
+        "note": "Council listed local band festival for October 2026; original repertoire not yet verified.",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -43734,7 +43841,17 @@
           "name": "Street",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.skiddle.com/whats-on/Bath/Strode-Theatre/",
+                "note": "Tribute concert listing; no qualifying original-band bill established."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Somerton",
@@ -44854,9 +44971,19 @@
         },
         {
           "name": "Wellingborough",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://gigspot.co.uk/venues/castle-theatre-wellingborough/",
+                "note": "Touring Bay City Rollers show listed alongside tribute acts; original repertoire and configuration not checked."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Daventry",
@@ -46097,7 +46224,20 @@
           "name": "City of London",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.barbican.org.uk/whats-on/2026/event/spiritualized-acoustic-mainlines",
+                "note": "Official Spiritualized original music concert on 12 December 2026; large touring venue."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          },
+          "existingVenueRefs": [
+            "london-barbican-centre"
+          ]
         }
       ]
     },
@@ -46179,7 +46319,17 @@
           "name": "Flint",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://onlicence.uk/premises/the-old-yard-club-ch6-cf7d99c495",
+                "note": "Premises licence allows live music, no qualifying gig identified."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -46815,9 +46965,19 @@
         },
         {
           "name": "Monmouth",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://monmouth-savoy.co.uk/whats-on/live/",
+                "note": "Official live programme lists Tom Meighan, solo recording artist; current touring theatre."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -47209,7 +47369,17 @@
           "name": "Musselburgh",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.thebrunton.co.uk/whats-on/event-categories/music/",
+                "note": "Promoter runs music events across several locations; verify actual host room before adding a map pin."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Haddington",
@@ -47409,7 +47579,17 @@
           "name": "Cumnock",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://royalhotelcumnock.com/news/welcome-to-1906-lounge-bar/",
+                "note": "Historic venue article mentions live music; current original-band programme not established."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -47593,7 +47773,17 @@
           "name": "Renfrew",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.skiddle.com/whats-on/Paisley/Regal-Bingo-Hall/",
+                "note": "Live music venue listing, repertoire unverified."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Johnstone",
@@ -47701,15 +47891,39 @@
       "towns": [
         {
           "name": "Dumbarton",
-          "venueCount": 0,
+          "venueCount": 2,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/",
+                "note": "2024 reporting documents intimate independent gigs and alternative music links; current operation needs checking."
+              },
+              {
+                "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/whats-on/rocktoberfest",
+                "note": "Council listed local band festival for October 2026; original repertoire not yet verified."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Clydebank",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.skiddle.com/whats-on/Glasgow/The-Lounge-By-The-Clyde/",
+                "note": "Live music and tribute events; original-band repertoire unconfirmed."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },

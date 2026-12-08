@@ -4,9 +4,9 @@
     "title": "Complete nationwide venue research",
     "status": "in-progress",
     "targetRelevantVenues": 1500,
-    "totalVenueLeads": 1261,
+    "totalVenueLeads": 1265,
     "populationCentres": 508,
-    "populationCentresWithLeads": 321,
+    "populationCentresWithLeads": 330,
     "unreviewedByBulkSource": [
       {
         "nation": "England",
@@ -835,58 +835,8 @@
       }
     ],
     "completionRule": "Review remaining towns using independent sources; verify original-band relevance separately; do not treat a bulk import as an exhaustive census.",
-    "remainingWithoutSourceReview": [
-      {
-        "nation": "England",
-        "county": "Somerset",
-        "town": "Street"
-      },
-      {
-        "nation": "England",
-        "county": "Northamptonshire",
-        "town": "Wellingborough"
-      },
-      {
-        "nation": "England",
-        "county": "City of London",
-        "town": "City of London"
-      },
-      {
-        "nation": "Wales",
-        "county": "Flintshire",
-        "town": "Flint"
-      },
-      {
-        "nation": "Wales",
-        "county": "Monmouthshire",
-        "town": "Monmouth"
-      },
-      {
-        "nation": "Scotland",
-        "county": "East Lothian",
-        "town": "Musselburgh"
-      },
-      {
-        "nation": "Scotland",
-        "county": "East Ayrshire",
-        "town": "Cumnock"
-      },
-      {
-        "nation": "Scotland",
-        "county": "Renfrewshire",
-        "town": "Renfrew"
-      },
-      {
-        "nation": "Scotland",
-        "county": "West Dunbartonshire",
-        "town": "Dumbarton"
-      },
-      {
-        "nation": "Scotland",
-        "county": "West Dunbartonshire",
-        "town": "Clydebank"
-      }
-    ]
+    "remainingWithoutSourceReview": [],
+    "initialCoverageStatus": "complete-initial-source-review"
   },
   "import": {
     "source": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory",
@@ -1536,6 +1486,73 @@
           "checkedOn": "2026-12-08"
         }
       ]
+    },
+    {
+      "checkedOn": "2026-12-08",
+      "localTownsReviewed": 10,
+      "newVenueLeads": 4,
+      "enrichedExisting": 1,
+      "secondaryLeads": [
+        {
+          "area": "Street",
+          "name": "Strode Theatre",
+          "source": "https://www.skiddle.com/whats-on/Bath/Strode-Theatre/",
+          "note": "Tribute concert listing; no qualifying original-band bill established.",
+          "status": "requires-original-band-evidence",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "area": "Flint",
+          "name": "The Old Yard Club",
+          "source": "https://onlicence.uk/premises/the-old-yard-club-ch6-cf7d99c495",
+          "note": "Premises licence allows live music, no qualifying gig identified.",
+          "status": "requires-original-band-evidence",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "area": "Musselburgh",
+          "name": "The Brunton programme",
+          "source": "https://www.thebrunton.co.uk/whats-on/event-categories/music/",
+          "note": "Promoter runs music events across several locations; verify actual host room before adding a map pin.",
+          "status": "requires-original-band-evidence",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "area": "Cumnock",
+          "name": "1906 Lounge Bar",
+          "source": "https://royalhotelcumnock.com/news/welcome-to-1906-lounge-bar/",
+          "note": "Historic venue article mentions live music; current original-band programme not established.",
+          "status": "requires-original-band-evidence",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "area": "Renfrew",
+          "name": "Regal Bingo Hall",
+          "source": "https://www.skiddle.com/whats-on/Paisley/Regal-Bingo-Hall/",
+          "note": "Live music venue listing, repertoire unverified.",
+          "status": "requires-original-band-evidence",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "area": "Clydebank",
+          "name": "The Lounge by the Clyde",
+          "source": "https://www.skiddle.com/whats-on/Glasgow/The-Lounge-By-The-Clyde/",
+          "note": "Live music and tribute events; original-band repertoire unconfirmed.",
+          "status": "requires-original-band-evidence",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     }
-  ]
+  ],
+  "backlogTriage": {
+    "checkedOn": "2026-12-08",
+    "total": 2615,
+    "groups": {
+      "alreadyRepresented": 40,
+      "priorityOriginalMusicReview": 238,
+      "mixedGenreReview": 270,
+      "otherOrInsufficientEvidence": 2067
+    },
+    "notes": "Automated triage using existing venue identity and source genre tags, not independent confirmation of performances. Candidate list requires individual evidence review."
+  }
 }
