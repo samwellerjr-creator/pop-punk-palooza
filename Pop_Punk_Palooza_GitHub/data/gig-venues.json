@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -6642,13 +6642,25 @@
       "area": "Redruth",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://theladderredruth.com/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "The Ladder Redruth UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Ladder%20Redruth%20UK%20live%20music%20upcoming%20events",
       "county": "Cornwall",
-      "nation": "England"
+      "nation": "England",
+      "originalMusicEvidence": {
+        "url": "https://theladderredruth.com/events/",
+        "note": "Official calendar features touring acts performing original songs.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "exeter-cavern",
@@ -14183,10 +14195,16 @@
           "kind": "venue",
           "url": "https://neuaddogwen.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://neuaddogwen.com/en/current-events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
         }
       ],
       "ticketSearch": "Neuadd Ogwen Bethesda UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Neuadd%20Ogwen%20Bethesda%20UK%20live%20music%20upcoming%20events",
       "location": {
@@ -14196,7 +14214,12 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "county": "Gwynedd",
-      "nation": "Wales"
+      "nation": "Wales",
+      "originalMusicEvidence": {
+        "url": "https://neuaddogwen.com/en/current-events/",
+        "note": "Official calendar includes Bwncath and Music Venue Trust live music programme.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "aberystwyth-the-bank-vault",
@@ -14342,13 +14365,25 @@
       "area": "Blackwood",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.blackwoodminersinstitute.com/en/whats-on/pit-party/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "Blackwood Miners' Institute Blackwood UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Blackwood%20Miners'%20Institute%20Blackwood%20UK%20live%20music%20upcoming%20events",
       "county": "Caerphilly",
-      "nation": "Wales"
+      "nation": "Wales",
+      "originalMusicEvidence": {
+        "url": "https://www.blackwoodminersinstitute.com/en/whats-on/pit-party/",
+        "note": "Pit Party showcases underground punk, indie, rock and metal bands.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "abergavenny-the-melville-centre",
@@ -16166,13 +16201,25 @@
       "area": "Banchory",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.discoverbanchory.co.uk/things-to-do/events/ryan-young-live-the-barn/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "The Barn Banchory UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Barn%20Banchory%20UK%20live%20music%20upcoming%20events",
       "county": "Aberdeenshire",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "originalMusicEvidence": {
+        "url": "https://www.discoverbanchory.co.uk/things-to-do/events/ryan-young-live-the-barn/",
+        "note": "November 2026 touring fiddler; original-band programming needs checking.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "stornoway-an-lanntair",
@@ -16180,13 +16227,25 @@
       "area": "Stornoway",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://lanntair.com/events/event/generation-xyz/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "An Lanntair Stornoway UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=An%20Lanntair%20Stornoway%20UK%20live%20music%20upcoming%20events",
       "county": "Na h-Eileanan Siar",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "originalMusicEvidence": {
+        "url": "https://lanntair.com/events/event/generation-xyz/",
+        "note": "November 2026 heavy rock bill with The Broken Ravens and local bands.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "lerwick-mareel",
@@ -16194,13 +16253,25 @@
       "area": "Lerwick",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
       "ticketSearch": "Mareel Lerwick UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Mareel%20Lerwick%20UK%20live%20music%20upcoming%20events",
       "county": "Shetland",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "originalMusicEvidence": {
+        "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
+        "note": "August 2026 Rising North festival with local bands.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "belfast-voodoo-belfast",
@@ -41494,6 +41565,752 @@
       ],
       "verificationStatus": "research-lead",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+    },
+    {
+      "id": "grantham-edward-s-bar-lounge",
+      "name": "Edward's Bar & Lounge",
+      "area": "Grantham",
+      "county": "Lincolnshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/108663088-keep-flying-at-edward%27s-bar-and-lounge?came_from=257",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Edward's Bar & Lounge Grantham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/e/108663088-keep-flying-at-edward%27s-bar-and-lounge?came_from=257",
+        "note": "Keep Flying original horn-driven pop-punk concert 31 October 2026.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "grantham-the-castlegate",
+      "name": "The Castlegate",
+      "area": "Grantham",
+      "county": "Lincolnshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://uncovered.band/venues.php",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Castlegate Grantham UK",
+      "verificationStatus": "historical-original-music-evidence",
+      "originalMusicEvidence": {
+        "url": "https://uncovered.band/venues.php",
+        "note": "Listed by original music promoter as previous host; current bookings unconfirmed.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "bishop-s-stortford-the-half-moon",
+      "name": "The Half Moon",
+      "area": "Bishop's Stortford",
+      "county": "Hertfordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.hertfordshireonline.com/pubs/bishops-stortford/the-horn-at-the-half-moon",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Half Moon Bishop's Stortford UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.hertfordshireonline.com/pubs/bishops-stortford/the-horn-at-the-half-moon",
+        "note": "Venue profile explicitly welcomes original and touring acts.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "redditch-the-hart",
+      "name": "The Hart",
+      "area": "Redditch",
+      "county": "Worcestershire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://redditchrevival.co.uk/whats-on",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Hart Redditch UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://redditchrevival.co.uk/whats-on",
+        "note": "Original songs from Rachel Croft listed for April 2027; acoustic show.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "llandrindod-wells-pavilion-mid-wales",
+      "name": "Pavilion Mid Wales",
+      "area": "Llandrindod Wells",
+      "county": "Powys",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.pavilionmidwales.org.uk/about",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Pavilion Mid Wales Llandrindod Wells UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.pavilionmidwales.org.uk/about",
+        "note": "Official venue lists original artists including The Eskies and Scouting For Girls.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "llandrindod-wells-the-albert-hall",
+      "name": "The Albert Hall",
+      "area": "Llandrindod Wells",
+      "county": "Powys",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://thealberthall.co.uk/about",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Albert Hall Llandrindod Wells UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://thealberthall.co.uk/about",
+        "note": "Venue documents performances by The Shires and other original acts.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "lerwick-the-thule",
+      "name": "The Thule",
+      "area": "Lerwick",
+      "county": "Shetland",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Thule Lerwick UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
+        "note": "Festival hosted local metal act Beast Head; regular bookings unknown.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "lerwick-lerwick-british-legion",
+      "name": "Lerwick British Legion",
+      "area": "Lerwick",
+      "county": "Shetland",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://oneshetland.com/editions/christmas-new-year-shetland-2026/whats-on",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Lerwick British Legion Lerwick UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://oneshetland.com/editions/christmas-new-year-shetland-2026/whats-on",
+        "note": "RIFFMAS rock and metal festival; individual repertoire unverified.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "limavady-roe-valley-arts-cultural-centre",
+      "name": "Roe Valley Arts & Cultural Centre",
+      "area": "Limavady",
+      "county": "Londonderry",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.visitcausewaycoastandglens.com/whats-on/lore-live-at-roe-valley-arts-and-cultural-centre-p1098041",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Roe Valley Arts & Cultural Centre Limavady UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.visitcausewaycoastandglens.com/whats-on/lore-live-at-roe-valley-arts-and-cultural-centre-p1098041",
+        "note": "Lore concert explicitly includes original music.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "bodmin-the-beat",
+      "name": "The BEAT",
+      "area": "Bodmin",
+      "county": "Cornwall",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://pipeline.guide/venues/bosvena-events-arts-theatre-the-beat/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The BEAT Bodmin UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://pipeline.guide/venues/bosvena-events-arts-theatre-the-beat/",
+        "note": "December 2026 Tankslapper and 88 Miles an Hour bill; repertoire unknown.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "runcorn-alchemy",
+      "name": "Alchemy",
+      "area": "Runcorn",
+      "county": "Cheshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.reddeathmedia.co.uk/post/live-review-ogun-dam-g-the-revenants-inhuman-remains-alchemy-runcorn",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Alchemy Runcorn UK",
+      "verificationStatus": "historical-original-music-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.reddeathmedia.co.uk/post/live-review-ogun-dam-g-the-revenants-inhuman-remains-alchemy-runcorn",
+        "note": "2023 original punk and metal bill; current status unconfirmed.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "coatbridge-the-listening-room-at-the-georgian-hotel",
+      "name": "The Listening Room at the Georgian Hotel",
+      "area": "Coatbridge",
+      "county": "North Lanarkshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.50rpm.co.uk/artist-and-agent-info",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Listening Room at the Georgian Hotel Coatbridge UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.50rpm.co.uk/artist-and-agent-info",
+        "note": "Community live music promoter; 75 seated capacity.",
+        "checkedOn": "2026-12-08"
+      },
+      "seatedCapacity": 75,
+      "seatedCapacitySource": "https://www.50rpm.co.uk/artist-and-agent-info"
+    },
+    {
+      "id": "east-kilbride-upstairs-at-the-village-inn",
+      "name": "Upstairs at The Village Inn",
+      "area": "East Kilbride",
+      "county": "South Lanarkshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Upstairs at The Village Inn East Kilbride UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
+        "note": "Supports emerging local bands; original repertoire unverified.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "cookstown-time-cookstown",
+      "name": "TIME Cookstown",
+      "area": "Cookstown",
+      "county": "Tyrone",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://stayhappening.com/cookstown--performances",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "TIME Cookstown Cookstown UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://stayhappening.com/cookstown--performances",
+        "note": "November 2026 Whistlin Donkeys listing; repertoire unverified.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "wells-studio-24",
+      "name": "Studio 24",
+      "area": "Wells",
+      "county": "Somerset",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://studio24wells.com/about/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Studio 24 Wells UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://studio24wells.com/about/",
+        "note": "Official venue supports emerging and national acts alongside tributes.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "fishguard-theatr-gwaun",
+      "name": "Theatr Gwaun",
+      "area": "Fishguard",
+      "county": "Pembrokeshire",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://chwaer.com/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Theatr Gwaun Fishguard UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://chwaer.com/events/",
+        "note": "Artist calendar documents September 2026 festival performance.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "penarth-belle-vue-park-music-in-the-park",
+      "name": "Belle Vue Park (Music in the Park)",
+      "area": "Penarth",
+      "county": "Vale of Glamorgan",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://main.d2hgw2fkkwmudy.amplifyapp.com/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Belle Vue Park (Music in the Park) Penarth UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://main.d2hgw2fkkwmudy.amplifyapp.com/",
+        "note": "Festival programme explicitly lists original grunge band Karmen Field.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "lurgan-the-cellar-bar",
+      "name": "The Cellar Bar",
+      "area": "Lurgan",
+      "county": "Armagh",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://cellarbar.net/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Cellar Bar Lurgan UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://cellarbar.net/",
+        "note": "Hosts local band showcases; original repertoire unverified.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "oswestry-hermon-arts",
+      "name": "Hermon Arts",
+      "area": "Oswestry",
+      "county": "Shropshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://hermonarts.co.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Hermon Arts Oswestry UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://hermonarts.co.uk/",
+        "note": "Independent arts venue with professional and community music.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "prestatyn-the-raven-bar",
+      "name": "The Raven Bar",
+      "area": "Prestatyn",
+      "county": "Denbighshire",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://ravenbar.co.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Raven Bar Prestatyn UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://ravenbar.co.uk/",
+        "note": "Rock, indie and live bands advertised.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "lampeter-victoria-hall",
+      "name": "Victoria Hall",
+      "area": "Lampeter",
+      "county": "Ceredigion",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.discoverceredigion.wales/events-whats-on/music-and-performance-venues-and-festivals/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Victoria Hall Lampeter UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.discoverceredigion.wales/events-whats-on/music-and-performance-venues-and-festivals/",
+        "note": "Tourism board identifies rock and pop performances.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "lampeter-minds-eye-venue",
+      "name": "Minds Eye Venue",
+      "area": "Lampeter",
+      "county": "Ceredigion",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Minds Eye Venue Lampeter UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/",
+        "note": "2023 music listing; current status to verify.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "magherafelt-the-blind-piglet",
+      "name": "The Blind Piglet",
+      "area": "Magherafelt",
+      "county": "Londonderry",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.visitmidulster.com/food-and-drink/dormans-bar-p787981",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Blind Piglet Magherafelt UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.visitmidulster.com/food-and-drink/dormans-bar-p787981",
+        "note": "Tourism board identifies intimate live venue.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "exmouth-the-grapevine",
+      "name": "The Grapevine",
+      "area": "Exmouth",
+      "county": "Devon",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.lemonrock.com/grapevineexmouth",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Grapevine Exmouth UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.lemonrock.com/grapevineexmouth",
+        "note": "Welcomes emerging local bands.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "mold-theatr-clwyd",
+      "name": "Theatr Clwyd",
+      "area": "Mold",
+      "county": "Flintshire",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.northwalesevents.com/events/category/flintshire/?tag=gigs",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Theatr Clwyd Mold UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.northwalesevents.com/events/category/flintshire/?tag=gigs",
+        "note": "Local directory lists music events.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "kirkwall-rapture",
+      "name": "Rapture",
+      "area": "Kirkwall",
+      "county": "Orkney",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://purchase.seetickets.com/venue/rapture/44082",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Rapture Kirkwall UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://purchase.seetickets.com/venue/rapture/44082",
+        "note": "Ticketed live events; original repertoire unknown.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "tobermory-macgochans",
+      "name": "Macgochans",
+      "area": "Tobermory",
+      "county": "Argyll and Bute",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.macgochans-tobermory.co.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Macgochans Tobermory UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.macgochans-tobermory.co.uk/",
+        "note": "Regular live music advertised.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "campbeltown-the-fiddlers-inn",
+      "name": "The Fiddlers Inn",
+      "area": "Campbeltown",
+      "county": "Argyll and Bute",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.thefiddlersinn.co.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Fiddlers Inn Campbeltown UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.thefiddlersinn.co.uk/",
+        "note": "Local weekend music advertised.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "cumbernauld-lanternhouse",
+      "name": "Lanternhouse",
+      "area": "Cumbernauld",
+      "county": "North Lanarkshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.whatsonlanarkshire.co.uk/listings/lanternhouse/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Lanternhouse Cumbernauld UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.whatsonlanarkshire.co.uk/listings/lanternhouse/",
+        "note": "300-seat auditorium; original-band evidence pending.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "welshpool-welshpool-town-hall",
+      "name": "Welshpool Town Hall",
+      "area": "Welshpool",
+      "county": "Powys",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://stayhappening.com/e/live-music-eddy-gartry%E2%80%99s-rock-n-roll-band-E2IT04VXG0K",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Welshpool Town Hall Welshpool UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://stayhappening.com/e/live-music-eddy-gartry%E2%80%99s-rock-n-roll-band-E2IT04VXG0K",
+        "note": "December 2026 rock band event; repertoire unverified.",
+        "checkedOn": "2026-12-08"
+      }
+    },
+    {
+      "id": "didcot-cornerstone-arts-centre",
+      "name": "Cornerstone Arts Centre",
+      "area": "Didcot",
+      "county": "Oxfordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/sports-and-activities/out-and-about/cornerstone-arts-centre/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Cornerstone Arts Centre Didcot UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/sports-and-activities/out-and-about/cornerstone-arts-centre/",
+        "note": "Council describes national and emerging performers.",
+        "checkedOn": "2026-12-08"
+      }
     }
   ],
   "updatedOn": "2026-12-08",
@@ -42362,9 +43179,19 @@
         },
         {
           "name": "Wells",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://studio24wells.com/about/",
+                "note": "Official venue supports emerging and national acts alongside tributes."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Street",
@@ -42452,13 +43279,33 @@
           "name": "Yate",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.eventbrite.co.uk/b/united-kingdom--yate/music/",
+                "note": "No qualifying venue established."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Coleford",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.scarrbandstand.co.uk/",
+                "note": "Nearby Sling outdoor stage."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -42502,9 +43349,19 @@
         },
         {
           "name": "Didcot",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/sports-and-activities/out-and-about/cornerstone-arts-centre/",
+                "note": "Council describes national and emerging performers."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Abingdon",
@@ -42556,7 +43413,17 @@
           "name": "Buckingham",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.lemonrock.com/newinn",
+                "note": "Live music, repertoire unknown."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Amersham",
@@ -42568,7 +43435,17 @@
           "name": "Chesham",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://the-drawingroom.co.uk/",
+                "note": "Historical originals venue; memorial notice means present operations need checking."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -42682,25 +43559,65 @@
           "name": "St Austell",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.staustell.co.uk/discover/st-austell-band-club/",
+                "note": "Weekend music, repertoire unknown."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Bodmin",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://pipeline.guide/venues/bosvena-events-arts-theatre-the-beat/",
+                "note": "December 2026 Tankslapper and 88 Miles an Hour bill; repertoire unknown."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Redruth",
           "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://theladderredruth.com/events/",
+                "note": "Official calendar features touring acts performing original songs."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Camborne",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.cambornetown.com/events/live-music-ideology/",
+                "note": "Live band advertised, repertoire unknown."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Launceston",
@@ -42770,9 +43687,19 @@
         },
         {
           "name": "Exmouth",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.lemonrock.com/grapevineexmouth",
+                "note": "Welcomes emerging local bands."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Totnes",
@@ -42984,7 +43911,17 @@
           "name": "Felixstowe",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.dolphinhotelfelixstowe.co.uk/entertainment",
+                "note": "Weekend bands, original repertoire unknown."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -43050,19 +43987,49 @@
           "name": "Huntingdon",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.comradesclubgodmanchester.co.uk/home",
+                "note": "Nearby Godmanchester, not Huntingdon proper."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "St Neots",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.ourstneots.com/st-neots-guide/st-neots-folk-club/",
+                "note": "Folk club, no relevant original-band evidence."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Wisbech",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.wisbechexservices.co.uk/",
+                "note": "Live music, repertoire unknown."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -43150,9 +44117,19 @@
         },
         {
           "name": "Bishop's Stortford",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.hertfordshireonline.com/pubs/bishops-stortford/the-horn-at-the-half-moon",
+                "note": "Venue profile explicitly welcomes original and touring acts."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -43198,7 +44175,17 @@
           "name": "Daventry",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://2hdband.co.uk/",
+                "note": "No original-band venue established."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -43310,9 +44297,19 @@
         },
         {
           "name": "Redditch",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://redditchrevival.co.uk/whats-on",
+                "note": "Original songs from Rachel Croft listed for April 2027; acoustic show."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Malvern",
@@ -43376,9 +44373,19 @@
         },
         {
           "name": "Oswestry",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://hermonarts.co.uk/",
+                "note": "Independent arts venue with professional and community music."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Ludlow",
@@ -43537,7 +44544,17 @@
           "name": "Retford",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.bandsintown.com/e/108711936-thejohnnyforgottens-at-the-gate-inn?came_from=297",
+                "note": "Punk ska covers act, not originals evidence."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -43561,7 +44578,17 @@
           "name": "Hinckley",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.eventbrite.co.uk/e/pop-rock-by-candlelight-hinckley-tickets-1996637709136",
+                "note": "String quartet covers."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Coalville",
@@ -43613,9 +44640,23 @@
         },
         {
           "name": "Grantham",
-          "venueCount": 0,
+          "venueCount": 2,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.bandsintown.com/e/108663088-keep-flying-at-edward%27s-bar-and-lounge?came_from=257",
+                "note": "Keep Flying original horn-driven pop-punk concert 31 October 2026."
+              },
+              {
+                "url": "https://uncovered.band/venues.php",
+                "note": "Listed by original music promoter as previous host; current bookings unconfirmed."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Stamford",
@@ -43813,7 +44854,17 @@
           "name": "Goole",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://yorkmix.com/brewery-market-hall-launches-its-events-programme-with-art-music-and-more/",
+                "note": "Local bands and tributes."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Driffield",
@@ -43967,9 +45018,19 @@
         },
         {
           "name": "Runcorn",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.reddeathmedia.co.uk/post/live-review-ogun-dam-g-the-revenants-inhuman-remains-alchemy-runcorn",
+                "note": "2023 original punk and metal bill; current status unconfirmed."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44191,7 +45252,17 @@
           "name": "Berwick-upon-Tweed",
           "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://camra.org.uk/pubs/barrels-ale-house-berwick-upon-tweed-193154",
+                "note": "Live music pub, repertoire unclear."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Blyth",
@@ -44279,9 +45350,19 @@
         },
         {
           "name": "Mold",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.northwalesevents.com/events/category/flintshire/?tag=gigs",
+                "note": "Local directory lists music events."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Flint",
@@ -44309,9 +45390,19 @@
         },
         {
           "name": "Prestatyn",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://ravenbar.co.uk/",
+                "note": "Rock, indie and live bands advertised."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44353,7 +45444,17 @@
           "name": "Bethesda",
           "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://neuaddogwen.com/en/current-events/",
+                "note": "Official calendar includes Bwncath and Music Venue Trust live music programme."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Caernarfon",
@@ -44441,9 +45542,23 @@
         },
         {
           "name": "Lampeter",
-          "venueCount": 0,
+          "venueCount": 2,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.discoverceredigion.wales/events-whats-on/music-and-performance-venues-and-festivals/",
+                "note": "Tourism board identifies rock and pop performances."
+              },
+              {
+                "url": "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/",
+                "note": "2023 music listing; current status to verify."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44465,15 +45580,39 @@
         },
         {
           "name": "Welshpool",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://stayhappening.com/e/live-music-eddy-gartry%E2%80%99s-rock-n-roll-band-E2IT04VXG0K",
+                "note": "December 2026 rock band event; repertoire unverified."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Llandrindod Wells",
-          "venueCount": 0,
+          "venueCount": 2,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.pavilionmidwales.org.uk/about",
+                "note": "Official venue lists original artists including The Eskies and Scouting For Girls."
+              },
+              {
+                "url": "https://thealberthall.co.uk/about",
+                "note": "Venue documents performances by The Shires and other original acts."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44497,13 +45636,33 @@
           "name": "Milford Haven",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.torchtheatre.co.uk/whats-on/all-events/?category=Music",
+                "note": "No original-band bill established."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Fishguard",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://chwaer.com/events/",
+                "note": "Artist calendar documents September 2026 festival performance."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44585,9 +45744,19 @@
         },
         {
           "name": "Penarth",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://main.d2hgw2fkkwmudy.amplifyapp.com/",
+                "note": "Festival programme explicitly lists original grunge band Karmen Field."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Cowbridge",
@@ -44647,7 +45816,17 @@
           "name": "Blackwood",
           "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.blackwoodminersinstitute.com/en/whats-on/pit-party/",
+                "note": "Pit Party showcases underground punk, indie, rock and metal bands."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44875,7 +46054,17 @@
           "name": "Banchory",
           "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.discoverbanchory.co.uk/things-to-do/events/ryan-young-live-the-barn/",
+                "note": "November 2026 touring fiddler; original-band programming needs checking."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -44963,7 +46152,17 @@
           "name": "St Andrews",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://bothystandrews.co.uk/whats-on/",
+                "note": "Live piano."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Glenrothes",
@@ -44987,7 +46186,17 @@
           "name": "Dunblane",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.folkroundabout.com/club-directory/clubs-in-scotland",
+                "note": "Folk club, no qualifying bill."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -45065,7 +46274,17 @@
           "name": "Haddington",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.folkroundabout.com/club-directory/clubs-in-scotland",
+                "note": "Folk singaround."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Dunbar",
@@ -45143,7 +46362,17 @@
           "name": "Melrose",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.folkroundabout.com/club-directory/clubs-in-scotland",
+                "note": "Nearby folk club."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -45161,7 +46390,17 @@
           "name": "Stranraer",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://stranraermillenniumcentre.co.uk/",
+                "note": "Concert hire, no original band booking evidence."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Castle Douglas",
@@ -45255,15 +46494,35 @@
         },
         {
           "name": "Coatbridge",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.50rpm.co.uk/artist-and-agent-info",
+                "note": "Community live music promoter; 75 seated capacity."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Cumbernauld",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.whatsonlanarkshire.co.uk/listings/lanternhouse/",
+                "note": "300-seat auditorium; original-band evidence pending."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -45275,13 +46534,33 @@
           "name": "Hamilton",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://hamiltonourtown.co.uk/mavrix-bar/",
+                "note": "2021 profile, current status unclear."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "East Kilbride",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
+                "note": "Supports emerging local bands; original repertoire unverified."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Lanark",
@@ -45407,19 +46686,49 @@
           "name": "Helensburgh",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.wildaboutargyll.co.uk/see-and-do/culture-art/music/",
+                "note": "Music venue, qualifying bill pending."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Campbeltown",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.thefiddlersinn.co.uk/",
+                "note": "Local weekend music advertised."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Tobermory",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.macgochans-tobermory.co.uk/",
+                "note": "Regular live music advertised."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -45449,7 +46758,17 @@
           "name": "Stornoway",
           "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://lanntair.com/events/event/generation-xyz/",
+                "note": "November 2026 heavy rock bill with The Broken Ravens and local bands."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -45459,15 +46778,35 @@
       "towns": [
         {
           "name": "Kirkwall",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://purchase.seetickets.com/venue/rapture/44082",
+                "note": "Ticketed live events; original repertoire unknown."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Stromness",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.scotlandsmusic.com/Explore/SessionsAndClubs",
+                "note": "Traditional sessions."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         }
       ]
     },
@@ -45477,9 +46816,27 @@
       "towns": [
         {
           "name": "Lerwick",
-          "venueCount": 1,
+          "venueCount": 3,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
+                "note": "August 2026 Rising North festival with local bands."
+              },
+              {
+                "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
+                "note": "Festival hosted local metal act Beast Head; regular bookings unknown."
+              },
+              {
+                "url": "https://oneshetland.com/editions/christmas-new-year-shetland-2026/whats-on",
+                "note": "RIFFMAS rock and metal festival; individual repertoire unverified."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -45509,7 +46866,17 @@
           "name": "Larne",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.bandmix.co.uk/aphrill/",
+                "note": "Original band identified, venue not identified."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Carrickfergus",
@@ -45561,7 +46928,17 @@
           "name": "Newtownards",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://bandfinder.uk/venue/countylist.php?coun=Down",
+                "note": "Bar listing, original evidence missing."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Holywood",
@@ -45585,13 +46962,33 @@
           "name": "Portadown",
           "venueCount": 0,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.northernirelandworld.com/whats-on/arts-and-entertainment/pm-big-band-to-present-in-the-christmas-mood-at-portadown-town-hall-9489820",
+                "note": "Big band concert, no alternative originals evidence."
+              }
+            ],
+            "status": "no-qualified-lead-yet"
+          }
         },
         {
           "name": "Lurgan",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://cellarbar.net/",
+                "note": "Hosts local band showcases; original repertoire unverified."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -45613,15 +47010,35 @@
         },
         {
           "name": "Limavady",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.visitcausewaycoastandglens.com/whats-on/lore-live-at-roe-valley-arts-and-cultural-centre-p1098041",
+                "note": "Lore concert explicitly includes original music."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         },
         {
           "name": "Magherafelt",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://www.visitmidulster.com/food-and-drink/dormans-bar-p787981",
+                "note": "Tourism board identifies intimate live venue."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
@@ -45649,9 +47066,19 @@
         },
         {
           "name": "Cookstown",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 0,
-          "researchStatus": "requires-local-source-research"
+          "researchStatus": "local-source-reviewed; further verification pending",
+          "localResearch": {
+            "checkedOn": "2026-12-08",
+            "sources": [
+              {
+                "url": "https://stayhappening.com/cookstown--performances",
+                "note": "November 2026 Whistlin Donkeys listing; repertoire unverified."
+              }
+            ],
+            "status": "initial-local-source-reviewed"
+          }
         }
       ]
     },
