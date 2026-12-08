@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -3058,7 +3058,10 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 400,
+      "capacitySource": "https://www.theklabristol.co.uk/hire/",
+      "capacityNote": "Main room for public live gigs; Top Deck and whole-boat club hire are separate."
     },
     {
       "id": "bristol-the-louisiana",
@@ -3259,7 +3262,10 @@
         "note": "Youth Sector listed at The Croft (2027-02-18).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 140,
+      "capacitySource": "https://www.musicvenueproperties.com/thecroft",
+      "capacityNote": "Live room at the reopened Croft, formerly Crofters Rights. Do not count the former name as a separate room."
     },
     {
       "id": "bristol-the-lanes",
@@ -3349,7 +3355,10 @@
           "status": "upcoming-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 600,
+      "capacitySource": "https://www.trinitybristol.org.uk/booking/spaces/main-hall",
+      "capacityNote": "Main Hall: 600 standing or 200 seated. Published stage 7.3 m wide × 6.2 m deep; house sound and lighting."
     },
     {
       "id": "bristol-electric-bristol",
@@ -3469,7 +3478,10 @@
         "note": "The Cat Empire listed at O2 Academy Bristol (2027-05-13).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 1600,
+      "capacitySource": "https://www.ticketmaster.co.uk/o2-academy-bristol-tickets-bristol/venue/509558?language=en-gb",
+      "capacityNote": "Main room for live gigs per the venue’s official ticketing partner. Club events and Academy2 use separate limits."
     },
     {
       "id": "bristol-bristol-beacon",
@@ -8591,7 +8603,10 @@
         "lng": -2.59771,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 50,
+      "capacitySource": "https://www.fatsoma.com/p/the-gryphon-bristol",
+      "capacityNote": "Venue’s ticketing profile lists its upstairs live room at 50. Heavy music programming; layout unspecified."
     },
     {
       "id": "bristol-the-thunderbolt",
@@ -8630,7 +8645,10 @@
         "lng": -2.57426,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 150,
+      "capacitySource": "https://www.thethunderbolt.net/hire",
+      "capacityNote": "Operator lists 150 and provides a stage, house PA and lights. Confirm sellable capacity for a specific gig."
     },
     {
       "id": "bristol-the-crown",
@@ -8846,7 +8864,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Full%20Moon%20%26%20Attic%20Bar%20Bristol%20UK%20live%20music%20upcoming%20events",
       "county": "Bristol",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 240,
+      "capacitySource": "https://fmbristol.co.uk/private-hire/",
+      "capacityNote": "Attic Bar music room; the venue advertises Thursday hire. This is not the wider Full Moon site capacity."
     },
     {
       "id": "bristol-the-jam-jar",
@@ -8906,7 +8927,10 @@
           "status": "upcoming-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 240,
+      "capacitySource": "https://www.thejamjarbristol.com/music-venue-hire",
+      "capacityNote": "Operator lists 210–240 for music venue hire. Confirm layout and ticket allocation for the show."
     },
     {
       "id": "bristol-the-stag-hounds",
@@ -29511,7 +29535,10 @@
         "lng": -2.589565,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 65,
+      "capacitySource": "https://static1.squarespace.com/static/567fdb4269492e5c0a2733b6/t/569bdb0a5dc6dec5870eef99/1453054735265/Event_Guidelines_0116.pdf#page=1",
+      "capacityNote": "Basement hire guidelines list 65 standing including performers; confirm current audience allocation before ticketing."
     },
     {
       "id": "bristol-cat-wheel",
@@ -29705,7 +29732,10 @@
         "lng": -2.610679,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 275,
+      "capacitySource": "https://www.henandchicken.com/the-studio-events/",
+      "capacityNote": "Upstairs Main Studio standing layout with a 3 m deep stage. Published seated and cabaret capacities vary with setup."
     },
     {
       "id": "bristol-loco-klub",
@@ -29744,7 +29774,10 @@
         "lng": -2.583483,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://www.locoklub.com/site-plan/",
+      "capacityNote": "Published gig layout: 300 standing or 170 seated. Club nights have a separate capacity."
     },
     {
       "id": "bristol-mother-s-ruin",
@@ -29885,7 +29918,10 @@
           "status": "upcoming-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 300,
+      "capacitySource": "https://www.oldmarketassembly.co.uk/venue-hire/",
+      "capacityNote": "Current hire page lists up to 300 for dancing; the wedding brochure lists 250. Not a fixed gig allocation or the Wardrobe Theatre."
     },
     {
       "id": "bristol-prospect-bristol",
@@ -29985,7 +30021,10 @@
         "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
         "note": "Riskee & The Ridicule listed at this venue (2023-08-02); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space",
+      "capacityNote": "Bristol live room for hire. Venue technical spec lists a stage 5.15 m wide × 2.7 m deep."
     },
     {
       "id": "bristol-shredenhams",
@@ -30371,7 +30410,10 @@
         "lng": -2.597069,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 80,
+      "capacitySource": "https://www.zedalleybristol.com/",
+      "capacityNote": "Operator's published capacity for the underground performance space."
     },
     {
       "id": "bromsgrove-stoke-prior-sports-and-country-club",
@@ -56211,7 +56253,10 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Los Bitchos listed at Lantern Hall at Bristol Beacon (2027-02-04).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 500,
+      "capacitySource": "https://bristolbeacon.org/venue-specification/",
+      "capacityNote": "Lantern Hall performance spec: 500 standing or 296 seated. Stage 8 m wide × 5 m deep, with house PA and lighting."
     },
     {
       "id": "manchester-yes-pink-room",
@@ -56402,9 +56447,9 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 60,
-      "capacitySource": "https://exchangebristol.com/basement-stage-opens/",
-      "capacityNote": "Published for the Basement room."
+      "capacity": 100,
+      "capacitySource": "https://exchangebristol.com/info/hire-the-venue/",
+      "capacityNote": "Current venue hire page gives 100 for the Basement Stage opened in 2025, superseding the older 60 figure. Main stage is separate."
     },
     {
       "id": "manchester-the-rat-pigeon",
@@ -58117,7 +58162,10 @@
         "url": "https://www.concertarchives.org/bands/downcast",
         "note": "Downcast listed in tour history at this venue (2025-05-14); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 175,
+      "capacitySource": "https://www.monochromebristol.co.uk/page/venues-access",
+      "capacityNote": "Monochrome’s festival configuration at Days Road, Bristol. Not a general licensed limit or the London Moor Beer Vaults."
     },
     {
       "id": "manchester-retro-bar",
@@ -60648,7 +60696,10 @@
       ],
       "ticketSearch": "Wiper and True Old Market Taproom Bristol UK",
       "verificationStatus": "research-lead",
-      "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification."
+      "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification.",
+      "capacity": 290,
+      "capacitySource": "https://wiperandtrue.com/pages/private-hire",
+      "capacityNote": "Old Market Taproom indoor mixed seated/standing hire layout only. Outdoor space and specific gig layouts differ."
     },
     {
       "id": "torquay-the-attic",
