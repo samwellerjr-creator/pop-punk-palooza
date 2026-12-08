@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -1757,7 +1757,10 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 150,
+      "capacitySource": "https://www.hope.pub/events/",
+      "capacityNote": "Upstairs live room; resolves capacity-first-02 ambiguity."
     },
     {
       "id": "brighton-and-hove-green-door-store",
@@ -1855,7 +1858,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 620,
+      "capacitySource": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/concorde-2/specs/CONCORDE%202%20LIVE%20RATE%20CARD%20-%20620%20CAP%20.pdf#page=1",
+      "capacityNote": "Sellable live tickets for this rate-card configuration; guest allocation separate."
     },
     {
       "id": "brighton-and-hove-patterns",
@@ -2174,7 +2180,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 1700,
+      "capacitySource": "https://brightondome.org/venue-hire/concerts-and-performances/",
+      "capacityNote": "Concert Hall including the upper circle; not standing-floor capacity."
     },
     {
       "id": "worthing-the-factory-live",
@@ -2457,7 +2466,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Isle of Wight",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 50,
+      "capacitySource": "https://housetheatre.org.uk/members/ventnor-exchange",
+      "capacityNote": "Theatre network's venue profile; not the wider Fringe."
     },
     {
       "id": "lewes-lewes-con-club",
@@ -4130,7 +4142,10 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 275,
+      "capacitySource": "https://boileroom.squarespace.com/our-story",
+      "capacityNote": "Operator figure; hire page describes different layouts."
     },
     {
       "id": "london-the-underworld-camden",
@@ -7465,7 +7480,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Venue%20Worthing%20UK%20live%20music%20upcoming%20events",
       "county": "West Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 500,
+      "capacitySource": "https://timeforworthing.uk/see_and_do/the-venue/",
+      "capacityNote": "Local tourism listing for the former St Paul's; standing venue supported by promoter."
     },
     {
       "id": "worthing-bar-orange",
@@ -7547,7 +7565,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Showroom%20Chichester%20UK%20live%20music%20upcoming%20events",
       "county": "West Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 212,
+      "capacitySource": "https://theshowroomchichester.co.uk/the_venue/facilities/info-for-visiting-companies/",
+      "capacityNote": "Seated theatre capacity per operator technical information."
     },
     {
       "id": "crawley-the-greyhound",
@@ -7575,7 +7596,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Hawth%20Crawley%20UK%20live%20music%20upcoming%20events",
       "county": "West Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 855,
+      "capacitySource": "https://www.parkwoodtheatres.co.uk/the-hawth/about-us",
+      "capacityNote": "Main auditorium seated; 146-seat Studio is separate."
     },
     {
       "id": "shoreham-by-sea-ropetackle-arts-centre",
@@ -7609,7 +7633,10 @@
         "url": "https://work.ropetacklecentre.co.uk/events/queen-of-english-folk-eliza-carthy/",
         "note": "Eliza Carthy advertises a self-written album project on 19 February 2027.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 350,
+      "capacitySource": "https://work.ropetacklecentre.co.uk/venue-hire/",
+      "capacityNote": "Auditorium standing; 200 seated."
     },
     {
       "id": "bognor-regis-venue-24",
@@ -7744,7 +7771,10 @@
         "url": "https://www.bandslate.com/band/on-a-hiding-to-nothing",
         "note": "On a Hiding to Nothing listed at this venue; listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 60,
+      "capacitySource": "https://www.musicvenueproperties.com/thepipeline",
+      "capacityNote": "Live venue figure from building owner, corroborated by Homegrown Festival."
     },
     {
       "id": "brighton-and-hove-the-cowley-club",
@@ -7801,7 +7831,10 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 130,
+      "capacitySource": "https://www.brunswickpub.co.uk/gig-hire",
+      "capacityNote": "Upper main live-room figure (100/130); 60 separately in the Cellar Bar."
     },
     {
       "id": "brighton-and-hove-the-rossi-bar",
@@ -7842,7 +7875,10 @@
         "url": "https://www.concertarchives.org/bands/making-friends",
         "note": "Making Friends listed at this venue (2025-07-19); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 60,
+      "capacitySource": "https://www.homegrownbrighton.co.uk/venues/",
+      "capacityNote": "Basement live room; 100 is whole-venue capacity."
     },
     {
       "id": "brighton-and-hove-waterbear-venue",
@@ -7914,7 +7950,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Rose%20Hill%20Brighton%20and%20Hove%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 100,
+      "capacitySource": "https://therosehill.co.uk/bookings/",
+      "capacityNote": "Standing; 60 seated; 40 film."
     },
     {
       "id": "hastings-the-carlisle",
@@ -7968,7 +8007,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Crypt%20Hastings%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 450,
+      "capacitySource": "https://thecrypt.uk/",
+      "capacityNote": "Venue's published figure; festival page quotes 600 (120 seated), so confirm event setup."
     },
     {
       "id": "hastings-the-pig",
@@ -8044,7 +8086,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Grove%20Theatre%20Eastbourne%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 130,
+      "capacitySource": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=2",
+      "capacityNote": "Main House seated."
     },
     {
       "id": "isle-of-wight-quay-arts",
@@ -8058,7 +8103,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Quay%20Arts%20Isle%20of%20Wight%20UK%20live%20music%20upcoming%20events",
       "county": "Isle of Wight",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 134,
+      "capacitySource": "https://www.quayarts.org/about-heritage/",
+      "capacityNote": "Anthony Minghella Theatre seats, not the café stage."
     },
     {
       "id": "isle-of-wight-the-blacksheep-bar",
@@ -12180,7 +12228,10 @@
         "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
         "note": "Millie Manders and The Shutup listed at this venue (2026-11-19); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 250,
+      "capacitySource": "https://www.twforum.co.uk/faq",
+      "capacityNote": "Operator FAQ lists room at 250."
     },
     {
       "id": "medway-the-ship-inn-gillingham",
@@ -32208,7 +32259,10 @@
         "url": "https://guestpectacular.com/artists/call-me-malcolm",
         "note": "Call Me Malcolm listed at this venue (2021-10-10); historical listing, not current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 330,
+      "capacitySource": "https://www.thebookinghall.com/technical",
+      "capacityNote": "Technical and hire pages give 330 standing/170 seated. Access page gives 300; confirm event-specific setup."
     },
     {
       "id": "dumfries-venue-dumfries",
@@ -32643,7 +32697,10 @@
         "lng": 0.289482,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1400,
+      "capacitySource": "https://www.eastbournebandstand.co.uk/accessibility",
+      "capacityNote": "Licensed maximum across all levels; 500 seated in the main arena."
     },
     {
       "id": "edinburgh-b-bar-edinburgh",
@@ -51575,7 +51632,10 @@
         "lng": -0.369533,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 750,
+      "capacitySource": "https://wtm.uk/wp-content/uploads/2022/04/Youth-Ambassador-Trustee-Role-and-Info-Pack_compressed.pdf#page=2",
+      "capacityNote": "Pavilion Theatre seated, not the Atrium. 2022 operator document; confirm current layout."
     },
     {
       "id": "wrexham-saith-seren",
@@ -52158,7 +52218,10 @@
           "eventDate": "2026-12-16",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 1000,
+      "capacitySource": "https://www.dlwp.com/hire-us/",
+      "capacityNote": "Main auditorium theatre-style seating; 330 cabaret. Standing limit not given."
     },
     {
       "id": "new-milton-forest-arts-centre",
@@ -52594,7 +52657,10 @@
         "note": "Promoter books professional folk, roots and Americana bands; stage lighting and PA; genre fit limited.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Promoter books professional folk, roots and Americana bands; stage lighting and PA; genre fit limited."
+      "notes": "Promoter books professional folk, roots and Americana bands; stage lighting and PA; genre fit limited.",
+      "capacity": 95,
+      "capacitySource": "https://www.seafordlittletheatre.co.uk/Link%20Pages/seatingplan.html",
+      "capacityNote": "Seated; not Seaford Musical Theatre's Barn."
     },
     {
       "id": "ryde-coburgs",
@@ -52776,7 +52842,10 @@
         "metal"
       ],
       "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "capacity": 505,
+      "capacitySource": "https://brightondome.org/venue-hire/concerts-and-performances/",
+      "capacityNote": "Theatre layout; 800 reception figure not used."
     },
     {
       "id": "brighton-and-hove-dead-wax-social",
