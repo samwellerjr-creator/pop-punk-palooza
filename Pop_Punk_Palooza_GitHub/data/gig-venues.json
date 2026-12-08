@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -60355,6 +60355,53 @@
         "url": "https://www.appleandparrot.com/",
         "checkedOn": "2026-12-08"
       }
+    },
+    {
+      "id": "havant-the-spring-arts-and-heritage-centre",
+      "name": "The Spring Arts and Heritage Centre",
+      "area": "Havant",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "address": "56 East Street, Havant",
+      "postcode": "PO9 1BS",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.thespring.co.uk/all-events/",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.thespring.co.uk/contact-us/",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Spring Arts and Heritage Centre Havant UK",
+      "datedListingEvidence": [
+        {
+          "artist": "Salt House",
+          "eventDate": "2026-12-08",
+          "url": "https://www.thespring.co.uk/all-events/",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Kalopsia",
+          "eventDate": "2026-12-19",
+          "url": "https://www.thespring.co.uk/all-events/",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.thespring.co.uk/all-events/",
+        "note": "Venue lists Salt House and Kalopsia in December 2026; Kalopsia are described as performing folk originals.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Original folk programming verified. Punk suitability, capacity, stage space and PA remain unverified."
     }
   ],
   "updatedOn": "2026-12-08",
@@ -60462,7 +60509,7 @@
         },
         {
           "name": "Havant",
-          "venueCount": 0,
+          "venueCount": 1,
           "sourceRecordsReviewed": 2,
           "researchStatus": "source-reviewed; independent verification pending"
         },
