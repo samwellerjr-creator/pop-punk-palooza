@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -489,6 +489,12 @@
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.eventbrite.co.uk/e/the-sound-of-the-apocalypse-2-ft-dischargegbhsubhumansthis-much-remains-tickets-1985945877580",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The 1865 Southampton",
@@ -539,6 +545,15 @@
           "eventDate": "2024-10-25",
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketEventEvidence": [
+        {
+          "artist": "Discharge / GBH / Subhumans / This Much Remains",
+          "eventDate": "2027-01-08",
+          "url": "https://www.eventbrite.co.uk/e/the-sound-of-the-apocalypse-2-ft-dischargegbhsubhumansthis-much-remains-tickets-1985945877580",
+          "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -2149,6 +2164,12 @@
           "url": "https://www.gigantic.com/gans-tickets/hastings-the-piper/2027-04-25-19-30",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.ticketmaster.co.uk/the-piper-tickets-hastings/venue/414471",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Piper Hastings",
@@ -2164,8 +2185,13 @@
           "artist": "GANS",
           "eventDate": "2027-04-25",
           "url": "https://www.gigantic.com/gans-tickets/hastings-the-piper/2027-04-25-19-30",
-          "status": "advertised-listing",
-          "checkedOn": "2026-12-08"
+          "status": "date-conflicting",
+          "checkedOn": "2026-12-08",
+          "dateConflict": {
+            "advertisedDate": "2027-03-25",
+            "source": "https://www.ticketmaster.co.uk/the-piper-tickets-hastings/venue/414471",
+            "checkedOn": "2026-12-08"
+          }
         }
       ],
       "originalMusicEvidence": {
@@ -5091,6 +5117,12 @@
           "url": "https://www.concertarchives.org/bands/harker",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://evenitto.com/gb/en/live-music/gigs/gigs-drinks-hope-anchor-little-violet-ticketed-0982cd5c",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hope & Anchor London",
@@ -5110,7 +5142,16 @@
         "note": "Harker listed in tour history at this venue (2026-11-13); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "ticketEventEvidence": [
+        {
+          "artist": "Little Violet / Faceover / Punk Roth / Tenderstem / Splitworms",
+          "eventDate": "2026-12-13",
+          "url": "https://evenitto.com/gb/en/live-music/gigs/gigs-drinks-hope-anchor-little-violet-ticketed-0982cd5c",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-lexington",
@@ -59885,6 +59926,42 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence"
+    },
+    {
+      "id": "brighton-and-hove-pink-moon",
+      "name": "Pink Moon",
+      "area": "Brighton and Hove",
+      "county": "East Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "ticketing",
+          "url": "https://purchase.seetickets.com/event/ragdoll-enabling-behaviour-distress-call/pink-moon/3707067",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "postcode": "BN1 1AF",
+      "address": "52 Ship Street, Brighton",
+      "ticketSearch": "Pink Moon Brighton UK",
+      "notes": "Intimate venue with dated original-band listing. Current booking availability, stage space and PA require verification.",
+      "ticketEventEvidence": [
+        {
+          "artist": "Ragdoll / Enabling Behaviour / Distress Call",
+          "eventDate": "2026-09-19",
+          "url": "https://purchase.seetickets.com/event/ragdoll-enabling-behaviour-distress-call/pink-moon/3707067",
+          "status": "advertised-listing",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://purchase.seetickets.com/event/ragdoll-enabling-behaviour-distress-call/pink-moon/3707067",
+        "note": "Ragdoll / Enabling Behaviour / Distress Call advertised for 2026-09-19.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     }
   ],
   "updatedOn": "2026-12-08",
@@ -60547,7 +60624,7 @@
       "towns": [
         {
           "name": "Brighton and Hove",
-          "venueCount": 28,
+          "venueCount": 29,
           "sourceRecordsReviewed": 0,
           "researchStatus": "bulk-source-alias-reviewed; independent verification pending",
           "aliasSourceRecordsReviewed": 72
