@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -823,7 +823,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 1749,
+      "capacitySource": "https://www.academymusicgroup.com/o2guildhallsouthampton/venue-hire",
+      "capacityNote": "Standing concert; 1,271 seated."
     },
     {
       "id": "southampton-suburbia",
@@ -1636,7 +1639,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 4000,
+      "capacitySource": "https://www.bic.co.uk/conferencing/windsor-hall",
+      "capacityNote": "Windsor Hall theatre-style configuration with floor and raked seating. Standing concert maximum unverified."
     },
     {
       "id": "bournemouth-and-poole-lighthouse-poole",
@@ -1658,7 +1664,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 1476,
+      "capacitySource": "https://www.lighthousepoole.co.uk/venue/concert-hall/",
+      "capacityNote": "Published Concert Hall capacity. Layout unspecified."
     },
     {
       "id": "brighton-and-hove-the-hope-ruin",
@@ -4052,7 +4061,10 @@
         "note": "Millie Manders and The Shutup listed at this venue (2025-04-24); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 200,
+      "capacitySource": "https://www.westendcentre.co.uk/venue-info/venue-hire",
+      "capacityNote": "Main Theatre standing. Secondary room has separate limits."
     },
     {
       "id": "guildford-the-boileroom",
@@ -5758,7 +5770,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 312,
+      "capacitySource": "https://thepointeastleigh.co.uk/venue-hire/event-types",
+      "capacityNote": "Auditorium up to 312 depending on seating layout."
     },
     {
       "id": "hedge-end-the-berry-theatre",
@@ -5781,7 +5796,10 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 306,
+      "capacitySource": "https://thepointeastleigh.co.uk/your-visit/the-berry-theatre",
+      "capacityNote": "Seated auditorium."
     },
     {
       "id": "fareham-fareham-live",
@@ -5825,7 +5843,10 @@
         "comedy",
         "musical-theatre"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "capacity": 971,
+      "capacitySource": "https://www.farehamtechspec.com/wp-content/uploads/go-x/u/3043d311-8c87-4b42-b087-dd965d905857/Fareham-Live-Tech-Spec-v2_1.pdf#page=8",
+      "capacityNote": "Main auditorium: 732 standing plus 239 seated, or 800 fully seated."
     },
     {
       "id": "gosport-the-windsor-castle",
@@ -6024,7 +6045,10 @@
         "approximate": true
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 750,
+      "capacitySource": "https://www.southamptonfc.com/en/events/spaces/northam-fan-zone",
+      "capacityNote": "Northam Fan Zone standing."
     },
     {
       "id": "basingstoke-the-forge",
@@ -6378,7 +6402,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Gaiety%20Portsmouth%20and%20Southsea%20UK%20live%20music%20upcoming%20events",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 600,
+      "capacitySource": "https://www.thegaietysouthsea.co.uk/hire.php",
+      "capacityNote": "Standing; 350 seated."
     },
     {
       "id": "basingstoke-central-studio",
@@ -6392,7 +6419,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Central%20Studio%20Basingstoke%20UK%20live%20music%20upcoming%20events",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 180,
+      "capacitySource": "https://www.qmleisure.co.uk/central-studio/our-venues",
+      "capacityNote": "Theatre standing; 135 seated."
     },
     {
       "id": "andover-the-lights",
@@ -6417,7 +6447,10 @@
         "url": "https://www.thelights.org.uk/WhatsOn/15274/5379/mary-wilde-and-the-wildcats",
         "note": "Marty Wilde and the Wildcats advertised in the main auditorium for 20 June 2027; rock-and-roll programme evidence.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 249,
+      "capacitySource": "https://www.thelights.org.uk/hiring-us/auditorium",
+      "capacityNote": "Raked auditorium seated."
     },
     {
       "id": "alton-the-lounge-bar",
@@ -6514,7 +6547,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Electric%20Palace%20Bridport%20UK%20live%20music%20upcoming%20events",
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 400,
+      "capacitySource": "https://www.electricpalace.org.uk/facilities/",
+      "capacityNote": "Theatre-style seated, 300 downstairs plus 100 balcony."
     },
     {
       "id": "bridport-bridport-arts-centre",
@@ -6528,7 +6564,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Bridport%20Arts%20Centre%20Bridport%20UK%20live%20music%20upcoming%20events",
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 300,
+      "capacitySource": "https://www.bridport-arts.com/venue-hire/",
+      "capacityNote": "Published standing capacity."
     },
     {
       "id": "dorchester-the-corn-exchange",
@@ -6542,7 +6581,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Corn%20Exchange%20Dorchester%20UK%20live%20music%20upcoming%20events",
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 300,
+      "capacitySource": "https://www.dorchesterarts.org.uk/corn-exchange-auditorium-and-adjoining-spaces/",
+      "capacityNote": "Standing in main auditorium with 7 m × 4.5 m stage."
     },
     {
       "id": "lyme-regis-marine-theatre",
@@ -6583,7 +6625,10 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 396,
+      "capacitySource": "https://www.marinetheatre.com/promoters/",
+      "capacityNote": "Published standing capacity."
     },
     {
       "id": "salisbury-salisbury-arts-centre",
