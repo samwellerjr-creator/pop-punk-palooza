@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -566,6 +566,12 @@
           "kind": "venue",
           "url": "http://www.suburbiasouthampton.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/wide-awake-club",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Suburbia Southampton",
@@ -581,7 +587,22 @@
       "discoveryGenres": [
         "pop"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "tourEvidence": [
+        {
+          "artist": "Wide Awake Club",
+          "eventDate": "2023-04-15",
+          "url": "https://www.concertarchives.org/bands/wide-awake-club",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/wide-awake-club",
+        "note": "Wide Awake Club listed at this venue (2023-04-15); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "portsmouth-and-southsea-the-wedgewood-rooms",
@@ -1823,6 +1844,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fleece Bristol",
@@ -1870,7 +1897,16 @@
         "note": "Discharge / GBH / Subhumans listed at this venue (2027-01-09).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": null,
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bristol-thekla",
@@ -2867,6 +2903,12 @@
           "url": "https://www.concertarchives.org/bands/downcast",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "New Cross Inn London",
@@ -2912,6 +2954,13 @@
           "artist": "Downcast",
           "eventDate": "2026-08-25",
           "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2024-02-10",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -2962,6 +3011,12 @@
         {
           "kind": "evidence",
           "url": "https://events.musicofourdesire.com/artist/lucky-hit",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
         }
@@ -3016,6 +3071,13 @@
           "artist": "Lucky Hit",
           "eventDate": "2026-09-10",
           "url": "https://events.musicofourdesire.com/artist/lucky-hit",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2023-05-20",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -3292,6 +3354,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Academy Brixton London",
@@ -3320,7 +3388,16 @@
         "note": "The Pogues listed at this venue (2026-12-05).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-03-01",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-alexandra-palace",
@@ -3549,6 +3626,12 @@
           "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Garage London",
@@ -3589,6 +3672,13 @@
           "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": null,
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
         }
       ]
     },
@@ -3626,6 +3716,12 @@
         {
           "kind": "evidence",
           "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punktuationmag.com/interview-alex-gets-to-know-uk-punk-trio-everyone-lies/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
         }
@@ -3689,6 +3785,13 @@
           "eventDate": "2026-12-08",
           "url": "https://www.punx.co.uk/gigs/",
           "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Everyone Lies",
+          "eventDate": null,
+          "url": "https://www.punktuationmag.com/interview-alex-gets-to-know-uk-punk-trio-everyone-lies/",
+          "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -3821,6 +3924,12 @@
           "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://the-fighting-cocks.co.uk/events/sunliner-sam-russo/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fighting Cocks London",
@@ -3838,6 +3947,13 @@
           "artist": "Modern Shakes",
           "eventDate": "2025-06-07",
           "url": "https://www.bandsintown.com/a/15525291-modern-shakes",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Sunliner",
+          "eventDate": null,
+          "url": "https://the-fighting-cocks.co.uk/events/sunliner-sam-russo/",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -3952,6 +4068,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punktuationmag.com/interview-alex-gets-to-know-uk-punk-trio-everyone-lies/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Winchester Gate Salisbury",
@@ -3968,7 +4090,22 @@
         "blues",
         "folk"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "tourEvidence": [
+        {
+          "artist": "Everyone Lies",
+          "eventDate": null,
+          "url": "https://www.punktuationmag.com/interview-alex-gets-to-know-uk-punk-trio-everyone-lies/",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.punktuationmag.com/interview-alex-gets-to-know-uk-punk-trio-everyone-lies/",
+        "note": "Everyone Lies listed at this venue; historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "eastleigh-the-point",
@@ -4511,6 +4648,12 @@
           "url": "https://www.publocation.uk/pubs/hampshire/east-hampshire/the-lounge-bar",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://songkick.com/artists/443654-darko",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lounge Bar Alton UK",
@@ -4523,7 +4666,16 @@
         "url": "https://www.publocation.uk/pubs/hampshire/east-hampshire/the-lounge-bar",
         "note": "Venue description explicitly says predominantly original music, including rock and ska.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Darko",
+          "eventDate": null,
+          "url": "https://songkick.com/artists/443654-darko",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "bournemouth-and-poole-the-four-horsemen",
@@ -4950,11 +5102,17 @@
           "kind": "venue",
           "url": "http://www.thebutlerreading.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/everyone-lies",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Butler Reading UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Butler%20Reading%20UK%20live%20music%20upcoming%20events",
       "county": "Berkshire",
       "nation": "England",
@@ -4966,6 +5124,20 @@
         "lng": -0.980991,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Everyone Lies",
+          "eventDate": "2025-03-29",
+          "url": "https://www.concertarchives.org/bands/everyone-lies",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/everyone-lies",
+        "note": "Everyone Lies listed at this venue (2025-03-29); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -6563,6 +6735,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Prospect Building Bristol UK",
@@ -6585,7 +6763,16 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Lambrini Girls listed at The Prospect Building (2027-03-05).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-02-27",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "cheltenham-the-frog-fiddle",
@@ -7266,11 +7453,17 @@
           "kind": "venue",
           "url": "http://www.the100club.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The 100 Club London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20100%20Club%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
       "nation": "England",
@@ -7288,6 +7481,20 @@
         "lng": -0.135342,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2025-05-31",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+        "note": "The Bar Stool Preachers listed at this venue (2025-05-31); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -8777,6 +8984,12 @@
           "url": "https://www.concertarchives.org/bands/harker",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lady Luck Canterbury UK",
@@ -8790,6 +9003,13 @@
           "artist": "Harker",
           "eventDate": "2026-11-17",
           "url": "https://www.concertarchives.org/bands/harker",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2025-07-06",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -9570,6 +9790,12 @@
           "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Epic Studios Norwich UK",
@@ -9595,7 +9821,16 @@
         "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
         "note": "The Wildhearts listed at Epic Studios (2026-12-03).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2024-09-21",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "norwich-voodoo-daddy-s-showroom",
@@ -10855,10 +11090,16 @@
           "kind": "venue",
           "url": "https://crewrock.co.uk/the-queens-hall/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Queens Hall Nuneaton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Queens%20Hall%20Nuneaton%20UK%20live%20music%20upcoming%20events",
       "county": "Warwickshire",
@@ -10875,6 +11116,20 @@
         "lng": -1.473517,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2024-08-29",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+        "note": "The Bar Stool Preachers listed at this venue (2024-08-29); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -11257,6 +11512,12 @@
           "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hairy Dog Derby UK",
@@ -11303,6 +11564,13 @@
           "artist": "Popes of Chillitown",
           "eventDate": "2026-05-01",
           "url": "https://www.bandsintown.com/a/319715-popes-of-chillitown?came_from=250",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": null,
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -11444,6 +11712,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rock City Nottingham UK",
@@ -11489,7 +11763,16 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "New Model Army listed at this venue (2026-12-12).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-03-03",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "nottingham-rescue-rooms",
@@ -12355,6 +12638,12 @@
           "url": "https://evenitto.com/gb/en/organizers/strange-days",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.neveraphasenetwork.com/articles/news-updates/never-or-forever-forever-a-phase-presents-palooza-26-october-17th-at-sidney-matilda-sheffield",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Sidney & Matilda Sheffield UK",
@@ -12403,7 +12692,16 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Gen and the Degenerates listed at Sidney & Matilda (2027-04-08).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Wide Awake Club",
+          "eventDate": "2026-10-17",
+          "url": "https://www.neveraphasenetwork.com/articles/news-updates/never-or-forever-forever-a-phase-presents-palooza-26-october-17th-at-sidney-matilda-sheffield",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "sheffield-yellow-arch",
@@ -12765,6 +13063,18 @@
           "url": "https://bethefirst.com/artist/slackrr/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brudenell Social Club Leeds UK",
@@ -12827,6 +13137,20 @@
           "eventDate": "2027-07-24",
           "url": "https://bethefirst.com/artist/slackrr/",
           "kind": "announced-tour-date",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2021-10-01",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": null,
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -13374,10 +13698,16 @@
           "kind": "venue",
           "url": "https://1in12.org",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The 1 in 12 Club Bradford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%201%20in%2012%20Club%20Bradford%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
@@ -13395,6 +13725,20 @@
         "lng": -1.75821,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2023-04-06",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/call-me-malcolm",
+        "note": "Call Me Malcolm listed at this venue (2023-04-06); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -13493,6 +13837,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Parish Huddersfield UK",
@@ -13520,6 +13870,13 @@
           "artist": "Slackrr",
           "eventDate": "2025-08-07",
           "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-03-08",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -15418,6 +15775,12 @@
           "url": "https://www.bandsintown.com/a/15525244-royals",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Live Rooms Chester UK",
@@ -15445,6 +15808,13 @@
           "artist": "Royals",
           "eventDate": "2026-07-12",
           "url": "https://www.bandsintown.com/a/15525244-royals",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Save Our Ships",
+          "eventDate": "2024-07-20",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -15601,10 +15971,16 @@
           "kind": "venue",
           "url": "https://www.waterloomusicbar.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://planaweekend.co.uk/artists/the-bar-stool-preachers/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Waterloo Music Bar Blackpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Waterloo%20Music%20Bar%20Blackpool%20UK%20live%20music%20upcoming%20events",
       "county": "Lancashire",
@@ -15622,6 +15998,20 @@
         "lng": -3.043594,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-11-08",
+          "url": "https://planaweekend.co.uk/artists/the-bar-stool-preachers/",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://planaweekend.co.uk/artists/the-bar-stool-preachers/",
+        "note": "The Bar Stool Preachers listed at this venue (2026-11-08); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -16055,10 +16445,16 @@
           "kind": "venue",
           "url": "https://georgiantheatre.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Georgian Theatre Stockton-on-Tees UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Georgian%20Theatre%20Stockton-on-Tees%20UK%20live%20music%20upcoming%20events",
       "county": "County Durham",
@@ -16076,6 +16472,20 @@
         "lng": -1.3123,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2024-08-30",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+        "note": "The Bar Stool Preachers listed at this venue (2024-08-30); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -16535,10 +16945,16 @@
           "kind": "venue",
           "url": "http://www.independentsunderland.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Independent Sunderland UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Independent%20Sunderland%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
@@ -16555,6 +16971,20 @@
         "lng": -1.382868,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": null,
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+        "note": "The Bar Stool Preachers listed at this venue; historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -16611,10 +17041,16 @@
           "kind": "venue",
           "url": "https://www.thefirestation.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fire Station Sunderland UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Fire%20Station%20Sunderland%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
@@ -16624,7 +17060,21 @@
         "celtic / irish",
         "world music"
       ],
-      "sourceVerification": "unverified"
+      "sourceVerification": "unverified",
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2025-07-11",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+        "note": "The Bar Stool Preachers listed at this venue (2025-07-11); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "north-shields-the-exchange",
@@ -16754,10 +17204,16 @@
           "kind": "venue",
           "url": "http://www.fuelrockclub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Fuel Rock Club Cardiff UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Fuel%20Rock%20Club%20Cardiff%20UK%20live%20music%20upcoming%20events",
       "capacity": 160,
@@ -16778,6 +17234,20 @@
         "lng": -3.181676,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Save Our Ships",
+          "eventDate": "2023-08-25",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/save-our-ships",
+        "note": "Save Our Ships listed at this venue (2023-08-25); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17070,10 +17540,22 @@
           "kind": "venue",
           "url": "https://www.thebunkhouseswansea.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/stickerbook",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bunkhouse Swansea UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Bunkhouse%20Swansea%20UK%20live%20music%20upcoming%20events",
       "county": "Swansea",
@@ -17089,6 +17571,27 @@
         "lng": -3.945968,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Save Our Ships",
+          "eventDate": "2024-06-30",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Stickerbook",
+          "eventDate": "2025-11-19",
+          "url": "https://www.concertarchives.org/bands/stickerbook",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/save-our-ships",
+        "note": "Save Our Ships listed at this venue (2024-06-30); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -17189,6 +17692,12 @@
           "url": "https://www.concertarchives.org/bands/downcast",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Le Pub Newport UK",
@@ -17219,6 +17728,13 @@
           "artist": "Downcast",
           "eventDate": "2026-06-13",
           "url": "https://www.concertarchives.org/bands/downcast",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Save Our Ships",
+          "eventDate": "2025-06-21",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -18609,6 +19125,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "La Belle Angele Edinburgh UK",
@@ -18642,6 +19164,13 @@
           "artist": "Slackrr",
           "eventDate": "2026-07-19",
           "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": null,
+          "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
@@ -23370,10 +23899,22 @@
           "kind": "venue",
           "url": "https://www.thecroftbristol.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/wide-awake-club",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Crofters Rights Bristol UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "BS1 3RW",
       "discoveryGenres": [
@@ -23389,6 +23930,27 @@
         "lng": -2.589066,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Save Our Ships",
+          "eventDate": "2024-07-27",
+          "url": "https://www.concertarchives.org/bands/save-our-ships",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Wide Awake Club",
+          "eventDate": "2024-07-27",
+          "url": "https://www.concertarchives.org/bands/wide-awake-club",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/save-our-ships",
+        "note": "Save Our Ships listed at this venue (2024-07-27); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -25840,10 +26402,16 @@
           "kind": "venue",
           "url": "https://www.thebookinghall.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Booking Hall Dover UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "CT17 9FE",
       "discoveryGenres": [
@@ -25859,6 +26427,20 @@
         "lng": 1.308391,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2021-10-10",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/call-me-malcolm",
+        "note": "Call Me Malcolm listed at this venue (2021-10-10); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -28934,10 +29516,16 @@
           "kind": "venue",
           "url": "http://theoldhairdressers.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/bands/sunliner?year=2026",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Old Hairdressers Glasgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "G2 5AR",
       "discoveryGenres": [
@@ -28951,6 +29539,20 @@
         "lng": -4.258023,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Sunliner",
+          "eventDate": "2026-10-01",
+          "url": "https://www.concertarchives.org/bands/sunliner?year=2026",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.concertarchives.org/bands/sunliner?year=2026",
+        "note": "Sunliner listed at this venue (2026-10-01); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -31225,10 +31827,16 @@
           "kind": "venue",
           "url": "https://projecthouselds.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Project House Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS12 2DR",
       "discoveryGenres": [
@@ -31245,6 +31853,20 @@
         "lng": -1.566279,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2024-09-24",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+        "note": "The Bar Stool Preachers listed at this venue (2024-09-24); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -34304,6 +34926,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Islington Assembly Hall London UK",
@@ -34340,7 +34968,16 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Clap Your Hands Say Yeah listed at Islington Assembly Hall (2027-02-20).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2024-09-20",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-king-s-hall",
@@ -35817,10 +36454,16 @@
           "kind": "venue",
           "url": "https://www.theunderworldcamden.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Underworld London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NW1 9DL",
       "discoveryGenres": [
@@ -35837,6 +36480,20 @@
         "lng": -0.142145,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2021-12-10",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/call-me-malcolm",
+        "note": "Call Me Malcolm listed at this venue (2021-12-10); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -38654,10 +39311,16 @@
           "kind": "venue",
           "url": "https://www.theroadmender.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Roadmender Northampton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NN1 3AH",
       "discoveryGenres": [
@@ -38670,6 +39333,20 @@
         "lng": -0.899425,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2025-07-10",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+        "note": "The Bar Stool Preachers listed at this venue (2025-07-10); historical listing, not current availability.",
+        "checkedOn": "2026-12-08"
       }
     },
     {
@@ -50354,6 +51031,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Academy Islington London UK",
@@ -50364,6 +51047,13 @@
           "artist": "Slackrr",
           "eventDate": "2025-08-03",
           "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2025-05-26",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
