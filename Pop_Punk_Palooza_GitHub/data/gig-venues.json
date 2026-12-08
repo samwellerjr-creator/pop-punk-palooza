@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -247,8 +247,8 @@
         "source": "OpenStreetMap via Photon"
       },
       "capacity": 200,
-      "capacitySource": "https://dotlive.live/southampton/biggest-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.visitsouthampton.co.uk/things-to-do/arts-entertainment/music-concerts/",
+      "capacityNote": "Visit Southampton lists 200. The venue’s tech spec gives a fixed 22 ft × 9 ft stage and 24 standard stage inputs. Confirm usable depth for a seven-piece with shared backline.",
       "county": "Hampshire",
       "nation": "England",
       "promoterEvidence": [
@@ -943,8 +943,8 @@
         "source": "OpenStreetMap via Photon"
       },
       "capacity": 400,
-      "capacitySource": "https://www.wedgewood-rooms.co.uk/venue-info",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.wedgewood-rooms.co.uk/get-a-gig-and-venue-hire",
+      "capacityNote": "Main room: operator publishes 400 standing or 280 seated. Edge of the Wedge is a separate room.",
       "county": "Hampshire",
       "nation": "England",
       "promoterEvidence": [
@@ -1519,7 +1519,10 @@
         "note": "Snayx listed at this venue (2027-03-21).",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 150,
+      "capacitySource": "https://hotvox.co.uk/event/141022/",
+      "capacityNote": "An event promoter and the venue’s public profile both give 150 for the Bear Cave basement live room. The upstairs bar or whole site is separate."
     },
     {
       "id": "bournemouth-and-poole-o2-academy-bournemouth",
@@ -5975,7 +5978,10 @@
         "approximate": true
       },
       "county": "Dorset",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 100,
+      "capacitySource": "https://www.chaplins-bar.co.uk/chaplins-1-1",
+      "capacityNote": "Room-specific Cellar Bar page lists 100; the venue’s broader Perform page also mentions 250, without reconciling the two. Use the smaller room figure for reference and confirm the show layout."
     },
     {
       "id": "bournemouth-and-poole-the-underground",
@@ -6420,7 +6426,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Loft%20Southampton%20UK%20live%20music%20upcoming%20events",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 300,
+      "capacitySource": "https://www.tagvenue.com/rooms/southampton/98544/the-social/the-loft",
+      "capacityNote": "Venue-hosted listing for the upstairs Loft at The Social: up to 300 with stage. Music in the City also lists the upstairs space at 300. Other configurations are not verified."
     },
     {
       "id": "portsmouth-and-southsea-the-gaiety",
@@ -8159,7 +8168,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Blacksheep%20Bar%20Isle%20of%20Wight%20UK%20live%20music%20upcoming%20events",
       "county": "Isle of Wight",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 125,
+      "capacitySource": "https://www.theblacksheepbar.co.uk/",
+      "capacityNote": "Club Lounge: operator lists 125 with a stage area, house PA and lighting. The café bar is separate."
     },
     {
       "id": "isle-of-wight-the-star-coffee-ale-house",
