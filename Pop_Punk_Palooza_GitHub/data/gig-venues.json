@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -6962,7 +6962,10 @@
         "url": "https://www.rollingstone.co.uk/music/on-the-road-trowbridge-the-pump-62040/",
         "note": "2026 reporting documents emerging band showcases and original music.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 100,
+      "capacitySource": "https://thepumptrowbridge.co.uk/venue-advance/",
+      "capacityNote": "Typical show: 100 standing or 70 seated. House stage is 3 m wide by 2 m deep per the venue technical spec; seven-piece fit not confirmed."
     },
     {
       "id": "trowbridge-the-civic",
@@ -35833,7 +35836,10 @@
         "lng": -2.244605,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 400,
+      "capacitySource": "https://www.gloucesterguildhall.co.uk/visit/about-us/",
+      "capacityNote": "Main hall capacity 400. Cinema and other rooms are separate."
     },
     {
       "id": "great-yarmouth-st-george-s-theatre",
@@ -45176,7 +45182,10 @@
         "lng": -1.73425,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://gigxchange.app/profiles/st-peter-s-marlborough",
+      "capacityNote": "Venue-managed profile states 300 standing or 130 seated in the former church; confirm event layout."
     },
     {
       "id": "matlock-matlock-bath-pavilion",
@@ -50480,7 +50489,10 @@
         "lng": -2.216993,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 500,
+      "capacitySource": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+      "capacityNote": "Stroud Ballroom at GL5 1AE: 500 standing or 390 seated including restricted-view seats. The imported record name includes Newbury in error; retain the ID pending duplicate review."
     },
     {
       "id": "sudbury-historic-lavenham-big-top-theatre",
@@ -51002,7 +51014,10 @@
         "lng": -2.154777,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 367,
+      "capacitySource": "https://www.rosestheatre.org/venue-hire/technical-information",
+      "capacityNote": "Operator technical information: 367-seat auditorium and a 90 m² raised stage. No standing figure inferred."
     },
     {
       "id": "torquay-babbacombe-theatre",
@@ -60929,7 +60944,7 @@
       ]
     }
   ],
-  "updatedOn": "2026-12-08",
+  "updatedOn": "2026-12-09",
   "coverage": [
     {
       "nation": "England",
