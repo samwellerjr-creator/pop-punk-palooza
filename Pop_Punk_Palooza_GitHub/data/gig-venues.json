@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -11253,7 +11253,10 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 250,
+      "capacitySource": "https://www.oldbakerystudios.co.uk/eventspace",
+      "capacityNote": "Ground-floor Event Space: 250 standing or 120 seated. Stage, sound and lights listed by the operator."
     },
     {
       "id": "newquay-whiskers",
@@ -11617,7 +11620,10 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 270,
+      "capacitySource": "https://www.plymouthculture.co.uk/venues/the-junction",
+      "capacityNote": "Plymouth Culture lists 270 for the venue. Not a confirmed indoor ticket allocation; ask which areas are included for the gig."
     },
     {
       "id": "plymouth-the-dep",
@@ -11666,7 +11672,10 @@
         "note": "The Wildhearts advertised for 2026-12-08.",
         "checkedOn": "2026-12-08"
       },
-      "postcode": "PL1 3LU"
+      "postcode": "PL1 3LU",
+      "capacity": 750,
+      "capacitySource": "https://www.plymouthculture.co.uk/venues/the-depo-venue",
+      "capacityNote": "Plymouth Culture lists 750 for the venue at Union Street. Verify configuration and room allocation with operator."
     },
     {
       "id": "plymouth-the-underground",
@@ -11701,7 +11710,10 @@
         "lng": -4.13328,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 175,
+      "capacitySource": "https://www.plymouthculture.co.uk/venues/underground",
+      "capacityNote": "Mutley Plain live room: 175 with house PA. The operator also states 175 in its Plymouth Culture interview."
     },
     {
       "id": "plymouth-caf-momus",
@@ -11941,7 +11953,10 @@
         "url": "https://www.concertarchives.org/bands/downcast",
         "note": "Downcast listed in tour history at this venue (2026-08-01); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 250,
+      "capacitySource": "https://www.palladiumclub.uk/about",
+      "capacityNote": "Operator gives 250 for the independent live room. Confirm sellable limit for the show."
     },
     {
       "id": "totnes-the-barrel-house-ballroom",
@@ -11985,7 +12000,10 @@
         "lng": -3.690145,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 150,
+      "capacitySource": "https://barrelhousetotnes.co.uk/about-us/",
+      "capacityNote": "Operator gives 150 for the Ballroom. Show layout and stage footprint not verified."
     },
     {
       "id": "canterbury-the-lady-luck",
@@ -33835,7 +33853,10 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Gans listed at Exeter Phoenix (2027-03-19).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 450,
+      "capacitySource": "https://exeterphoenix.org.uk/space-hire/",
+      "capacityNote": "Auditorium: 450 standing, or 510 with balcony seating. Seated formats range from 138 to 270."
     },
     {
       "id": "exeter-old-fire-house",
@@ -34121,7 +34142,10 @@
         "lng": -5.064882,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 600,
+      "capacitySource": "https://www.falmouthtowncouncil.co.uk/wp-content/uploads/2025/01/Wedding-Venue-Pack-A4-2025.pdf#page=2",
+      "capacityNote": "Town council hire pack gives 600 standing in the Theatre. Full outdoor/indoor site capacity is separate."
     },
     {
       "id": "folkestone-leas-cliff-hall",
@@ -37505,7 +37529,10 @@
         "lng": -4.362409,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 450,
+      "capacitySource": "https://launceston-tc.gov.uk/venues-for-hire/town-hall/",
+      "capacityNote": "Main Hall: 450 standing, 300 theatre-style or 180 dining. The Guildhall is separate."
     },
     {
       "id": "leeds-boom",
@@ -47321,7 +47348,10 @@
         "lng": -5.537331,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 170,
+      "capacitySource": "https://www.bookpenzance.com/culture/",
+      "capacityNote": "Main theatre: 170 seats per local tourism listing. The separate basement space seats 80; the standing layout is unverified."
     },
     {
       "id": "perth-perth-concert-hall",
@@ -51012,7 +51042,10 @@
         "lng": -3.512114,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 600,
+      "capacitySource": "https://babbacombe-theatre.com/theatre-hire/",
+      "capacityNote": "Theatre auditorium: 600 seats. Torbay's licence specifies seated only."
     },
     {
       "id": "torquay-the-foundry-torquay",
@@ -51092,7 +51125,10 @@
           "status": "upcoming-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 1000,
+      "capacitySource": "https://www.thefoundrytorquay.com/about/",
+      "capacityNote": "Operator lists 1,000 for the Foundry. Not Arena Torquay, which has a different address; confirm sale configuration."
     },
     {
       "id": "truro-hall-for-cornwall",
@@ -51133,7 +51169,10 @@
         "lng": -5.050651,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1254,
+      "capacitySource": "https://www.hallforcornwall.co.uk/technical-hire/",
+      "capacityNote": "Cinema/theatre-style seating: operator lists 1,254 seats. Standing/hybrid configurations are separate."
     },
     {
       "id": "warrington-the-old-market-square-warrington",
@@ -54287,7 +54326,10 @@
         "url": "https://www.visitexeter.com/whats-on/the-blockheads-p4071123",
         "note": "The Blockheads touring concert listing.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://visitmiddevon.co.uk/listing/tiverton-community-arts-theatre/",
+      "capacityNote": "Local tourism listing gives 300 seats in the community theatre; confirm precise event allocation."
     },
     {
       "id": "northallerton-pealie-s-barn",
