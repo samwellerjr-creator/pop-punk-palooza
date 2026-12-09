@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -4068,7 +4068,10 @@
         "lng": -0.974363,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 600,
+      "capacitySource": "https://www.oh.themjrgroup.com/venues/",
+      "capacityNote": "Operator group publishes 600 for SUB89; standing concert layout and stage dimensions not specified. Venue also programmes club nights."
     },
     {
       "id": "aldershot-west-end-centre",
@@ -5798,7 +5801,10 @@
         "production": "Music Room has stage, sound and lighting. Confirm stage dimensions and Music Room capacity.",
         "url": "https://thewinchestergate.com/our-spaces/",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 30,
+      "capacitySource": "https://thewinchestergate.com/our-spaces/",
+      "capacityNote": "30 in the main indoor bar only, where the venue lists acoustic gigs and open mics. Not the capacity of The Tent, which is separate and remains unverified for full bands."
     },
     {
       "id": "eastleigh-the-point",
@@ -7197,7 +7203,10 @@
         "lng": -0.966623,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 50,
+      "capacitySource": "https://www.risingsunartscentre.org/events/diy-pride-now-diy-anti-corporate-hootenanny",
+      "capacityNote": "Venue published a 50-person whole-building limit in its 2025 event guidance, consistent with its earlier operating plan. Not a standing gig ticket allocation; check that separately."
     },
     {
       "id": "reading-south-street-arts-centre",
@@ -7233,7 +7242,10 @@
         "lng": -0.966277,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 140,
+      "capacitySource": "https://whatsonreading.com/venues/south-street/venue-hire/technical-information",
+      "capacityNote": "Existing Main Theatre: 140 seats with 9.15 × 4 m performance area, or 110 raked seats with a deeper 9.15 × 6 m layout. Excludes the proposed Hexagon studio; band staging and booking not confirmed."
     },
     {
       "id": "maidenhead-norden-farm-centre-for-the-arts",
@@ -7275,7 +7287,10 @@
         "lng": -0.746392,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 238,
+      "capacitySource": "https://norden.farm/pages/courtyard-theatre",
+      "capacityNote": "Operator's dedicated Courtyard Theatre hire page lists up to 238 seated; other flexible configurations and the Studio Theatre are separate."
     },
     {
       "id": "newbury-arlington-arts-centre",
@@ -7289,7 +7304,10 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Arlington%20Arts%20Centre%20Newbury%20UK%20live%20music%20upcoming%20events",
       "county": "Berkshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 380,
+      "capacitySource": "https://arlington-arts.com/theatre-hire-event-information/",
+      "capacityNote": "Operator hire form lists 130 seated plus 250 standing for the mixed auditorium layout; 230 seated normally or 250 with Row AA. Do not interpret 380 as all standing."
     },
     {
       "id": "bracknell-south-hill-park-arts-centre",
@@ -7328,7 +7346,10 @@
         "lng": -0.749974,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 325,
+      "capacitySource": "https://www.southhillpark.org.uk/hire-us/community-hire/",
+      "capacityNote": "325 seats in the Wilde Theatre. The Cellar Bar is a separate live-band space with an in-house PA; operator quotes 100 for private functions and 120 for community hires. Confirm layout before quoting that room."
     },
     {
       "id": "guildford-the-holroyd-arms",
