@@ -5128,6 +5128,114 @@
           "southCoastWithCapacity": 80
         },
         "notes": "Wiltshire and Gloucestershire sweep. The Pump is a credible grassroots lead, but its published 3 m × 2 m stage makes a conventional seven-piece setup doubtful without an agreed alternative. Technical spec: https://thepumptrowbridge.co.uk/technical-spec/. Four existing UK pins updated; The Pump remains unmapped pending P11 verification. Next P9 pass should include a targeted South Coast stage-and-PA sweep for seven-piece fit rather than treating capacity alone as a booking signal."
+      },
+      {
+        "id": "room-technical-03",
+        "date": "2026-12-09",
+        "roomsReviewed": 10,
+        "roomsWithPublishedDimensions": 4,
+        "roomsWithNewlyVerifiedDimensions": 3,
+        "roomsWithConfirmedSevenPieceFit": 0,
+        "rooms": [
+          {
+            "venueId": "southampton-enginerooms",
+            "room": "Main room",
+            "stageMetres": {
+              "width": 7.3,
+              "depth": 4.8,
+              "height": 0.9,
+              "clearance": 2.4
+            },
+            "housePA": "NEXO Alpha; Yamaha DM7C front of house; 48-channel passive split.",
+            "monitorMixes": 8,
+            "standingCapacityOptions": [
+              500,
+              860
+            ],
+            "seatedCapacity": 350,
+            "source": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/engine-rooms/specs/Live%20shows%20tech%20spec.pdf",
+            "nextCheck": "Good technical candidate for a larger support bill; confirm the event layout, guest allocation, and usable stage with headliner backline. Published pack has a separate reference to 800 for hire and the directory retains its existing figure pending reconciliation."
+          },
+          {
+            "venueId": "southampton-the-1865",
+            "room": "Main room",
+            "stageMetres": {
+              "width": 7,
+              "depth": 3.5,
+              "height": 1,
+              "clearance": 2.5
+            },
+            "housePA": "Midas Pro2 and DL251; house sound and lighting technicians listed in standard hire.",
+            "source": "https://www.the1865.live/_files/ugd/9db9b5_582ebdcdb5184ef48e1438e984abd78a.pdf#page=8",
+            "capacitySource": "https://www.the1865.live/_files/ugd/9db9b5_582ebdcdb5184ef48e1438e984abd78a.pdf#page=3",
+            "nextCheck": "Venue pack lists 800+ standing with balcony or 500+ without. Larger support candidate; confirm stage left after headliner setup and horn monitor mixes."
+          },
+          {
+            "venueId": "aldershot-west-end-centre",
+            "room": "Theatre",
+            "stageMetres": {
+              "width": 7.3,
+              "depth": 3.6,
+              "frontWidth": 4.8
+            },
+            "housePA": "3 kW Court Acoustic system, Midas Verona 40-channel desk, four monitor sends in published spec.",
+            "monitorMixes": 4,
+            "source": "https://www.westendcentre.co.uk/sites/westend/files/HCT001_WEC%20SPECS_PA.pdf#page=2",
+            "nextCheck": "Irregular stage narrows at the front and has a drum riser. Check current kit and share the seven-piece stage plot if a Friday/Saturday slot is available."
+          },
+          {
+            "venueId": "southampton-the-joiners",
+            "room": "Main room",
+            "stageMetres": {
+              "width": 6.71,
+              "depth": 2.74
+            },
+            "stageInputs": 24,
+            "source": "https://joiners.vticket.co.uk/article.php/5/joiners-tech-spec-2024/ba3fc863a6ea2a9a055e5d55b220cfa1",
+            "nextCheck": "Carried forward from capacity-first-08; source not reachable on this recheck. Shallow stage: confirm clear depth once the touring kit is in place. No support slot verified."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-the-wedgewood-rooms",
+            "room": "Main room",
+            "source": "https://www.wedgewood-rooms.co.uk/posts/tech-specs",
+            "nextCheck": "Operator posts separate main-room tech and lighting PDFs; drive links did not return document contents. Do not transfer measurements from the Edge."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-edge-of-the-wedge",
+            "room": "Edge",
+            "source": "https://www.wedgewood-rooms.co.uk/posts/tech-specs",
+            "nextCheck": "Room-specific PDF located, but access and stage dimensions remain unverified after retry. Keep the room in the shortlist only provisionally."
+          },
+          {
+            "venueId": "brighton-and-hove-daltons",
+            "room": "Main Stage",
+            "source": "https://www.daltonsbrighton.com/venue-brochure",
+            "nextCheck": "Operator brochure located. No reliable stage dimensions, input count or monitor mixes extracted; need usable footprint before assessing seven-piece fit."
+          },
+          {
+            "venueId": "isle-of-wight-strings-bar-venue",
+            "room": "Main room",
+            "standingCapacity": 300,
+            "source": "https://www.stringsbarandvenue.com/the-venue",
+            "nextCheck": "Operator confirms 300-capacity main room. Do not use measurements for other events promoted by Strings. Check latest PA and stage plan plus Friday/Saturday ferry logistics."
+          },
+          {
+            "venueId": "bournemouth-and-poole-chaplins-cellar-bar",
+            "room": "Cellar Bar",
+            "source": "https://www.chaplins-bar.co.uk/chaplins-1-1",
+            "nextCheck": "Operator confirms live stage but publishes no dimensions or monitor spec there. Use room-specific limits, not the wider site capacity."
+          },
+          {
+            "venueId": "bristol-exchange-basement",
+            "room": "Basement",
+            "standingCapacity": 100,
+            "housePA": "Venue hire confirms dedicated stage, PA and lights.",
+            "source": "https://exchangebristol.com/info/hire-the-venue/",
+            "accessSource": "https://exchangebristol.com/info/accessibility/",
+            "nextCheck": "Current hire page replaces 60 in room-technical-02 with the refurbished basement's 100 capacity. Narrow staircase; gear route and usable stage still need checking. Friday/Saturday only for WKJ."
+          }
+        ],
+        "notes": "The West End Centre is the most useful smaller room with newly verified measurements. Engine Rooms and The 1865 are technically promising for larger support bills, not automatic booking recommendations. The Joiners dimensions are retained from earlier verification. The public listings, maps and venue counts were not changed."
       }
     ],
     "previousQueue": {
