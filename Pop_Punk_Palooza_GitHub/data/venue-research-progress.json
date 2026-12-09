@@ -5758,6 +5758,111 @@
           "southCoastWithCapacity": 81
         },
         "notes": "East Kent capacity sweep. Five existing UK map pins updated; Dreamland Ballroom and Faith In Strangers remain unmapped for P11. Ramsgate and Where Else? aliases retained for P12. No outreach or availability checks."
+      },
+      {
+        "id": "room-technical-04",
+        "date": "2026-12-09",
+        "roomsReviewed": 12,
+        "roomsWithPublishedDimensions": 2,
+        "roomsWithNewlyVerifiedDimensions": 2,
+        "roomsWithConfirmedSevenPieceFit": 0,
+        "rooms": [
+          {
+            "venueId": "southampton-the-attic-southampton",
+            "room": "Main indoor stage",
+            "stageMetres": {
+              "width": 6,
+              "depth": 3.55,
+              "height": 0.2
+            },
+            "housePA": "Published pack lists Mackie front-of-house speakers and subwoofer, Behringer X32 Compact, 16-channel stage box and four wedges.",
+            "stageInputs": 16,
+            "standingCapacity": 200,
+            "seatedCapacity": 150,
+            "source": "https://theatticsouthampton.co.uk/pages/tech-spec",
+            "capacitySource": "https://theatticsouthampton.co.uk/pages/southampton-live-music-comedy-venue-hire-rental",
+            "nextCheck": "Promising local seven-piece candidate on footprint, not confirmed. Check clear depth with backline, whether additional channels and monitor mixes are available, and opportunity fit. Existing Totton Attic record is an alias candidate; preserve canonical capacity."
+          },
+          {
+            "venueId": "bournemouth-and-poole-lighthouse-poole",
+            "room": "Concert Hall",
+            "stageMetres": {
+              "width": 17.44,
+              "depth": 7.89
+            },
+            "seatedCapacity": 1476,
+            "source": "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf#page=2",
+            "capacitySource": "https://www.lighthousepoole.co.uk/venue/concert-hall/",
+            "nextCheck": "Published dimensions describe a platform configuration, not necessarily every concert setup. Keep the currently published 1,476 room figure. The older standing-layout numbers are not used as the default; larger touring support only, and hold the duplicate arts-centre record for P12."
+          },
+          {
+            "venueId": "southampton-the-loft",
+            "room": "Upstairs at The Social, Southampton",
+            "source": "https://musicinthecity.org/2026/venues",
+            "nextCheck": "Festival organiser independently specifies 300 upstairs. Keep separate from the other spaces at The Social and the unrelated Loft in Southsea. Booking platform lists 280 standing in its configuration table and a maximum of 300 in the description; confirm for the actual show."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-kola-basement",
+            "room": "KOLA Basement",
+            "source": "https://audio-feed.co.uk/our-work/kola-portsmouth/",
+            "nextCheck": "Installer confirms managed system and live bands, not room capacity or stage footprint. Secondary references conflict and may refer to different rooms. Preserve both IDs pending room identity checks; do not copy a figure between them."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-the-loft",
+            "room": "Above The Kings, Southsea",
+            "source": "https://theloftsouthsea.co.uk/private-hire/",
+            "nextCheck": "Operator hire page confirms 39 Albert Road, PO5 2SE. Existing directory postcode is PO5 4LR; carry correction to P11. No official capacity or dimensions verified."
+          },
+          {
+            "venueId": "alton-the-lounge-bar",
+            "room": "Alton Community Centre",
+            "source": "https://www.altoncomcen.org.uk/community/alton-community-centre-6213/the-lounge-bar/",
+            "nextCheck": "Operator confirms original bands; main hall is separate, so do not borrow its figure. Live bar dimensions and capacity not published on this page."
+          },
+          {
+            "venueId": "southampton-the-social",
+            "room": "Venue complex",
+            "source": "https://www.tagvenue.com/venues/southampton/58731/the-social-4",
+            "nextCheck": "Listing distinguishes the 80-standing private Absolut Lounge from the larger upstairs Loft. Do not copy numbers to an unspecified bar or claim the small hire space is an originals booking route."
+          },
+          {
+            "venueId": "southampton-suburbia",
+            "room": "Live room",
+            "source": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/",
+            "nextCheck": "Public live listings found; no venue-published layout or room capacity verified."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-staggeringly-good-brewery",
+            "room": "Taproom",
+            "source": "https://www.staggeringlygood.com/taproom/",
+            "nextCheck": "Current operator taproom page not a capacity source; do not use figures about the prior House of Rapture or assume a festival-space layout."
+          },
+          {
+            "venueId": "aldershot-tracks",
+            "room": "Live pub room",
+            "source": "https://tracksaldershot.co.uk/",
+            "nextCheck": "No published usable stage footprint or room capacity verified; whole-pub reports are not a concert configuration."
+          },
+          {
+            "venueId": "southampton-the-platform-tavern",
+            "room": "Pub live area",
+            "source": "https://www.platformtavern.com/",
+            "nextCheck": "Official live music listing found; do not treat a restaurant dining-room capacity as a gig figure."
+          },
+          {
+            "venueId": "fleet-propaganda-music-canteen",
+            "room": "Fleet Road",
+            "source": "https://forfleetssake.co.uk/fleet-pub-calls-time-as-propaganda-bows-out-after-twenty-years-fleet-hampshire/",
+            "nextCheck": "Local reporting indicates closure; reconcile with operator and current premises evidence in P12 before removing or archiving the record."
+          }
+        ],
+        "coverage": {
+          "total": 1425,
+          "withCapacity": 275,
+          "southCoast": 141,
+          "southCoastWithCapacity": 81
+        },
+        "notes": "P9 South Coast room-specification sweep. Attic and Lighthouse have two newly documented footprints on already-counted venue IDs. No audience capacity or pin changes, no duplicate/closure updates before P11–P12, no outreach. The Attic is the strongest smaller-room follow-up from this pass; fit and availability are unconfirmed."
       }
     ],
     "previousQueue": {
