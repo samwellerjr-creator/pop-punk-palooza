@@ -6578,6 +6578,107 @@
           "southCoastWithCapacity": 81
         },
         "notes": "Tyne & Wear room-capacity pass. Updated two existing map pins; eight newly sized venues without coordinates remain for P11. The Cluny 2, Lubber Fiend, Globe and Pop Recs are leads for programming and stage checks, not availability. No event cards, bookings, outreach, or alias merges changed."
+      },
+      {
+        "id": "capacity-first-25",
+        "date": "2026-12-10",
+        "venuesReviewed": 15,
+        "capacitiesAdded": [
+          {
+            "venueId": "norwich-the-waterfront",
+            "capacity": 700,
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "note": "UEASU main room maximum, not the separate upstairs Studio."
+          },
+          {
+            "venueId": "norwich-the-waterfront-studio",
+            "capacity": 200,
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "note": "Separate upstairs room, up to 200 standing or about 60 theatre-style; TicketWeb also lists 200."
+          },
+          {
+            "venueId": "norwich-the-nick-rayns-lcr-uea",
+            "capacity": 1550,
+            "url": "https://www.ueasu.org/union/",
+            "note": "UEASU's published venue figure; private standing reception configuration is separately capped at 1,075."
+          },
+          {
+            "venueId": "norwich-b2-the-brickmakers",
+            "capacity": 150,
+            "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+            "note": "Separate B2 room standing limit includes staff and bands. Operator tech spec lists an 8 × 4.15 m stage; disregard historic 200 figure."
+          },
+          {
+            "venueId": "cambridge-the-junction",
+            "capacity": 850,
+            "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+            "note": "J1 standing gig capacity; 1,150 is the club layout. J2 is a separate room: 220 seated or 350 standing."
+          },
+          {
+            "venueId": "cambridge-the-six-six-bar",
+            "capacity": 160,
+            "url": "https://www.thesixsixbars.com/venue-hire",
+            "note": "Operator's hire and production specification; separate FAQ advertises 180 without a layout, so confirm per show."
+          },
+          {
+            "venueId": "ipswich-the-smokehouse",
+            "capacity": 70,
+            "url": "https://www.brightenthecorners.co.uk/the-smokehouse",
+            "note": "Operator advertises 70; production pack confirms 70 sellable, 88 including staff and performers."
+          },
+          {
+            "venueId": "ipswich-corn-exchange-ipswich",
+            "capacity": 850,
+            "url": "https://ipswichtheatres.co.uk/about-us/venue-hire/",
+            "note": "Grand Hall standing floor; optional 176 seats on the balcony bring the combined layout to 1,026."
+          },
+          {
+            "venueId": "colchester-colchester-arts-centre",
+            "capacity": 400,
+            "url": "https://colchesterartscentre.com/hire-our-venue/",
+            "note": "Operator's all-standing show layout with artist on stage; seated layout is separate."
+          },
+          {
+            "venueId": "peterborough-the-met-lounge",
+            "capacity": 200,
+            "url": "https://www.discoverpeterborough.co.uk/entertainment-and-nightlife/met-lounge/",
+            "note": "Local destination body's published live-room figure for 59 Bridge Street; operator ticket limit not separately confirmed."
+          }
+        ],
+        "pending": [
+          {
+            "venueId": "norwich-the-adrian-flux-waterfront",
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "note": "Existing generic map record cites a Studio directory URL but holds main-room event evidence. Keep unassigned until P12 resolves the source-to-room mapping."
+          },
+          {
+            "venueId": "cambridge-cambridge-junction",
+            "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+            "note": "Probable duplicate umbrella lead; J1 figure recorded only on the geocoded The Junction row. P12 to resolve J1/J2 provenance."
+          },
+          {
+            "venueId": "norwich-b2-at-the-brickmakers",
+            "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+            "note": "Duplicate candidate; B2 figure recorded only on the geocoded B2 @ The Brickmakers row."
+          },
+          {
+            "venueId": "peterborough-the-cresset",
+            "url": "https://www.cresset.co.uk/wp-content/uploads/2024/06/Room-Spec-Sovereign-Studio-2.pdf-2.pdf#page=1",
+            "note": "Operator PDF shows 1,000 standing and later event press quotes 1,400; current layout needs operator documentation."
+          },
+          {
+            "venueId": "bury-st-edmunds-the-hunter-club",
+            "url": "https://gigxchange.app/gigs/venues/ipswich/bury-saint-edmunds/hunter-club-bury-st-edmunds",
+            "note": "Directory estimate of 120 not corroborated by an operator or production source."
+          }
+        ],
+        "coverage": {
+          "total": 1425,
+          "withCapacity": 353,
+          "southCoast": 141,
+          "southCoastWithCapacity": 81
+        },
+        "notes": "East of England room-capacity pass: Norfolk, Suffolk, Cambridgeshire and Essex. Updated 7 matching map pins; no new pins or room merges. B2 has an operator-published stage size and original-band hire programme; it is a lead, not an open booking. No event cards, outreach or deployment settings changed."
       }
     ],
     "previousQueue": {
