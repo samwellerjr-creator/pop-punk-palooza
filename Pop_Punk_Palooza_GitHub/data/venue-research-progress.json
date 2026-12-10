@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-09",
+  "updatedOn": "2026-12-10",
   "priority1": {
     "title": "Complete nationwide venue research",
     "status": "in-progress",
@@ -1576,7 +1576,7 @@
     }
   },
   "masterResearchPlan": {
-    "updatedOn": "2026-12-09",
+    "updatedOn": "2026-12-10",
     "baseline": {
       "venueLeads": 1286,
       "originalMusicEvidence": 110,
@@ -5960,6 +5960,101 @@
           "southCoastWithCapacity": 81
         },
         "notes": "Greater Manchester capacity sweep. 10 existing UK map pins updated; no new pins. Main Manchester Academy room remains unmapped for P11. Band on the Wall has published stage and PA specs at https://static.bandonthewall.org/app/uploads/2026/01/BOTW_ProductionInfo_2026.pdf#page=2. The 80-capacity Castle Hotel and Eagle Inn are grassroots leads; stage fit and availability are not established. No outreach."
+      },
+      {
+        "id": "capacity-first-19",
+        "date": "2026-12-10",
+        "venuesReviewed": 14,
+        "capacitiesAdded": [
+          {
+            "venueId": "liverpool-quarry",
+            "capacity": 250,
+            "url": "https://quarrysound.co.uk/about-us/",
+            "note": "Operator’s current Hardman Street DIY basement. Do not apply this figure to its former premises. Location remains queued for P11."
+          },
+          {
+            "venueId": "liverpool-the-arts-club",
+            "capacity": 320,
+            "url": "https://s3-eu-west-1.amazonaws.com/fatsoma-wp-public-3/uploads/sites/1664/2025/09/ARTSCLUB_DECK_v3_AUG25.pdf#page=2",
+            "note": "Existing source record is Loft-specific. Operator brochure gives 320 plus 30 guests for live gigs in the Loft, versus 520 plus 30 in the Theatre. Higher standing-hire figures are not live allocations."
+          },
+          {
+            "venueId": "liverpool-the-kazimier-stockroom",
+            "capacity": 100,
+            "url": "https://www.invisiblewindfactory.com/stockroom/",
+            "note": "Operator gives 100 for the separate Seel Street Stockroom, entered via Kazimier Garden. Not the garden or Regent Road factory."
+          },
+          {
+            "venueId": "liverpool-the-cavern-club",
+            "capacity": 320,
+            "url": "https://www.cavernclub.com/the-cavern-club-liverpool/hire-the-cavern/",
+            "note": "Live Lounge only, 320 fully standing, 200–250 mixed, or 120 fully seated. Operator specifies private hire Sunday to Thursday; no Friday/Saturday availability inferred."
+          },
+          {
+            "venueId": "liverpool-camp-and-furnace",
+            "capacity": 1200,
+            "url": "https://campandfurnace.com/",
+            "note": "Operator advertises two 1,200-capacity rooms; this is the stated per-room figure, not the combined building capacity or a guaranteed gig allocation."
+          },
+          {
+            "venueId": "liverpool-hangar-34",
+            "capacity": 700,
+            "url": "https://liveathangar34.co.uk/about",
+            "note": "Operator’s warehouse live room figure and published CODA system. Stage dimensions not verified."
+          },
+          {
+            "venueId": "liverpool-invisible-wind-factory",
+            "capacity": 1300,
+            "url": "https://www.invisiblewindfactory.com/hires/invisible-wind-factory/",
+            "note": "Operator’s main factory room hire figure, not Substation, Factory Garden, Rollerdrome or Stockroom. Published overall room measurements do not establish stage dimensions."
+          },
+          {
+            "venueId": "liverpool-jacaranda-baltic",
+            "capacity": 400,
+            "url": "https://www.jacarandarecords.com/news/liverpools-iconic-jacaranda-announces-new-record-store-and-400-capacity-performance-space-in-the-baltic-triangle",
+            "note": "Operator’s Baltic performance space figure, corroborated by current ticket listings. Separate from the original Slater Street Jacaranda and former Phase One."
+          },
+          {
+            "venueId": "liverpool-liverpool-olympia",
+            "capacity": 1917,
+            "url": "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/Liverpool-Olympia-Venue-Info-and-Tech-Specs-May-2025.pdf#page=2",
+            "note": "Venue tech pack gives 1,917 mixed standing and seating plus a separate 30 standing guests. Stalls standing alone is 1,200. Operator hire page states over 1,900 mixed."
+          }
+        ],
+        "pending": [
+          {
+            "venueId": "liverpool-the-zanzibar",
+            "url": "https://www.clickliverpool.com/news/60852-iconic-liverpool-venue-the-zanzibar-to-close/",
+            "note": "Closure reported and later replacement reported. Keep historical capacity out of the current record; verify current premises and operator evidence for P12 before archiving."
+          },
+          {
+            "venueId": "liverpool-ebgbs",
+            "url": "https://crescat.io/venues/heebie-jeebies-ebgbs",
+            "note": "Reported as the renamed Tunnel basement in Heebie Jeebies. Carry the room-versus-parent relationship and renamed identity to P12; no reliable operator capacity added."
+          },
+          {
+            "venueId": "liverpool-district",
+            "url": "https://crescat.io/venues/district",
+            "note": "Third-party hire listing covers the whole site including terrace. No sourced individual live-room capacity verified; no figure added."
+          },
+          {
+            "venueId": "liverpool-the-shipping-forecast",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/The-Hold-The-Shipping-Forecast/",
+            "note": "The Hold is the basement room; conflicting secondary figures and other hire configurations do not establish operator concert capacity."
+          },
+          {
+            "venueId": "liverpool-the-jacaranda",
+            "url": "https://www.jacarandarecords.com/thejacclub",
+            "note": "Official site identifies the Slater Street room but does not substantiate ticketing-directory capacity. Do not borrow the Baltic figure."
+          }
+        ],
+        "coverage": {
+          "total": 1425,
+          "withCapacity": 295,
+          "southCoast": 141,
+          "southCoastWithCapacity": 81
+        },
+        "notes": "Liverpool room-capacity pass, eight existing UK pins refreshed. QUARRY remains unmapped for P11; Zanzibar status and the Tunnel/EBGBS relationship stay queued for P12. No event cards, room identities or outreach changed. Capacities do not verify stage fit or weekend availability."
       }
     ],
     "previousQueue": {
