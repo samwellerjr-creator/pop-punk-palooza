@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -23470,7 +23470,10 @@
         "theatre",
         "comedy"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "capacity": 500,
+      "capacitySource": "https://www.pontio.co.uk/en/your-visit/the-centre",
+      "capacityNote": "Theatr Bryn Terfel: 500 standing for gigs, 450 in the traditional theatre layout. Studio is separate and holds up to 120."
     },
     {
       "id": "bethesda-neuadd-ogwen",
@@ -27781,7 +27784,10 @@
         "lng": -4.063265,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 400,
+      "capacitySource": "https://neuaddogwen.com/en/venue-spec/",
+      "capacityNote": "Main Theatre in Bethesda: 400 standing or 200 seated on the operator's spec."
     },
     {
       "id": "barnsley-the-lamproom-theatre",
@@ -52247,7 +52253,10 @@
         "lng": -2.990831,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 109,
+      "capacitySource": "https://www.typawb.wales/venue-hire/",
+      "capacityNote": "Named Performance Space: up to 109 theatre-style seats. Its standing layout and the separate Flexible Space have no published limit on the hire page."
     },
     {
       "id": "wrexham-william-aston-hall",
@@ -52286,7 +52295,10 @@
         "lng": -3.006109,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1200,
+      "capacitySource": "https://williamastonwrexham.com/about/about-us",
+      "capacityNote": "Operator lists 1,200 standing or up to 880 seated in the concert hall."
     },
     {
       "id": "yeovil-westlands-entertainment-venue",
@@ -54904,7 +54916,10 @@
         "url": "https://www.devalencepavilion.com/",
         "note": "Live music hire venue; original-band calendar still needed.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 700,
+      "capacitySource": "https://www.devalencepavilion.com/",
+      "capacityNote": "Operator lists up to 700 guests at the venue; configuration and sellable concert allocation vary by event. Main hall has a stage and AV."
     },
     {
       "id": "skegness-the-hive",
@@ -60829,7 +60844,10 @@
         "note": "downcast advertised for 2027-04-10; listing not proof of event occurrence.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 100,
+      "capacitySource": "https://static1.squarespace.com/static/679a358f3252176c7392f9e0/t/6925d8d2b3e0782f1b88bd51/1764088018222/CANOPI%2BHIRE%2BPACK.pdf#page=2",
+      "capacityNote": "Operator hire pack: The Venue room holds 100 standing, 50–60 theatre-style or 30–40 cabaret. Stage is 4.8 × 2.5 m; PA and sound equipment listed. Seven-piece fit unconfirmed."
     },
     {
       "id": "wingham-the-anchor",
