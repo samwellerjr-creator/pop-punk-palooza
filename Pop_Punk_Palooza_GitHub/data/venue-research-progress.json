@@ -1650,7 +1650,7 @@
       {
         "id": "P12",
         "title": "Remove duplicates and closed/unsuitable venues",
-        "status": "in-progress; confirmed permanent closures checked first; aliases and suitability outstanding"
+        "status": "in-progress; first closures and identity batches complete; remaining aliases and suitability verification outstanding"
       },
       {
         "id": "P13",
@@ -7156,6 +7156,129 @@
           "southCoastWithCapacity": 83
         },
         "notes": "Sam prioritised retiring confirmed permanent closures before researching them further. Preserved full records and sources in archivedVenues. Removed five UK guide rows, one South Coast row and one national pin; no unrelated changes or manual deploy."
+      },
+      {
+        "id": "venue-identity-01",
+        "date": "2026-12-11",
+        "merged": [
+          {
+            "canonicalVenueId": "bristol-the-croft",
+            "venueId": "bristol-crofters-rights",
+            "url": "https://www.thecroftbristol.co.uk/about-us",
+            "note": "The operator confirms the Crofters Rights premises reopened as The Croft; historical gigs are not evidence of current booking availability."
+          },
+          {
+            "canonicalVenueId": "brighton-and-hove-the-prince-albert",
+            "venueId": "brighton-and-hove-the-prince-albert-brighton",
+            "url": "https://princealbertbrighton.co.uk/contact-us/",
+            "note": "Same Brighton venue at 48 Trafalgar Street. The Stroud pub is unrelated."
+          },
+          {
+            "canonicalVenueId": "stroud-prince-albert-inn",
+            "venueId": "stroud-the-prince-albert",
+            "url": "https://www.theprincealbertstroud.co.uk/hours-contact",
+            "note": "Same Stroud venue on Rodborough Hill, distinct from Brighton."
+          },
+          {
+            "canonicalVenueId": "london-the-underworld-camden",
+            "venueId": "london-underworld",
+            "url": "https://www.theunderworldcamden.co.uk/about/",
+            "note": "Same Camden venue. Official address replaces the import’s incorrect postcode; preserve location and historical sources."
+          },
+          {
+            "canonicalVenueId": "cheltenham-the-frog-fiddle",
+            "venueId": "cheltenham-frog-and-fiddle",
+            "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/",
+            "note": "Same Cheltenham pub and live music venue; both names refer to the same booking lead."
+          },
+          {
+            "canonicalVenueId": "bradford-nightrain",
+            "venueId": "bradford-night-train-bradford",
+            "url": "https://nightrain.co.uk/contact/",
+            "note": "Same Bradford venue at Queensgate, verified by operator and matching location."
+          },
+          {
+            "canonicalVenueId": "bristol-trinity-arts-centre",
+            "venueId": "bristol-trinity-center",
+            "url": "https://www.trinitybristol.org.uk/contact",
+            "note": "Same Trinity Centre venue on Trinity Road. Do not infer the capacity of every room."
+          },
+          {
+            "canonicalVenueId": "newport-le-pub",
+            "venueId": "newport-le-public-space",
+            "url": "https://www.lepublicspace.co.uk/info-for-promoters",
+            "note": "Same premises and gig room. Prefer operator’s 100-person figure; alternative 140 from the Musicians’ Union remains in evidence and is not a saleable allocation."
+          },
+          {
+            "canonicalVenueId": "luton-hat-factory-arts-centre",
+            "venueId": "luton-luton-hat-factory",
+            "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
+            "note": "Same arts centre; does not collapse individually named hire spaces."
+          },
+          {
+            "canonicalVenueId": "ballymena-ballymena-braid-arts-centre",
+            "venueId": "ballymena-braid-arts-centre",
+            "url": "https://www.midandeastantrim.gov.uk/article/1824/Tourist--arts-facilities",
+            "note": "Same arts centre at The Braid, not an independently identified second room."
+          },
+          {
+            "canonicalVenueId": "darlington-the-forum-music-centre",
+            "venueId": "darlington-forum-music-studios",
+            "url": "https://theforumonline.co.uk/about/about",
+            "note": "Forum Music Studios is the operator/organisation at the Forum; the rehearsal studios are not additional concert venues."
+          },
+          {
+            "canonicalVenueId": "norwich-the-adrian-flux-waterfront",
+            "venueId": "norwich-the-waterfront",
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "note": "These records refer to the main room/site; the separate upstairs Waterfront Studio remains a distinct booking lead. The imported source with Studio in its URL is not proof of main-room capacity."
+          },
+          {
+            "canonicalVenueId": "york-the-york-vaults",
+            "venueId": "york-the-victoria-vaults",
+            "url": "https://camra.org.uk/pubs/york-vaults-york-123467",
+            "note": "Same venue at 47–49 Nunnery Lane. Closed long-term, future uncertain; not booking-ready and not marked permanently closed."
+          }
+        ],
+        "renamed": [
+          {
+            "venueId": "dundee-church-dundee",
+            "name": "Music Hall Dundee",
+            "url": "https://musichalldundee.com/venue-hire/",
+            "note": "The Ward Road premises now operate as Music Hall Dundee. Historic Church promoter activity at other sites is not this venue."
+          },
+          {
+            "venueId": "sheffield-green-room-bar",
+            "name": "WaterBear Green Room",
+            "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+            "note": "WaterBear confirms it took over and refurbished the same venue, which is available for external live music bookings."
+          }
+        ],
+        "keptSeparate": [
+          {
+            "venueIds": [
+              "portsmouth-and-southsea-the-wedgewood-rooms",
+              "portsmouth-and-southsea-edge-of-the-wedge"
+            ],
+            "url": "https://www.wedgewood-rooms.co.uk/hire",
+            "note": "Distinct bookable rooms."
+          },
+          {
+            "venueIds": [
+              "norwich-the-adrian-flux-waterfront",
+              "norwich-the-waterfront-studio"
+            ],
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "note": "Distinct main room and upstairs Studio; 700 and 200 respectively."
+          }
+        ],
+        "coverage": {
+          "total": 1407,
+          "withCapacity": 380,
+          "southCoast": 139,
+          "southCoastWithCapacity": 83
+        },
+        "notes": "Merged 13 duplicates and refreshed 2 renamed venues; preserved old IDs and evidence. Removed 12 national rows and 1 South Coast rows; no manual deploy or outreach."
       }
     ],
     "previousQueue": {
