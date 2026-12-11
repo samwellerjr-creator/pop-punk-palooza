@@ -25003,10 +25003,22 @@
           "kind": "venue",
           "url": "https://themashhouse.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "venue",
+          "url": "https://themashhouse.co.uk/about-us/",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://themashhouse.co.uk/event/happydaze/",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Mash House Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Mash%20House%20Edinburgh%20UK%20live%20music%20upcoming%20events",
       "county": "City of Edinburgh",
@@ -25023,6 +25035,15 @@
         "lng": -3.187703,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 230,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/the-mash-house",
+      "capacityNote": "Unconfirmed standing estimate for the main live room. The operator lists 230 for live shows versus 350 for club shows, but does not explicitly label the 230 layout standing.",
+      "originalMusicEvidence": {
+        "url": "https://themashhouse.co.uk/event/happydaze/",
+        "note": "Happydaze, 13 March 2027, is listed by the venue as original pop-punk.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -25077,7 +25098,13 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://thevoodoorooms.com/private-hire/",
+        "note": "Operator identifies the Ballroom and Speakeasy as separate event rooms but does not list standing limits on the hire page; no generic capacity assigned.",
+        "checkedOn": "2026-12-11"
+      }
     },
     {
       "id": "edinburgh-the-liquid-room",
@@ -25085,13 +25112,41 @@
       "area": "Edinburgh",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.liquidroom.com/info",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tech.liquidroom.com/FILES/Tech_Spec%202026.pdf#page=4",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liquidroom.com/events/anthony-gomes",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Liquid Room Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Liquid%20Room%20Edinburgh%20UK%20live%20music%20upcoming%20events",
       "county": "City of Edinburgh",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "capacity": 650,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://tech.liquidroom.com/FILES/Tech_Spec%202026.pdf#page=4",
+      "capacityNote": "The 2026 production specification lists 650; the operator describes the room as predominantly standing. Do not use the larger figures circulated for club or hire layouts.",
+      "originalMusicEvidence": {
+        "url": "https://www.liquidroom.com/events/anthony-gomes",
+        "note": "The venue lists touring original blues-rock artist Anthony Gomes for 26 January 2027.",
+        "checkedOn": "2026-12-11"
+      }
     },
     {
       "id": "aberdeen-the-lemon-tree",
@@ -33542,10 +33597,22 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://leithdepot.com/assets/terms-conditions/Leith_Depot_Venue_Terms_Conditions.pdf#page=1",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/26804",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Leith Depot Bar Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EH6 5DT",
       "discoveryGenres": [
@@ -33593,7 +33660,16 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 65,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://leithdepot.com/assets/terms-conditions/Leith_Depot_Venue_Terms_Conditions.pdf#page=1",
+      "capacityNote": "Operator technical pack specifies 65 standing in the music room and 54 in rows. Whole-premises capacity is separate. The same pack describes a stage area of 2 × 4 m.",
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/26804",
+        "note": "Promoter ticket page verifies the 9 January 2027 afternoon bill at Leith Depot, including Cuttings and M Allan. Do not infer other festival stops from older listings.",
+        "checkedOn": "2026-12-11"
+      }
     },
     {
       "id": "edinburgh-malones-edinburgh",
@@ -33797,6 +33873,12 @@
         "lng": -3.182171,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://www.summerhall.co.uk/wp-content/uploads/2021/12/Summerhall-Fringe-Information-Pack-2022.pdf#page=12",
+        "note": "The historical 450 standing figure is specific to the Dissection Room, not the multi-room Summerhall record; current equivalent standing configuration was not verified.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -34166,6 +34248,24 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.eusa.ed.ac.uk/eatdrinkshop/findaspace/weeredbar",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.napierstudents.com/pageassets/aboutensa/whereisnsabased/NAPIER_Student_Venues_Brochure_A4_Landscape_18_SEP_2025.pdf#page=10",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/The-Wee-Red-Bar/The-Oozes--The-wee-red-bar/43184435/",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Wee Red Bar Edinburgh UK",
@@ -34205,6 +34305,17 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 200,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.napierstudents.com/pageassets/aboutensa/whereisnsabased/NAPIER_Student_Venues_Brochure_A4_Landscape_18_SEP_2025.pdf#page=10",
+      "capacityNote": "Unconfirmed standing estimate from the student venues hire brochure’s 200-standing layout. EUSA’s separate public venue page gives 210 without specifying layout.",
+      "additionalOriginalMusicEvidence": [
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/The-Wee-Red-Bar/The-Oozes--The-wee-red-bar/43184435/",
+          "note": "The promoter ticket page lists an original punk bill at The Wee Red Bar on 25 January 2027, including Dandy Excretions, GABA Oolong and The Smooches.",
+          "checkedOn": "2026-12-11"
         }
       ]
     },
