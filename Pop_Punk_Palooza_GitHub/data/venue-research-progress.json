@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-12",
   "priority1": {
     "title": "Complete nationwide venue research",
     "status": "in-progress",
@@ -1576,7 +1576,7 @@
     }
   },
   "masterResearchPlan": {
-    "updatedOn": "2026-12-11",
+    "updatedOn": "2026-12-12",
     "baseline": {
       "venueLeads": 1286,
       "originalMusicEvidence": 110,
@@ -8426,6 +8426,48 @@
           "provisionalStanding": 45
         },
         "notes": "Added five sourced room capacities (three explicitly provisional) and five dated listings; two are clearly marked festival evidence. The Old Bus Depot and JT Soar figures lack verified standing layouts; Billy Bootleggers is a multiroom record. Preserved national and regional gig cards and did not contact venues or deploy manually."
+      },
+      {
+        "id": "capacity-first-48",
+        "date": "2026-12-12",
+        "area": "Sheffield",
+        "venuesReviewed": 8,
+        "capacitiesAdded": 5,
+        "confirmedStandingAdded": 0,
+        "provisionalStandingAdded": 5,
+        "originalBandListingsAdded": 5,
+        "pending": [
+          {
+            "venueId": "sheffield-the-washington",
+            "url": "https://thewashington.pub/events",
+            "note": "Operator event page and live booking checked; no credible room-specific standing figure located.",
+            "status": "reviewed-no-standing-figure",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "sheffield-green-room-bar",
+            "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+            "note": "New operator and 2026 licence; old directory estimate of 70 not carried across without current evidence.",
+            "status": "reviewed-no-standing-figure",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "sheffield-don-valley-bowl",
+            "url": "https://licensing.sheffield.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/11326/Detail?LIC_ID=430366",
+            "note": "Outdoor event limits vary by licensed setup; no reusable room figure.",
+            "status": "reviewed-no-standing-figure",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "coverage": {
+          "total": 1384,
+          "withCapacity": 450,
+          "southCoast": 135,
+          "sheffield": 30,
+          "confirmedStanding": 20,
+          "provisionalStanding": 50
+        },
+        "notes": "Five sourced unconfirmed standing estimates and five direct dated original-band listings. Disambiguated Network 3 and The Attikk, preserving IDs and locations. No gig cards, South Coast output, outreach or manual deployment changes."
       }
     ],
     "previousQueue": {
