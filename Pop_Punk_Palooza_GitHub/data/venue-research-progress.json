@@ -7678,6 +7678,69 @@
           "southCoastWithCapacity": 85
         },
         "notes": "South Coast verification priority: separate original-band programming/booking policy, room capacity, stage fit and availability. Updated capacity rows in both guides and Carlisle’s two map appearances, without adding pins or contacting venues. Original-booking evidence tracked separately."
+      },
+      {
+        "id": "capacity-first-35",
+        "date": "2026-12-11",
+        "venuesReviewed": 7,
+        "capacitiesAdded": [
+          {
+            "venueId": "bournemouth-and-poole-the-anvil",
+            "capacity": 120,
+            "url": "https://gigxchange.app/gigs/venues/bournemouth/the-anvil",
+            "note": "Unconfirmed standing estimate. GigXchange lists about 120 standing for the Bournemouth grassroots room; venue-operated figure not verified.",
+            "status": "unconfirmed-standing-estimate"
+          },
+          {
+            "venueId": "brighton-and-hove-chalk",
+            "capacity": 600,
+            "url": "https://gigxchange.app/gigs/venues/brighton/chalk",
+            "note": "Unconfirmed standing estimate. GigXchange labels about 600 standing. AXS lists 825 with flexible configuration but does not specify the same standing layout; use the explicitly standing estimate, not a venue-wide maximum.",
+            "status": "unconfirmed-standing-estimate"
+          },
+          {
+            "venueId": "southampton-suburbia",
+            "capacity": 200,
+            "url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Suburbia-Presents-Mark-Breeze--Support/43127377/",
+            "note": "Unconfirmed standing estimate. Venue-presented dancefloor event advertises a 200-capacity room; standing-format inference, not a confirmed live-band allocation. Other promoters cite 250.",
+            "status": "unconfirmed-standing-estimate"
+          },
+          {
+            "venueId": "portsmouth-and-southsea-the-loft",
+            "capacity": 120,
+            "url": "https://gigxchange.app/gigs/venues/portsmouth/the-loft-portsmouth",
+            "note": "Unconfirmed standing estimate. GigXchange gives about 120 standing for the upstairs Southsea room above the Kings pub. Not The Loft in Southampton.",
+            "status": "unconfirmed-standing-estimate"
+          }
+        ],
+        "confirmedStandingAdded": 0,
+        "provisionalStandingAdded": 4,
+        "pending": [
+          {
+            "venueId": "portsmouth-and-southsea-kola-basement",
+            "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/kola",
+            "note": "The same page describes conflicting 80/300/400 figures and multiple spaces. Do not equate basement, gig room and club without a room-specific source."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-staggeringly-good-brewery",
+            "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/staggeringly-good-brewery-portsmouth",
+            "note": "Approximate standing figure not clearly attributed to the live warehouse rather than taproom; no estimate attached yet."
+          },
+          {
+            "venueId": "eastbourne-printers-playhouse",
+            "url": "https://www.ppharts.co.uk/theatre",
+            "note": "Directory estimate not assigned to the theatre (directory separately says ask about theatre space); keep blank pending room attribution."
+          }
+        ],
+        "coverage": {
+          "total": 1392,
+          "withCapacity": 389,
+          "southCoast": 135,
+          "southCoastWithCapacity": 89,
+          "provisionalStanding": 4,
+          "southCoastProvisionalStanding": 4
+        },
+        "notes": "First provisional-standing pass under Sam’s new rule. All four estimates visibly labelled in both guide builds and any existing pins; no new pins, booked shows, outreach or manual deployment. Provisional labels counted separately; legacy numeric capacities may be mixed evidence."
       }
     ],
     "previousQueue": {
