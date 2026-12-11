@@ -1650,7 +1650,7 @@
       {
         "id": "P12",
         "title": "Remove duplicates and closed/unsuitable venues",
-        "status": "pending"
+        "status": "in-progress; confirmed permanent closures checked first; aliases and suitability outstanding"
       },
       {
         "id": "P13",
@@ -7090,6 +7090,72 @@
           "southCoastWithCapacity": 83
         },
         "notes": "Updated 2 existing national pins; no new pins, outreach or manual deployment."
+      },
+      {
+        "id": "closure-first-01",
+        "date": "2026-12-11",
+        "venuesReviewed": 9,
+        "archived": [
+          {
+            "venueId": "margate-where-else",
+            "url": "https://www.visitthanet.co.uk/attractions/where-else/",
+            "note": "Visit Thanet confirms permanent closure on 6 December 2026. Older cached event listings are not proof of reopening.",
+            "checkedOn": "2026-12-11"
+          },
+          {
+            "venueId": "horsham-the-rec-rooms",
+            "url": "https://www.visithorsham.co.uk/business/The-REC-Rooms",
+            "note": "Visit Horsham marks The Rec Rooms permanently closed. Horsham District Council also identifies the premises as the former Rec Rooms in its planning report.",
+            "checkedOn": "2026-12-11"
+          },
+          {
+            "venueId": "stroud-the-marshall-rooms",
+            "url": "https://www.hawkinswatton.co.uk/wp-content/uploads/2026/03/5e3733daeff2d8c26fc77421dd8dc36a.pdf",
+            "note": "The original operator ceased trading; the property agent markets 27A Nelson Street as a former nightclub, unoccupied for years. No active successor is assumed.",
+            "checkedOn": "2026-12-11"
+          },
+          {
+            "venueId": "sheffield-record-junkee",
+            "url": "https://www.thestar.co.uk/business/consumer/sheffield-shops-fiercely-independent-record-junkee-announces-closure-after-10-years-5454374",
+            "note": "Archive the original Earl Street shop and venue only. The Arundel Emporium venue is a separate existing lead and remains untouched.",
+            "checkedOn": "2026-12-11"
+          },
+          {
+            "venueId": "liverpool-the-zanzibar",
+            "url": "https://bondmediaagency.co.uk/press-releases/zanzibar-club-liverpool-to-relocate/",
+            "note": "Archive the Zanzibar at 43 Seel Street only. The operator announcement moved the band programme elsewhere, and that address now trades as McNasty’s; do not transfer booking details or presume programme continuity.",
+            "checkedOn": "2026-12-11"
+          }
+        ],
+        "pending": [
+          {
+            "venueId": "york-the-york-vaults",
+            "url": "https://camra.org.uk/pubs/york-vaults-york-123467",
+            "note": "Long-term closed, future uncertain. Do not mark permanent; reconcile Victoria Vaults alias separately."
+          },
+          {
+            "venueId": "dundee-church-dundee",
+            "url": "https://www.dundeecity.gov.uk/events/venue/1226",
+            "note": "Music Hall Dundee operates at the old Ward Road premises; reconcile venue ID and the promoter’s move as a rename/replacement, not a lost gig venue."
+          },
+          {
+            "venueId": "fleet-propaganda-music-canteen",
+            "url": "https://www.musiccanteen.co.uk/",
+            "note": "Closure reporting conflicts with operator reopening material and CAMRA trading listing. Leave unchanged until timing/current status is confirmed."
+          },
+          {
+            "venueId": "sheffield-green-room-bar",
+            "url": "https://www.thestar.co.uk/community/historic-sheffield-venue-to-begin-new-chapter-as-the-waterbear-greenroom-5606038",
+            "note": "Successor venue announced in the same premises; check identity, not a permanent closure."
+          }
+        ],
+        "coverage": {
+          "total": 1420,
+          "withCapacity": 381,
+          "southCoast": 140,
+          "southCoastWithCapacity": 83
+        },
+        "notes": "Sam prioritised retiring confirmed permanent closures before researching them further. Preserved full records and sources in archivedVenues. Removed five UK guide rows, one South Coast row and one national pin; no unrelated changes or manual deploy."
       }
     ],
     "previousQueue": {
