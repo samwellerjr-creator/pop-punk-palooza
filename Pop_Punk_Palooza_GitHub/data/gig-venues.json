@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -3554,7 +3554,17 @@
         "lng": -2.593479,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 400,
+      "capacitySource": "https://crescat.io/blog/bristols-top-ten-music-venues",
+      "capacityNote": "Unconfirmed standing estimate: up to 400 for live shows, consistent with Cvent's standing listing; excludes larger whole-venue club configurations.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "originalMusicEvidence": {
+        "url": "https://www.musicglue.com/gravytrain/events/2027-01-30-be-n-ce-the-lanes",
+        "note": "Promoter Gravy Train lists BE N!CE at The Lanes on Saturday 30 January 2027. Original punk bill; WKJ stage fit unverified.",
+        "checkedOn": "2026-12-11"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "bristol-electric-bristol",
@@ -3574,6 +3584,11 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://swxbristol.com/",
+          "initialAccess": "needs_follow_up"
         }
       ],
       "ticketSearch": "Electric Bristol Bristol",
@@ -3592,25 +3607,11 @@
         "lng": -2.59221,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
-      "id": "bristol-swx",
-      "name": "SWX",
-      "area": "Bristol",
-      "type": "club",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "venue",
-          "url": "https://swxbristol.com/",
-          "initialAccess": "needs_follow_up"
-        }
-      ],
-      "ticketSearch": "SWX Bristol",
-      "notes": "Initial URL check needs follow-up. Use venue-name matching and corroborate on an event-specific source.",
-      "county": "Bristol",
-      "nation": "England"
+      },
+      "capacity": 1050,
+      "capacitySource": "https://hirespace.com/Spaces/Bristol/308961/Electric-Bristol/Entire-Venue/Events",
+      "capacityNote": "Unconfirmed standing estimate: 1,050 in the cited hire configuration. Do not use the higher multi-room building figure for a gig.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "bristol-o2-academy-bristol",
@@ -9065,7 +9066,13 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Crown%20Bristol%20UK%20live%20music%20upcoming%20events",
       "county": "Bristol",
-      "nation": "England"
+      "nation": "England",
+      "capacityReview": {
+        "url": "https://www.thecrownbristol.co.uk/venue",
+        "note": "Operator confirms the All Saints Lane basement programme. Mixed seated/standing hire figure is not standing-only.",
+        "checkedOn": "2026-12-11",
+        "status": "reviewed-no-standing-figure"
+      }
     },
     {
       "id": "bristol-the-chelsea-inn",
@@ -9234,9 +9241,9 @@
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://evenitto.com/gb/en/organizers/death-or-glory-promotions",
-        "note": "Wonk Unit listed at this venue (2027-01-30).",
-        "checkedOn": "2026-12-08"
+        "url": "https://www.eventbrite.co.uk/e/wonk-unit-live-at-the-golden-lion-bristol-tickets-2002246761964",
+        "note": "Promoter Death or Glory lists Wonk Unit at 244 Gloucester Road, Saturday 30 January 2027; original punk and a relevant promoter route, not an invitation.",
+        "checkedOn": "2026-12-11"
       },
       "tourEvidence": [
         {
@@ -9253,7 +9260,13 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityReview": {
+        "url": "https://gigxchange.app/gigs/venues/bristol/the-golden-lion",
+        "note": "Original punk promoter listing verified; no credible published standing figure found.",
+        "checkedOn": "2026-12-11",
+        "status": "reviewed-no-standing-figure"
+      }
     },
     {
       "id": "bristol-the-full-moon-attic-bar",
@@ -9366,7 +9379,13 @@
           "status": "upcoming-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityReview": {
+        "url": "https://www.outertownfest.com/outertownvenues",
+        "note": "Festival confirms venue. A third-party general private hire figure does not identify the standing gig layout.",
+        "checkedOn": "2026-12-11",
+        "status": "reviewed-no-standing-figure"
+      }
     },
     {
       "id": "bristol-the-plough-inn",
@@ -9464,57 +9483,6 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       }
-    },
-    {
-      "id": "bristol-the-prospect-building",
-      "name": "The Prospect Building",
-      "area": "Bristol",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "promoter",
-          "url": "https://go.crosstownconcerts.com/",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        }
-      ],
-      "ticketSearch": "The Prospect Building Bristol UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "original-band-event-evidence",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Prospect%20Building%20Bristol%20UK%20live%20music%20upcoming%20events",
-      "county": "Bristol",
-      "nation": "England",
-      "promoterEvidence": [
-        {
-          "promoter": "Crosstown Concerts",
-          "url": "https://go.crosstownconcerts.com/",
-          "kind": "dated-original-band-event",
-          "artist": "Lambrini Girls",
-          "eventDate": "2027-03-05",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://go.crosstownconcerts.com/",
-        "note": "Lambrini Girls listed at The Prospect Building (2027-03-05).",
-        "checkedOn": "2026-12-08"
-      },
-      "tourEvidence": [
-        {
-          "artist": "The Bar Stool Preachers",
-          "eventDate": "2026-02-27",
-          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
-        }
-      ]
     },
     {
       "id": "cheltenham-the-frog-fiddle",
@@ -30154,7 +30122,21 @@
         "lng": -2.59309,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 80,
+      "capacitySource": "https://gigxchange.app/gigs/venues/bristol/mothers-ruin",
+      "capacityNote": "Unconfirmed standing estimate: 80 for the live room. Operator separately lists the 50-capacity Rathouse basement; don't substitute it for the band room.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "The Young Hearts / Gold Bloom",
+          "eventDate": "2020-02-19",
+          "kind": "historical-original-band-event",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/mothers-ruin/wed-19-feb-the-young-hearts-gold-bloom-58732",
+          "note": "Historical original pop-punk bill: The Young Hearts and Gold Bloom, 19 February 2020. Recent original-band suitability still to verify.",
+          "checkedOn": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "bristol-mr-wolfs",
@@ -30196,6 +30178,16 @@
         "lng": -2.594218,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 250,
+      "capacitySource": "https://gigxchange.app/gigs/venues/bristol/mr-wolfs",
+      "capacityNote": "Unconfirmed standing estimate: 250 at the St Nicholas Street live venue, not the separately hired rooftop. Stage dimensions and input list not verified.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingResearch": {
+        "url": "https://mrwolfs.com/faq/",
+        "note": "Direct live band submissions; confirm stage and inputs before considering this for the seven-piece.",
+        "checkedOn": "2026-12-11",
+        "email": "musicbookings@mrwolfs.com"
       }
     },
     {
@@ -30262,7 +30254,7 @@
     },
     {
       "id": "bristol-prospect-bristol",
-      "name": "Prospect (Bristol)",
+      "name": "The Prospect Building",
       "area": "Bristol",
       "county": "Bristol",
       "nation": "England",
@@ -30280,10 +30272,22 @@
           "kind": "venue",
           "url": "https://www.theprospectbuilding.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
-      "ticketSearch": "Prospect (Bristol) Bristol UK",
-      "verificationStatus": "research-lead",
+      "ticketSearch": "The Prospect Building Bristol",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "BS2 0SE",
       "discoveryGenres": [
@@ -30299,6 +30303,51 @@
         "lng": -2.573592,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Lambrini Girls",
+          "eventDate": "2027-03-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-02-27",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 3000,
+      "capacitySource": "https://www.theprospectbuilding.com/venue-hire",
+      "capacityNote": "Venue lists 3,000+ standing in Main Room with a 12 × 9.6 m stage. Crane is a separate room with up to 1,350 standing or 500 seated; check the room on individual event listings.",
+      "capacityStatus": "confirmed-standing",
+      "roomCapacities": [
+        {
+          "room": "Main Room",
+          "standing": 3000,
+          "standingQualifier": "3,000+",
+          "seated": 1000,
+          "stageWidthM": 12,
+          "stageDepthM": 9.6,
+          "url": "https://www.theprospectbuilding.com/venue-hire"
+        },
+        {
+          "room": "Crane",
+          "standing": 1350,
+          "seated": 500,
+          "url": "https://www.theprospectbuilding.com/venue-hire"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.theprospectbuilding.com/all-events/lambrini-girls",
+        "note": "Operator lists Lambrini Girls on 5 March 2027. Keep the venue and event-specific room capacity separate.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -62592,7 +62641,7 @@
       "towns": [
         {
           "name": "Bristol",
-          "venueCount": 45,
+          "venueCount": 43,
           "sourceRecordsReviewed": 80,
           "researchStatus": "source-reviewed; independent verification pending"
         }
@@ -68456,6 +68505,89 @@
       "mergeEvidence": {
         "url": "https://www.retromanchester.com/event/save-the-retro-bar-crowdfunder-campaign/",
         "note": "Both names refer to the former Retro Bar at 78 Sackville Street. Operator says trading at that site ended in 2025 and describes a hoped-for move. CAMRA lists the pub as closed long-term. No successor premises or current booking route verified.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "bristol-swx",
+      "name": "SWX",
+      "area": "Bristol",
+      "type": "club",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://swxbristol.com/",
+          "initialAccess": "needs_follow_up"
+        }
+      ],
+      "ticketSearch": "SWX Bristol",
+      "notes": "Initial URL check needs follow-up. Use venue-name matching and corroborate on an event-specific source.",
+      "county": "Bristol",
+      "nation": "England",
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "bristol-electric-bristol",
+      "mergeEvidence": {
+        "url": "https://electricbristol.com/events/doreen-doreen-2/",
+        "note": "Electric Bristol identifies SWX as its former name, not an additional room.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "bristol-the-prospect-building",
+      "name": "The Prospect Building",
+      "area": "Bristol",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://go.crosstownconcerts.com/",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Prospect Building Bristol UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "original-band-event-evidence",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Prospect%20Building%20Bristol%20UK%20live%20music%20upcoming%20events",
+      "county": "Bristol",
+      "nation": "England",
+      "promoterEvidence": [
+        {
+          "promoter": "Crosstown Concerts",
+          "url": "https://go.crosstownconcerts.com/",
+          "kind": "dated-original-band-event",
+          "artist": "Lambrini Girls",
+          "eventDate": "2027-03-05",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://go.crosstownconcerts.com/",
+        "note": "Lambrini Girls listed at The Prospect Building (2027-03-05).",
+        "checkedOn": "2026-12-08"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Bar Stool Preachers",
+          "eventDate": "2026-02-27",
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "bristol-prospect-bristol",
+      "mergeEvidence": {
+        "url": "https://www.theprospectbuilding.com/venue-hire",
+        "note": "Same 45 Feeder Road complex; retained the pinned record and moved historical promoter/band evidence; Main and Crane remain distinct configurations.",
         "checkedOn": "2026-12-11"
       }
     }
