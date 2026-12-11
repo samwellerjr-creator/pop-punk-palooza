@@ -181,6 +181,12 @@
       "sources": [
         {
           "kind": "venue",
+          "url": "https://joinerslive.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "venue",
           "url": "https://joiners.vticket.co.uk/",
           "initialAccess": "needs_follow_up"
         },
@@ -231,6 +237,18 @@
           "url": "https://gigvault.app/artists/random-hand",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/southampton/southampton-joiners",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://joinerslive.co.uk/",
+          "initialAccess": "pending"
         }
       ],
       "ticketSearch": "The Joiners Southampton",
@@ -316,7 +334,22 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://joinerslive.co.uk/",
+          "note": "Operator confirms both names refer to The Joiners at 141 St Mary Street. Preserve existing postcode, pin and gig evidence on canonical ID.",
+          "checkedOn": "2026-12-11"
+        }
+      ],
+      "aliases": [
+        "Southampton Joiners"
+      ],
+      "mergedVenueIds": [
+        "southampton-southampton-joiners"
+      ],
+      "address": "141 St Mary Street",
+      "postcode": "SO14 1NS"
     },
     {
       "id": "southampton-enginerooms",
@@ -1659,8 +1692,21 @@
       "sources": [
         {
           "kind": "venue",
+          "url": "https://www.lighthousepoole.co.uk/visit-us/our-spaces/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "venue",
           "url": "https://www.lighthousepoole.co.uk/whats-on/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/bournemouth/poole/lighthouse-poole-s-centre-for-the-arts",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
         }
       ],
       "ticketSearch": "Lighthouse Poole Bournemouth and Poole",
@@ -1673,7 +1719,22 @@
       "nation": "England",
       "capacity": 1476,
       "capacitySource": "https://www.lighthousepoole.co.uk/venue/concert-hall/",
-      "capacityNote": "Published Concert Hall capacity. Layout unspecified."
+      "capacityNote": "Published Concert Hall capacity. Layout unspecified.",
+      "identityEvidence": [
+        {
+          "url": "https://www.lighthousepoole.co.uk/visit-us/our-spaces/",
+          "note": "These two records refer to the same arts centre; 1,476 applies to Concert Hall only, not its other separately programmed rooms.",
+          "checkedOn": "2026-12-11"
+        }
+      ],
+      "aliases": [
+        "Lighthouse, Poole's Centre for the Arts"
+      ],
+      "mergedVenueIds": [
+        "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts"
+      ],
+      "address": "21 Kingland Road",
+      "postcode": "BH15 1UG"
     },
     {
       "id": "brighton-and-hove-the-hope-ruin",
@@ -7745,20 +7806,6 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Hobgoblin%20Staines%20UK%20live%20music%20upcoming%20events",
       "county": "Surrey",
-      "nation": "England"
-    },
-    {
-      "id": "worthing-audioactive",
-      "name": "AudioActive",
-      "area": "Worthing",
-      "type": "unclassified",
-      "guide": "south-coast",
-      "sources": [],
-      "ticketSearch": "AudioActive Worthing UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
-      "discoveryUrl": "https://www.google.com/search?q=AudioActive%20Worthing%20UK%20live%20music%20upcoming%20events",
-      "county": "West Sussex",
       "nation": "England"
     },
     {
@@ -49664,55 +49711,20 @@
       }
     },
     {
-      "id": "southampton-southampton-joiners",
-      "name": "Southampton Joiners",
-      "area": "Southampton",
-      "county": "Hampshire",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/southampton/southampton-joiners",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://joinerslive.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "Southampton Joiners Southampton UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "SO14 1NS",
-      "discoveryGenres": [
-        "indie",
-        "rock",
-        "metal",
-        "punk",
-        "alternative"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 50.90456,
-        "lng": -1.396512,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "southampton-the-attic-southampton",
       "name": "The Attic Southampton",
-      "area": "Southampton",
+      "area": "Totton",
       "county": "Hampshire",
       "nation": "England",
       "guide": "south-coast",
       "type": "unclassified",
       "sources": [
+        {
+          "kind": "venue",
+          "url": "https://theatticsouthampton.co.uk/pages/directions",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-11"
+        },
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/southampton/the-attic-southampton",
@@ -49724,9 +49736,15 @@
           "kind": "venue",
           "url": "https://theatticsouthampton.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theatticsouthampton.co.uk/",
+          "initialAccess": "pending",
+          "checkedOn": "2026-12-08"
         }
       ],
-      "ticketSearch": "The Attic Southampton Southampton UK",
+      "ticketSearch": "The Attic Totton Southampton UK",
       "verificationStatus": "research-lead",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SO40 9HQ",
@@ -49746,7 +49764,26 @@
       },
       "capacity": 200,
       "capacitySource": "https://theatticsouthampton.co.uk/pages/southampton-live-music-comedy-venue-hire-rental",
-      "capacityNote": "Specific main-stage standing hire layout (150 seated). Homepage lists a larger configuration; confirm applicable setup with operator. Alias totton-the-attic not counted twice."
+      "capacityNote": "Specific main-stage standing hire layout (150 seated). Homepage lists a larger configuration; confirm applicable setup with operator. Alias totton-the-attic not counted twice.",
+      "identityEvidence": [
+        {
+          "url": "https://theatticsouthampton.co.uk/pages/directions",
+          "note": "Same live room at River Studios; marketed as The Attic Southampton, physically in Totton. Keep the established pin and move the directory entry to Totton.",
+          "checkedOn": "2026-12-11"
+        }
+      ],
+      "aliases": [
+        "The Attic"
+      ],
+      "mergedVenueIds": [
+        "totton-the-attic"
+      ],
+      "address": "32 Winsor Road",
+      "originalMusicEvidence": {
+        "url": "https://theatticsouthampton.co.uk/",
+        "note": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
+        "checkedOn": "2026-12-08"
+      }
     },
     {
       "id": "southampton-the-dolphin",
@@ -52016,13 +52053,19 @@
     },
     {
       "id": "worthing-audioactive-worthing",
-      "name": "Audioactive Worthing",
+      "name": "AudioActive Worthing",
       "area": "Worthing",
       "county": "West Sussex",
       "nation": "England",
       "guide": "south-coast",
       "type": "unclassified",
       "sources": [
+        {
+          "kind": "venue",
+          "url": "https://audioactive.org.uk/audioactive-worthing",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-11"
+        },
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/brighton/worthing/audioactive",
@@ -52052,7 +52095,21 @@
         "lng": -0.373827,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "identityEvidence": [
+        {
+          "url": "https://audioactive.org.uk/audioactive-worthing",
+          "note": "One Worthing location. Other AudioActive sites in Brighton and Crawley are distinct.",
+          "checkedOn": "2026-12-11"
+        }
+      ],
+      "aliases": [
+        "AudioActive"
+      ],
+      "mergedVenueIds": [
+        "worthing-audioactive"
+      ],
+      "address": "85–87 Montague Street"
     },
     {
       "id": "worthing-pavilion-worthing",
@@ -53061,31 +53118,6 @@
       "capacityNote": "Auditorium standing; up to 500 seated."
     },
     {
-      "id": "totton-the-attic",
-      "name": "The Attic",
-      "area": "Totton",
-      "county": "Hampshire",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://theatticsouthampton.co.uk/",
-          "initialAccess": "pending",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "ticketSearch": "The Attic Totton UK",
-      "verificationStatus": "original-band-research-lead",
-      "originalMusicEvidence": {
-        "url": "https://theatticsouthampton.co.uk/",
-        "note": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
-        "checkedOn": "2026-12-08"
-      },
-      "notes": "Independent performance venue with live music; current original-band booking evidence requires follow-up."
-    },
-    {
       "id": "abingdon-the-northcourt-live",
       "name": "The Northcourt LIVE",
       "area": "Abingdon",
@@ -53592,32 +53624,6 @@
         "disco",
         "house",
         "afrobeat"
-      ],
-      "verificationStatus": "research-lead",
-      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
-    },
-    {
-      "id": "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts",
-      "name": "Lighthouse, Poole's Centre for the Arts",
-      "area": "Bournemouth and Poole",
-      "county": "Dorset",
-      "nation": "England",
-      "guide": "south-coast",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/bournemouth/poole/lighthouse-poole-s-centre-for-the-arts",
-          "initialAccess": "pending",
-          "credit": "GigXchange",
-          "licence": "CC BY 4.0"
-        }
-      ],
-      "postcode": "BH15 1UG",
-      "ticketSearch": "Lighthouse, Poole's Centre for the Arts Poole UK",
-      "discoveryGenres": [
-        "pop",
-        "rock"
       ],
       "verificationStatus": "research-lead",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified."
@@ -61240,7 +61246,7 @@
       "towns": [
         {
           "name": "Southampton",
-          "venueCount": 21,
+          "venueCount": 19,
           "sourceRecordsReviewed": 27,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -61477,7 +61483,7 @@
       "towns": [
         {
           "name": "Bournemouth and Poole",
-          "venueCount": 12,
+          "venueCount": 11,
           "sourceRecordsReviewed": 0,
           "researchStatus": "bulk-source-alias-reviewed; independent verification pending",
           "aliasSourceRecordsReviewed": 26
@@ -61816,7 +61822,7 @@
       "towns": [
         {
           "name": "Worthing",
-          "venueCount": 7,
+          "venueCount": 6,
           "sourceRecordsReviewed": 15,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -67519,6 +67525,140 @@
       "mergeEvidence": {
         "url": "https://camra.org.uk/pubs/york-vaults-york-123467",
         "note": "Same venue at 47–49 Nunnery Lane. Closed long-term, future uncertain; not booking-ready and not marked permanently closed.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "southampton-southampton-joiners",
+      "name": "Southampton Joiners",
+      "area": "Southampton",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/southampton/southampton-joiners",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://joinerslive.co.uk/",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "Southampton Joiners Southampton UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "SO14 1NS",
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "metal",
+        "punk",
+        "alternative"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 50.90456,
+        "lng": -1.396512,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "southampton-the-joiners",
+      "mergeEvidence": {
+        "url": "https://joinerslive.co.uk/",
+        "note": "Operator confirms both names refer to The Joiners at 141 St Mary Street. Preserve existing postcode, pin and gig evidence on canonical ID.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "totton-the-attic",
+      "name": "The Attic",
+      "area": "Totton",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://theatticsouthampton.co.uk/",
+          "initialAccess": "pending",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Attic Totton UK",
+      "verificationStatus": "original-band-research-lead",
+      "originalMusicEvidence": {
+        "url": "https://theatticsouthampton.co.uk/",
+        "note": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
+        "checkedOn": "2026-12-08"
+      },
+      "notes": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "southampton-the-attic-southampton",
+      "mergeEvidence": {
+        "url": "https://theatticsouthampton.co.uk/pages/directions",
+        "note": "Same live room at River Studios; marketed as The Attic Southampton, physically in Totton. Keep the established pin and move the directory entry to Totton.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "worthing-audioactive",
+      "name": "AudioActive",
+      "area": "Worthing",
+      "type": "unclassified",
+      "guide": "south-coast",
+      "sources": [],
+      "ticketSearch": "AudioActive Worthing UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "research-lead",
+      "discoveryUrl": "https://www.google.com/search?q=AudioActive%20Worthing%20UK%20live%20music%20upcoming%20events",
+      "county": "West Sussex",
+      "nation": "England",
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "worthing-audioactive-worthing",
+      "mergeEvidence": {
+        "url": "https://audioactive.org.uk/audioactive-worthing",
+        "note": "One Worthing location. Other AudioActive sites in Brighton and Crawley are distinct.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts",
+      "name": "Lighthouse, Poole's Centre for the Arts",
+      "area": "Bournemouth and Poole",
+      "county": "Dorset",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/bournemouth/poole/lighthouse-poole-s-centre-for-the-arts",
+          "initialAccess": "pending",
+          "credit": "GigXchange",
+          "licence": "CC BY 4.0"
+        }
+      ],
+      "postcode": "BH15 1UG",
+      "ticketSearch": "Lighthouse, Poole's Centre for the Arts Poole UK",
+      "discoveryGenres": [
+        "pop",
+        "rock"
+      ],
+      "verificationStatus": "research-lead",
+      "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "bournemouth-and-poole-lighthouse-poole",
+      "mergeEvidence": {
+        "url": "https://www.lighthousepoole.co.uk/visit-us/our-spaces/",
+        "note": "These two records refer to the same arts centre; 1,476 applies to Concert Hall only, not its other separately programmed rooms.",
         "checkedOn": "2026-12-11"
       }
     }

@@ -7279,6 +7279,63 @@
           "southCoastWithCapacity": 83
         },
         "notes": "Merged 13 duplicates and refreshed 2 renamed venues; preserved old IDs and evidence. Removed 12 national rows and 1 South Coast rows; no manual deploy or outreach."
+      },
+      {
+        "id": "venue-identity-02",
+        "date": "2026-12-11",
+        "merged": [
+          {
+            "canonicalVenueId": "southampton-the-joiners",
+            "venueId": "southampton-southampton-joiners",
+            "url": "https://joinerslive.co.uk/",
+            "note": "Operator confirms both names refer to The Joiners at 141 St Mary Street. Preserve existing postcode, pin and gig evidence on canonical ID."
+          },
+          {
+            "canonicalVenueId": "southampton-the-attic-southampton",
+            "venueId": "totton-the-attic",
+            "url": "https://theatticsouthampton.co.uk/pages/directions",
+            "note": "Same live room at River Studios; marketed as The Attic Southampton, physically in Totton. Keep the established pin and move the directory entry to Totton."
+          },
+          {
+            "canonicalVenueId": "worthing-audioactive-worthing",
+            "venueId": "worthing-audioactive",
+            "url": "https://audioactive.org.uk/audioactive-worthing",
+            "note": "One Worthing location. Other AudioActive sites in Brighton and Crawley are distinct."
+          },
+          {
+            "canonicalVenueId": "bournemouth-and-poole-lighthouse-poole",
+            "venueId": "bournemouth-and-poole-lighthouse-poole-s-centre-for-the-arts",
+            "url": "https://www.lighthousepoole.co.uk/visit-us/our-spaces/",
+            "note": "These two records refer to the same arts centre; 1,476 applies to Concert Hall only, not its other separately programmed rooms."
+          }
+        ],
+        "keptSeparate": [
+          {
+            "venueIds": [
+              "brighton-and-hove-brighton-dome",
+              "brighton-and-hove-corn-exchange-brighton"
+            ],
+            "url": "https://brightondome.org/corn-exchange/",
+            "note": "The Corn Exchange is a distinct bookable room; do not collapse into the Concert Hall."
+          }
+        ],
+        "pending": [
+          {
+            "venueIds": [
+              "portsmouth-and-southsea-kola",
+              "portsmouth-and-southsea-kola-basement"
+            ],
+            "url": "https://www.allotment.live/venues",
+            "note": "Shared Granada Road address, but generic building and basement room listings are not yet demonstrably interchangeable. Confirm whether a separately bookable/main room needs retaining."
+          }
+        ],
+        "coverage": {
+          "total": 1403,
+          "withCapacity": 380,
+          "southCoast": 135,
+          "southCoastWithCapacity": 83
+        },
+        "notes": "South Coast pass: four duplicates archived as aliases, The Attic shown in Totton, both builds checked for map/button parity. No manual deployment."
       }
     ],
     "previousQueue": {
