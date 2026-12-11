@@ -7447,6 +7447,87 @@
           "southCoastWithCapacity": 83
         },
         "notes": "Resolved outstanding Retro Bar alias; retained it as a historical lead, not bookable. No map pin changed. Fleet and KOLA remain pending a current operator/layout confirmation."
+      },
+      {
+        "id": "venue-identity-05",
+        "date": "2026-12-11",
+        "keptSeparate": [
+          {
+            "venueIds": [
+              "london-the-garage",
+              "london-the-grace"
+            ],
+            "url": "https://www.thegarage.london/hire/",
+            "note": "Same Highbury building; separate rooms with 600 and 150 operator-listed capacities."
+          },
+          {
+            "venueIds": [
+              "manchester-the-deaf-institute",
+              "manchester-the-lodge-manchester"
+            ],
+            "url": "https://www.thedeafinstitute.co.uk/hire/live/",
+            "note": "Music Hall is upstairs and holds 260. The Lodge is the separately bookable 130-capacity ground-floor room."
+          },
+          {
+            "venueIds": [
+              "manchester-manchester-academy-2",
+              "manchester-manchester-academy-3"
+            ],
+            "url": "https://cdn.manchesteracademy.net/venue/info",
+            "note": "Same students’ union site, different named performance rooms; preserve their separate stage and capacity specifications."
+          },
+          {
+            "venueIds": [
+              "sheffield-network",
+              "sheffield-arundel-emporium"
+            ],
+            "url": "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/11457/Detail?LIC_ID=431636",
+            "note": "Arundel Emporium is separately licensed at first floor, 16 Matilda Street; do not attach its capacity to Network."
+          },
+          {
+            "venueIds": [
+              "fareham-fareham-live",
+              "fareham-the-fareham"
+            ],
+            "url": "https://ratings.food.gov.uk/business/37896",
+            "note": "The Fareham pub is at 54 Trinity Street and is not Fareham Live on Osborn Road."
+          },
+          {
+            "venueIds": [
+              "oxford-the-bullingdon",
+              "oxford-the-library"
+            ],
+            "url": "https://camra.org.uk/pubs/library-oxford-157041",
+            "note": "Different venues despite postcode match: Bullingdon is 162 Cowley Road and Library 182."
+          }
+        ],
+        "capacitiesAdded": [
+          {
+            "venueId": "london-the-garage",
+            "capacity": 600,
+            "url": "https://www.thegarage.london/hire/",
+            "note": "Operator gives 600 for the main room; The Grace is a separate bookable space."
+          },
+          {
+            "venueId": "london-the-grace",
+            "capacity": 150,
+            "url": "https://www.thegarage.london/hire/",
+            "note": "Operator gives 150 for The Grace, separate from The Garage’s main room."
+          },
+          {
+            "venueId": "manchester-the-lodge-manchester",
+            "capacity": 130,
+            "url": "https://www.thedeafinstitute.co.uk/hire/private-hire/",
+            "note": "Operator gives 130 standing for the ground-floor Lodge, distinct from the Music Hall."
+          }
+        ],
+        "coverage": {
+          "total": 1392,
+          "withCapacity": 383,
+          "southCoast": 135,
+          "southCoastWithCapacity": 83
+        },
+        "notes": "Verified six apparent duplicate pairs are not duplicates. Recorded three operator-published capacities and updated 2 existing pins. No manual deployment."
       }
     ],
     "previousQueue": {
