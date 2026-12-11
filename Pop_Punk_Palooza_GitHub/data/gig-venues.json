@@ -1,5 +1,5 @@
 {
-  "version": 52,
+  "version": 53,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -19519,37 +19519,6 @@
       "capacityNote": "Operator’s top-floor Music Hall standing figure for the stage configuration; not the Lodge, Den or whole building."
     },
     {
-      "id": "manchester-night-day-cafe",
-      "name": "Night & Day Cafe",
-      "area": "Manchester",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "Night & Day Cafe Manchester UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=Night%20%26%20Day%20Cafe%20Manchester%20UK%20live%20music%20upcoming%20events",
-      "county": "Greater Manchester",
-      "nation": "England",
-      "networkEvidence": [
-        {
-          "network": "Musicians Union Fair Play",
-          "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "capacity": 250,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-      "capacityNote": "MU published capacity; layout may vary."
-    },
-    {
       "id": "manchester-yes",
       "name": "YES",
       "area": "Manchester",
@@ -19636,20 +19605,22 @@
         }
       ],
       "capacity": 250,
-      "capacitySource": "https://www.manchesterpunkfestival.co.uk/info/",
-      "capacityNote": "MPF2026 published stage capacity; may vary by layout.",
+      "capacitySource": "https://hirespace.com/Spaces/Manchester/300689/YES/Pink-Room/Events",
+      "capacityNote": "Unconfirmed standing estimate: 250 standing for the Pink Room hire layout only; Manchester Punk Festival lists a separate 120-person allocation for the Basement.",
       "roomCapacities": [
         {
-          "name": "Pink Room",
-          "capacity": 250,
-          "source": "https://www.manchesterpunkfestival.co.uk/info/"
+          "room": "Pink Room",
+          "standing": 250,
+          "status": "unconfirmed-standing-estimate",
+          "url": "https://hirespace.com/Spaces/Manchester/300689/YES/Pink-Room/Events"
         },
         {
-          "name": "Basement",
-          "capacity": 120,
-          "source": "https://www.manchesterpunkfestival.co.uk/info/"
+          "room": "Basement",
+          "eventAllocation": 120,
+          "url": "https://www.manchesterpunkfestival.co.uk/info/"
         }
-      ]
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "manchester-band-on-the-wall",
@@ -19815,6 +19786,12 @@
         "lng": -2.239419,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacityReview": {
+        "url": "https://gigxchange.app/gigs/venues/manchester/satans-hollow",
+        "note": "No current standing figure for the specific band room. Historic 400 is for the club.",
+        "checkedOn": "2026-12-11",
+        "status": "reviewed-no-standing-figure"
       }
     },
     {
@@ -19879,7 +19856,11 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "Petrol Bastard listed at this venue (2026-12-19).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 120,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/manchester/the-peer-hat",
+      "capacityNote": "Unconfirmed standing estimate: 120 standing for the basement private-hire room. Aatma is a separately operated upstairs room."
     },
     {
       "id": "manchester-manchester-academy",
@@ -44034,6 +44015,17 @@
         "url": "https://www.ticketmaster.co.uk/the-menstrual-cramps-tickets/artist/5713365",
         "note": "The Menstrual Cramps listed at venue (2027-01-30); current operation unverified.",
         "checkedOn": "2026-12-08"
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.venuescanner.com/gb/venues/manchester/book/aatma/aatma",
+      "capacityNote": "Unconfirmed standing estimate: 150 standing for the first-floor room; the operator's tech pack gives the stage dimensions separately.",
+      "stageResearch": {
+        "url": "https://aatmavenue.co.uk/venue-hire/",
+        "note": "Operator spec gives usable stage dimensions and distinguishes the room from The Peer Hat.",
+        "checkedOn": "2026-12-11",
+        "widthM": 5,
+        "depthM": 5
       }
     },
     {
@@ -44190,7 +44182,11 @@
         "lng": -2.230591,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/manchester/big-hands",
+      "capacityNote": "Unconfirmed standing estimate: About 150 standing for the listed live venue; no operator confirmation located."
     },
     {
       "id": "manchester-co-op-live",
@@ -44782,7 +44778,7 @@
     },
     {
       "id": "manchester-night-and-day",
-      "name": "Night and Day",
+      "name": "Night & Day Café",
       "area": "Manchester",
       "county": "Greater Manchester",
       "nation": "England",
@@ -44800,6 +44796,12 @@
           "kind": "venue",
           "url": "https://nightnday.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Night and Day Manchester UK",
@@ -44816,7 +44818,18 @@
         "lng": -2.235255,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 250,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://crescat.io/venues/night-day-cafe",
+      "capacityNote": "Unconfirmed standing estimate: About 250 standing in the Oldham Street room in the cited listing; the older 260 figure is not used as standing."
     },
     {
       "id": "manchester-off-the-square-manchester",
@@ -45215,7 +45228,7 @@
     },
     {
       "id": "manchester-the-rat-and-pidgeon",
-      "name": "The Rat And Pidgeon",
+      "name": "The Rat & Pigeon",
       "area": "Manchester",
       "county": "Greater Manchester",
       "nation": "England",
@@ -45233,10 +45246,22 @@
           "kind": "venue",
           "url": "https://www.ratandpigeon.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-08"
         }
       ],
       "ticketSearch": "The Rat And Pidgeon Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M1 1HP",
       "discoveryGenres": [
@@ -45253,6 +45278,36 @@
         "lng": -2.234666,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Strange Days",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "kind": "dated-original-band-event",
+          "artist": "L'objectif",
+          "eventDate": "2026-12-16",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "networkEvidence": [
+        {
+          "network": "Independent Venue Week",
+          "edition": 2025,
+          "status": "announced-participant",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/strange-days",
+        "note": "L'objectif listed at The Rat & Pigeon (2026-12-16).",
+        "checkedOn": "2026-12-08"
+      },
+      "capacityReview": {
+        "url": "https://search.savills.com/fr/en/property-detail/gb0458s287602",
+        "note": "Property listing says 65 first-floor customers; event/room sources give 70 or 90 without comparable standing layouts.",
+        "checkedOn": "2026-12-11",
+        "status": "reviewed-no-standing-figure"
       }
     },
     {
@@ -45413,6 +45468,15 @@
         "lng": -2.227363,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 200,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/manchester/the-star-and-garter",
+      "capacityNote": "Unconfirmed standing estimate: About 200 standing for the Fairfield Street venue; check promoter-specific ticket totals.",
+      "originalMusicEvidence": {
+        "url": "https://www.manchesterpunkfestival.co.uk/wp-content/uploads/2026/03/MPF2026-programme-for-online.pdf#page=36",
+        "note": "Promoter programme lists The Toasters with Plot 32 and Lola on 11 September 2026; historical original ska/punk booking evidence.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -57170,7 +57234,9 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "Rialto listed at YES Pink Room (2027-02-05).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "parentVenueId": "manchester-yes",
+      "capacityNote": "Room listing retained separately from the building. Its approximate 250 standing is recorded on the parent venue as Pink Room, not counted again."
     },
     {
       "id": "cardiff-great-hall",
@@ -57302,56 +57368,6 @@
       "capacityNote": "Current venue hire page gives 100 for the Basement Stage opened in 2025, superseding the older 60 figure. Main stage is separate."
     },
     {
-      "id": "manchester-the-rat-pigeon",
-      "name": "The Rat & Pigeon",
-      "area": "Manchester",
-      "county": "Greater Manchester",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "promoter",
-          "url": "https://evenitto.com/gb/en/organizers/strange-days",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed"
-        },
-        {
-          "kind": "directory",
-          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "ticketSearch": "The Rat & Pigeon Manchester UK",
-      "verificationStatus": "original-band-event-evidence",
-      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
-      "promoterEvidence": [
-        {
-          "promoter": "Strange Days",
-          "url": "https://evenitto.com/gb/en/organizers/strange-days",
-          "kind": "dated-original-band-event",
-          "artist": "L'objectif",
-          "eventDate": "2026-12-16",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://evenitto.com/gb/en/organizers/strange-days",
-        "note": "L'objectif listed at The Rat & Pigeon (2026-12-16).",
-        "checkedOn": "2026-12-08"
-      },
-      "networkEvidence": [
-        {
-          "network": "Independent Venue Week",
-          "edition": 2025,
-          "status": "announced-participant",
-          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
-          "checkedOn": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "manchester-the-talleyrand",
       "name": "The Talleyrand",
       "area": "Manchester",
@@ -57384,7 +57400,11 @@
         "url": "https://evenitto.com/gb/en/organizers/strange-days",
         "note": "Burglar listed at The Talleyrand (2027-03-26).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 80,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.tagvenue.com/rooms/manchester/71356/the-talleyrand/venue-space",
+      "capacityNote": "Unconfirmed standing estimate: About 80 standing for the Levenshulme back room; 40 seated."
     },
     {
       "id": "birmingham-centrala",
@@ -64553,7 +64573,7 @@
       "towns": [
         {
           "name": "Manchester",
-          "venueCount": 52,
+          "venueCount": 50,
           "sourceRecordsReviewed": 108,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -68933,6 +68953,101 @@
       "mergeEvidence": {
         "url": "https://www.thecrossingdigbeth.co.uk/album/",
         "note": "Same main auditorium on the South & City College Digbeth campus; keep the mapped record.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "manchester-night-day-cafe",
+      "name": "Night & Day Cafe",
+      "area": "Manchester",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Night & Day Cafe Manchester UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=Night%20%26%20Day%20Cafe%20Manchester%20UK%20live%20music%20upcoming%20events",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Musicians Union Fair Play",
+          "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 250,
+      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+      "capacityNote": "MU published capacity; layout may vary.",
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "manchester-night-and-day",
+      "mergeEvidence": {
+        "url": "https://nightnday.org/contact/",
+        "note": "Both records refer to the cafe at 26 Oldham Street, M1 1JN; retain the existing map pin.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "manchester-the-rat-pigeon",
+      "name": "The Rat & Pigeon",
+      "area": "Manchester",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "promoter",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "The Rat & Pigeon Manchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Named original artist listing; room identity, capacity and location require further verification.",
+      "promoterEvidence": [
+        {
+          "promoter": "Strange Days",
+          "url": "https://evenitto.com/gb/en/organizers/strange-days",
+          "kind": "dated-original-band-event",
+          "artist": "L'objectif",
+          "eventDate": "2026-12-16",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://evenitto.com/gb/en/organizers/strange-days",
+        "note": "L'objectif listed at The Rat & Pigeon (2026-12-16).",
+        "checkedOn": "2026-12-08"
+      },
+      "networkEvidence": [
+        {
+          "network": "Independent Venue Week",
+          "edition": 2025,
+          "status": "announced-participant",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "manchester-the-rat-and-pidgeon",
+      "mergeEvidence": {
+        "url": "https://www.ratandpigeon.co.uk/",
+        "note": "Same 33 Back Piccadilly pub and gig room; retain mapped ID and correct spelling.",
         "checkedOn": "2026-12-11"
       }
     }
