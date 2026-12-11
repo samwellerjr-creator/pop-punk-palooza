@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -21951,8 +21951,8 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Grove%20Newcastle%20upon%20Tyne%20UK%20live%20music%20upcoming%20events",
       "capacity": 350,
-      "capacitySource": "https://venues.gigantic.com/",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.thegrovenewcastle.co.uk/private-hire/",
+      "capacityNote": "The operator lists 350 standing in the ground-floor music hall, distinct from the upstairs cocktail bar.",
       "county": "Tyne and Wear",
       "nation": "England",
       "promoterEvidence": [
@@ -21993,7 +21993,8 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "newcastle-upon-tyne-the-cluny",
@@ -22092,7 +22093,7 @@
       ],
       "capacity": 300,
       "capacitySource": "https://thecluny.com/info/",
-      "capacityNote": "Main room fire limit includes performers and staff; operator recommends 250–280 sellable."
+      "capacityNote": "300 is the operator’s fire limit including staff, performers and guests, not 300 sellable tickets. The operator recommends 250–280 sellable; no single sellable standing figure given."
     },
     {
       "id": "newcastle-upon-tyne-the-lubber-fiend",
@@ -22213,6 +22214,12 @@
         "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
         "note": "BEX listed at Think Tank (2027-02-18).",
         "checkedOn": "2026-12-08"
+      },
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://www.thinktankncl.co.uk/hire-us/",
+        "note": "Operator’s 250 figure is for Think Tank?; no current standing figure verified for the separately named Underground room.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -22249,6 +22256,12 @@
         "url": "https://go.crosstownconcerts.com/",
         "note": "The Fratellis listed at NX (2027-02-26).",
         "checkedOn": "2026-12-08"
+      },
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://gigxchange.app/gigs/venues/newcastle/nx",
+        "note": "Public figures vary across live shows, club nights and general hire. GigXchange says around 1,550 live; VenueLive lists 1,700 standing for hire. The operator does not confirm a comparable main-room gig limit.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -22269,10 +22282,16 @@
           "kind": "venue",
           "url": "https://www.facebook.com/DowncastStudiosGateshead",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Gateshead/Downcast-Studios-/Kylver-Split-Thredz-Denial-Hanger/43044541/",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Downcast Studios Gateshead UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "historical-original-music-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Downcast%20Studios%20Gateshead%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
@@ -22285,6 +22304,15 @@
         "lng": -1.59627,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/newcastle/gateshead/downcast-studios",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange lists about 100 standing, and Skiddle’s venue directory separately lists a 100-person capacity.",
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Gateshead/Downcast-Studios-/Kylver-Split-Thredz-Denial-Hanger/43044541/",
+        "note": "Ticket listing for the 27 November 2026 bill: Kylver, Split Thredz, Denial and Hanger. This is historical evidence, not a current event.",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -56062,6 +56090,12 @@
           "url": "https://soundbitenortheast.com/lazy-ghost-head-of-steam-newcastle-preview/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/empvu3ai/lazy-ghost-head-of-steam-newcastle",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Head of Steam Newcastle upon Tyne UK",
@@ -56072,7 +56106,11 @@
         "note": "Original Australian band Lazy Ghost listed for 12 February 2027.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Original Australian band Lazy Ghost listed for 12 February 2027."
+      "notes": "Original Australian band Lazy Ghost listed for 12 February 2027.",
+      "capacity": 80,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/newcastle/the-head-of-steam-newcastle",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange lists about 80 standing; the operator confirms basement gigs but does not publish its standing limit."
     },
     {
       "id": "newcastle-upon-tyne-zerox",
@@ -56094,6 +56132,12 @@
           "url": "https://whatnightout.uk/newcastle/events/wool-7171945",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/6fy6xxbi/aerial-salad-zerox-newcastle",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Zerox Newcastle upon Tyne UK",
@@ -56104,7 +56148,13 @@
         "note": "5 December 2026 headline by local alternative rock band Wool.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "5 December 2026 headline by local alternative rock band Wool."
+      "notes": "5 December 2026 headline by local alternative rock band Wool.",
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://www.zeroxbar.com/theshootinggallery",
+        "note": "Operator identifies the upstairs Shooting Gallery as the live room but gives no capacity. Published whole-site hire and multi-room figures are not comparable.",
+        "checkedOn": "2026-12-11"
+      }
     },
     {
       "id": "portsmouth-and-southsea-portsmouth-rail-social-club",
@@ -57863,7 +57913,8 @@
       },
       "capacity": 180,
       "capacitySource": "https://thecluny.com/info/",
-      "capacityNote": "Separate Cluny 2 room: standing or semi-seated sellable; 110 fully seated."
+      "capacityNote": "The operator lists 180 sellable when the floor in front of the stage is standing or semi-seated, and 110 fully seated. This is separate from the main Cluny.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "newcastle-upon-tyne-the-common-room-of-the-great-north",
