@@ -1284,7 +1284,14 @@
         "source": "OpenStreetMap via Photon"
       },
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "originalMusicEvidence": {
+        "url": "https://www.staggeringlygood.com/event/editors-surface-echo-sound-album-launch-live-show-sold-out/",
+        "note": "Operator lists Editors playing an acoustic set for their original album launch on 18 November 2026. This does not establish full-band stage fit, room identity or standing capacity.",
+        "eventDate": "2026-11-18",
+        "checkedOn": "2026-12-11"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "portsmouth-and-southsea-the-deco",
@@ -2401,7 +2408,14 @@
         "singer-songwriter",
         "spoken-word"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "originalMusicEvidence": {
+        "url": "https://www.ppharts.co.uk/events-1?category=Bands",
+        "note": "Operator advertises Zachary Dogwood and explicitly describes a bill of local original music on 6 March 2026. Actual room capacity and stage fit remain unverified.",
+        "eventDate": "2026-03-06",
+        "checkedOn": "2026-12-11"
+      },
+      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "hastings-the-piper",
@@ -6207,7 +6221,13 @@
       "nation": "England",
       "capacity": 100,
       "capacitySource": "https://www.chaplins-bar.co.uk/chaplins-1-1",
-      "capacityNote": "Room-specific Cellar Bar page lists 100; the venue’s broader Perform page also mentions 250, without reconciling the two. Use the smaller room figure for reference and confirm the show layout."
+      "capacityNote": "Room-specific Cellar Bar page lists 100; the venue’s broader Perform page also mentions 250, without reconciling the two. Use the smaller room figure for reference and confirm the show layout.",
+      "originalMusicEvidence": {
+        "url": "https://www.chaplins-bar.co.uk/music",
+        "note": "Operator explicitly takes originals-only submissions. Room-specific Cellar Bar figure retained rather than conflating wider venue capacity. Policy, not evidence of a newly dated band booking.",
+        "checkedOn": "2026-12-11"
+      },
+      "verificationStatus": "original-music-policy-evidence"
     },
     {
       "id": "bournemouth-and-poole-the-underground",
@@ -6773,7 +6793,10 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 66,
+      "capacitySource": "https://www.altoncomcen.org.uk/community/alton-community-centre-6213/room-hire-members-room/equipment",
+      "capacityNote": "Community centre lists 66 for the Members’ Room and identifies it as the Lounge Bar on its Main Hall page. No standing/seated split; separate Main Hall holds 250 standing."
     },
     {
       "id": "bournemouth-and-poole-the-four-horsemen",
@@ -8258,7 +8281,7 @@
       ],
       "ticketSearch": "The Carlisle Hastings UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Carlisle%20Hastings%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
       "nation": "England",
@@ -8274,6 +8297,15 @@
         "lng": 0.581718,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 200,
+      "capacitySource": "https://carlislehastings.com/pages/function-room",
+      "capacityNote": "Venue’s function room maximum is 200. Standing/seated split and individual gig allocation not specified.",
+      "originalMusicEvidence": {
+        "url": "https://carlislehastings.com/pages/gig-list",
+        "note": "The operator lists The Hot One Two / Aethoria for Friday 5 February 2027 and describes Aethoria’s recorded original music. The Coven Club punk/rock/metal bill is also listed for 23 April 2027.",
+        "eventDate": "2027-02-05",
+        "checkedOn": "2026-12-11"
       }
     },
     {
@@ -49789,7 +49821,7 @@
         }
       ],
       "ticketSearch": "The Attic Totton Southampton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SO40 9HQ",
       "discoveryGenres": [
@@ -49824,9 +49856,10 @@
       ],
       "address": "32 Winsor Road",
       "originalMusicEvidence": {
-        "url": "https://theatticsouthampton.co.uk/",
-        "note": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
-        "checkedOn": "2026-12-08"
+        "url": "https://theatticsouthampton.co.uk/products/alan-fletcher-tour-in-southampton",
+        "note": "Operator advertised Alan Fletcher performing original Americana on 4 September 2026. Evidence of original material, not pop-punk genre or stage-fit evidence.",
+        "eventDate": "2026-09-04",
+        "checkedOn": "2026-12-11"
       },
       "bookingResearch": {
         "route": "Use the venue’s performer enquiry with one live clip and a stage plot. Ask if they programme a DIY original pop-punk bill before considering hire.",
@@ -49838,7 +49871,14 @@
         "checkedOn": "2026-12-11",
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
-      }
+      },
+      "additionalOriginalMusicEvidence": [
+        {
+          "url": "https://theatticsouthampton.co.uk/",
+          "note": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "southampton-the-dolphin",
