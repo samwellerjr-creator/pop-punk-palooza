@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -4876,7 +4876,11 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 200,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.venuescanner.com/gb/venues/london/haggerston/book/signature-brew-haggerston/main-room",
+      "capacityNote": "Unconfirmed standing estimate: 200 for the Haggerston main room in listed hire configuration, not the entire site or Blackhorse Road branch."
     },
     {
       "id": "london-signature-brew-blackhorse-road",
@@ -5036,7 +5040,11 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 600,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.domelondon.co.uk/live-events-hire",
+      "capacityNote": "Operator lists 600 standing upstairs; the 300-standing Downstairs venue has its own record."
     },
     {
       "id": "london-electric-ballroom",
@@ -5067,7 +5075,13 @@
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityReview": {
+        "url": "https://electricballroom.co.uk/contact/",
+        "note": "Operator quotes up to 1,500 for venue hire, and describes the venue as non-seated in its FAQ; older event listings quote 1,200. No clear show-specific standing allocation established in this pass.",
+        "checkedOn": "2026-12-11",
+        "status": "reviewed-no-standing-figure"
+      }
     },
     {
       "id": "london-roundhouse",
@@ -5748,7 +5762,25 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 200,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://thelexington.co.uk/pdfs/Lexington%20Tech%20Spec%20v2.91.pdf",
+      "capacityNote": "Unconfirmed standing estimate: the operator publishes 200 for the upstairs gig room; the tech spec does not independently state a licensed standing maximum.",
+      "stageResearch": {
+        "url": "https://thelexington.co.uk/pdfs/Lexington%20Tech%20Spec%20v2.91.pdf",
+        "note": "Operator lists a usual width of 5 m and a depth of 3.0–3.6 m. Performance fit should be checked with the band's stage plot.",
+        "checkedOn": "2026-12-11",
+        "widthM": 5,
+        "depthM": 3.6
+      },
+      "bookingResearch": {
+        "url": "https://www.thelexington.co.uk/index.php",
+        "note": "Venue hire (not a support offer): email Matty and copy Delia. Check room and availability before pitching a seven-piece.",
+        "checkedOn": "2026-12-11",
+        "email": "matty@thelexington.co.uk",
+        "cc": "delia@thelexington.co.uk"
+      }
     },
     {
       "id": "london-the-fighting-cocks",
@@ -5924,7 +5956,11 @@
         "lng": -0.055862,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 50,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/london/blondies",
+      "capacityNote": "Unconfirmed standing estimate: about 50 for the Lower Clapton Road bar. Some events cite 60; this is not Blondies Brewery."
     },
     {
       "id": "chichester-chichester-inn",
@@ -10063,7 +10099,11 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 112,
+      "capacityStatus": "licensed-room-limit",
+      "capacitySource": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/DUBLIN%20CASTLE/Licence%20redacted.pdf#page=4",
+      "capacityNote": "Camden licence limits the rear music room to 112 people including paying customers, guests and pass holders. Not 250 for the whole pub or 138 for the front bar. Standing-only allocation is not stated."
     },
     {
       "id": "london-camden-assembly",
@@ -10123,7 +10163,11 @@
         "url": "https://guestpectacular.com/artists/the-bottom-line",
         "note": "The Bottom Line listed at this venue (2025-03-28); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 220,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://hirespace.com/Spaces/London/188873/Camden-Assembly/First-Floor/Events",
+      "capacityNote": "Unconfirmed standing estimate: 220 for the first-floor stage room in that hire layout, not a whole building total. Show ticket limits may be lower."
     },
     {
       "id": "london-the-good-mixer",
@@ -10346,10 +10390,21 @@
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
-        "note": "The Bar Stool Preachers listed at this venue (2025-05-31); historical listing, not current availability.",
-        "checkedOn": "2026-12-08"
-      }
+        "url": "https://www.the100club.co.uk/clubevents/riskee-nov-26/",
+        "note": "Venue archive shows Riskee & The Ridicule on Saturday 28 November 2026; relevant original punk crossover booking evidence, not a new opening.",
+        "checkedOn": "2026-12-11"
+      },
+      "capacity": 300,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.the100club.co.uk/access/",
+      "capacityNote": "Operator describes a standing live room with limited side seating and a capacity of 300.",
+      "previousOriginalMusicEvidence": [
+        {
+          "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
+          "note": "The Bar Stool Preachers listed at this venue (2025-05-31); historical listing, not current availability.",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-water-rats",
@@ -10407,10 +10462,21 @@
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
-        "note": "Slackrr listed in tour history at this venue (2025-09-19/21); not an assurance of event occurrence or current availability.",
-        "checkedOn": "2026-12-08"
-      }
+        "url": "https://www.thewaterratsvenue.london/facebook-event/the-cloverhearts-the-water-rats-london-uk/",
+        "note": "Venue lists original Celtic punk act The Cloverhearts on Monday 31 May 2027. Genre evidence only; not a WKJ Friday/Saturday opportunity.",
+        "checkedOn": "2026-12-11"
+      },
+      "capacity": 200,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.thewaterratsvenue.london/tech-spec/",
+      "capacityNote": "Official tech spec: 200 standing, versus 100 seated or 60 cabaret.",
+      "previousOriginalMusicEvidence": [
+        {
+          "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
+          "note": "Slackrr listed in tour history at this venue (2025-09-19/21); not an assurance of event occurrence or current availability.",
+          "checkedOn": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "london-the-spice-of-life",
@@ -10515,7 +10581,11 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.outernet.com/faqs/what-is-the-capacity-of-the-lower-third",
+      "capacityNote": "Operator gives 250 and describes it as primarily a standing venue. This is not HERE at Outernet or the Forge bar."
     },
     {
       "id": "london-the-social",
@@ -41032,10 +41102,28 @@
           "kind": "venue",
           "url": "http://www.domelondon.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.musicglue.com/bostonmusicroom/contact",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bottom-line",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Downstairs at The Dome London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "N19 5QQ",
       "discoveryGenres": [
@@ -41050,7 +41138,32 @@
         "lng": -0.138402,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2023-09-30",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bottom Line",
+          "eventDate": "2023-08-22",
+          "url": "https://guestpectacular.com/artists/the-bottom-line",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/call-me-malcolm",
+        "note": "Original-band listing; venue website independently located; booking availability not confirmed.",
+        "checkedOn": "2026-12-08"
+      },
+      "capacity": 300,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.domelondon.co.uk/live-events-hire",
+      "capacityNote": "Operator lists 300 standing for the ground-floor room, previously Boston Music Room. Do not use the upstairs 600 figure."
     },
     {
       "id": "london-earth",
@@ -59708,58 +59821,6 @@
       "capacityNote": "Theatre Space standing; 150 theatre-style or 120 at tables. Separate Café Space figure not used for the theatre."
     },
     {
-      "id": "london-boston-music-room",
-      "name": "Boston Music Room",
-      "area": "London",
-      "county": "Greater London",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "venue",
-          "url": "https://www.musicglue.com/bostonmusicroom/contact",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://guestpectacular.com/artists/call-me-malcolm",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://guestpectacular.com/artists/the-bottom-line",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        }
-      ],
-      "ticketSearch": "Boston Music Room London UK",
-      "tourEvidence": [
-        {
-          "artist": "Call Me Malcolm",
-          "eventDate": "2023-09-30",
-          "url": "https://guestpectacular.com/artists/call-me-malcolm",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
-        },
-        {
-          "artist": "The Bottom Line",
-          "eventDate": "2023-08-22",
-          "url": "https://guestpectacular.com/artists/the-bottom-line",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://guestpectacular.com/artists/call-me-malcolm",
-        "note": "Original-band listing; venue website independently located; booking availability not confirmed.",
-        "checkedOn": "2026-12-08"
-      },
-      "verificationStatus": "original-band-event-evidence"
-    },
-    {
       "id": "lancaster-the-bobbin",
       "name": "The Bobbin",
       "area": "Lancaster",
@@ -62861,7 +62922,7 @@
       "towns": [
         {
           "name": "London",
-          "venueCount": 126,
+          "venueCount": 125,
           "sourceRecordsReviewed": 304,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -68588,6 +68649,65 @@
       "mergeEvidence": {
         "url": "https://www.theprospectbuilding.com/venue-hire",
         "note": "Same 45 Feeder Road complex; retained the pinned record and moved historical promoter/band evidence; Main and Crane remain distinct configurations.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "london-boston-music-room",
+      "name": "Boston Music Room",
+      "area": "London",
+      "county": "Greater London",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.musicglue.com/bostonmusicroom/contact",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/the-bottom-line",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Boston Music Room London UK",
+      "tourEvidence": [
+        {
+          "artist": "Call Me Malcolm",
+          "eventDate": "2023-09-30",
+          "url": "https://guestpectacular.com/artists/call-me-malcolm",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "The Bottom Line",
+          "eventDate": "2023-08-22",
+          "url": "https://guestpectacular.com/artists/the-bottom-line",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/call-me-malcolm",
+        "note": "Original-band listing; venue website independently located; booking availability not confirmed.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "london-downstairs-at-the-dome",
+      "mergeEvidence": {
+        "url": "https://cademy.io/funky-mambo-salsa-classes/funky-mambo-presents-salsa-on2sdays-salsa-classes-party-2024",
+        "note": "Promoter identifies Downstairs at The Dome at 178 Junction Road as the former Boston Music Room. Official Dome location confirms the current downstairs entrance; the upstairs venue stays separate.",
         "checkedOn": "2026-12-11"
       }
     }
