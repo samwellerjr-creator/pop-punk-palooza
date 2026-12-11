@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-10",
+  "updatedOn": "2026-12-11",
   "priority1": {
     "title": "Complete nationwide venue research",
     "status": "in-progress",
@@ -1576,7 +1576,7 @@
     }
   },
   "masterResearchPlan": {
-    "updatedOn": "2026-12-10",
+    "updatedOn": "2026-12-11",
     "baseline": {
       "venueLeads": 1286,
       "originalMusicEvidence": 110,
@@ -6941,6 +6941,56 @@
           "southCoastWithCapacity": 83
         },
         "notes": "Two South Coast rooms and two North East venues recorded. Updated two existing national pins; no new pins, outreach or manual deployment."
+      },
+      {
+        "id": "capacity-first-31",
+        "date": "2026-12-11",
+        "venuesReviewed": 6,
+        "capacitiesAdded": [
+          {
+            "venueId": "york-the-crescent",
+            "capacity": 300,
+            "url": "https://thecrescentyork.com/about/",
+            "note": "Operator lists a 300-capacity concert room; no seating or show-specific layout inferred."
+          },
+          {
+            "venueId": "hull-the-new-adelphi-club",
+            "capacity": 200,
+            "url": "https://www.theadelphi.com/book-a-gig/",
+            "note": "Operator booking page lists 200 capacity. Confirm event allocation and stage fit separately."
+          },
+          {
+            "venueId": "hull-the-polar-bear",
+            "capacity": 200,
+            "url": "https://www.polarbearmusicclub.co.uk/about",
+            "note": "Operator lists 200 capacity at the Spring Bank music club; specific layout not established."
+          },
+          {
+            "venueId": "hull-the-social",
+            "capacity": 300,
+            "url": "https://socialhumberstreet.co.uk/about/",
+            "note": "Operator lists a 300-capacity venue space on Humber Street, Hull; no layout inferred. Distinct from similarly named venues in London and Southampton."
+          }
+        ],
+        "pending": [
+          {
+            "venueId": "york-the-york-vaults",
+            "url": "https://workspaces.yorkcreatives.com/?venue-marker=the-york-vaults",
+            "note": "York Creatives identifies 47–49 Nunnery Lane. Resolve potential Victoria Vaults alias before adding a capacity; avoid duplicate counts."
+          },
+          {
+            "venueId": "york-the-victoria-vaults",
+            "url": "https://workspaces.yorkcreatives.com/?venue-marker=the-york-vaults",
+            "note": "Possible alias of The York Vaults; defer to P12, no separate capacity assigned."
+          }
+        ],
+        "coverage": {
+          "total": 1425,
+          "withCapacity": 374,
+          "southCoast": 141,
+          "southCoastWithCapacity": 83
+        },
+        "notes": "Updated four existing national map pins for York and Hull. No new pins, outreach, or manual deployment."
       }
     ],
     "previousQueue": {
