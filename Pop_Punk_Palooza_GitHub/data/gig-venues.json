@@ -19725,36 +19725,6 @@
       "capacityNote": "Operator’s dedicated music hall capacity, not the entire pub. Usable stage area not verified."
     },
     {
-      "id": "manchester-retro",
-      "name": "Retro",
-      "area": "Manchester",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "ticketSearch": "Retro Manchester UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=Retro%20Manchester%20UK%20live%20music%20upcoming%20events",
-      "county": "Greater Manchester",
-      "nation": "England",
-      "networkEvidence": [
-        {
-          "network": "Independent Venue Week",
-          "edition": 2025,
-          "status": "announced-participant",
-          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
-          "checkedOn": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "manchester-satan-s-hollow",
       "name": "Satan's Hollow",
       "area": "Manchester",
@@ -58549,15 +58519,31 @@
       "type": "unclassified",
       "sources": [
         {
+          "kind": "venue-operator-closure",
+          "url": "https://www.retromanchester.com/event/save-the-retro-bar-crowdfunder-campaign/",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "directory",
+          "url": "https://camra.org.uk/pubs/retro-bar-manchester-137624",
+          "checkedOn": "2026-12-11"
+        },
+        {
           "kind": "venue",
           "url": "https://www.concertarchives.org/bands/downcast",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-08"
         }
       ],
       "ticketSearch": "Retro Bar Manchester UK",
       "verificationStatus": "original-band-event-evidence",
-      "notes": "Tour history lead; current trading and booking arrangements require checking.",
+      "notes": "Both names refer to the former Retro Bar at 78 Sackville Street. Operator says trading at that site ended in 2025 and describes a hoped-for move. CAMRA lists the pub as closed long-term. No successor premises or current booking route verified.",
       "tourEvidence": [
         {
           "artist": "Downcast",
@@ -58571,7 +58557,31 @@
         "url": "https://www.concertarchives.org/bands/downcast",
         "note": "Downcast listed in tour history at this venue (2025-05-07); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "aliases": [
+        "Retro"
+      ],
+      "mergedVenueIds": [
+        "manchester-retro"
+      ],
+      "address": "78 Sackville Street",
+      "tradingStatus": "closed-long-term-future-uncertain",
+      "networkEvidence": [
+        {
+          "network": "Independent Venue Week",
+          "edition": 2025,
+          "status": "announced-participant",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.retromanchester.com/event/save-the-retro-bar-crowdfunder-campaign/",
+          "note": "Both names refer to the former Retro Bar at 78 Sackville Street. Operator says trading at that site ended in 2025 and describes a hoped-for move. CAMRA lists the pub as closed long-term. No successor premises or current booking route verified.",
+          "checkedOn": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "leeds-grindhouse",
@@ -64042,7 +64052,7 @@
       "towns": [
         {
           "name": "Manchester",
-          "venueCount": 53,
+          "venueCount": 52,
           "sourceRecordsReviewed": 108,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -68010,6 +68020,43 @@
       "mergeEvidence": {
         "url": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
         "note": "Same University of Sheffield Octagon on Clarkson Street; preserve mapped ID and current capacity source.",
+        "checkedOn": "2026-12-11"
+      }
+    },
+    {
+      "id": "manchester-retro",
+      "name": "Retro",
+      "area": "Manchester",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "ticketSearch": "Retro Manchester UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=Retro%20Manchester%20UK%20live%20music%20upcoming%20events",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Independent Venue Week",
+          "edition": 2025,
+          "status": "announced-participant",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "manchester-retro-bar",
+      "mergeEvidence": {
+        "url": "https://www.retromanchester.com/event/save-the-retro-bar-crowdfunder-campaign/",
+        "note": "Both names refer to the former Retro Bar at 78 Sackville Street. Operator says trading at that site ended in 2025 and describes a hoped-for move. CAMRA lists the pub as closed long-term. No successor premises or current booking route verified.",
         "checkedOn": "2026-12-11"
       }
     }
