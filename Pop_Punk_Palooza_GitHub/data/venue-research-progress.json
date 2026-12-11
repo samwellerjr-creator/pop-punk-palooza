@@ -7336,6 +7336,98 @@
           "southCoastWithCapacity": 83
         },
         "notes": "South Coast pass: four duplicates archived as aliases, The Attic shown in Totton, both builds checked for map/button parity. No manual deployment."
+      },
+      {
+        "id": "venue-identity-03",
+        "date": "2026-12-11",
+        "merged": [
+          {
+            "canonicalVenueId": "bristol-trinity-arts-centre",
+            "venueId": "bristol-trinity-centre",
+            "url": "https://www.trinitybristol.org.uk/booking/spaces/main-hall",
+            "note": "Same Bristol Trinity Centre, use the mapped record and transfer the verified Main Hall capacity. Do not apply that capacity to other rooms."
+          },
+          {
+            "canonicalVenueId": "london-the-hope-and-anchor",
+            "venueId": "london-hope-anchor",
+            "url": "https://hopeandanchor.info/",
+            "note": "Islington music venue at 207 Upper Street; the alias’s Little Violet listing identifies this address."
+          },
+          {
+            "canonicalVenueId": "london-the-fiddler-s-elbow-music-venue",
+            "venueId": "london-the-fiddler-s-elbow",
+            "url": "https://www.thefiddlerselbow.co.uk/whos-playing",
+            "note": "The Kentish Town music venue, not the similarly named Brighton pub."
+          },
+          {
+            "canonicalVenueId": "luton-the-castle",
+            "venueId": "luton-the-castle-live",
+            "url": "https://castlelive.co.uk/contact/",
+            "note": "Same live music pub at 1 Castle Street, Luton."
+          },
+          {
+            "canonicalVenueId": "coventry-the-tin-music-arts",
+            "venueId": "coventry-the-tin-music-and-arts",
+            "url": "https://thetinmusicandarts.org.uk/about/accessibility/",
+            "note": "Same Coal Vaults venue at the Canal Basin, Coventry."
+          },
+          {
+            "canonicalVenueId": "nottingham-billy-bootleggers-bar",
+            "venueId": "nottingham-billy-bootleggers",
+            "url": "https://www.hockleyhustle.co.uk/venues/billy-bootleggers-downstairs",
+            "note": "Both generic records refer to Billy Bootleggers on Weekday Cross; retain evidence specifically labelled downstairs and do not apply it across every floor."
+          },
+          {
+            "canonicalVenueId": "bridlington-bridlington-spa-centre",
+            "venueId": "bridlington-bridlington-spa",
+            "url": "https://www.bridspa.com/venue/contact/",
+            "note": "Same Bridlington Spa complex at South Marine Drive; neither generic record identifies a separate bookable room."
+          },
+          {
+            "canonicalVenueId": "kendal-brewery-arts-centre",
+            "venueId": "kendal-brewery-arts",
+            "url": "https://www.breweryarts.co.uk/visit/getting-here/",
+            "note": "Same Kendal centre at 122A Highgate; room capacities must remain room-specific."
+          },
+          {
+            "canonicalVenueId": "edinburgh-leith-depot-bar",
+            "venueId": "edinburgh-leith-depot",
+            "url": "https://leithdepot.com/",
+            "note": "Same Leith Walk bar and music venue. No separate standalone venue proven by the generic bar title."
+          },
+          {
+            "canonicalVenueId": "sheffield-octagon",
+            "venueId": "sheffield-octagon-centre",
+            "url": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
+            "note": "Same University of Sheffield Octagon on Clarkson Street; preserve mapped ID and current capacity source."
+          }
+        ],
+        "pending": [
+          {
+            "venueIds": [
+              "manchester-retro",
+              "manchester-retro-bar"
+            ],
+            "url": "https://www.retromanchester.com/event/save-the-retro-bar-crowdfunder-campaign/",
+            "note": "Historical links suggest same Sackville Street venue. Trade and redevelopment status should be resolved before changing these entries."
+          }
+        ],
+        "keptSeparate": [
+          {
+            "venueIds": [
+              "fareham-fareham-live",
+              "fareham-the-fareham"
+            ],
+            "note": "Fareham Live theatre and The Fareham pub are distinct; do not merge based on normalised name."
+          }
+        ],
+        "coverage": {
+          "total": 1393,
+          "withCapacity": 380,
+          "southCoast": 135,
+          "southCoastWithCapacity": 83
+        },
+        "notes": "Matched ten duplicate rows using operator or organiser evidence. Consolidated three Trinity aliases into one venue across the two passes, retaining 600 standing only for the Main Hall. No manual deploy."
       }
     ],
     "previousQueue": {
