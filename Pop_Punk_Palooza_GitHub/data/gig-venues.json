@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -24119,7 +24119,11 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 120,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://musiciansunion.org.uk/MusiciansUnion/media/resource/Publications/The%20Musician/2020/The-Musician-spring-2020-full-edition.pdf?ext=.pdf#page=26",
+      "capacityNote": "Unconfirmed standing estimate: the Musicians’ Union’s venue feature describes the music room as 120 standing, also reflected by GigXchange; this is not a current venue-confirmed limit."
     },
     {
       "id": "glasgow-audio",
@@ -24308,6 +24312,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tickets-scotland.com/whats-on/core-presents-coilguns-1",
+          "checkedOn": "2026-12-11",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Stereo Glasgow UK",
@@ -24339,12 +24349,20 @@
           "artist": "Rialto",
           "eventDate": "2027-02-06",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Core.",
+          "url": "https://tickets-scotland.com/whats-on/core-presents-coilguns-1",
+          "kind": "dated-original-band-event",
+          "artist": "Coilguns",
+          "eventDate": "2027-03-05",
+          "checkedOn": "2026-12-11"
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://go.crosstownconcerts.com/",
-        "note": "Rialto listed at Stereo (2027-02-06).",
-        "checkedOn": "2026-12-08"
+        "url": "https://tickets-scotland.com/whats-on/core-presents-coilguns-1",
+        "note": "Tickets Scotland lists Core. Presents: Coilguns, an original band spanning hardcore punk and noise rock, at Stereo on 5 March 2027.",
+        "checkedOn": "2026-12-11"
       },
       "tourEvidence": [
         {
@@ -24366,6 +24384,17 @@
         {
           "network": "Musicians Union Fair Play",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 300,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.musicglue.com/stereo/hire",
+      "capacityNote": "Unconfirmed standing estimate: Stereo’s own hire page identifies the 300-capacity basement gig and club room without explicitly naming a standing layout; the standing classification is supported by the event directory.",
+      "previousOriginalMusicEvidence": [
+        {
+          "url": "https://go.crosstownconcerts.com/",
+          "note": "Rialto listed at Stereo (2027-02-06).",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -24464,7 +24493,11 @@
         "url": "https://regularmusic.com/",
         "note": "Andrew Cushin listed at Saint Luke's (2026-12-12).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 600,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.stlukesglasgow.com/special-events/",
+      "capacityNote": "Operator’s standing configuration for Saint Luke’s events; theatre seating and other layouts are separate."
     },
     {
       "id": "glasgow-barrowland-ballroom",
@@ -24565,7 +24598,11 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 1900,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://docs.planning.org.uk/20240304/182/S95SCSEWIFN00/atm9v1iudd2vtpus.pdf#page=97",
+      "capacityNote": "Unconfirmed standing estimate: the planning submission’s venue comparison lists 1,900 standing; its prose gives around 1,950. A published interview with the venue manager corroborates 1,900 as the usual figure."
     },
     {
       "id": "glasgow-oran-mor",
@@ -36089,7 +36126,11 @@
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 100,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://swg3.tv/media/uxtnkakj/swg3-production-spec-26-2027.pdf#page=14",
+      "capacityNote": "Operator’s 2026–27 production spec gives 100 for gigs, distinct from 129 for club nights and 40 seated. The general venue-hire page lists 125 standing; the gig configuration is the better match. Stage 5.2 m wide by 1.8 m deep."
     },
     {
       "id": "glasgow-the-record-factory",
@@ -57998,7 +58039,11 @@
         "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
         "note": "The Menzingers listed at Galvanizers SWG3 (2027-03-07).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 1250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://swg3.tv/explore/venue-hire-spaces/swg3-galvanizers/",
+      "capacityNote": "Operator’s published standing configuration for indoor Galvanizers, not the open-air Galvanizers Yard or the larger SWG3 site."
     },
     {
       "id": "dundee-caird-hall",
