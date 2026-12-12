@@ -8623,6 +8623,56 @@
           "provisionalStanding": 57
         },
         "notes": "Prioritised unreviewed local rooms. Chapel Arts confirms 200 standing; used 100 as the conservative sourced Main Stage figure at BLOC, explicitly provisional after the operator change. Three original-music bills captured as venue evidence, not new gig cards. Kept public gig cards and all pin coordinates and IDs unchanged."
+      },
+      {
+        "id": "capacity-first-52",
+        "date": "2026-12-12",
+        "area": "Leicester",
+        "venuesReviewed": 7,
+        "capacitiesAdded": 3,
+        "confirmedStandingAdded": 1,
+        "provisionalStandingAdded": 2,
+        "originalBandListingsAdded": 4,
+        "archived": [
+          {
+            "venueId": "leicester-the-musician",
+            "url": "https://edm.parliament.uk/early-day-motion/63208",
+            "note": "UK Parliament motion records closure of the original Crafton Street West pub in 2025; the operator’s Companies House filings record liquidation. Keep historical listings; The International is a different site.",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "pending": [
+          {
+            "venueId": "leicester-duffys-bar-leicester",
+            "url": "https://www.skiddle.com/whats-on/Leicester/Duffys-Bar,-Leicester/",
+            "note": "Skiddle’s 100 does not specify standing or the live room; up-to-date room directory has no standing number.",
+            "status": "reviewed-no-standing-figure",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "leicester-the-big-difference",
+            "url": "https://thebigdifference.co.uk/wp-content/uploads/2025/07/Venue-Pack-Tech-Spec.pdf#page=3",
+            "note": "150 standing is the former operator’s basement tech figure; do not carry it across without verifying successor configuration.",
+            "status": "reviewed-no-standing-figure",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "leicester-the-international",
+            "url": "https://www.the-international.co.uk/",
+            "note": "Likely duplicate of mapped Garden Street record, but unmapped record carries no address; retain ID without a second capacity until alias evidence is reconciled.",
+            "status": "alias-review-pending",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "coverage": {
+          "total": 1383,
+          "withCapacity": 462,
+          "southCoast": 135,
+          "leicester": 7,
+          "confirmedStanding": 23,
+          "provisionalStanding": 59
+        },
+        "notes": "Archived the closed Crafton Street Musician, not the active Garden Street International. Updated the 68 High Street row and existing pin to Forum Porcorum without inheriting the former operator’s capacity. Preserved gig cards; Soundhouse remains unpinned pending reliable coordinates."
       }
     ],
     "previousQueue": {
