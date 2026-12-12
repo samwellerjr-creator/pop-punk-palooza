@@ -102,6 +102,9 @@ for key,v in sorted(venues.items(),key=lambda item:(item[0] not in profiles, not
 for key in seen.values():
     if key not in profiles:
         profiles[key]=national(venues[key])
+updates = json.loads((ROOT / 'data/venue-research-updates.json').read_text())
+for key, update in updates.items():
+    profiles[key].update(update)
 paths = {key: '/venues/' + slug(info['city']) + '/' + info['slug'] + '/'
          for key, info in profiles.items()}
 if len(set(paths.values())) != len(paths):
@@ -218,8 +221,10 @@ def build_page(key, info):
         articles += f'<article><h3>{esc(title)}</h3><p>{esc(note)}</p>{link(url,"See the bill ↗" if title=="Groundbreaker Promotions" else "More about this promoter ↗")}</article>'
     if not promoters:
         articles += '<article><h3>Independent promoter</h3><p>Unknown</p></article>'
-    sources = [info.get('source') or venue.get('capacitySource'), info.get('reference'), venue.get('originalMusicEvidence', {}).get('url')]
+    sources = [info.get('source') or venue.get('capacitySource'), info.get('reference'), info.get('programme') or venue.get('originalMusicEvidence', {}).get('url')]
     references = ' · '.join(link(url, label) for url, label in zip(sources, ['Room information','Contact details','Original music']) if url and url.startswith(('/', 'https://')))
+    for label, url in info.get('extraSources', []):
+        references += ' · ' + link(url, label)
     if info.get('national'):
         references = references.replace('Contact details','Technical information').replace('Original music','Programme source')
         for field, label in [('programmingUrl','Show listing'), ('url','Booking information')]:
