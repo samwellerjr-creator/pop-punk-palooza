@@ -122,6 +122,8 @@ def save(path, title, description, content, script, lead=False):
     target = DIST / path.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
+    directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=1">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
+    directory_version = '?v=nearby-1' if script == 'directory' else ''
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
 <head>
@@ -132,7 +134,8 @@ def save(path, title, description, content, script, lead=False):
 <link rel="canonical" href="{SITE}{path}">
 <link rel="icon" href="/palooza-ppp-icon.png">
 <link rel="stylesheet" href="/venues/venues.css">
-<script defer src="/venues/{script}.js"></script>
+{directory_assets}
+<script defer src="/venues/{script}.js{directory_version}"></script>
 </head>
 <body>
 <header><a class="brand" href="/">Pop Punk<span>Palooza</span></a>{link(*back,'back')}</header>
@@ -297,15 +300,43 @@ def build_index():
     content = f'''<span class="tag">United Kingdom</span><h1>Venue profiles</h1>
 <p class="intro">Find a room for your next show. Check who’s played there, who puts gigs on and how to get in touch.</p>
 <p>We’re still checking the listings. Genre tags are a starting point. Choose “Originals” to find venues with evidence of original music.</p>
+<section class="directory-map" aria-labelledby="directory-map-title">
+  <h2 id="directory-map-title">Venue map</h2>
+  <div id="directory-venue-map" role="region" aria-label="Map of venue locations"></div>
+  <p id="directory-map-status" role="status">Loading venue pins…</p>
+  <details class="directory-pin-key"><summary>Pin key and capacity notes</summary><p><span style="--pin:#a3e635">Up to 100</span> <span style="--pin:#ff4fa3">101–200</span> <span style="--pin:#38bdf8">201–300</span> <span style="--pin:#facc15">301–500</span> <span style="--pin:#bb8af3">501+</span> <span style="--pin:#a1a1aa">Unknown</span></p><p>Some pin locations and capacity figures are estimates. Venues without coordinates still appear in the list.</p></details>
+</section>
+<section class="directory-distance" aria-labelledby="directory-distance-title">
+  <h2 id="directory-distance-title">Find venues near you</h2>
+  <form id="venue-distance-form" class="directory-inline" hidden>
+    <label for="venue-postcode">UK postcode<input id="venue-postcode" type="text" maxlength="10" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="e.g. SO14 7LP" aria-describedby="venue-postcode-help"></label>
+    <button class="directory-primary" type="submit">Sort by distance</button>
+    <button id="clear-venue-distance" type="button" hidden>Clear postcode</button>
+  </form>
+  <p id="venue-postcode-help">Distances are approximate, straight-line miles, not driving distances. Your browser sends the postcode to <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> only when you submit it. This page doesn’t save it.</p>
+  <p id="venue-distance-status" role="status"></p>
+  <details id="venue-fuel" class="directory-fuel">
+    <summary>Fuel cost calculator · 40p a mile</summary>
+    <p>Enter one-way <strong>road miles</strong> from your route planner. This is a mileage estimate at 40p per mile, not a fuel receipt or a tax claim. Parking and tolls aren’t included.</p>
+    <div class="directory-inline">
+      <label for="venue-road-miles">One-way road miles<input id="venue-road-miles" type="number" inputmode="decimal" min="0" max="10000" step="any" placeholder="e.g. 50"></label>
+      <p id="venue-fuel-result" aria-live="polite">Enter road miles to see one-way and return costs.</p>
+    </div>
+  </details>
+  <p><a href="#venue-results-heading">Jump to venue results ↓</a></p>
+</section>
+<h2 id="venue-results-heading">Search venues</h2>
 <form class="filters" hidden>
 <label>Search by venue, town or promoter<input type="search" name="search" placeholder="Try Bristol or Allotment Live"></label>
 {select('nation','Nation',['England','Scotland','Wales','Northern Ireland'])}
-{select('genre','Genre',genres)}
+<label>Genre<select name="genre"><option value="">All genres</option><option value="pop-punk">Pop punk</option><option value="punk">Punk & skate punk</option><option value="emo">Emo & post-hardcore</option><option value="hardcore">Hardcore & metalcore</option><option value="ska">Ska & ska punk</option><option value="alternative">Alternative & indie</option><option value="rock-metal">Rock & metal</option></select></label>
 {select('size','Room capacity',['Up to 100','101–200','201–500','501+','Unknown'])}
 {select('policy','Show me',['South Coast','Originals','Named promoter','Tributes','House PA','Research leads'])}
 <div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
 </form>
+<div id="venue-results">
 {chr(10).join(rows)}
+</div>
 <footer>{link('/gigs/#national-venues','Browse all UK venues')}{link('/gigs/south-coast/','Find South Coast gigs')}</footer>'''
     save('/venues/', 'UK venue profiles', 'Search UK venues by music, capacity and promoter. Find booking contacts and upcoming gigs.', content, 'directory')
 

@@ -8,7 +8,10 @@
 <link rel="canonical" href="https://www.poppunkpalooza.co.uk/venues/">
 <link rel="icon" href="/palooza-ppp-icon.png">
 <link rel="stylesheet" href="/venues/venues.css">
-<script defer src="/venues/directory.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/venues/directory-tools.css?v=1">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="/venues/directory.js?v=nearby-1"></script>
 </head>
 <body>
 <header><a class="brand" href="/">Pop Punk<span>Palooza</span></a><a href="/gigs/#national-venues" class="back">← UK gig guide</a></header>
@@ -16,14 +19,41 @@
 <span class="tag">United Kingdom</span><h1>Venue profiles</h1>
 <p class="intro">Find a room for your next show. Check who’s played there, who puts gigs on and how to get in touch.</p>
 <p>We’re still checking the listings. Genre tags are a starting point. Choose “Originals” to find venues with evidence of original music.</p>
+<section class="directory-map" aria-labelledby="directory-map-title">
+  <h2 id="directory-map-title">Venue map</h2>
+  <div id="directory-venue-map" role="region" aria-label="Map of venue locations"></div>
+  <p id="directory-map-status" role="status">Loading venue pins…</p>
+  <details class="directory-pin-key"><summary>Pin key and capacity notes</summary><p><span style="--pin:#a3e635">Up to 100</span> <span style="--pin:#ff4fa3">101–200</span> <span style="--pin:#38bdf8">201–300</span> <span style="--pin:#facc15">301–500</span> <span style="--pin:#bb8af3">501+</span> <span style="--pin:#a1a1aa">Unknown</span></p><p>Some pin locations and capacity figures are estimates. Venues without coordinates still appear in the list.</p></details>
+</section>
+<section class="directory-distance" aria-labelledby="directory-distance-title">
+  <h2 id="directory-distance-title">Find venues near you</h2>
+  <form id="venue-distance-form" class="directory-inline" hidden>
+    <label for="venue-postcode">UK postcode<input id="venue-postcode" type="text" maxlength="10" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="e.g. SO14 7LP" aria-describedby="venue-postcode-help"></label>
+    <button class="directory-primary" type="submit">Sort by distance</button>
+    <button id="clear-venue-distance" type="button" hidden>Clear postcode</button>
+  </form>
+  <p id="venue-postcode-help">Distances are approximate, straight-line miles, not driving distances. Your browser sends the postcode to <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> only when you submit it. This page doesn’t save it.</p>
+  <p id="venue-distance-status" role="status"></p>
+  <details id="venue-fuel" class="directory-fuel">
+    <summary>Fuel cost calculator · 40p a mile</summary>
+    <p>Enter one-way <strong>road miles</strong> from your route planner. This is a mileage estimate at 40p per mile, not a fuel receipt or a tax claim. Parking and tolls aren’t included.</p>
+    <div class="directory-inline">
+      <label for="venue-road-miles">One-way road miles<input id="venue-road-miles" type="number" inputmode="decimal" min="0" max="10000" step="any" placeholder="e.g. 50"></label>
+      <p id="venue-fuel-result" aria-live="polite">Enter road miles to see one-way and return costs.</p>
+    </div>
+  </details>
+  <p><a href="#venue-results-heading">Jump to venue results ↓</a></p>
+</section>
+<h2 id="venue-results-heading">Search venues</h2>
 <form class="filters" hidden>
 <label>Search by venue, town or promoter<input type="search" name="search" placeholder="Try Bristol or Allotment Live"></label>
 <label>Nation<select name="nation"><option value="">All</option><option>England</option><option>Scotland</option><option>Wales</option><option>Northern Ireland</option></select></label>
-<label>Genre<select name="genre"><option value="">All</option><option>80s</option><option>90s</option><option>Acoustic</option><option>Acoustic / singer-songwriter</option><option>Afrobeat</option><option>Alt-rock</option><option>Alternative</option><option>Alternative rock</option><option>Americana</option><option>Art</option><option>Bhangra</option><option>Big band</option><option>Bluegrass</option><option>Blues</option><option>Blues rock</option><option>Bossa-nova</option><option>Brass</option><option>Brit pop</option><option>Britpop</option><option>Cabaret</option><option>Ceilidh</option><option>Celtic</option><option>Celtic / irish</option><option>Celtic / trad</option><option>Chamber music</option><option>Charts</option><option>Classic rock</option><option>Classical</option><option>Club</option><option>Contemporary</option><option>Country</option><option>DJ</option><option>Dance</option><option>Disco</option><option>Diy</option><option>Dj / electronic</option><option>Dj/electronic</option><option>Drum and bass</option><option>Drum-and-bass</option><option>Dub</option><option>Dubstep</option><option>Electronic</option><option>Electronica</option><option>Emo</option><option>Experimental</option><option>Experimental pop</option><option>Festival</option><option>Film</option><option>Folk</option><option>Folk / roots</option><option>Folk-rock</option><option>Function</option><option>Function / covers</option><option>Funk</option><option>Fusion</option><option>Garage</option><option>Garage rock</option><option>Goth</option><option>Grime</option><option>Grunge</option><option>Hard rock</option><option>Hardcore</option><option>Hardcore punk</option><option>Hip hop</option><option>Hip-hop</option><option>House</option><option>Hyperpop</option><option>Indie</option><option>Indie / alternative</option><option>Indie folk</option><option>Indie rock</option><option>Industrial</option><option>Irish trad</option><option>Irish traditional</option><option>Jazz</option><option>Jungle</option><option>Latin</option><option>Left-field pop</option><option>Live</option><option>Live bands</option><option>Math rock</option><option>Metal</option><option>Metal / punk</option><option>Metalcore</option><option>Mixed</option><option>Mixed genres</option><option>Mod</option><option>Motown</option><option>Musical-theatre</option><option>Noise</option><option>Northern soul</option><option>Nu metal</option><option>Open-mic</option><option>Opera</option><option>Original</option><option>Poetry</option><option>Pop</option><option>Pop / top 40</option><option>Pop punk</option><option>Pop rock</option><option>Pop-punk</option><option>Post-punk</option><option>Post-rock</option><option>Prog</option><option>Progressive rock</option><option>Psych</option><option>Psychedelia</option><option>Psychedelic</option><option>Psychobilly</option><option>Psytrance</option><option>Punk</option><option>Punk rock</option><option>R&amp;B</option><option>Rap</option><option>Reggae</option><option>Reggaeton</option><option>Rhythm and blues</option><option>Rnb</option><option>Rock</option><option>Rock &amp; roll</option><option>Rock and roll</option><option>Rock n roll</option><option>Rockabilly</option><option>Roots</option><option>Scottish folk</option><option>Singer-songwriter</option><option>Ska</option><option>Soul</option><option>Soul / motown</option><option>Space rock</option><option>Spoken word</option><option>Spoken-word</option><option>Swing</option><option>Synth pop</option><option>Techno</option><option>Trad</option><option>Trad jazz</option><option>Traditional</option><option>Traditional scottish</option><option>Underground</option><option>Variety</option><option>Welsh language</option><option>Welsh-language</option><option>World</option><option>World music</option></select></label>
+<label>Genre<select name="genre"><option value="">All genres</option><option value="pop-punk">Pop punk</option><option value="punk">Punk & skate punk</option><option value="emo">Emo & post-hardcore</option><option value="hardcore">Hardcore & metalcore</option><option value="ska">Ska & ska punk</option><option value="alternative">Alternative & indie</option><option value="rock-metal">Rock & metal</option></select></label>
 <label>Room capacity<select name="size"><option value="">All</option><option>Up to 100</option><option>101–200</option><option>201–500</option><option>501+</option><option>Unknown</option></select></label>
 <label>Show me<select name="policy"><option value="">All</option><option>South Coast</option><option>Originals</option><option>Named promoter</option><option>Tributes</option><option>House PA</option><option>Research leads</option></select></label>
 <div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
 </form>
+<div id="venue-results">
 <a class="result" href="/venues/aberdare/jac-s-music-venue/" data-nation="Wales" data-search="Jac&#x27;s Music Venue, Aberdare Rhondda Cynon Taf Wales " data-genre="" data-size="Unknown" data-policy="Research leads">
 <div><strong>Jac&#x27;s Music Venue</strong><span>Aberdare · Genres unknown · Research in progress</span><span>Unknown</span></div><b aria-hidden="true">↗</b></a>
 <a class="result" href="/venues/aberdeen/beach-ballroom/" data-nation="Scotland" data-search="Beach Ballroom, Aberdeen, AB24 5NR Aberdeen City Scotland " data-genre="Alternative rock|Rock" data-size="Unknown" data-policy="Research leads">
@@ -2756,6 +2786,7 @@
 <div><strong>The Stone Roses Bar</strong><span>York · Britpop, Indie, Rock · Research in progress</span><span>Unknown</span></div><b aria-hidden="true">↗</b></a>
 <a class="result" href="/venues/york/valhalla-york/" data-nation="England" data-search="Valhalla York, YO1 8BB North Yorkshire England " data-genre="Acoustic|Metal|Rock" data-size="Unknown" data-policy="Research leads">
 <div><strong>Valhalla York</strong><span>York · Acoustic, Metal, Rock · Research in progress</span><span>Unknown</span></div><b aria-hidden="true">↗</b></a>
+</div>
 <footer><a href="/gigs/#national-venues">Browse all UK venues</a><a href="/gigs/south-coast/">Find South Coast gigs</a></footer>
 </main>
 </body></html>

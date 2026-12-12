@@ -1,0 +1,19 @@
+
+.directory-map,.directory-distance{margin:1.3rem 0 1.7rem}
+.directory-map h2,.directory-distance h2,#venue-results-heading{margin:.3rem 0 .7rem}
+#directory-venue-map{min-height:270px;height:clamp(270px,42vw,420px);width:100%;background:#28282b;border:1px solid #606064;color:#1b1b1f;z-index:0}
+#directory-venue-map .leaflet-popup-content{overflow-wrap:anywhere;color:#1b1b1f}
+#directory-venue-map .leaflet-popup-content a{color:#124b72}
+.directory-pin-key p{display:flex;gap:.35rem .85rem;flex-wrap:wrap;margin:.6rem 0;font-size:.9rem}
+.directory-pin-key span::before{content:"";display:inline-block;width:.75em;height:.75em;border-radius:50%;background:var(--pin,#a1a1aa);margin-right:.4em}
+.directory-distance{padding:1rem;border:1px solid #606064;background:#16161a}
+.directory-inline{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.5rem 1rem}
+.directory-inline label{min-width:min(100%,12rem);font-weight:700}
+.directory-inline button{min-height:46px;padding:.5rem .75rem}
+.directory-inline .directory-primary{background:#dbfb3d;color:#151515;font-weight:750;text-decoration:none}
+.directory-inline :is(button,input):focus-visible{outline:2px solid #ff6098;outline-offset:2px}
+.directory-fuel{border-top:1px solid #606064;padding-top:.85rem}
+.directory-fuel summary,.directory-pin-key summary{cursor:pointer;font-weight:700}
+#venue-fuel-result,#venue-postcode-help,#directory-map-status,#venue-distance-status{margin:.55rem 0;font-size:.92rem}
+.result .directory-mileage{font-weight:700;color:#dbfb3d}
+@media(max-width:600px){.directory-inline label{width:100%}#directory-venue-map{height:280px}.directory-distance{padding:.8rem}}
