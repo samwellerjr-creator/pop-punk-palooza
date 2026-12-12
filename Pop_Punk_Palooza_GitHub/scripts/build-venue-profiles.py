@@ -233,11 +233,11 @@ def build_page(key, info):
                 references += ' ' + link(ref,label)
         if not references and info['website']:
             references = link(info['website'],'Venue website')
-        directory = next((s for s in venue['sources'] if s.get('credit')=='GigXchange'),None)
-        if directory:
-            references += ' ' + link(directory['url'],'GigXchange') + ' · ' + link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0') + ' · adapted directory data.'
         if not references:
             references = 'No public source confirmed yet.'
+    directory = next((s for s in venue['sources'] if s.get('credit')=='GigXchange'),None)
+    if directory:
+        references += (' · ' if references else '') + link(directory['url'],'GigXchange') + ' · ' + link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0') + ' · adapted directory data.'
     query = urlencode({'api':1,'destination':info['address']})
     rooms = [name + ', ' + info['city'], name + ', ' + venue['area']]
     if key == 'bristol-electric-bristol':
