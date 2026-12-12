@@ -23092,6 +23092,18 @@
           "kind": "venue",
           "url": "https://porterscardiff.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.porterscardiff.org/presents",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Cardiff/Porters/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Porter's Cardiff UK",
@@ -23115,6 +23127,11 @@
         "lng": -3.173587,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.porterscardiff.org/presents",
+        "note": "Operator explicitly confirms a recurring original-music programme (Porter's Presents). Performer guidance includes punk and metal; no dated bill was verified in this pass.",
+        "checkedOn": "2026-12-12"
       }
     },
     {
@@ -31677,10 +31694,22 @@
           "kind": "venue",
           "url": "https://bute-park.com/event_guide/blackweir-sports-pitches/?cn-reloaded=1",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blackweirlive.com/fontainesdc",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bute-park.com/wp-content/uploads/Blackweir-Fees.pdf",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Blackweir Fields, Cardiff Cardiff UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "CF10 3DX",
       "discoveryGenres": [
@@ -31695,7 +31724,21 @@
         "lng": -3.191526,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.blackweirlive.com/fontainesdc",
+        "note": "Official Blackweir concert series listing; outdoor festival-style booking, not a year-round grassroots room.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Fontaines D.C. with Little Simz and Viagra Boys",
+          "eventDate": "2027-06-29",
+          "url": "https://www.blackweirlive.com/fontainesdc",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "cardiff-brewhouse",
@@ -31717,6 +31760,12 @@
           "kind": "venue",
           "url": "https://www.brewhousecardiff.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.designmynight.com/cardiff/pubs/city-centre/brewhouse-cardiff",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Brewhouse Cardiff UK",
@@ -31757,10 +31806,22 @@
           "kind": "venue",
           "url": "https://www.paradise-garden.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.paradise-garden.co.uk/events/november2026",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.paradise-garden.co.uk/festivehire",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Paradise Garden Cardiff UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "CF24 3JD",
       "discoveryGenres": [
@@ -31776,7 +31837,21 @@
         "lng": -3.171422,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.paradise-garden.co.uk/events/november2026",
+        "note": "Operator’s November 2026 programme lists the Part Time Signals / Teddy Hunter album launch on 19 November.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Part Time Signals and Teddy Hunter",
+          "eventDate": "2026-11-19",
+          "url": "https://www.paradise-garden.co.uk/events/november2026",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "cardiff-the-bootlegger",
@@ -31798,6 +31873,12 @@
           "kind": "venue",
           "url": "https://bootleggerbars.com/venues/cardiff/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.venuescanner.com/gb/venues/cardiff/book/bootlegger-bar-cardiff/full-venue-hire",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bootlegger Cardiff UK",
@@ -31832,6 +31913,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Cardiff/Inkspot-Arts-And-Crafts-Ltd/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Inkspot Cardiff UK",
@@ -31850,7 +31937,11 @@
         "lng": -3.159661,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://gigxchange.app/gigs/venues/cardiff/inkspot",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the Old Church venue. GigXchange’s structured figure of about 300 standing matches the 300 capacity in Skiddle’s CF24 1PU listing; GigXchange’s prose also mentions 150 without identifying a layout. No operator figure found."
     },
     {
       "id": "cardiff-tiny-rebel",
