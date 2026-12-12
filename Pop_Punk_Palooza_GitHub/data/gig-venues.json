@@ -8638,6 +8638,12 @@
           "kind": "venue",
           "url": "http://www.theroyaloakbath.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theroyaloakbath.co.uk/whats-on.php",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Royal Oak Bath UK",
@@ -8679,11 +8685,41 @@
           "kind": "venue",
           "url": "https://www.blocbath.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirespace.com/Spaces/Bath/281746/Burdalls-Yard/Main-Stage/Events",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirespace.com/Spaces/Bath/335766/Bath-Laboratory-Of-Culture-BLOC/Main-Stage/Events",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gotobeat.com/venue/burdall-s-yard/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bathvoice.co.uk/2023/03/08/bath-voice-news-new-face-at-burdalls-yard-as-the-venue-celebrates-its-first-birthday/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blocbath.co.uk/whats-on/corvid",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Burdall's Yard Bath UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=Burdall's%20Yard%20Bath%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
       "nation": "England",
@@ -8695,7 +8731,25 @@
         "lng": -2.355929,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 100,
+      "capacitySource": "https://hirespace.com/Spaces/Bath/281746/Burdalls-Yard/Main-Stage/Events",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the Main Stage. The earlier hire page and former operator interview agree on 100 standing. Under BLOC the promoter profile shows both 100–150 and 150–180; current dedicated hire profile only specifies 80 seated. Keep the conservative supported standing figure until the new operator publishes a layout.",
+      "originalMusicEvidence": {
+        "url": "https://www.blocbath.co.uk/whats-on/corvid",
+        "note": "Current operator lists the three original punk and post-punk acts in its programme.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Spanner, Misdemeanor DC and CorViD",
+          "eventDate": "2026-12-18",
+          "url": "https://www.blocbath.co.uk/whats-on/corvid",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "bath-chapel-arts-centre",
@@ -8715,11 +8769,23 @@
           "kind": "venue",
           "url": "https://chapelarts.org",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://chapelarts.org/about/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://chapelarts.org/events/tankus-live-album-show/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Chapel Arts Centre Bath UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=Chapel%20Arts%20Centre%20Bath%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
       "nation": "England",
@@ -8736,7 +8802,25 @@
         "lng": -2.360484,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://chapelarts.org/about/",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Venue explicitly lists 200 standing in the auditorium; the 120 cabaret and 150 film-theatre layouts are separate. Confirm configuration per show.",
+      "originalMusicEvidence": {
+        "url": "https://chapelarts.org/events/tankus-live-album-show/",
+        "note": "Venue lists the band’s 25th anniversary live-album recording as a standing show.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Tankus",
+          "eventDate": "2027-03-05",
+          "url": "https://chapelarts.org/events/tankus-live-album-show/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "frome-the-tunnels",
@@ -9190,11 +9274,17 @@
           "kind": "venue",
           "url": "https://www.guerrillapubs.co.uk/the-old-england",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/the-old-england-pub/fri-4-dec-claudine-live-in-the-garage-ep-launch-house-above-the-sun-162192",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old England Bristol UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Old%20England%20Bristol%20UK%20live%20music%20upcoming%20events",
       "county": "Bristol",
       "nation": "England",
@@ -9211,7 +9301,21 @@
         "lng": -2.589087,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.headfirstbristol.co.uk/whats-on/the-old-england-pub/fri-4-dec-claudine-live-in-the-garage-ep-launch-house-above-the-sun-162192",
+        "note": "Promoter’s dated EP launch listing confirms recent original bands at the Montpelier pub.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Claudine and House Above The Sun",
+          "eventDate": "2026-12-04",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/the-old-england-pub/fri-4-dec-claudine-live-in-the-garage-ep-launch-house-above-the-sun-162192",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "bristol-the-golden-lion",
@@ -9497,6 +9601,12 @@
           "kind": "venue",
           "url": "http://www.thegallimaufry.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegallimaufry.co.uk/function-room/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Gallimaufry Bristol UK",
