@@ -17,3 +17,5 @@
 #venue-fuel-result,#venue-postcode-help,#directory-map-status,#venue-distance-status{margin:.55rem 0;font-size:.92rem}
 .result .directory-mileage{font-weight:700;color:#dbfb3d}
 @media(max-width:600px){.directory-inline label{width:100%}#directory-venue-map{height:280px}.directory-distance{padding:.8rem}}
+
+#venue-results .directory-mileage:not([hidden]){display:flex;flex-wrap:wrap;gap:.2rem 1rem}#venue-results .directory-mileage>span{color:inherit;margin:0}.directory-route-controls:has(button:not([hidden])){margin:.25rem 0 1rem}.directory-route-controls p:empty{display:none}

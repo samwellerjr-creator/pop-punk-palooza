@@ -20,6 +20,10 @@
   const rowByPath = new Map(rows.map(row=>[new URL(row.href).pathname,row]));
   const rowPosition = new Map(rows.map((row,i)=>[row,i]));
   const pinsByPath = new Map(), distances = new Map(), markers = new Map();
+  const more=document.querySelector('#venue-more-routes'), routeCount=document.querySelector('#venue-route-count');
+  let visibleRows=new Set(), lastRequest=0, routing=false;
+  const pathFor=row=>new URL(row.href).pathname;
+  const batchSize=20;
   const distanceText = new Map();
   const formatMiles = new Intl.NumberFormat('en-GB',{maximumFractionDigits:1,minimumFractionDigits:1});
   const currency = new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'});
@@ -30,23 +34,80 @@
     const h=Math.sin(dLat/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dLng/2)**2;
     return 3958.76*2*Math.asin(Math.sqrt(Math.min(1,h)));
   }
-  function distanceLabel(n) {
-    return n < .05 ? '<0.1 miles straight-line' : formatMiles.format(n)+' miles straight-line';
-  }
+  const milesLabel=n=>n>0&&n<.05?'<0.1':formatMiles.format(n);
+  const tripLabel=(label,mi)=>label+': '+milesLabel(mi)+' road mi · '+currency.format(mi*.4);
+  const byRoad=row=>distances.get(row)?.out ?? Infinity;
   function refreshDistances() {
-    distances.clear();
     rows.forEach(row=>{
-      const pin=pinsByPath.get(new URL(row.href).pathname);
-      const n=origin && pin ? milesTo(origin,pin) : null;
-      if (n!==null) distances.set(row,n);
+      const pin=pinsByPath.get(pathFor(row)), trip=distances.get(row);
       let label=distanceText.get(row);
-      if (!label && origin) {
-        label=document.createElement('span'); label.className='directory-mileage';
-        row.querySelector('div')?.append(label); distanceText.set(row,label);
+      if(!label&&!origin)return;
+      if(!label){label=document.createElement('span');label.className='directory-mileage';
+        row.querySelector('div')?.append(label);distanceText.set(row,label);}
+      label.hidden=!origin;
+      label.replaceChildren();
+      if(!origin)return;
+      if(!trip){label.textContent=!pin?'No mapped location':distances.has(row)?'Driving route unavailable':'Driving mileage not checked yet';return;}
+      for(const [name,mi] of [['One way',trip.out],['Return trip',trip.out+trip.back]]){
+        const part=document.createElement('span');part.textContent=tripLabel(name,mi);label.append(part);
       }
-      if (label) {label.hidden=!origin; label.textContent=n===null?'Distance unavailable (no mapped location)':distanceLabel(n);}
+      if(pin.approximate)label.append('Approximate venue location');
     });
-    list.append(...[...rows].sort((a,b)=>(distances.get(a)??Infinity)-(distances.get(b)??Infinity)||rowPosition.get(a)-rowPosition.get(b)));
+    list.append(...[...rows].sort((a,b)=>byRoad(a)-byRoad(b)||rowPosition.get(a)-rowPosition.get(b)));
+  }
+  const mapped=()=>[...visibleRows].filter(row=>pinsByPath.has(pathFor(row)));
+  function updateRouteCount() {
+    const candidates=mapped(), left=candidates.filter(row=>!distances.has(row)).length;
+    const ready=candidates.filter(row=>distances.get(row)).length;
+    more.hidden=!origin||!left;more.disabled=routing;
+    more.textContent=routing?'Calculating…':'Calculate '+Math.min(batchSize,left)+' more';
+    routeCount.textContent=!origin?'':!candidates.length?'No mapped venues in these results.':
+      ready+' of '+candidates.length+' mapped matches have driving distances'+(ready?' (shortest drive first)':'')+'.';
+  }
+  async function matrix(points,from,to,signal){
+    const delay=Math.max(0,1100-(Date.now()-lastRequest));
+    if(delay)await new Promise(resolve=>setTimeout(resolve,delay));
+    if(signal.aborted)throw signal.reason;
+    lastRequest=Date.now();
+    const coords=points.map(p=>p.lng.toFixed(5)+','+p.lat.toFixed(5)).join(';');
+    const response=await fetch('https://routing.openstreetmap.de/routed-car/table/v1/driving/'+coords+
+      '?annotations=distance&skip_waypoints=true&sources='+from+'&destinations='+to,{
+        signal,credentials:'omit',referrerPolicy:'strict-origin',cache:'no-store'
+      });
+    if(!response.ok)throw Error('Routing service unavailable');
+    const data=await response.json();
+    if(data.code!=='Ok'||!Array.isArray(data.distances))throw Error('Missing road distances');
+    return data.distances;
+  }
+  async function calculateRoutes(){
+    if(!origin||routing)return;
+    // Geographic proximity only queues candidates; all displayed distances and sorting use road results.
+    const batch=mapped().filter(row=>!distances.has(row))
+      .map(row=>({row,pin:pinsByPath.get(pathFor(row))}))
+      .map(item=>({...item,near:milesTo(origin,item.pin)})).sort((a,b)=>a.near-b.near).slice(0,batchSize);
+    if(!batch.length){distanceStatus.textContent='No mapped venues to route with these filters.';return;}
+    const active=new AbortController();controller=active;routing=true;updateRouteCount();
+    distanceStatus.textContent='Calculating both legs for '+batch.length+(batch.length===1?' venue…':' venues…');
+    const timeout=setTimeout(()=>active.abort('timeout'),25000);
+    try {
+      const coords=[origin,...batch.map(x=>x.pin)], others=batch.map((_,i)=>i+1).join(';');
+      const out=await matrix(coords,'0',others,active.signal), back=await matrix(coords,others,'0',active.signal);
+      if(controller!==active)return;
+      if(out[0]?.length!==batch.length||back.length!==batch.length)throw Error('Incomplete response');
+      batch.forEach(({row},i)=>{
+        const a=out[0][i],b=back[i]?.[0];
+        distances.set(row,Number.isFinite(a)&&Number.isFinite(b)&&a>=0&&b>=0?{out:a/1609.344,back:b/1609.344}:null);
+      });
+      refreshDistances();
+      distanceStatus.textContent=batch.some(x=>distances.get(x.row))
+        ?'Driving routes added. Fuel estimates use 40p per road mile.'
+        :'No driving route found for this batch.';
+    } catch {
+      if(controller===active)distanceStatus.textContent='The road routing service didn’t respond. Try Calculate more again.';
+    } finally {
+      clearTimeout(timeout);
+      if(controller===active){controller=null;routing=false;updateRouteCount();}
+    }
   }
   function matches(row,fields,words) {
     const g=fields.get('genre');
@@ -74,8 +135,8 @@
       const ok=matches(row,fields,words);
       row.hidden=!ok; if(ok)visible.add(row);
     }
-    count.textContent=visible.size?visible.size+(visible.size===1?' venue':' venues')+(origin?' · nearest first':''):'No matches. Try fewer filters.';
-    updateMarkers(visible);
+    count.textContent=visible.size?visible.size+(visible.size===1?' venue':' venues'):'No matches. Try fewer filters.';
+    visibleRows=visible;updateMarkers(visible);updateRouteCount();
   }
   function sameSitePath(v) {
     if(typeof v!=='string'||!v.startsWith('/venues/')||v.startsWith('//'))return '';
@@ -130,7 +191,7 @@
     filterProfiles();
   }
   function clearDistance() {
-    controller?.abort(); controller=null; origin=null; postcode.value=''; clear.hidden=true;
+    controller?.abort(); controller=null; routing=false; origin=null; distances.clear(); postcode.value=''; clear.hidden=true;
     distanceStatus.textContent='Distance sorting cleared.';refreshDistances();filterProfiles();
   }
   const coordinates=fetch('/gigs/',{credentials:'same-origin'}).then(async response=>{
@@ -152,6 +213,7 @@
     const value=postcode.value.toUpperCase().replace(/\s+/g,'');
     if(!/^(?:GIR0AA|[A-Z]{1,2}\d[A-Z\d]?\d[A-Z]{2})$/.test(value)) {distanceStatus.textContent='Enter a full UK postcode, for example SO14 7LP.';return;}
     controller?.abort(); const active=new AbortController();controller=active;
+    routing=false;origin=null;distances.clear();refreshDistances();filterProfiles();
     const timeout=setTimeout(()=>active.abort('timeout'),8000);
     distanceStatus.textContent='Looking up postcode…'; clear.hidden=false;
     try {
@@ -169,11 +231,13 @@
       }
       origin={lat:result.latitude,lng:result.longitude};
       refreshDistances();filterProfiles();
-      distanceStatus.textContent='Sorted nearest first by straight-line miles. Venues without a mapped location are at the end.';
+      clearTimeout(timeout);controller=null;
+      await calculateRoutes();
     } catch {
       if(controller===active)distanceStatus.textContent='Postcode lookup is temporarily unavailable. You can still use the venue filters and mileage calculator.';
     } finally {clearTimeout(timeout);if(controller===active)controller=null;}
   });
+  more.addEventListener('click',calculateRoutes);
   clear.addEventListener('click',clearDistance);
   function tripCost() {
     const miles=milesInput.valueAsNumber;

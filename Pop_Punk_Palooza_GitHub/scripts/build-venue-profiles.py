@@ -122,8 +122,8 @@ def save(path, title, description, content, script, lead=False):
     target = DIST / path.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
-    directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=1">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
-    directory_version = '?v=nearby-1' if script == 'directory' else ''
+    directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=2">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
+    directory_version = '?v=road-2' if script == 'directory' else ''
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
 <head>
@@ -310,14 +310,15 @@ def build_index():
   <h2 id="directory-distance-title">Find venues near you</h2>
   <form id="venue-distance-form" class="directory-inline" hidden>
     <label for="venue-postcode">UK postcode<input id="venue-postcode" type="text" maxlength="10" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="e.g. SO14 7LP" aria-describedby="venue-postcode-help"></label>
-    <button class="directory-primary" type="submit">Sort by distance</button>
+    <button class="directory-primary" type="submit">Calculate driving distances</button>
     <button id="clear-venue-distance" type="button" hidden>Clear postcode</button>
   </form>
-  <p id="venue-postcode-help">Distances are approximate, straight-line miles, not driving distances. Your browser sends the postcode to <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> only when you submit it. This page doesn’t save it.</p>
+  <p id="venue-postcode-help">Road routes are calculated in groups of 20 for the current filters. The closest venues by location are checked first. Calculated results are sorted by one-way road miles. Fuel estimates are 40p a mile, excluding parking, tolls and ferry fares.</p>
+  <p>On submit, <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> looks up the postcode. Your browser sends the resulting coordinates to the <a href="https://routing.openstreetmap.de/about.html" target="_blank" rel="noopener noreferrer">FOSSGIS driving service (OSRM)</a>, which logs route requests. PPP doesn’t save your postcode. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap">Fix the map</a>.</p>
   <p id="venue-distance-status" role="status"></p>
   <details id="venue-fuel" class="directory-fuel">
     <summary>Fuel cost calculator · 40p a mile</summary>
-    <p>Enter one-way <strong>road miles</strong> from your route planner. This is a mileage estimate at 40p per mile, not a fuel receipt or a tax claim. Parking and tolls aren’t included.</p>
+    <p>Enter one-way <strong>road miles</strong> from your route planner. This manual calculator assumes the same mileage both ways. This is a mileage estimate at 40p per mile, not a fuel receipt or a tax claim. Parking and tolls aren’t included.</p>
     <div class="directory-inline">
       <label for="venue-road-miles">One-way road miles<input id="venue-road-miles" type="number" inputmode="decimal" min="0" max="10000" step="any" placeholder="e.g. 50"></label>
       <p id="venue-fuel-result" aria-live="polite">Enter road miles to see one-way and return costs.</p>
@@ -334,6 +335,10 @@ def build_index():
 {select('policy','Show me',['South Coast','Originals','Named promoter','Tributes','House PA','Research leads'])}
 <div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
 </form>
+<div class="directory-route-controls">
+  <p id="venue-route-count" aria-live="polite"></p>
+  <button id="venue-more-routes" type="button" hidden>Calculate more driving routes</button>
+</div>
 <div id="venue-results">
 {chr(10).join(rows)}
 </div>
