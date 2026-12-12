@@ -9291,6 +9291,231 @@
           "provisionalStanding": 74
         },
         "notes": "Twenty distinct venues; an additional alias is tracked separately, outside the count. Three provisional standing figures added, two existing standing figures confirmed. Updated mapped and public views; no new coordinates or scheduled gig-card changes."
+      },
+      {
+        "id": "capacity-first-60",
+        "date": "2026-12-12",
+        "area": "Wiltshire and Gloucestershire: Swindon, Trowbridge, Chippenham, Devizes, Cheltenham, Gloucester and Stroud",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 3,
+        "confirmedStandingAdded": 3,
+        "provisionalStandingAdded": 3,
+        "originalBandListingsAdded": 3,
+        "pending": [
+          {
+            "venueId": "swindon-the-rolleston-arms",
+            "url": "https://camra.org.uk/pubs/rolleston-arms-swindon-138769",
+            "note": "Closed long term with future uncertain. Community bid is not a confirmed reopening. Level III is a separate basement space; do not assign combined or historical capacity.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "devizes-long-street-blues-club",
+            "url": "https://www.longstreetbluesclub.co.uk/",
+            "note": "Current blues programme is active, but some bookings use the Corn Exchange. Do not transfer any hall capacity to a promoter-level record.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "cheltenham-the-frog-fiddle",
+            "url": "https://gigxchange.app/gigs/venues/cheltenham/frog-and-fiddle",
+            "note": "Specialist directory estimates 200 standing for the Barn. Operator gives up to 120 standing for a private-hire space without naming the Barn; do not treat the values as interchangeable.",
+            "status": "unconfirmed-standing-estimate",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "gloucester-guildhall-gloucester",
+            "url": "https://www.gloucesterguildhall.co.uk/visit/about-us/",
+            "note": "Current operator gives 400 for main hall; 2019 council strategy identifies 400 standing. Keep existing canonical number and flag older layout evidence; no duplicate capacity.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "gloucester-the-dick-whittington",
+            "url": "https://gloucesterbid.uk/businesses/the-sisters/",
+            "note": "BID verifies successor The Sisters at 100 Westgate Street. Original-band booking is not verified for the successor. Queue rename/alias review rather than mark the address closed.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "stroud-the-subscription-rooms-newbury",
+            "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+            "note": "Operator confirms 500 standing and 390 seated for Stroud Ballroom. Canonical mapped record has a legacy Newbury suffix; no duplicate capacity on the alias.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "swindon-rolleston",
+            "url": "https://camra.org.uk/pubs/rolleston-arms-swindon-138769",
+            "note": "Likely alias of the closed Rolleston Arms; basement Level III distinct.",
+            "status": "alias-review-pending",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "gloucester-gloucester-guildhall",
+            "url": "https://www.gloucesterguildhall.co.uk/visit/about-us/",
+            "note": "Likely alias of mapped Guildhall; preserve original gig evidence and profile URL for consolidation.",
+            "status": "alias-review-pending",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "stroud-the-subscription-rooms",
+            "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+            "note": "Share one standing figure only across the alias pair; legacy mapped ID includes Newbury in error.",
+            "status": "alias-review-pending",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "reviews": [
+          {
+            "venueId": "swindon-the-victoria",
+            "url": "https://gigxchange.app/gigs/venues/swindon/the-victoria-swindon",
+            "note": "Specialist directory lists 200 standing; current operator page calls capacity flexible, so mark estimate. Operator confirms the January Chasing Dolls bill.",
+            "status": "unconfirmed-standing-estimate",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "swindon-the-beehive",
+            "url": "https://www.swindonshuffle.org.uk/copy-of-partners",
+            "note": "Original-music festival lists The Beehive as a partner venue; operator confirms the pub. No room-specific standing figure in reviewed sources.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "swindon-the-rolleston-arms",
+            "url": "https://camra.org.uk/pubs/rolleston-arms-swindon-138769",
+            "note": "Closed long term with future uncertain. Community bid is not a confirmed reopening. Level III is a separate basement space; do not assign combined or historical capacity.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "swindon-the-castle",
+            "url": "https://camra.org.uk/pubs/castle-swindon-138745",
+            "note": "Local branch confirms back-room stage use. No dated original-band bill or comparable standing figure found.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "trowbridge-the-pump",
+            "url": "https://thepumptrowbridge.co.uk/venue-advance/",
+            "note": "Operator technical sheet confirms 100 standing or 70 seated. Published stage is 3 m by 2 m; this does not settle seven-piece fit.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "trowbridge-the-civic",
+            "url": "https://thecivictrowbridge.co.uk/rooms-post/lansdown-hall-conference-room-hire-trowbridge/",
+            "note": "Operator gives a 240–900 range subject to restrictions; keep existing figure as conditional, not confirmed standing gig allocation.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "chippenham-the-constitutional-club",
+            "url": "https://www.consticlub.co.uk/",
+            "note": "Operator references archived Guppfest live footage, which does not establish current original-band availability. No standing figure.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "chippenham-the-neeld",
+            "url": "https://neeld.co.uk/venue-hire/",
+            "note": "Operator confirms up to 250 standing in the performance venue, distinct from 217 with retractable seating.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "devizes-long-street-blues-club",
+            "url": "https://www.longstreetbluesclub.co.uk/",
+            "note": "Current blues programme is active, but some bookings use the Corn Exchange. Do not transfer any hall capacity to a promoter-level record.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "devizes-the-cellar-bar-at-the-bear",
+            "url": "https://www.thebearhoteldevizes.co.uk/whats-on",
+            "note": "Operator confirms Cellar Bar open mic; no room-specific standing figure or newly verified original-band bill.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "cheltenham-the-frog-fiddle",
+            "url": "https://gigxchange.app/gigs/venues/cheltenham/frog-and-fiddle",
+            "note": "Specialist directory estimates 200 standing for the Barn. Operator gives up to 120 standing for a private-hire space without naming the Barn; do not treat the values as interchangeable.",
+            "status": "unconfirmed-standing-estimate",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "cheltenham-the-2-pigs",
+            "url": "https://www.2pigs.co.uk/",
+            "note": "Operator confirms live alternative music and nightclub use. No credible current standing gig limit or dated original bill verified during this pass.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "cheltenham-the-bottle-of-sauce",
+            "url": "https://dodopubs.com/pages/the-bottle-of-sauce",
+            "note": "Operator restaurant/pub site active; no verified gig-room standing figure or qualifying dated original-band bill.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "gloucester-guildhall-gloucester",
+            "url": "https://www.gloucesterguildhall.co.uk/visit/about-us/",
+            "note": "Current operator gives 400 for main hall; 2019 council strategy identifies 400 standing. Keep existing canonical number and flag older layout evidence; no duplicate capacity.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "gloucester-the-dick-whittington",
+            "url": "https://gloucesterbid.uk/businesses/the-sisters/",
+            "note": "BID verifies successor The Sisters at 100 Westgate Street. Original-band booking is not verified for the successor. Queue rename/alias review rather than mark the address closed.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "stroud-the-subscription-rooms-newbury",
+            "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+            "note": "Operator confirms 500 standing and 390 seated for Stroud Ballroom. Canonical mapped record has a legacy Newbury suffix; no duplicate capacity on the alias.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "stroud-the-goods-shed",
+            "url": "https://www.sva.org.uk/visit",
+            "note": "Operator distinguishes station Goods Shed from John Street venue; no room-specific standing capacity found. Do not transfer capacity between sites.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "cheltenham-cheltenham-town-hall",
+            "url": "https://cheltenhamtrust.org.uk/weddings/",
+            "note": "Operator’s 1,000 is specifically a standing reception layout. Festival confirms standing shows exist but gives no concert cap; leave standing gig figure blank.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "cheltenham-smokey-joe-s",
+            "url": "https://gigxchange.app/gigs/venues/cheltenham/smokey-joes",
+            "note": "Specialist directory puts the live music venue at around 50 standing. Operator confirms it hosts events but doesn’t specify a standing limit.",
+            "status": "unconfirmed-standing-estimate",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "stroud-prince-albert-inn",
+            "url": "https://www.theprincealbertstroud.co.uk/whats-on/track-dogs",
+            "note": "Operator confirms the dated Track Dogs bill and an originals-only booking policy elsewhere on its site. No credible standing capacity.",
+            "status": "dated-original-music-evidence",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "coverage": {
+          "total": 1383,
+          "withCapacity": 482,
+          "southCoast": 135,
+          "confirmedStanding": 37,
+          "provisionalStanding": 77
+        },
+        "notes": "Twenty distinct venues. Aliases excluded from the count. Three new estimates, three existing numbers confirmed and three dated originals bills. No new pins, photos or gig card changes."
       }
     ],
     "previousQueue": {

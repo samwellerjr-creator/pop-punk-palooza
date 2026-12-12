@@ -7256,6 +7256,12 @@
           "url": "https://wegottickets.com/f/33577",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thevicswindon.com/events/chasing-dolls",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Victoria Swindon UK",
@@ -7301,6 +7307,13 @@
           "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Chasing Dolls",
+          "eventDate": "2027-01-15",
+          "url": "https://thevicswindon.com/events/chasing-dolls",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
         }
       ],
       "ticketEventEvidence": [
@@ -7311,7 +7324,11 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 200,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/swindon/the-victoria-swindon",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory lists 200 standing; current operator page calls capacity flexible, so mark estimate. Operator confirms the January Chasing Dolls bill."
     },
     {
       "id": "swindon-the-beehive",
@@ -7331,6 +7348,12 @@
           "kind": "venue",
           "url": "https://bee-hive.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.swindonshuffle.org.uk/copy-of-partners",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Beehive Swindon UK",
@@ -7377,6 +7400,12 @@
           "kind": "venue",
           "url": "https://level3swindon.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/rolleston-arms-swindon-138769",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Rolleston Arms Swindon UK",
@@ -7407,7 +7436,14 @@
       "area": "Swindon",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/castle-swindon-138745",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Castle Swindon UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -7427,6 +7463,12 @@
           "url": "https://www.rollingstone.co.uk/music/on-the-road-trowbridge-the-pump-62040/",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thepumptrowbridge.co.uk/venue-advance/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Pump Trowbridge UK",
@@ -7442,7 +7484,8 @@
       },
       "capacity": 100,
       "capacitySource": "https://thepumptrowbridge.co.uk/venue-advance/",
-      "capacityNote": "Typical show: 100 standing or 70 seated. House stage is 3 m wide by 2 m deep per the venue technical spec; seven-piece fit not confirmed."
+      "capacityNote": "Operator technical sheet confirms 100 standing or 70 seated. Published stage is 3 m by 2 m; this does not settle seven-piece fit.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "trowbridge-the-civic",
@@ -7450,7 +7493,14 @@
       "area": "Trowbridge",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://thecivictrowbridge.co.uk/rooms-post/lansdown-hall-conference-room-hire-trowbridge/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Civic Trowbridge UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -7467,7 +7517,14 @@
       "area": "Chippenham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.consticlub.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Constitutional Club Chippenham UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -7481,7 +7538,14 @@
       "area": "Chippenham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://neeld.co.uk/venue-hire/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Neeld Chippenham UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -7490,7 +7554,8 @@
       "nation": "England",
       "capacity": 250,
       "capacitySource": "https://neeld.co.uk/venue-hire/",
-      "capacityNote": "Standing capacity; retractable tiered seating seats 217."
+      "capacityNote": "Operator confirms up to 250 standing in the performance venue, distinct from 217 with retractable seating.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "devizes-long-street-blues-club",
@@ -7498,7 +7563,14 @@
       "area": "Devizes",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.longstreetbluesclub.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Long Street Blues Club Devizes UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -7512,7 +7584,14 @@
       "area": "Devizes",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.thebearhoteldevizes.co.uk/whats-on",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Cellar Bar at The Bear Devizes UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -9854,7 +9933,11 @@
         "folk",
         "blues"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "capacity": 200,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/cheltenham/frog-and-fiddle",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory estimates 200 standing for the Barn. Operator gives up to 120 standing for a private-hire space without naming the Barn; do not treat the values as interchangeable."
     },
     {
       "id": "cheltenham-the-2-pigs",
@@ -9862,7 +9945,14 @@
       "area": "Cheltenham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.2pigs.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The 2 Pigs Cheltenham UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -9876,7 +9966,14 @@
       "area": "Cheltenham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://dodopubs.com/pages/the-bottle-of-sauce",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Bottle of Sauce Cheltenham UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -9938,7 +10035,14 @@
       "area": "Gloucester",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gloucesterbid.uk/businesses/the-sisters/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Dick Whittington Gloucester UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -9966,7 +10070,14 @@
       "area": "Stroud",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.sva.org.uk/visit",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Goods Shed Stroud UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -32971,6 +33082,12 @@
           "kind": "venue",
           "url": "https://cheltenhamtownhall.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cheltenhamtrust.org.uk/weddings/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cheltenham Town Hall Cheltenham UK",
@@ -33028,7 +33145,11 @@
         "lng": -2.07509,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 50,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/cheltenham/smokey-joes",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory puts the live music venue at around 50 standing. Operator confirms it hosts events but doesn’t specify a standing limit."
     },
     {
       "id": "chesterfield-the-winding-wheel",
@@ -37666,6 +37787,12 @@
           "kind": "venue",
           "url": "https://www.gloucesterguildhall.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gloucesterguildhall.co.uk/visit/about-us/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Guildhall Gloucester Gloucester UK",
@@ -53092,10 +53219,16 @@
           "kind": "venue",
           "url": "http://www.theprincealbertstroud.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theprincealbertstroud.co.uk/whats-on/track-dogs",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Prince Albert Inn Stroud UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "GL5 3SS",
       "discoveryGenres": [
@@ -53125,6 +53258,20 @@
           "note": "Same Stroud venue on Rodborough Hill, distinct from Brighton.",
           "checkedOn": "2026-12-11"
         }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.theprincealbertstroud.co.uk/whats-on/track-dogs",
+        "note": "Operator confirms the dated Track Dogs bill and an originals-only booking policy elsewhere on its site. No credible standing capacity.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Track Dogs",
+          "eventDate": "2027-04-11",
+          "url": "https://www.theprincealbertstroud.co.uk/whats-on/track-dogs",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
       ]
     },
     {
@@ -53147,10 +53294,22 @@
           "kind": "venue",
           "url": "https://thesubrooms.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesubrooms.co.uk/whats-on/pebble-daisy-and-friends/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Subscription Rooms Newbury Stroud UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "GL5 1AE",
       "discoveryGenres": [
@@ -53168,7 +53327,22 @@
       },
       "capacity": 500,
       "capacitySource": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
-      "capacityNote": "Stroud Ballroom at GL5 1AE: 500 standing or 390 seated including restricted-view seats. The imported record name includes Newbury in error; retain the ID pending duplicate review."
+      "capacityNote": "Operator confirms 500 standing and 390 seated for Stroud Ballroom. Canonical mapped record has a legacy Newbury suffix; no duplicate capacity on the alias.",
+      "capacityStatus": "confirmed-standing",
+      "originalMusicEvidence": {
+        "url": "https://thesubrooms.co.uk/whats-on/pebble-daisy-and-friends/",
+        "note": "Operator confirms 500 standing and 390 seated for Stroud Ballroom. Canonical mapped record has a legacy Newbury suffix; no duplicate capacity on the alias.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Pebble Daisy, Prodigal and Honeyglow",
+          "eventDate": "2027-01-30",
+          "url": "https://thesubrooms.co.uk/whats-on/pebble-daisy-and-friends/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "sudbury-historic-lavenham-big-top-theatre",
