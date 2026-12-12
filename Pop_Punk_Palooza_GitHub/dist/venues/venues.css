@@ -61,3 +61,12 @@ button{cursor:pointer;border:0;text-decoration:underline;color:var(--lime)}
 .result:hover strong{color:var(--pink)}
 #count{font-family:monospace}
 @media(max-width:630px){.filters{grid-template-columns:1fr 1fr}.filters label:last-child{grid-column:1/-1}.filters label{min-width:0}figure{min-height:230px;padding:22px 5%}.address{flex-wrap:wrap}.columns{grid-template-columns:minmax(0,1fr)}nav a{letter-spacing:0}.tag{font-size:.71rem}}
+.poster{display:flex;align-items:flex-end;padding:36px 4.3%;min-height:clamp(245px,37vw,330px)}
+.poster figcaption{position:relative;left:auto;bottom:auto;max-width:100%;overflow-wrap:anywhere}
+.poster h1{line-height:.94}
+.tag{max-width:98%}
+.filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+.filters .row{grid-column:1/-1}
+.result{overflow-wrap:anywhere;content-visibility:auto;contain-intrinsic-size:auto 124px}
+.result[hidden]{display:none}
+@media(max-width:630px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.poster h1{font-size:clamp(2.55rem,11vw,4rem)}.result strong{font-size:1.6rem}}
