@@ -21,6 +21,5 @@ function filterProfiles() {
 form.addEventListener('input', filterProfiles);
 form.addEventListener('submit', event => event.preventDefault());
 form.addEventListener('reset', () => requestAnimationFrame(filterProfiles));
-if (new URLSearchParams(location.search).get('area') === 'south-coast') form.elements.policy.value = 'South Coast';
 form.hidden = false;
 filterProfiles();

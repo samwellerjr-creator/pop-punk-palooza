@@ -121,7 +121,7 @@ def save(path, title, description, content, script, lead=False):
     robots = '<meta name="robots" content="noindex,follow">' if lead else ""
     target = DIST / path.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
-    back = ('/for-bands/', '← For Bands') if path == '/venues/' else ('/venues/', '← Venue profiles')
+    back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
 <head>
@@ -132,7 +132,6 @@ def save(path, title, description, content, script, lead=False):
 <link rel="canonical" href="{SITE}{path}">
 <link rel="icon" href="/palooza-ppp-icon.png">
 <link rel="stylesheet" href="/venues/venues.css">
-<link rel="stylesheet" href="/scene-nav.css">
 <script defer src="/venues/{script}.js"></script>
 </head>
 <body>
@@ -295,8 +294,7 @@ def build_index():
     def select(name, label, values):
         options = ''.join(f'<option>{esc(value)}</option>' for value in values)
         return f'<label>{label}<select name="{name}"><option value="">All</option>{options}</select></label>'
-    content = f'''<span class="tag">FOR BANDS</span><h1>Venues &amp; promoters</h1>
-<nav class="scene-chips" aria-label="Venue and promoter directory"><a href="/venues/" aria-current="page">Venues</a><a href="/venues/promoters/">Promoters</a><a href="/venues/map/">Venue map</a></nav>
+    content = f'''<span class="tag">United Kingdom</span><h1>Venue profiles</h1>
 <p class="intro">Find a room for your next show. Check who’s played there, who puts gigs on and how to get in touch.</p>
 <p>We’re still checking the listings. Genre tags are a starting point. Choose “Originals” to find venues with evidence of original music.</p>
 <form class="filters" hidden>
@@ -308,7 +306,7 @@ def build_index():
 <div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
 </form>
 {chr(10).join(rows)}
-<footer>{link('/gigs/','Find upcoming gigs')}{link('/venues/promoters/','Browse promoters')}</footer>'''
+<footer>{link('/gigs/#national-venues','Browse all UK venues')}{link('/gigs/south-coast/','Find South Coast gigs')}</footer>'''
     save('/venues/', 'UK venue profiles', 'Search UK venues by music, capacity and promoter. Find booking contacts and upcoming gigs.', content, 'directory')
 
 
