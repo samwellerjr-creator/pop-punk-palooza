@@ -11,31 +11,123 @@ DIST = ROOT / 'dist'
 SITE = 'https://www.poppunkpalooza.co.uk'
 profiles = json.loads((ROOT / 'data/venue-profiles.json').read_text())
 venues = {v['id']: v for v in json.loads((ROOT / 'data/gig-venues.json').read_text())['venues']}
-paths = {key: '/venues/' + info['city'].lower() + '/' + info['slug'] + '/'
+import unicodedata
+
+def slug(name):
+    simple = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode()
+    return re.sub('[^a-z0-9]+', '-', simple.lower()).strip('-')
+
+def identity(v):
+    return (v['area'], tuple(sorted(set(slug(v['name']).split('-')) - {'the', *slug(v['area']).split('-')})))
+
+def website(v):
+    return next((s['url'] for s in v['sources'] if s['kind']=='venue' and s['url'].startswith(('https://','http://'))), '')
+
+def evidence(v):
+    status = v.get('verificationStatus','')
+    if status in ('original-band-event-evidence','original-music-policy-evidence'):
+        return 'Yes'
+    if status == 'historical-original-music-evidence':
+        return 'Past shows only'
+    return 'Unknown'
+
+def national(v):
+    city = v['area']
+    name = v['name']
+    addr = v.get('address', name)
+    for part in (city, v.get('postcode')):
+        if part and part.lower() not in addr.lower():
+            addr += ', ' + part
+    tags = v.get('discoveryGenres', [])
+    genres = sorted({{'r&b':'R&B','dj':'DJ','hip-hop':'Hip-hop'}.get(g,g.capitalize()) for g in tags if g not in ('comedy','theatre','comedy / spoken word','covers','tribute','tribute act')})
+    capacity = v.get('capacity')
+    estimate = v.get('capacityStatus') == 'unconfirmed-standing-estimate'
+    layout = ('About {n} standing (estimate)' if estimate else '{n} · varies by layout') if capacity else 'Unknown'
+    acts = list(dict.fromkeys(e['artist'] for e in v.get('tourEvidence', []) + v.get('promoterEvidence', []) if e.get('artist')))
+    booking = v.get('bookingResearch',{})
+    status = evidence(v)
+    if acts:
+        intro = f'Listings for {name} in {city} include ' + ' and '.join(acts[:2]) + '.'
+    elif status == 'Yes':
+        intro = f'{name} in {city} hosts original music. See the programme source below for the type of shows booked here.'
+    elif status == 'Past shows only':
+        intro = f'{name} in {city} has listed original acts in the past. Its current programme is unconfirmed.'
+    elif genres:
+        intro = f'{name} in {city} is listed for ' + ' and '.join(g.lower() for g in genres[:2]) + '. We’re still checking its current programme.'
+    elif v.get('festivalEvidence'):
+        intro = f'{name} in {city} appears in listings for {v["festivalEvidence"][0]["name"]}. Regular shows outside the festival are unconfirmed.'
+    else:
+        intro = f'We’re checking whether {name} in {city} currently puts on live bands. If you’ve played here, send us the details below.'
+    details = dict(city=city,slug=slug(name),address=addr,overview=intro,genres=genres,layout=layout,
+                   uncertain=not capacity or estimate,website=website(v),contact=booking.get('url',''),
+                   enquiry='Check the venue’s booking information before sending a live clip.' if booking else '',
+                   originals=status,lead=status!='Yes',national=True,reference=booking.get('productionUrl') or v.get('stageResearch',{}).get('url'))
+    if 'covers' in tags:
+        details['covers']='Listed · unverified'
+    elif {'tribute','tribute act'} & set(tags):
+        details['covers']='Tributes listed · unverified'
+    if v.get('stageResearch'):
+        s=v['stageResearch']
+        details['stage']=f'{s["widthM"]} × {s["depthM"]} m'
+    details.update({
+        'bristol-the-fleece':dict(stage='7.9 × 4.1 m to backdrop',layout='{n} standing',enquiry='Local bands can join the Scouting Session waiting list through the FAQ or email gig@thefleece.co.uk.',overview='The Fleece is a 450-capacity Bristol room. The January 2027 punk bill lists Subhumans, GBH and Discharge. Local bands can also apply for a Scouting Session.'),
+        'bristol-exchange':dict(pa='Yes · main room',layout='{n} main room · 100 basement',enquiry='Deadpunk is a resident promoter. The venue hire address is for hiring the room.',contactLabel='Deadpunk at Exchange ↗',promoters=[('Deadpunk','Resident promoter at Exchange.',booking.get('url'))],overview='Exchange has two spaces in Bristol. The main room holds 250 and has a house PA and backline. The smaller basement holds 100. Check which room a bill is in before pitching for support.'),
+        'london-the-lexington':dict(stage='5 × 3–3.6 m',enquiry='The published contact is for room hire. For a support slot, approach the promoter of the specific show.'),
+        'bristol-mr-wolfs':dict(contact='mailto:musicbookings@mrwolfs.com',enquiry='The venue accepts direct live band submissions.'),
+        'bristol-the-croft':dict(contact='mailto:live@thecroftbristol.co.uk',enquiry='Use the live music address for band enquiries.'),
+        'bournemouth-and-poole-the-underground':dict(enquiry='The form adds your band to the directory. Contact the promoter separately about a particular show.',contactLabel='Add your band ↗'),
+        'torquay-the-apple-parrot':dict(contactLabel='Submit your band ↗'),
+        'eastbourne-pur-pulse':dict(enquiry='Eastbourne Music Collective asks bands to introduce themselves at a show.'),
+    }.get(v['id'],{}))
+    return details
+
+aliases = {}
+seen = {}
+for key,v in sorted(venues.items(),key=lambda item:(item[0] not in profiles, not item[1].get('originalMusicEvidence'),not item[1].get('capacity'))):
+    if v.get('tradingStatus','').startswith('closed') or v.get('sourceVerification')=='closed':
+        continue
+    code = identity(v)
+    if code in seen and key not in profiles:
+        master = seen[code]
+        aliases[key]=master
+        main=venues[master]
+        for field in ('postcode','capacity','capacitySource','capacityStatus','bookingResearch','discoveryGenres','location'):
+            if field in v:
+                main.setdefault(field,v[field])
+        for field in ('sources','tourEvidence','promoterEvidence'):
+            main.setdefault(field,[]).extend(v.get(field,[]))
+    else:
+        seen[code]=key
+
+for key in seen.values():
+    if key not in profiles:
+        profiles[key]=national(venues[key])
+paths = {key: '/venues/' + slug(info['city']) + '/' + info['slug'] + '/'
          for key, info in profiles.items()}
 if len(set(paths.values())) != len(paths):
     raise ValueError('Duplicate profile path')
 
 
 def link(url, label, css=''):
-    if not url.startswith(('/', 'https://', 'mailto:', '#')):
+    if not url.startswith(('/', 'https://', 'http://', 'mailto:', '#')):
         raise ValueError(url)
-    attrs = ' target="_blank" rel="noopener noreferrer"' if url.startswith('https://') else ''
+    attrs = ' target="_blank" rel="noopener noreferrer"' if url.startswith(('https://','http://')) else ''
     if css:
         attrs += f' class="{css}"'
     return f'<a href="{esc(url)}"{attrs}>{esc(label)}</a>'
 
 
-def save(path, title, description, content, script):
+def save(path, title, description, content, script, lead=False):
+    robots = '<meta name="robots" content="noindex,follow">' if lead else ""
     target = DIST / path.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
-    back = ('/gigs/south-coast/#south-coast-venues', '← South Coast venues') if path == '/venues/' else ('/venues/', '← Venue profiles')
+    back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)} | Pop Punk Palooza</title>
+{robots}<title>{esc(title)} | Pop Punk Palooza</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{SITE}{path}">
 <link rel="icon" href="/palooza-ppp-icon.png">
@@ -68,6 +160,8 @@ def banner(key, info, title):
     if not image:
         style += ' poster'
     location = info['city'] + ' ◆ ' + venues[key]['county']
+    if info['city']==venues[key]['county']:
+        location = info['city'] + ' ◆ ' + venues[key]['nation']
     return f'<figure class="{style}">{image}<figcaption><span class="tag">{esc(location)}</span><h1>{esc(title)}</h1></figcaption></figure>', credit
 
 
@@ -75,7 +169,7 @@ def promoters_for(v, info):
     entries = list(info.get('promoters', []))
     for evidence in v.get('promoterEvidence', []):
         name = evidence['promoter']
-        if not evidence.get('artist') or any(row[0] == name for row in entries):
+        if not name or not evidence.get('artist') or any(row[0] == name for row in entries):
             continue
         entries.append((name, f'Listed here with {evidence["artist"]}. Check their current bills for similar acts and support opportunities.', evidence['url']))
     return entries
@@ -89,7 +183,7 @@ def show_list(info, room_names):
     return f'''<section id="gigs" data-rooms="{esc('|'.join(room_names))}">
 <h2>Upcoming gigs</h2><div class="dates">{''.join(dates)}</div>
 <p class="empty" {'hidden' if dates else ''}>No upcoming shows listed in our guide.</p>
-<p>{link(info['website'],'Check venue listings ↗','link')}</p>
+<p>{link(info['website'],'Venue website ↗','link') if info['website'] else link('/gigs/','UK gig guide →','link')}</p>
 <template id="show"><div class="gig"><time class="date"></time><div><h3></h3><p></p></div><a class="cta" target="_blank" rel="noopener noreferrer"></a></div></template>
 </section>'''
 
@@ -98,8 +192,9 @@ def build_page(key, info):
     venue = venues[key]
     name = venue['name']
     hero, credit = banner(key, info, name)
-    capacity = info['layout'].format(n=f"{venue['capacity']:,}")
-    originals = 'Yes' if venue.get('originalMusicEvidence') or key in ('southampton-the-hobbit', 'basingstoke-the-forge') else 'Unknown'
+    capacity = info['layout'].format(n=f"{venue.get('capacity',0):,}")
+    originals = 'Yes' if evidence(venue)=='Yes' or key in ('southampton-the-hobbit', 'basingstoke-the-forge') else 'Unknown'
+    originals = info.get('originals',originals)
     facts = [('Original bands', originals), ('Covers bands', info.get('covers', 'Unknown')),
              ('Genres', ', '.join(info['genres']) or 'Unknown'), ('Capacity', capacity),
              ('Stage size', info.get('stage', 'Unknown')), ('House PA', info.get('pa', 'Unknown'))]
@@ -122,26 +217,47 @@ def build_page(key, info):
         articles += '<article><h3>Independent promoter</h3><p>Unknown</p></article>'
     sources = [info.get('source') or venue.get('capacitySource'), info.get('reference'), venue.get('originalMusicEvidence', {}).get('url')]
     references = ' · '.join(link(url, label) for url, label in zip(sources, ['Room information','Contact details','Original music']) if url and url.startswith(('/', 'https://')))
+    if info.get('national'):
+        references = references.replace('Contact details','Technical information').replace('Original music','Programme source')
+        for field, label in [('programmingUrl','Show listing'), ('url','Booking information')]:
+            ref = venue.get('bookingResearch',{}).get(field)
+            if ref and ref != info.get('contact'):
+                references += ' ' + link(ref,label)
+        if not references and info['website']:
+            references = link(info['website'],'Venue website')
+        directory = next((s for s in venue['sources'] if s.get('credit')=='GigXchange'),None)
+        if directory:
+            references += ' ' + link(directory['url'],'GigXchange') + ' · ' + link('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0') + ' · adapted directory data.'
+        if not references:
+            references = 'No public source confirmed yet.'
     query = urlencode({'api':1,'destination':info['address']})
     rooms = [name + ', ' + info['city'], name + ', ' + venue['area']]
+    if key == 'bristol-electric-bristol':
+        rooms.append('SWX, Bristol')
     if info['city'] == 'Southsea':
         rooms.append(name + ', Portsmouth')
+    rooms.extend(venues[a]['name'] + ', ' + venue['area'] for a,b in aliases.items() if b==key)
+    rooms = list(dict.fromkeys(rooms))
     more = [other for other in profiles if other != key and profiles[other]['city'] == info['city']]
     nearby = ''.join(link(paths[k], venues[k]['name']) for k in more[:4])
     correction = 'mailto:info@poppunkpalooza.co.uk?subject=' + quote('Venue correction – ' + name + ', ' + info['city'])
+    checked = f"Profile checked {date.fromisoformat(info['checked']):%d %B %Y}" if info.get('checked') else 'Research in progress' if info.get('lead') else 'Original music documented'
+    caveat = '<p class="meta">Research in progress · current bookings unconfirmed</p>' if info.get('lead') else ''
+    if info.get('national') and info['genres']:
+        details = details.replace('Genres</dt>', 'Genres<br><small>Directory tags · unverified</small></dt>')
     content = f'''{hero}
 <div class="row address"><address>{esc(info['address'])}</address>{link('https://www.google.com/maps/dir/?'+query,'Directions ↗')}</div>
 <nav aria-label="On this page"><a href="#music">The music</a><a href="#play">Play here</a><a href="#gigs">Gigs</a></nav>
-<p class="intro">{esc(info['overview'])}</p>
+{caveat}<p class="intro">{esc(info['overview'])}</p>
 <div class="columns">
 <section id="music"><h2>What’s on here?</h2><dl>{details}</dl>{previous}</section>
 <section id="play"><h2>Want to play here?</h2>{articles}</section>
 </div>
 {show_list(info, rooms)}
-<section><h2>More venues</h2><div class="related">{nearby}{link('/gigs/south-coast/#south-coast-venues','South Coast directory →')}</div></section>
+<section><h2>More venues</h2><div class="related">{nearby}{link('/venues/','UK venue directory →')}</div></section>
 <details><summary>Sources{' and photo credit' if credit else ''}</summary><p>{references}</p>{f'<p>{credit}</p>' if credit else ''}</details>
-<footer><span>Profile checked {date.fromisoformat(info['checked']):%d %B %Y}</span>{link(correction,'Suggest a correction ↗')}</footer>'''
-    save(paths[key], name + ', ' + info['city'], info['overview'], content, 'shows')
+<footer><span>{checked}</span>{link(correction,'Suggest a correction ↗')}</footer>'''
+    save(paths[key], name + ', ' + info['city'], info['overview'], content, 'shows', info.get('lead',False))
     return originals, promoters
 
 
@@ -151,32 +267,47 @@ def build_index():
     for key, info in sorted(profiles.items(), key=lambda item: (item[1]['city'], venues[item[0]]['name'])):
         originals, promoters = build_page(key, info)
         v = venues[key]
-        n = v['capacity']
+        n = v.get('capacity',0)
         size = 'Unknown' if info.get('uncertain') else next(label for maximum, label in [(100,'Up to 100'),(200,'101–200'),(500,'201–500'),(100000,'501+')] if n <= maximum)
         policy = ['Originals'] if originals == 'Yes' else []
         if info.get('covers') == 'Tribute acts confirmed':
             policy.append('Tributes')
         if info.get('pa','').startswith('Yes'):
             policy.append('House PA')
-        search = ' '.join([info['address'],v['county'],*[p[0] for p in promoters]])
-        subtitle = info['city'] + ' · ' + (', '.join(info['genres']) or 'Original music')
-        rows.append(f'''<a class="result" href="{paths[key]}" data-search="{esc(search)}" data-genre="{esc('|'.join(info['genres']))}" data-size="{size}" data-policy="{'|'.join(policy)}">
+        if v['guide']=='south-coast':
+            policy.append('South Coast')
+        if info.get('lead'):
+            policy.append('Research leads')
+        if promoters:
+            policy.append('Named promoter')
+        search = ' '.join([info['address'],v['county'],v['nation'],*[p[0] for p in promoters]])
+        subtitle = info['city'] + ' · ' + (', '.join(info['genres']) or ('Original music' if originals=='Yes' else 'Genres unknown'))
+        if key == 'bristol-electric-bristol':
+            search += ' SWX'
+        search += ' ' + ' '.join(venues[a]['name'] for a,b in aliases.items() if b == key)
+        if info.get('lead'):
+            subtitle += ' · Research in progress'
+        elif info.get('national') and info['genres']:
+            subtitle += ' · Directory tags'
+        rows.append(f'''<a class="result" href="{paths[key]}" data-nation="{esc(v['nation'])}" data-search="{esc(search)}" data-genre="{esc('|'.join(info['genres']))}" data-size="{size}" data-policy="{'|'.join(policy)}">
 <div><strong>{esc(v['name'])}</strong><span>{esc(subtitle)}</span><span>{esc(info['layout'].format(n=f'{n:,}'))}</span></div><b aria-hidden="true">↗</b></a>''')
     def select(name, label, values):
         options = ''.join(f'<option>{esc(value)}</option>' for value in values)
         return f'<label>{label}<select name="{name}"><option value="">All</option>{options}</select></label>'
-    content = f'''<span class="tag">South Coast</span><h1>Venue profiles</h1>
+    content = f'''<span class="tag">United Kingdom</span><h1>Venue profiles</h1>
 <p class="intro">Find a room for your next show. Check who’s played there, who puts gigs on and how to get in touch.</p>
+<p>We’re still checking the listings. Genre tags are a starting point. Choose “Originals” to find venues with evidence of original music.</p>
 <form class="filters" hidden>
-<label>Search by venue, town or promoter<input type="search" name="search" placeholder="Try Southsea or Allotment Live"></label>
+<label>Search by venue, town or promoter<input type="search" name="search" placeholder="Try Bristol or Allotment Live"></label>
+{select('nation','Nation',['England','Scotland','Wales','Northern Ireland'])}
 {select('genre','Genre',genres)}
 {select('size','Room capacity',['Up to 100','101–200','201–500','501+','Unknown'])}
-{select('policy','Show me',['Originals','Tributes','House PA'])}
+{select('policy','Show me',['South Coast','Originals','Named promoter','Tributes','House PA','Research leads'])}
 <div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
 </form>
 {chr(10).join(rows)}
 <footer>{link('/gigs/#national-venues','Browse all UK venues')}{link('/gigs/south-coast/','Find South Coast gigs')}</footer>'''
-    save('/venues/', 'South Coast venue profiles', 'Search South Coast venues by music, capacity and promoter. Find booking contacts and upcoming gigs.', content, 'directory')
+    save('/venues/', 'UK venue profiles', 'Search UK venues by music, capacity and promoter. Find booking contacts and upcoming gigs.', content, 'directory')
 
 
 def update_guides():
@@ -185,33 +316,36 @@ def update_guides():
         html = path.read_text()
         if 'href="/venues/"' not in html:
             html = html.replace('<p class="venue-other-area">', '<p class="venue-other-area"><a href="/venues/">Search venue profiles by genre, capacity or promoter</a></p>\n  <p class="venue-other-area">', 1)
-        for key, info in profiles.items():
-            venue = venues[key]
-            area = '<h4>' + esc(venue['area']) + '</h4><ul>'
-            start = html.index(area)
-            end = html.index('</ul>',start)
-            def update_item(match):
-                if unescape(match[1]) != venue['name']:
-                    return match[0]
-                return f'<li><a href="{paths[key]}">{match[1]}</a>'
-            group = re.sub(r'<li><a [^>]+>([^<]+)</a>',update_item,html[start:end])
-            if paths[key] not in group:
-                raise ValueError((guide,key))
-            html = html[:start] + group + html[end:]
-            for place in {venue['area'], info['city']}:
-                label = esc(venue['name']) + ', ' + place
-                html = html.replace(f'<p>{label}</p>',f'<p><a href="{paths[key]}">{label}</a></p>')
+        lookup = {(v['area'],v['name']):k for k,v in venues.items()}
+        lookup[('Bristol','SWX')] = 'bristol-electric-bristol'
+        def update_group(group):
+            area = unescape(group[1])
+            def update_item(m):
+                key = lookup.get((area,unescape(m[1])))
+                key = aliases.get(key,key)
+                if key not in paths:
+                    return m[0]
+                return f'<li><a href="{paths[key]}">{m[1]}</a>'
+            return re.sub(r'<li><a [^>]+>([^<]+)</a>',update_item,group[0])
+        html = re.sub(r'<h4>([^<]+)</h4><ul>.*?</ul>',update_group,html,flags=re.S)
+        labels = {v['name'] + ', ' + city:paths[aliases.get(k,k)] for k,v in venues.items()
+                  if aliases.get(k,k) in paths for city in (v['area'],profiles[aliases.get(k,k)]['city'])}
+        def event_link(m):
+            path = labels.get(unescape(m[1]))
+            return f'<p><a href="{path}">{m[1]}</a></p>' if path else m[0]
+        html = re.sub(r'<p>([^<]+)</p>',event_link,html)
         def update_map(match):
             pins = json.loads(match[2])
             for pin in pins:
-                if pin['id'] in paths:
-                    pin['profile'] = paths[pin['id']]
+                key = aliases.get(pin['id'],pin['id'])
+                if key in paths:
+                    pin['profile'] = paths[key]
             return match[1] + json.dumps(pins,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c') + match[3]
         html = re.sub(r'(<script type="application/json" id="venue-map-data">)(.*?)(</script>)',update_map,html)
         path.write_text(html)
     sitemap = DIST / 'sitemap.xml'
     xml = sitemap.read_text()
-    for path in ['/venues/', *paths.values()]:
+    for path in ['/venues/', *(paths[k] for k in paths if not profiles[k].get('lead'))]:
         if f'<loc>{SITE}{path}</loc>' not in xml:
             xml = xml.replace('</urlset>',f'  <url><loc>{SITE}{path}</loc></url>\n</urlset>')
     sitemap.write_text(xml)
