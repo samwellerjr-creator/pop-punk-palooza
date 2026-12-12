@@ -6756,12 +6756,43 @@
           "kind": "discovery",
           "url": "https://onthedoor.uk/venues/arches-venue-coventry",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/location/30307",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/coventry/arches",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Arches Venue Coventry",
       "notes": "No official calendar verified; cross-check listings with event-specific official or promoter sources.",
       "county": "West Midlands",
-      "nation": "England"
+      "nation": "England",
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/location/30307",
+        "note": "Primary seller lists the original act at The Arches Venue in Coventry.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "John Otway and Wild Willy Barrett",
+          "eventDate": "2027-10-02",
+          "url": "https://wegottickets.com/location/30307",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 90,
+      "capacitySource": "https://gigxchange.app/gigs/venues/coventry/arches",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the Spon End main floor; the specialist listing identifies the Coventry room, not a similarly named Arches venue."
     },
     {
       "id": "southampton-the-loft",
@@ -14684,7 +14715,14 @@
       "area": "Coventry",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.hmvempire.com/venue-hire",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Empire Coventry UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -14754,10 +14792,16 @@
           "kind": "venue",
           "url": "https://www.giffardarms.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ticket247.co.uk/Event/livewire-presents-mistrusted-at-the-giffard-arms-wolverhampton-662668",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Giffard Arms Wolverhampton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Giffard%20Arms%20Wolverhampton%20UK%20live%20music%20upcoming%20events",
       "county": "West Midlands",
@@ -14775,7 +14819,25 @@
         "lng": -2.129706,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://ticket247.co.uk/Event/livewire-presents-mistrusted-at-the-giffard-arms-wolverhampton-662668",
+        "note": "LiveWire’s ticket listing documents a local grunge and punk showcase.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Mistrusted and supports",
+          "eventDate": "2027-01-23",
+          "url": "https://ticket247.co.uk/Event/livewire-presents-mistrusted-at-the-giffard-arms-wolverhampton-662668",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "capacity": 80,
+      "capacitySource": "https://gigxchange.app/gigs/venues/wolverhampton/giffard-arms",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the first-floor live room. The specialist directory gives about 80 standing; not verified by the venue."
     },
     {
       "id": "stourbridge-katie-fitzgerald-s",
@@ -32877,6 +32939,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://justdroppedin.co.uk/products/gans-gans-vinyl-in-store-ticket-copy",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://justdroppedin.co.uk/pages/contact",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Just Dropped In Coventry UK",
@@ -32901,12 +32975,19 @@
           "url": "https://guestpectacular.com/artists/wonk-unit",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Gans",
+          "eventDate": "2027-02-25",
+          "url": "https://justdroppedin.co.uk/products/gans-gans-vinyl-in-store-ticket-copy",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://guestpectacular.com/artists/wonk-unit",
-        "note": "Wonk Unit listed at venue (2025-02-01); current operation unverified.",
-        "checkedOn": "2026-12-08"
+        "url": "https://justdroppedin.co.uk/products/gans-gans-vinyl-in-store-ticket-copy",
+        "note": "Operator’s record-and-ticket listing proves original live bookings at the FarGo Village store; in-store event.",
+        "checkedOn": "2026-12-12"
       },
       "networkEvidence": [
         {
@@ -32914,6 +32995,13 @@
           "edition": 2025,
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "historicalOriginalMusicEvidence": [
+        {
+          "url": "https://guestpectacular.com/artists/wonk-unit",
+          "note": "Wonk Unit listed at venue (2025-02-01); current operation unverified.",
           "checkedOn": "2026-12-08"
         }
       ]
@@ -32938,6 +33026,12 @@
           "kind": "venue",
           "url": "http://www.kasbahnightclub.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kasbahnightclub.com/event/gatecrasher-immersive/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Kasbah Nightclub Coventry UK",
