@@ -295,3 +295,22 @@ body:has(.site-footer) {--footer-height:3.75rem;padding-bottom:calc(var(--footer
 @media (max-width:520px) {
   .bar nav .fta-preview {flex:1 0 auto;padding-inline:.2rem;font:700 clamp(.72rem,2.6vw,.875rem)/1.2 system-ui,sans-serif}
 }
+
+
+[hidden]{display:none!important}
+.scene-nav{gap:.55rem 1rem!important;align-items:center}
+.scene-nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:.24rem}
+.scene-footer-links{padding:.75rem 1rem 0;text-align:center}
+.scene-controls{border:1px solid var(--line,#666);background:#1b1b1f;padding:1rem;margin:1rem 0 1.2rem}
+.scene-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0 1rem;justify-content:flex-start}
+.scene-chips button,.scene-chips a,.scene-reset{display:inline-flex;align-items:center;min-height:44px;border:1px solid #767679;padding:.45rem .75rem;background:#202023;color:#f6f4ef;font:inherit;font-weight:700;text-decoration:none;line-height:1.15;cursor:pointer}
+.scene-chips a[aria-current],.scene-chips button[aria-pressed="true"]{border-color:#dbfb3d;background:#dbfb3d;color:#111}
+.scene-chips button:focus-visible,.scene-chips a:focus-visible,.scene-fields :focus-visible{outline:2px solid #ff6098;outline-offset:3px}
+.scene-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr) auto;gap:.65rem;align-items:end}
+.scene-fields label{display:grid;gap:.35rem;font-weight:700;min-width:0}
+.scene-fields input,.scene-fields select{min-width:0;width:100%;min-height:44px;font:inherit;background:#111;color:#f6f4ef;border:1px solid #767679;padding:.38rem .55rem}
+.scene-secondary{margin:.4rem 0 .9rem}
+.scene-route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin:1.25rem 0}
+.scene-route-grid h2{font-size:clamp(1.8rem,4vw,2.4rem);line-height:1.02}
+.scene-route-grid .button{max-width:100%;white-space:normal}
+@media(max-width:600px){.scene-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.scene-fields label:nth-of-type(3){grid-column:1/-1}.scene-reset{justify-self:start}.scene-nav a{white-space:nowrap}.scene-nav{gap:.3rem .6rem!important}.scene-controls{padding:.7rem}.scene-footer-links{font-size:.9rem}}
