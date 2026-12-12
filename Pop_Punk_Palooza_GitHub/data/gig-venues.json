@@ -3925,11 +3925,43 @@
           "kind": "venue",
           "url": "https://www.academymusicgroup.com/o2academyoxford/events",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/events/the-rasmus-tickets-ae8223",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ocmevents.org/venue/o2-academy-oxford/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Academy Oxford Oxford",
       "county": "Oxfordshire",
-      "nation": "England"
+      "nation": "England",
+      "verificationStatus": "original-band-event-evidence",
+      "sourceVerification": "verified",
+      "originalMusicEvidence": {
+        "url": "https://www.academymusicgroup.com/events/the-rasmus-tickets-ae8223",
+        "note": "Venue or promoter lists The Rasmus and Skarlett Riot on 2027-02-27.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Rasmus and Skarlett Riot",
+          "eventDate": "2027-02-27",
+          "url": "https://www.academymusicgroup.com/events/the-rasmus-tickets-ae8223",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "capacity": 1026,
+      "capacitySource": "https://ocmevents.org/venue/o2-academy-oxford/",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the downstairs main room from promoter Oxford Contemporary Music’s non-seated room figures; not operator-verified."
     },
     {
       "id": "oxford-the-bullingdon",
@@ -3960,6 +3992,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/29144",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bullingdon Oxford",
@@ -3998,7 +4036,17 @@
       "verificationStatus": "original-band-event-evidence",
       "capacity": 310,
       "capacitySource": "https://www.thebullingdon.co.uk/calendar/promoter/The%20Bullingdon%20-%20Venue%20and%20Technical%20Specification.pdf#page=1",
-      "capacityNote": "Standing gig layout, not the 350 full-stage club night or 420 DJ layout. Published stage 6 × 3.65 m and 32-channel multicore; check usable depth and monitor/backline plan for a seven-piece."
+      "capacityNote": "Standing gig layout, not the 350 full-stage club night or 420 DJ layout. Published stage 6 × 3.65 m and 32-channel multicore; check usable depth and monitor/backline plan for a seven-piece.",
+      "tourEvidence": [
+        {
+          "artist": "The Nightingales",
+          "eventDate": "2027-03-28",
+          "url": "https://wegottickets.com/f/29144",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "oxford-jericho-tavern",
@@ -4056,6 +4104,12 @@
           "kind": "venue",
           "url": "https://www.facebook.com/TheLibraryPubOxford/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/33047",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Library Oxford",
@@ -4075,7 +4129,22 @@
         "lng": -1.2349,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/33047",
+        "note": "Venue or promoter lists The Homesick on 2027-05-10.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Homesick",
+          "eventDate": "2027-05-10",
+          "url": "https://wegottickets.com/f/33047",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "oxford-the-port-mahon",
@@ -4168,6 +4237,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.hirethefacebar.com/red-room/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.hirethefacebar.com/blue-room/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Face Bar Reading",
@@ -4225,7 +4306,8 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityNote": "Operator lists Red Room 300 and Blue Room 120 but does not specify standing gig layouts. No combined figure assigned."
     },
     {
       "id": "reading-sub89",
@@ -7567,11 +7649,17 @@
           "kind": "venue",
           "url": "http://www.risingsunartscentre.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.risingsunartscentre.org/events/sound-checktv-5-baby-maker-and-salvador-scott",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Rising Sun Arts Centre Reading UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Rising%20Sun%20Arts%20Centre%20Reading%20UK%20live%20music%20upcoming%20events",
       "county": "Berkshire",
       "nation": "England",
@@ -7592,7 +7680,21 @@
       },
       "capacity": 50,
       "capacitySource": "https://www.risingsunartscentre.org/events/diy-pride-now-diy-anti-corporate-hootenanny",
-      "capacityNote": "Venue published a 50-person whole-building limit in its 2025 event guidance, consistent with its earlier operating plan. Not a standing gig ticket allocation; check that separately."
+      "capacityNote": "Venue published a 50-person whole-building limit in its 2025 event guidance, consistent with its earlier operating plan. Not a standing gig ticket allocation; check that separately.",
+      "originalMusicEvidence": {
+        "url": "https://www.risingsunartscentre.org/events/sound-checktv-5-baby-maker-and-salvador-scott",
+        "note": "Venue or promoter lists Baby Maker and Salvador Scott on 2026-12-12.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Baby Maker and Salvador Scott",
+          "eventDate": "2026-12-12",
+          "url": "https://www.risingsunartscentre.org/events/sound-checktv-5-baby-maker-and-salvador-scott",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "reading-south-street-arts-centre",
@@ -58076,6 +58178,18 @@
           "url": "https://guestpectacular.com/artists/the-hype-theory",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academyoxford/events/girl-in-the-year-above-tickets-ae1643925",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ocmevents.org/venue/o2-academy-oxford/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "O2 Academy2 Oxford Oxford UK",
@@ -58110,8 +58224,20 @@
           "url": "https://guestpectacular.com/artists/the-hype-theory",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Girl In The Year Above, Heidi Curtis and Kate Couriel",
+          "eventDate": "2027-04-11",
+          "url": "https://www.academymusicgroup.com/o2academyoxford/events/girl-in-the-year-above-tickets-ae1643925",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "sourceVerification": "verified",
+      "capacity": 436,
+      "capacitySource": "https://ocmevents.org/venue/o2-academy-oxford/",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the upstairs Academy2 room from promoter Oxford Contemporary Music’s non-seated room figures; not operator-verified."
     },
     {
       "id": "margate-dreamland-ballroom",
