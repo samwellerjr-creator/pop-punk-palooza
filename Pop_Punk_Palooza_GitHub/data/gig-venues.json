@@ -19772,10 +19772,17 @@
       "area": "Middlesbrough",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.themiddlesbroughempire.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Empire Middlesbrough UK",
       "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "notes": "Previous operation ended in November 2026. The former operator advises that later shows will move; relaunch and booking status are not verified.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Empire%20Middlesbrough%20UK%20live%20music%20upcoming%20events",
       "county": "North Yorkshire",
       "nation": "England"
@@ -19815,7 +19822,11 @@
         "lng": -1.23777,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 50,
+      "capacitySource": "https://gigxchange.app/gigs/venues/middlesbrough/cafe-etch",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates around 50 standing for the cafe gig room. A seller's roughly 100 is layout-unspecified. Operator confirms the same 5 Gilkes Street venue."
     },
     {
       "id": "hull-the-new-adelphi-club",
@@ -22690,7 +22701,14 @@
       "area": "Durham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://oldcinemalaunderette.uk/venue",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Old Cinema Launderette Durham UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -22728,6 +22746,12 @@
           "url": "https://theforumonline.co.uk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theforumonline.co.uk/facilities",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Forum Music Centre Darlington UK",
@@ -22754,7 +22778,7 @@
       },
       "capacity": 200,
       "capacitySource": "https://theforumonline.co.uk/facilities",
-      "capacityNote": "Operator lists maximum 200 standing or 120 seated in the live performance room. Stage fit and booking availability not confirmed.",
+      "capacityNote": "Operator confirms the live performance hall holds 200 standing or 120 seated.",
       "aliases": [
         "Forum Music Studios"
       ],
@@ -22776,7 +22800,8 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "stockton-on-tees-the-georgian-theatre",
@@ -22814,6 +22839,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://georgiantheatre.co.uk/promoters/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Georgian Theatre Stockton-on-Tees UK",
@@ -22868,7 +22899,8 @@
       ],
       "capacity": 300,
       "capacitySource": "https://georgiantheatre.co.uk/promoters/",
-      "capacityNote": "Operator lists 300 standing or 140 all-seated, with professional sound and lighting. Stage fit and booking availability not confirmed."
+      "capacityNote": "Operator publishes 300 standing or 140 all seated; the Tees Valley directory's 200 differs. Use the operator’s specified concert layout, not the separate Green Room.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "stockton-on-tees-ku",
@@ -22899,6 +22931,12 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kustockton.co.uk/events/",
+          "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
         }
       ],
@@ -22953,6 +22991,12 @@
           "kind": "venue",
           "url": "http://www.thestudiohartlepool.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thestudiohartlepool.co.uk/about",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Studio Hartlepool UK",
@@ -22975,7 +23019,8 @@
       },
       "capacity": 200,
       "capacitySource": "https://www.thestudiohartlepool.co.uk/about",
-      "capacityNote": "Operator lists 200 standing in the live venue. Rehearsal and recording rooms are separate."
+      "capacityNote": "Operator confirms 200 standing for its performance venue, separate from rehearsal and recording rooms.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "newcastle-upon-tyne-little-buildings",
@@ -23490,6 +23535,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.independentsunderland.com/faqs/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Independent Sunderland UK",
@@ -23559,6 +23610,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bunkeruk.com/blog/the-bunker-gigs/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bunker Sunderland UK",
@@ -23610,6 +23667,12 @@
           "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thefirestation.org.uk/concert-and-cultural-hire-ntvf",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Fire Station Sunderland UK",
@@ -23640,7 +23703,8 @@
       },
       "capacity": 800,
       "capacitySource": "https://www.thefirestation.org.uk/concert-and-cultural-hire-ntvf",
-      "capacityNote": "Main Auditorium standing; operator lists 550 seated."
+      "capacityNote": "Operator confirms 800 standing / 550 seated in the Auditorium, not the outdoor performance space or attached hospitality venues.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "north-shields-the-exchange",
@@ -23648,13 +23712,24 @@
       "area": "North Shields",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://stageosapp.com/venue/4173",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Exchange North Shields UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Exchange%20North%20Shields%20UK%20live%20music%20upcoming%20events",
       "county": "Tyne and Wear",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 500,
+      "capacitySource": "https://stageosapp.com/venue/4173",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist production directory lists 500 standing and 400 seated for The Exchange 1856; local service directory names 320 auditorium seats. Keep 500 explicitly provisional pending an operator standing spec."
     },
     {
       "id": "berwick-upon-tweed-the-barrels",
@@ -34779,6 +34854,12 @@
           "kind": "venue",
           "url": "https://galadurham.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://galadurham.co.uk/wp-content/uploads/2019/10/TechnicalSpec.pdf#page=2",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Gala Durham Durham UK",
@@ -34798,7 +34879,11 @@
         "lng": -1.575134,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 800,
+      "capacitySource": "https://galadurham.co.uk/wp-content/uploads/2019/10/TechnicalSpec.pdf#page=2",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator technical specification lists 800 standing in the stalls in concert mode plus 201 seated in the circle. Record the standing allocation only."
     },
     {
       "id": "eastbourne-eastbourne-bandstand",
@@ -48225,6 +48310,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.terns.co.uk/promoters-artists-info/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.terns.co.uk/tm-event/uncanny-valley-special-guest-charlie-floyd/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Engine Room North Shields UK",
@@ -48253,7 +48350,21 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Uncanny Valley",
+          "eventDate": "2026-12-18",
+          "url": "https://www.terns.co.uk/tm-event/uncanny-valley-special-guest-charlie-floyd/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.terns.co.uk/tm-event/uncanny-valley-special-guest-charlie-floyd/",
+        "note": "Dated original-band listing: Uncanny Valley (2026-12-18).",
+        "checkedOn": "2026-12-12"
+      }
     },
     {
       "id": "northampton-king-billy-music-bar",
@@ -53215,6 +53326,12 @@
           "kind": "venue",
           "url": "https://www.stocktonglobe.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stocktonglobe.co.uk/about",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Stockton Globe Stockton-on-Tees UK",
@@ -57619,6 +57736,12 @@
           "url": "https://www.pealiesbarn.co.uk/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.pealiesbarn.co.uk/event-details-registration/origin-festival-year-1",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Pealie's Barn Northallerton UK",
@@ -58719,7 +58842,8 @@
       "notes": "Hi-Stakes original jazz/blues tunes listed 7 December 2026; official album launch listing also confirms original music.",
       "capacity": 200,
       "capacitySource": "https://gigxchange.app/gigs/venues/durham/barnard-castle/the-witham",
-      "capacityNote": "Approximate standing figure, third-party; room configurations vary."
+      "capacityNote": "Unconfirmed standing estimate. Specialist source describes the existing 200 as approximate standing for the main venue. Operator’s room hire page identifies multiple spaces; do not apply the 200 figure to smaller rooms.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "beccles-henham-park",
@@ -60465,6 +60589,18 @@
           "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/sunderland/pop-recs-ltd",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://poprecs.co.uk/event/mock-tudors-fortunate-nudes-el-winstanley/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Pop Recs Sunderland UK",
@@ -60481,8 +60617,23 @@
         }
       ],
       "capacity": 250,
-      "capacitySource": "https://poprecs.co.uk/tech/",
-      "capacityNote": "Operator production specification: 250 standing at High Street West."
+      "capacitySource": "https://gigxchange.app/gigs/venues/sunderland/pop-recs-ltd",
+      "capacityNote": "Unconfirmed standing estimate. Operator publishes 250 for its performance room; specialist source identifies 250 as approximate standing. Dated garage-rock originals listing verified.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "Mock Tudors",
+          "eventDate": "2027-02-06",
+          "url": "https://poprecs.co.uk/event/mock-tudors-fortunate-nudes-el-winstanley/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://poprecs.co.uk/event/mock-tudors-fortunate-nudes-el-winstanley/",
+        "note": "Dated original-band listing: Mock Tudors (2027-02-06).",
+        "checkedOn": "2026-12-12"
+      }
     },
     {
       "id": "glasgow-galvanizers-swg3",
@@ -61761,6 +61912,12 @@
           "url": "https://www.splitbox.uk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/sunderland/the-saltgrass",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Saltgrass Sunderland UK",
@@ -61801,6 +61958,12 @@
           "url": "https://www.splitbox.uk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ganon.co.uk/wp-content/uploads/2026/01/gan-on-final-version.pdf#page=24",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Ship Isis Sunderland UK",
@@ -63181,6 +63344,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mustard-cymbals-elr2.squarespace.com/partner-venues",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Three Tanners Bank North Shields UK",
@@ -63194,7 +63363,11 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 330,
+      "capacitySource": "https://mustard-cymbals-elr2.squarespace.com/partner-venues",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Notion Live Events quotes 330 sellable standing for the music space, while another promoter cites 280 capacity without layout. Use 330 provisionally, not as an operator-confirmed limit."
     },
     {
       "id": "hebden-bridge-wadsworth-community-centre",
@@ -63239,6 +63412,12 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liift.live/event/pearl-charles-tynemouth-altr/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Alfie and Fin's North Shields UK",
