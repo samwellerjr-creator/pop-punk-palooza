@@ -15647,6 +15647,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://albertsshed.co.uk/shrewsbury-tech-spec/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://albertsshed.co.uk/botb/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Albert's Shed Shrewsbury UK",
@@ -15679,7 +15691,25 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 300,
+      "capacitySource": "https://albertsshed.co.uk/shrewsbury-tech-spec/",
+      "capacityNote": "Operator specifies 300 standing at 8 Barker Street; house PA and a 5 × 3.5 m stage. Separate from the Southwater room.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "Battle of the Bands Shrewsbury, heat one",
+          "eventDate": "2027-01-09",
+          "url": "https://albertsshed.co.uk/botb/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://albertsshed.co.uk/botb/",
+        "note": "Battle of the Bands Shrewsbury, heat one listed on 2027-01-09; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
+      }
     },
     {
       "id": "shrewsbury-the-hive",
@@ -15713,6 +15743,18 @@
           "kind": "venue",
           "url": "https://albertsshed.co.uk/southwater/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://albertsshed.co.uk/southwater-tech-spec/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://albertsshed.co.uk/botb/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Albert's Shed Southwater Telford UK",
@@ -15734,6 +15776,24 @@
         "lng": -2.446671,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 250,
+      "capacitySource": "https://albertsshed.co.uk/southwater-tech-spec/",
+      "capacityNote": "Current operator technical spec gives 250 standing, not the specialist directory’s 550; this is Southwater, not Shrewsbury.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "This Fallen City, Notion Of Fortune and Birthrite",
+          "eventDate": "2026-11-06",
+          "url": "https://albertsshed.co.uk/botb/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://albertsshed.co.uk/botb/",
+        "note": "This Fallen City, Notion Of Fortune and Birthrite listed on 2026-11-06; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
       }
     },
     {
@@ -24664,6 +24724,12 @@
           "kind": "venue",
           "url": "https://www.therockinchair.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tomasmithmusic.carrd.co/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Rockin' Chair Wrexham UK",
@@ -24684,6 +24750,20 @@
         "lng": -2.99583,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Tom A. Smith",
+          "eventDate": "2026-12-05",
+          "url": "https://tomasmithmusic.carrd.co/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://tomasmithmusic.carrd.co/",
+        "note": "Tom A. Smith listed on 2026-12-05; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
       }
     },
     {
@@ -24706,13 +24786,34 @@
       "area": "Buckley",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Tivoli Buckley UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Tivoli%20Buckley%20UK%20live%20music%20upcoming%20events",
       "county": "Flintshire",
-      "nation": "Wales"
+      "nation": "Wales",
+      "tourEvidence": [
+        {
+          "artist": "The Wildhearts",
+          "eventDate": "2027-02-05",
+          "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
+        "note": "The Wildhearts listed on 2027-02-05; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
+      }
     },
     {
       "id": "ruthin-the-assembly-room",
@@ -24732,6 +24833,12 @@
           "kind": "venue",
           "url": "http://www.theassemblyrooms.tv/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/twpsyn-tickets/ruthin-the-assembly-room/2026-10-31-19-00",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Assembly Room Ruthin UK",
@@ -24750,6 +24857,20 @@
         "lng": -3.308603,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Twpsyn and Roadside Assistance",
+          "eventDate": "2026-10-31",
+          "url": "https://www.gigantic.com/twpsyn-tickets/ruthin-the-assembly-room/2026-10-31-19-00",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/twpsyn-tickets/ruthin-the-assembly-room/2026-10-31-19-00",
+        "note": "Twpsyn and Roadside Assistance listed on 2026-10-31; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
       }
     },
     {
@@ -24846,6 +24967,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.pontio.co.uk/en/your-visit/the-centre",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Pontio Arts Centre Bangor (Wales) UK",
@@ -24871,7 +24998,8 @@
       "sourceVerification": "verified",
       "capacity": 500,
       "capacitySource": "https://www.pontio.co.uk/en/your-visit/the-centre",
-      "capacityNote": "Theatr Bryn Terfel: 500 standing for gigs, 450 in the traditional theatre layout. Studio is separate and holds up to 120."
+      "capacityNote": "Operator confirms 500 standing gigs in Theatr Bryn Terfel, distinct from 450 seated and the studio.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "bethesda-neuadd-ogwen",
@@ -29247,6 +29375,18 @@
           "kind": "venue",
           "url": "https://neuaddogwen.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://neuaddogwen.com/en/venue-spec/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://neuaddogwen.com/en/events/kelly-lee-owens-hometown-meltdown/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Neuadd Ogwen Bangor (Wales) UK",
@@ -29269,7 +29409,22 @@
       },
       "capacity": 400,
       "capacitySource": "https://neuaddogwen.com/en/venue-spec/",
-      "capacityNote": "Main Theatre in Bethesda: 400 standing or 200 seated on the operator's spec."
+      "capacityNote": "Operator confirms 400 standing / 200 seated in the main theatre in Bethesda. Keep one numeric record while the second route is reconciled.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "Osgled (Kelly Lee Owens’ Hometown Meltdown)",
+          "eventDate": "2026-12-12",
+          "url": "https://neuaddogwen.com/en/events/kelly-lee-owens-hometown-meltdown/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://neuaddogwen.com/en/events/kelly-lee-owens-hometown-meltdown/",
+        "note": "Osgled (Kelly Lee Owens’ Hometown Meltdown) listed on 2026-12-12; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
+      }
     },
     {
       "id": "barnsley-the-lamproom-theatre",
@@ -54388,7 +54543,11 @@
         "lng": -2.449726,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://gigxchange.app/gigs/venues/telford/firefly",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory calls it 200 standing. Operator publishes 200 for the Oakengates club-style room without explicit standing wording; mark provisional.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "tewkesbury-the-roses-theatre",
@@ -55350,6 +55509,12 @@
           "kind": "venue",
           "url": "https://theparishindiebar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Parish Wrexham Wrexham UK",
@@ -55367,6 +55532,24 @@
         "lng": -2.994088,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 100,
+      "capacitySource": "https://gigxchange.app/gigs/venues/wrexham/the-parish-wrexham",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory gives about 100 standing at 21 Town Hill. Primary seller confirms current indie originals at the same address; exclude older alias from capacity counting.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "Ugly Ozo",
+          "eventDate": "2027-01-31",
+          "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/",
+        "note": "Ugly Ozo listed on 2027-01-31; dated original music programme evidence.",
+        "checkedOn": "2026-12-12"
       }
     },
     {
@@ -55433,6 +55616,12 @@
           "kind": "venue",
           "url": "https://williamastonwrexham.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://williamastonwrexham.com/about/about-us",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "William Aston Hall Wrexham UK",
@@ -55453,7 +55642,8 @@
       },
       "capacity": 1200,
       "capacitySource": "https://williamastonwrexham.com/about/about-us",
-      "capacityNote": "Operator lists 1,200 standing or up to 880 seated in the concert hall."
+      "capacityNote": "Operator and university confirm 1,200 standing, distinct from 880 seated.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "yeovil-westlands-entertainment-venue",
@@ -57542,6 +57732,12 @@
           "url": "https://www.northwalesevents.com/events/category/flintshire/?tag=gigs",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theatrclwyd.com/visit/hire/foyle-room",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Theatr Clwyd Mold UK",
@@ -57550,7 +57746,12 @@
         "url": "https://www.northwalesevents.com/events/category/flintshire/?tag=gigs",
         "note": "Local directory lists music events.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 500,
+      "capacitySource": "https://www.theatrclwyd.com/visit/hire/foyle-room",
+      "capacityNote": "Operator specifies up to 500 standing in Foyle Room fully open; split layouts are 300/200. This figure is for Foyle Room only, not Anthony Hopkins Theatre or an effective ticket allocation.",
+      "capacityStatus": "confirmed-standing",
+      "sourceVerification": "verified"
     },
     {
       "id": "kirkwall-rapture",

@@ -10409,6 +10409,245 @@
           "provisionalStanding": 93
         },
         "notes": "Twenty-three distinct venues reviewed, plus one potential legacy Acorn alias not counted. Existing mapped locations and scoped pages retained. Dated originals are venue evidence only; no new gig cards or outreach."
+      },
+      {
+        "id": "capacity-first-65",
+        "date": "2026-12-12",
+        "area": "North Wales and Shropshire: Wrexham, Buckley, Ruthin, Bangor/Bethesda, Rhyl, Prestatyn, Caernarfon, Mold, Shrewsbury, Telford and Oswestry",
+        "venuesReviewed": 24,
+        "capacitiesAdded": 5,
+        "confirmedStandingAdded": 6,
+        "provisionalStandingAdded": 2,
+        "originalBandListingsAdded": 7,
+        "pending": [
+          {
+            "venueId": "wrexham-the-rockin-chair",
+            "url": "https://tomasmithmusic.carrd.co/",
+            "note": "Artist confirms 5 December show, correcting ambiguous day-of-week copy in ticket description. Specialist directory does not verify standing, and third-party 550 is presented as seated.",
+            "status": "dated-original-music-evidence",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "buckley-the-tivoli",
+            "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
+            "note": "Primary ticket seller confirms The Wildhearts; capacity remained unresolved because specialist indexed figure was not reproduced on the detail page and operator did not give a clear room maximum.",
+            "status": "dated-original-music-evidence",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "rhyl-the-little-theatre",
+            "url": "https://www.rhyllittletheatre.co.uk/for-hire",
+            "note": "Operator specifies 190 fixed seats plus three wheelchair spaces. A specialist approximation of 200 standing conflicts with that layout; do not adopt it.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "shrewsbury-the-buttermarket",
+            "url": "https://www.thebuttermarket.co.uk/venue-hire/",
+            "note": "Operator distinguishes Main Arena, Cellars and VIP Mezzanine and advertises catering for 40–400+. Specialist 400 cannot confidently be assigned to one standing gig room.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-t-pawb",
+            "url": "https://www.typawb.wales/venue-hire/",
+            "note": "Operator’s 109 is theatre-style seating in the Performance Space, not standing. Flexible Event Space is a different room; no standing count inferred.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "bethesda-neuadd-ogwen",
+            "url": "https://neuaddogwen.com/en/venue-spec/",
+            "note": "Same operator, room and pin coordinates as Bangor-labelled Neuadd Ogwen. Keep the existing 400 standing reference on one record; resolve profile redirect and geographic label in a deduplication pass.",
+            "status": "alias-review-pending",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-the-parish",
+            "url": "https://theparishindiebar.co.uk/",
+            "note": "Legacy alias of the 21 Town Hill profile, not a second room. Keep stable IDs until redirect-safe deduplication.",
+            "status": "alias-review-pending",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "reviews": [
+          {
+            "venueId": "shrewsbury-albert-s-shed",
+            "url": "https://albertsshed.co.uk/shrewsbury-tech-spec/",
+            "note": "Operator specifies 300 standing at 8 Barker Street; house PA and a 5 × 3.5 m stage. Separate from the Southwater room.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "shrewsbury-the-hive",
+            "url": "https://www.hiveonline.org.uk/wp-content/uploads/2025/01/brochure_2025_Jan_V6.pdf#page=16",
+            "note": "Venue brochure specifies 100 seated. LOOPFEST is useful programme evidence but does not establish a standing allocation.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "telford-albert-s-shed-southwater",
+            "url": "https://albertsshed.co.uk/southwater-tech-spec/",
+            "note": "Current operator technical spec gives 250 standing, not the specialist directory’s 550; this is Southwater, not Shrewsbury.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-the-rockin-chair",
+            "url": "https://tomasmithmusic.carrd.co/",
+            "note": "Artist confirms 5 December show, correcting ambiguous day-of-week copy in ticket description. Specialist directory does not verify standing, and third-party 550 is presented as seated.",
+            "status": "dated-original-music-evidence",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-the-parish-wrexham",
+            "url": "https://gigxchange.app/gigs/venues/wrexham/the-parish-wrexham",
+            "note": "Specialist directory gives about 100 standing at 21 Town Hill. Primary seller confirms current indie originals at the same address; exclude older alias from capacity counting.",
+            "status": "unconfirmed-standing-estimate",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "buckley-the-tivoli",
+            "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
+            "note": "Primary ticket seller confirms The Wildhearts; capacity remained unresolved because specialist indexed figure was not reproduced on the detail page and operator did not give a clear room maximum.",
+            "status": "dated-original-music-evidence",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "ruthin-the-assembly-room",
+            "url": "https://www.gigantic.com/twpsyn-tickets/ruthin-the-assembly-room/2026-10-31-19-00",
+            "note": "Primary tickets confirm original garage/surf-rock with support. No current comparably scoped standing figure.",
+            "status": "dated-original-music-evidence",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "bangor-wales-blue-sky-cafe",
+            "url": "https://www.blueskybangor.co.uk/whatson/",
+            "note": "Official cafe and event programme confirm mixed live events at Ambassador Hall. No published standing allocation or newly verified dated original-band bill.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "bangor-wales-the-skerries",
+            "url": "https://curiadbangorpulse.com/venues/",
+            "note": "Festival organiser names the Bangor location and music acts. No standing figure or separate date-and-act bill verified in this pass.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "bangor-wales-pontio-arts-centre",
+            "url": "https://www.pontio.co.uk/en/your-visit/the-centre",
+            "note": "Operator confirms 500 standing gigs in Theatr Bryn Terfel, distinct from 450 seated and the studio.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "bangor-wales-neuadd-ogwen",
+            "url": "https://neuaddogwen.com/en/venue-spec/",
+            "note": "Operator confirms 400 standing / 200 seated in the main theatre in Bethesda. Keep one numeric record while the second route is reconciled.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "rhyl-the-little-theatre",
+            "url": "https://www.rhyllittletheatre.co.uk/for-hire",
+            "note": "Operator specifies 190 fixed seats plus three wheelchair spaces. A specialist approximation of 200 standing conflicts with that layout; do not adopt it.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "shrewsbury-oil",
+            "url": "https://www.oilnightlong.co.uk/",
+            "note": "Operator confirms the Shrewsbury site and live music programming. No scoped standing number or distinct dated original-band bill verified.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "shrewsbury-the-buttermarket",
+            "url": "https://www.thebuttermarket.co.uk/venue-hire/",
+            "note": "Operator distinguishes Main Arena, Cellars and VIP Mezzanine and advertises catering for 40–400+. Specialist 400 cannot confidently be assigned to one standing gig room.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "shrewsbury-the-old-post-office",
+            "url": "https://www.oldpostofficepub.co.uk/the-loft-function-suite/",
+            "note": "Operator identifies separate Loft function suite; festival source identifies the pub. No standing allocation matched to the specific gig room.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "telford-firefly",
+            "url": "https://gigxchange.app/gigs/venues/telford/firefly",
+            "note": "Specialist directory calls it 200 standing. Operator publishes 200 for the Oakengates club-style room without explicit standing wording; mark provisional.",
+            "status": "unconfirmed-standing-estimate",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-saith-seren",
+            "url": "https://www.wrexfest.com/venues/",
+            "note": "Festival organiser lists Saith Seren; specialist listing confirms open mic, folk and live nights but with no published standing number or new dated band bill.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-t-pawb",
+            "url": "https://www.typawb.wales/venue-hire/",
+            "note": "Operator’s 109 is theatre-style seating in the Performance Space, not standing. Flexible Event Space is a different room; no standing count inferred.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "wrexham-william-aston-hall",
+            "url": "https://williamastonwrexham.com/about/about-us",
+            "note": "Operator and university confirm 1,200 standing, distinct from 880 seated.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "caernarfon-y-segontiwm",
+            "url": "https://creativecaernarfon.co.uk/",
+            "note": "Operator confirms the gallery/music space and cellar programming. The open-mic listing is not booked original-band evidence and no standing allocation was published.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "oswestry-hermon-arts",
+            "url": "https://hermonarts.co.uk/events/list/",
+            "note": "Operator confirms an active grassroots series including original songwriter Rachel Croft. The 110-seat description is not a standing number; no compatible count found.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "prestatyn-the-raven-bar",
+            "url": "https://ravenbar.co.uk/events/",
+            "note": "Operator confirms live music and other bar programming; CAMRA separates it from old Bar 236 name. Standing capacity and a dated original-band bill remain unresolved.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "mold-theatr-clwyd",
+            "url": "https://www.theatrclwyd.com/visit/hire/foyle-room",
+            "note": "Operator specifies up to 500 standing in Foyle Room fully open; split layouts are 300/200. This figure is for Foyle Room only, not Anthony Hopkins Theatre or an effective ticket allocation.",
+            "status": "confirmed-standing",
+            "checkedOn": "2026-12-12"
+          },
+          {
+            "venueId": "shrewsbury-the-wheatsheaf-frankwell",
+            "url": "https://www.thereggulites.com/event-details/the-wheatsheaf-frankwell-1",
+            "note": "Artist listing confirms 19 Frankwell rather than the other Wheatsheaf near St Julian’s. Reggae/ska appearance alone does not prove an originals bill, and standing capacity is not listed.",
+            "status": "source-reviewed",
+            "checkedOn": "2026-12-12"
+          }
+        ],
+        "coverage": {
+          "total": 1383,
+          "withCapacity": 505,
+          "southCoast": 135,
+          "confirmedStanding": 60,
+          "provisionalStanding": 95
+        },
+        "notes": "Twenty-four unique venues. Two older aliases retained pending redirect-safe reconciliation and not counted as additional reviews. Dated bookings are venue evidence only; no new gig cards, coordinates, outreach or layout changes."
       }
     ],
     "previousQueue": {
