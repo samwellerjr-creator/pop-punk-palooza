@@ -23442,13 +23442,37 @@
       "area": "Swansea",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/venue-guide-the-patti-swansea",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "venue",
+          "url": "https://pattiswansea.com/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/swansea/patti-pavilion",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Patti Swansea UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Patti%20Swansea%20UK%20live%20music%20upcoming%20events",
       "county": "Swansea",
-      "nation": "Wales"
+      "nation": "Wales",
+      "capacity": 800,
+      "capacitySource": "https://www.gigantic.com/venue-guide-the-patti-swansea",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate for the main Pavilion. Primary ticket seller’s room guide states around 800 standing; venue directories give about 900 or an upper venue limit. No operator standing figure identified.",
+      "postcode": "SA1 4PQ"
     },
     {
       "id": "swansea-sin-city",
@@ -23520,7 +23544,14 @@
       "area": "Swansea",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Swansea/The-Garage-Music-Venue/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Garage Swansea UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -52423,13 +52454,19 @@
     },
     {
       "id": "swansea-elysium-gallery-bar",
-      "name": "Elysium Gallery & Bar",
+      "name": "Down By Here",
       "area": "Swansea",
       "county": "Swansea",
       "nation": "Wales",
       "guide": "national",
       "type": "unclassified",
       "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.downbyhere.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/swansea/elysium-gallery-and-bar",
@@ -52441,11 +52478,29 @@
           "kind": "venue",
           "url": "http://www.elysiumgallery.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.downbyhere.co.uk/calendar/snail-rosies-bad-dream-frisbees-in-the-fog-winter-sun",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.elysiumgallery.com/we-are-moving/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Swansea/Down-By-Here/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
-      "ticketSearch": "Elysium Gallery & Bar Swansea UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "ticketSearch": "Down By Here Swansea",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Live venue at 210 High Street under its new operator and name. The Elysium gallery moved to separate premises. No standing capacity confirmed for the current live room.",
       "postcode": "SA1 1PE",
       "discoveryGenres": [
         "indie",
@@ -52458,7 +52513,24 @@
         "lng": -3.94161,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.downbyhere.co.uk/calendar/snail-rosies-bad-dream-frisbees-in-the-fog-winter-sun",
+        "note": "Operator lists Lavender Sweep Records’ tenth-anniversary alternative bill at 210 High Street.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Snail, Rosie’s Bad Dream, Frisbees In The Fog, and Winter Sun",
+          "eventDate": "2027-01-23",
+          "url": "https://www.downbyhere.co.uk/calendar/snail-rosies-bad-dream-frisbees-in-the-fog-winter-sun",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "formerNames": [
+        "Elysium Gallery & Bar"
+      ]
     },
     {
       "id": "swansea-hangar-18",
@@ -52561,6 +52633,12 @@
           "kind": "venue",
           "url": "https://www.perchswansea.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/the-perch-swansea",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Perch Swansea UK",
@@ -61042,6 +61120,18 @@
           "url": "https://upstarter.com/news/tours",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://realitytheatre.org/the-cab/gigs-at-the-cab/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecabsouthwales.bigcartel.com/product/bad-beat-cosmic-joke-the-cab-newport-161126",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Cab Newport UK",
@@ -61060,14 +61150,29 @@
           "url": "https://upstarter.com/news/tours",
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "artist": "Bad Beat and Cosmic Joke",
+          "eventDate": "2026-11-16",
+          "url": "https://thecabsouthwales.bigcartel.com/product/bad-beat-cosmic-joke-the-cab-newport-161126",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://guestpectacular.com/artists/pizzatramp",
-        "note": "Pizzatramp listed at venue (2026-03-26); current operation unverified.",
-        "checkedOn": "2026-12-08"
+        "url": "https://thecabsouthwales.bigcartel.com/product/bad-beat-cosmic-joke-the-cab-newport-161126",
+        "note": "Venue’s own ticket listing confirms a recent original hardcore bill at 22 Cambrian Road.",
+        "checkedOn": "2026-12-12"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "historicalOriginalMusicEvidence": [
+        {
+          "url": "https://guestpectacular.com/artists/pizzatramp",
+          "note": "Pizzatramp listed at venue (2026-03-26); current operation unverified.",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "postcode": "NP20 4AB"
     },
     {
       "id": "falmouth-fives-cyderhouse",
@@ -61408,6 +61513,24 @@
           "url": "https://gigvault.app/artists/random-hand",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://queensacademynewport.co.uk/about",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "venue",
+          "url": "https://queensacademynewport.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://queensacademynewport.co.uk/venue-hire",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Queen's Academy Newport UK",
@@ -61426,7 +61549,11 @@
         "note": "Random Hand listed at venue (2026-03-21); current operation unverified.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "capacity": 500,
+      "capacitySource": "https://queensacademynewport.co.uk/about",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator’s indexed venue specification says 500 standing on the main floor, corroborated by its public homepage. The hire page’s ‘up to 1,000’ includes balcony viewing and is not a main-floor figure."
     },
     {
       "id": "bradford-bradford-live",
