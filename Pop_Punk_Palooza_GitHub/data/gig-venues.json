@@ -13353,10 +13353,22 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brightenthecorners.co.uk/events/rad-pitt-feb",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://static1.squarespace.com/static/573dcdf6b654f93b1f9d19ab/t/67597f65c9184972d6de79a4/1733918565726/Smokehouse%2B-%2BVENUE%2BINFO%2B%2B%2BBACKLINE-3.pdf#page=1",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Smokehouse Ipswich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Smokehouse%20Ipswich%20UK%20live%20music%20upcoming%20events",
       "county": "Suffolk",
@@ -13386,8 +13398,22 @@
         }
       ],
       "capacity": 70,
-      "capacitySource": "https://www.brightenthecorners.co.uk/the-smokehouse",
-      "capacityNote": "Operator advertises 70; production pack confirms 70 sellable, 88 including staff and performers."
+      "capacitySource": "https://static1.squarespace.com/static/573dcdf6b654f93b1f9d19ab/t/67597f65c9184972d6de79a4/1733918565726/Smokehouse%2B-%2BVENUE%2BINFO%2B%2B%2BBACKLINE-3.pdf#page=1",
+      "capacityNote": "The operator’s venue pack gives a saleable capacity of 70; it does not separately label the standing layout.",
+      "originalMusicEvidence": {
+        "url": "https://www.brightenthecorners.co.uk/events/rad-pitt-feb",
+        "note": "Operator lists a three-band original alternative bill at The Smokehouse.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Rad Pitt, Wot Gorrilla? and Head Honcho",
+          "eventDate": "2027-02-05",
+          "url": "https://www.brightenthecorners.co.uk/events/rad-pitt-feb",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "ipswich-the-steamboat-tavern",
@@ -13522,6 +13548,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norwichartscentre.co.uk/wp-content/uploads/2025/01/NAC-Advancing-Doc-679275cc93263.pdf#page=3",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Norwich Arts Centre Norwich UK",
@@ -13581,8 +13613,9 @@
         }
       ],
       "capacity": 300,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-      "capacityNote": "MU published capacity; layout may vary."
+      "capacitySource": "https://norwichartscentre.co.uk/wp-content/uploads/2025/01/NAC-Advancing-Doc-679275cc93263.pdf#page=3",
+      "capacityNote": "Operator’s advancing pack lists 300 standing for music. The mixed layout of 120 seated and 90 standing is separate.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "norwich-epic-studios",
@@ -13854,10 +13887,16 @@
           "kind": "venue",
           "url": "https://www.thebluemooncambridge.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/30070",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Blue Moon Cambridge UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Blue%20Moon%20Cambridge%20UK%20live%20music%20upcoming%20events",
       "county": "Cambridgeshire",
@@ -13875,7 +13914,25 @@
         "lng": 0.136575,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/30070",
+        "note": "Promoter lists Old Saw, a touring act with four original LPs, at The Blue Moon.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Old Saw",
+          "eventDate": "2027-02-12",
+          "url": "https://wegottickets.com/f/30070",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "capacity": 100,
+      "capacitySource": "https://gigxchange.app/gigs/venues/cambridge/the-blue-moon",
+      "capacityNote": "Unconfirmed standing estimate for the live room, from the specialist venue directory. Not verified by the operator.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "cambridge-cambridge-junction",
@@ -31864,6 +31921,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Junction Cambridge UK",
@@ -31890,7 +31953,8 @@
       ],
       "capacity": 850,
       "capacitySource": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
-      "capacityNote": "J1 standing gig capacity; 1,150 is the club layout. J2 is a separate room: 220 seated or 350 standing."
+      "capacityNote": "Operator publishes 850 standing for J1 concerts. The 1,150 figure is for club layouts; J2 is a separate room.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "cannock-the-station-cannock",
@@ -47665,10 +47729,16 @@
           "kind": "venue",
           "url": "https://www.deadwaxnorwich.pub/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/26667",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Dead Wax Norwich Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NR3 1BA",
       "discoveryGenres": [
@@ -47683,7 +47753,21 @@
         "lng": 1.295267,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/26667",
+        "note": "Phage Records and Reaper Agency listed a three-band original metal bill at 18 St Georges Street.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Oakenthrone, Olympus and Infernal Circles",
+          "eventDate": "2026-12-10",
+          "url": "https://wegottickets.com/f/26667",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ]
     },
     {
       "id": "norwich-earlham-park",
@@ -48000,10 +48084,16 @@
           "kind": "venue",
           "url": "https://www.elgoods-brewery.co.uk/stores/the-reindeer/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://blackriverrenegade.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Reindeer Norwich UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NR2 4AY",
       "discoveryGenres": [
@@ -48017,7 +48107,25 @@
         "lng": 1.283992,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "originalMusicEvidence": {
+        "url": "https://blackriverrenegade.co.uk/",
+        "note": "Headliner advertised this three-band local original-rock bill; archived event listing corroborates the date and venue.",
+        "checkedOn": "2026-12-12"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Black River Renegade, In Situ and Smalltown Vices",
+          "eventDate": "2026-08-28",
+          "url": "https://blackriverrenegade.co.uk/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "capacity": 200,
+      "capacitySource": "https://gigxchange.app/gigs/venues/norwich/the-reindeer",
+      "capacityNote": "Unconfirmed standing estimate for the live room, from the specialist venue directory. Not verified by the operator.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "norwich-voodoo-daddy-s",
