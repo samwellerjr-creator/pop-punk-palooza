@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "in-progress; 179 distinct venues tested over nine passes; candidate review and scheduled publishing verification pending"
+        "status": "in-progress; 199 distinct venues tested over ten passes; candidate review and scheduled publishing verification pending"
       },
       {
         "id": "P14",
@@ -14811,6 +14811,178 @@
           "Some club and tribute listings read like gigs in aggregators; exclude original-free examples. Retry Brass Hastings and AudioActive Worthing and verify if events move to social-only calendars."
         ],
         "notes": "Compared both already-deployed gig lists and the pending queue. Tracked nine tour stops as one group and eight individual original or adjacent bills. No site publication or outreach."
+      },
+      {
+        "id": "discovery-85",
+        "date": "2026-12-13",
+        "area": "Liverpool, Lancashire and neighbouring North West venue sources",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "sourceCounts": {
+          "registryRecordsReviewed": 20,
+          "newEventSpecificCandidates": 8,
+          "additionalTicketRetries": 1
+        },
+        "reviews": [
+          {
+            "venueId": "liverpool-the-arts-club",
+            "url": "https://www.arts-club-liverpool.com/live/",
+            "status": "calendar",
+            "note": "Venue separates live and club listings; Monster High is DJ-led, not originals. Cruel Season 19 Dec is alt-indie, not a clear genre fit.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-jacaranda-baltic",
+            "url": "https://www.jacarandarecords.com/live",
+            "status": "calendar",
+            "note": "Operator’s multi-room schedule checked. Tag Baltic shows as Baltic; same brand does not make Slater Street listings Baltic.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-the-jacaranda",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Yee-Loi-Album-Launch-Show/43213554/",
+            "status": "candidate",
+            "note": "15 Jan Yee Loi debut launch ticket, Slater Street club; local independent punk, not Baltic.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-the-shipping-forecast",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/The-Shipping-Forecast/",
+            "status": "calendar",
+            "note": "Seller separates The Hold listings and venue generally. No dated in-scope original bill verified.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-the-kazimier-stockroom",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/Kazimier-Stockroom/After-Six-x-Indie-Ignition-Presents-NOISE/43205044/",
+            "status": "editorial-hold",
+            "note": "16 Jan original NOISE showcase, exact genres need review; Kazimier Stockroom is not Invisible Wind Factory main room.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-the-cavern-club",
+            "url": "https://www.cavernclub.com/events/event/ruts-dc-the-ruts-liverpool/",
+            "status": "candidate-adjacent",
+            "note": "8 Apr Ruts DC live, original punk/dub; not a covers act. Use named Cavern room only if source explicitly supplies it.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-buyers-club",
+            "url": "https://www.buyers-club.co.uk/",
+            "status": "landing-only",
+            "note": "Operator’s bar/restaurant source checked, no dated target event on an official calendar.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-quarry-liverpool",
+            "url": "https://www.gigantic.com/oakwood-tickets/liverpool-quarry/2027-05-26-19-00",
+            "status": "candidate",
+            "note": "26 May Oakwood and Kerosene Heights confirmed; operator separately identifies current room at 45 Hardman St. Do not link a stale old site venue record.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "chester-the-live-rooms",
+            "url": "https://www.theliverooms.com/events/",
+            "status": "calendar",
+            "note": "Official schedule consulted, March of the Mods/tributes not enough to establish in-scope future originals.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "chester-alexander-s-live",
+            "url": "https://www.alexanderslive.com/upcoming-shows/",
+            "status": "calendar",
+            "note": "Official schedule checked; no distinct upcoming punk/emo bill verified in sample.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "preston-the-ferret",
+            "url": "https://theferret.live/listings?category=Live+Music",
+            "status": "calendar",
+            "note": "Janus Stark on 15 Nov and KNOWONE on 10 Dec are past; reanimation Linkin Park covers excluded. Do not use cached dates as upcoming.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "blackpool-the-waterloo-music-bar",
+            "url": "https://www.waterloomusicbar.com/gigs",
+            "status": "calendar",
+            "note": "Official programme checked; Electro 90s is not original pop-punk and no other new qualifying date confirmed.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "blackpool-bootleg-social",
+            "url": "https://bootlegsocial.co.uk/events/",
+            "status": "candidate-adjacent",
+            "note": "5 Feb Split Dogs official calendar and seller link. Distinct from 19 Feb Glasgow; DICE link returned error here.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "lancaster-kanteena",
+            "url": "https://www.skiddle.com/whats-on/Lancaster/Kanteena/",
+            "status": "excluded",
+            "note": "Black Charade/Fell Out Boy/L1nkn P4rk and Black Parade listings are tribute/DJ nights, not originals.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "lancaster-gregson-arts-community-centre",
+            "url": "https://gregson.co.uk/events/category/music/",
+            "status": "calendar",
+            "note": "Operator music programme and Rough Sketches ticket checked; no in-scope future bill independently verified.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "blackpool-tache-bar",
+            "url": "https://www.thetache.co.uk",
+            "status": "retry",
+            "note": "No primary dated original gig surfaced in search sample; club-night genre tags alone not evidence.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "stockport-the-spinning-top",
+            "url": "https://wegottickets.com/TheSpinningTop/",
+            "status": "retry",
+            "note": "2 Jan Hollow Child/Limit Switch appears on social mirrors only. Venue seller consulted; do not treat mirrors as current authoritative box office.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "bolton-the-alma-inn",
+            "url": "https://ticketfest.co.uk/event/riskee-the-ridicule-live-at-the-alma-inn-bolton-support-sunday-may-30th-2027/",
+            "status": "candidate-adjacent",
+            "note": "30 May grime/punk crossover with official date; editorial fit review.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-camp-and-furnace",
+            "url": "https://campandfurnace.com/events/paramore-performed-live-in-liverpool/",
+            "status": "excluded",
+            "note": "Paramore-performed-live headline is a tribute presentation, not a Paramore show.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "liverpool-hangar-34",
+            "url": "https://liveathangar34.co.uk/shows/emofest-6718532420521362772",
+            "status": "excluded",
+            "note": "15 May Emo Festival is nostalgia/cover/DJ programming. Venue genre label not evidence of original performers.",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "pending": [
+          "Oakwood and Kerosene Heights: follow Bristol agent link and check ticket-facing venue/room. Brighton already live. Engelfest 29 May is one festival event.",
+          "For P12, QUARRY now has operator/primary 45 Hardman St evidence; compare old venue and new record before merging aliases or using a pin."
+        ],
+        "notes": "Scheduled non-publishing P13 pass. No venue outreach, live guide changes, or schedule changes."
       }
     ],
     "previousQueue": {
@@ -16101,6 +16273,107 @@
             "national",
             "south-coast"
           ]
+        },
+        {
+          "venueId": "liverpool-quarry-liverpool",
+          "event": "Oakwood + Kerosene Heights",
+          "date": "2027-05-26",
+          "source": "https://www.gigantic.com/oakwood-tickets/liverpool-quarry/2027-05-26-19-00",
+          "classification": "Touring original emo; primary Liverpool ticket and operator relocation evidence. One group tracks all matched dates and prevents duplicate Brighton/Engelfest entries.",
+          "guidesToCompare": [
+            "national"
+          ],
+          "tourFollowUp": {
+            "date": "2026-12-13",
+            "source": "https://toutpartout.be/shows/",
+            "stops": [
+              {
+                "date": "2027-05-21",
+                "venueId": "brighton-and-hove-the-hope-ruin",
+                "venue": "The Hope & Ruin, Brighton",
+                "url": "https://www.loutpromotions.co.uk/events/2027-05-21-oakwood-the-hope-and-ruin",
+                "status": "already-live"
+              },
+              {
+                "date": "2027-05-22",
+                "venueId": "bristol-exchange",
+                "venue": "Exchange, Bristol",
+                "url": "https://toutpartout.be/shows/",
+                "status": "ticket-retry",
+                "note": "Booking agent schedule and ticket feed corroborate; linked Headfirst hdfst.uk/e168005 blocked. Recheck seller and room before publishing."
+              },
+              {
+                "date": "2027-05-23",
+                "venueId": "sheffield-yellow-arch",
+                "venue": "Yellow Arch Studios, Sheffield",
+                "url": "https://www.gigantic.com/oakwood-tickets/sheffield-yellow-arch-studios/2027-05-23-17-00",
+                "status": "event-specific"
+              },
+              {
+                "date": "2027-05-25",
+                "venueId": "leeds-the-key-club",
+                "venue": "The Key Club, Leeds",
+                "url": "https://www.crashrecords.co.uk/collections/gig-tickets/products/oakwood-kerosene-heights-25-05-27-the-key-club",
+                "status": "event-specific"
+              },
+              {
+                "date": "2027-05-26",
+                "venueId": "liverpool-quarry-liverpool",
+                "venue": "QUARRY, Liverpool",
+                "url": "https://www.gigantic.com/oakwood-tickets/liverpool-quarry/2027-05-26-19-00",
+                "status": "event-specific",
+                "note": "Current 45 Hardman Street venue; old registry entry remains distinct pending profile/pin reconciliation."
+              },
+              {
+                "date": "2027-05-29",
+                "venueId": "stoke-on-trent-the-underground",
+                "venue": "The Underground, Stoke-on-Trent",
+                "url": "https://www.undergroundstoke.co.uk/new-events/engelfest-2027",
+                "status": "event-specific",
+                "note": "Publish one Engelfest card, not separate cards for each band. Official venue lineup includes both and My Rushmore, Thistle and others. Direct See Tickets redirect is blocked but public venue listing is readable."
+              }
+            ]
+          }
+        },
+        {
+          "venueId": "liverpool-the-jacaranda",
+          "event": "Yee Loi",
+          "date": "2027-01-15",
+          "source": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Yee-Loi-Album-Launch-Show/43213554/",
+          "classification": "Original Liverpool punk, debut album launch at Jacaranda Club Slater Street.",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "liverpool-the-cavern-club",
+          "event": "Ruts DC",
+          "date": "2027-04-08",
+          "source": "https://www.cavernclub.com/events/event/ruts-dc-the-ruts-liverpool/",
+          "classification": "Original punk/dub; Cavern Club date confirmed; adjacent.",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "blackpool-bootleg-social",
+          "event": "Split Dogs",
+          "date": "2027-02-05",
+          "source": "https://bootlegsocial.co.uk/events/",
+          "classification": "Official Bootleg Social date; DICE short link blocked in this check, do not assert stock.",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "bolton-the-alma-inn",
+          "event": "Riskee & The Ridicule",
+          "date": "2027-05-30",
+          "source": "https://ticketfest.co.uk/event/riskee-the-ridicule-live-at-the-alma-inn-bolton-support-sunday-may-30th-2027/",
+          "classification": "Original grime/punk crossover; editorial fit check.",
+          "guidesToCompare": [
+            "national"
+          ]
         }
       ],
       "workflow": {
@@ -16433,6 +16706,14 @@
         "recordsChecked": 20,
         "distinctVenuesAcrossNinePasses": 179,
         "newEventSpecificCandidates": 17,
+        "publishingChanged": false
+      },
+      "tenthPass": {
+        "date": "2026-12-13",
+        "recordsChecked": 20,
+        "distinctVenuesAcrossTenPasses": 199,
+        "newEventSpecificCandidates": 8,
+        "additionalTicketRetries": 1,
         "publishingChanged": false
       }
     },
