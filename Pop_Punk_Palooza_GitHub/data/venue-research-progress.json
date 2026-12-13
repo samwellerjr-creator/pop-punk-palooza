@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "in-progress; 219 distinct venues tested over eleven passes; candidate review and scheduled publishing verification pending"
+        "status": "in-progress; audited 127 queued rows with 57 eligible for nightly review; 13 Dec scheduled end-to-end run verification pending"
       },
       {
         "id": "P14",
@@ -15155,6 +15155,1064 @@
           "Verify eligible genre for adjacent one-offs; direct AJJ Universe listing is a shell even though Ticketmaster's venue roster shows date and venue."
         ],
         "notes": "Scheduled non-publishing P13 pass. Main tracker now has matched multi-date room checks and 7 one-offs; 20 distinct fresh venue records. There were no site changes or venue messages."
+      },
+      {
+        "id": "discovery-audit-87",
+        "date": "2026-12-13",
+        "area": "P13 queue acceptance audit and scheduled publishing evidence",
+        "venuesReviewed": 80,
+        "sourceCounts": {
+          "registryRecordsReviewed": 80,
+          "queuedRowsClassified": 127,
+          "accepted": 57,
+          "already-listed": 32,
+          "rejected": 31,
+          "unresolved": 7
+        },
+        "reviews": [
+          {
+            "venueId": "bristol-the-fleece",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.eventbrite.co.uk/e/no-future-festival-2027-ft-anwl-patttbs-chelsea-gatecrash-more-tickets-2000324240651",
+            "outcomes": [
+              {
+                "artist": "No Future Punk Festival",
+                "date": "2027-02-06",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-cluny",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.bandsintown.com/e/109162846-calling-all-captains-at-cluny?came_from=251",
+            "outcomes": [
+              {
+                "artist": "Calling All Captains",
+                "date": "2027-02-11",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "london-the-100-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://wegottickets.com/f/30119",
+            "outcomes": [
+              {
+                "artist": "Resolution 2027",
+                "date": "2027-01-07",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "reading-sub89",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.fatsoma.com/e/hpovijmn/uk-subs",
+            "outcomes": [
+              {
+                "artist": "UK Subs",
+                "date": "2027-05-13",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "manchester-night-and-day",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.eventim.co.uk/event/shonen-knife-night-and-day-cafe-22274927/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-05-26",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "hebden-bridge-hebden-bridge-trades-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.tickettailor.com/events/thetradesclub/2463850",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-05-27",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "glasgow-oran-mor",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/shonen-knife-tickets/glasgow-oran-mor/2027-05-28-19-00",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-05-28",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "edinburgh-la-belle-angele",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/shonen-knife-tickets/edinburgh-la-belle-angele/2027-05-29-19-00",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-05-29",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "newcastle-upon-tyne-gosforth-civic-theatre",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gosforthcivictheatre.co.uk/event-details/shonen-knife-osaka-ramones",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-05-30",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "york-the-crescent",
+            "checkedOn": "2026-12-13",
+            "url": "https://thecrescentyork.seetickets.com/event/shonen-knife/the-crescent/3735484",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-01",
+                "verdict": "unresolved"
+              }
+            ]
+          },
+          {
+            "venueId": "leeds-brudenell-social-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.brudenellsocialclub.co.uk/whats-on/shonen-knife6/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-02",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "The Early November",
+                "date": "2027-02-07",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "hull-the-new-adelphi-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.theadelphi.com/events/shonen-knife/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-03",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "sheffield-sidney-matilda",
+            "checkedOn": "2026-12-13",
+            "url": "https://tickts.co.uk/events/shonen-knife",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-05",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "birmingham-castle-falcon",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.skiddle.com/whats-on/Birmingham/The-Castle-And-Falcon/Shonen-Knife/42823598/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-06",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "Save Ferris",
+                "date": "2027-07-23",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "exeter-exeter-phoenix",
+            "checkedOn": "2026-12-13",
+            "url": "https://exeterphoenix.org.uk/events/shonen-knife/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-08",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "UK Subs",
+                "date": "2027-05-14",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "bristol-exchange",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-9-jun-shonen-knife-163562",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-09",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "Oakwood + Kerosene Heights",
+                "date": "2027-05-22",
+                "verdict": "unresolved"
+              }
+            ]
+          },
+          {
+            "venueId": "cardiff-fuel-rock-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.universe.com/events/shonen-knife-tickets-T0Q8Y7",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-10",
+                "verdict": "unresolved"
+              }
+            ]
+          },
+          {
+            "venueId": "oxford-the-bullingdon",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.seetickets.com/event/shonen-knife/the-bullingdon/3732706",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-11",
+                "verdict": "unresolved"
+              }
+            ]
+          },
+          {
+            "venueId": "reading-the-face-bar",
+            "checkedOn": "2026-12-13",
+            "url": "https://wegottickets.com/f/29442",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-12",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "guildford-the-boileroom",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.tickettailor.com/events/boileroom/2447833",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-13",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "portsmouth-and-southsea-the-wedgewood-rooms",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/shonen-knife-tickets/portsmouth-wedgewood-rooms/2027-06-15-19-30",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-15",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "lewes-lewes-con-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://lovethyneighbourmusic.co.uk/event/shonen-knife-lewes",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-16",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "ramsgate-ramsgate-music-hall",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ramsgatemusichall.com/tc-events/shonen-knife/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-17",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "cambridge-the-portland-arms",
+            "checkedOn": "2026-12-13",
+            "url": "https://wegottickets.com/greenmind/f/29289",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-18",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "london-the-garage",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/shonen-knife-tickets/london-the-garage/2027-06-19-19-00",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-19",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "The Early November",
+                "date": "2027-02-12",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "bedford-esquires-bedford",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.bedfordesquires.co.uk/events/shonen-knife/",
+            "outcomes": [
+              {
+                "artist": "Shonen Knife",
+                "date": "2027-06-20",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "Save Ferris",
+                "date": "2027-07-24",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "bristol-thekla",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.theklabristol.co.uk/gigs/the-rezillos-3/",
+            "outcomes": [
+              {
+                "artist": "The Rezillos",
+                "date": "2027-01-15",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "bristol-the-croft",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.headfirstbristol.co.uk/whats-on/the-croft/sat-13-feb-these-new-south-whales-161500",
+            "outcomes": [
+              {
+                "artist": "These New South Whales",
+                "date": "2027-02-13",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "bristol-o2-academy-bristol",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.academymusicgroup.com/o2academybristol/events/stiff-little-fingers-tickets-ae1552",
+            "outcomes": [
+              {
+                "artist": "Stiff Little Fingers",
+                "date": "2027-03-09",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "dumfries-the-venue",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+            "outcomes": [
+              {
+                "artist": "Glass Bridges + Glorious Failure",
+                "date": "2027-02-26",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "glasgow-nice-n-sleazy",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.skiddle.com/whats-on/Glasgow/Nice-N-Sleazy/Glass-Bridges--Glorious-Failure---Glasgow/43232219/",
+            "outcomes": [
+              {
+                "artist": "Glass Bridges + Glorious Failure",
+                "date": "2027-02-27",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "dundee-hidden-dundee",
+            "checkedOn": "2026-12-13",
+            "url": "https://hiddendundee.com/event/glass-bridges-glorious-failure-dundee/",
+            "outcomes": [
+              {
+                "artist": "Glass Bridges + Glorious Failure",
+                "date": "2027-02-28",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "sunderland-independent",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.pinkdotlive.co.uk/events/so-good/",
+            "outcomes": [
+              {
+                "artist": "So Good",
+                "date": "2027-03-13",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "birmingham-the-asylum",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.eventim.co.uk/event/dream-state-asylum-22310134/",
+            "outcomes": [
+              {
+                "artist": "Dream State",
+                "date": "2027-03-05",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "birmingham-deadwax-digbeth",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.deadwaxdigbeth.pub/events/try2smile-2",
+            "outcomes": [
+              {
+                "artist": "TRY2SMILE",
+                "date": "2027-01-08",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "birmingham-hare-and-hounds-kings-heath",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.skiddle.com/whats-on/Birmingham/Hare-And-Hounds-Kings-Heath/The-Early-November--The-Spill-Canvas-Acoustic/43125234/",
+            "outcomes": [
+              {
+                "artist": "The Early November",
+                "date": "2027-02-10",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "stoke-on-trent-the-sugarmill",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.thesugarmill.co.uk/the-ruts-saturday-24th-april-2027/",
+            "outcomes": [
+              {
+                "artist": "Ruts DC",
+                "date": "2027-04-24",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "stoke-on-trent-the-underground",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.undergroundstoke.co.uk/",
+            "outcomes": [
+              {
+                "artist": "GBH",
+                "date": "2027-03-19",
+                "verdict": "rejected"
+              },
+              {
+                "artist": "Engelfest 2027",
+                "date": "2027-05-29",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "leicester-the-big-difference",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/jamie-lenman-tickets/leicester-forum-porcorum/2027-03-05-19-00",
+            "outcomes": [
+              {
+                "artist": "Jamie Lenman",
+                "date": "2027-03-05",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "wolverhampton-the-giffard-arms",
+            "checkedOn": "2026-12-13",
+            "url": "https://ticket247.co.uk/Event/livewire-presents-mistrusted-at-the-giffard-arms-wolverhampton-662668",
+            "outcomes": [
+              {
+                "artist": "Mistrusted",
+                "date": "2027-01-23",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-grove",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/the-early-november-tickets/newcastle-upon-tyne-the-grove/2027-02-05-19-00",
+            "outcomes": [
+              {
+                "artist": "The Early November",
+                "date": "2027-02-05",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "glasgow-room-2",
+            "checkedOn": "2026-12-13",
+            "url": "https://tickets-scotland.com/whats-on/the-early-november-the-spill-canvas",
+            "outcomes": [
+              {
+                "artist": "The Early November",
+                "date": "2027-02-06",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "norwich-the-adrian-flux-waterfront",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ueasu.org/ents/event/35964/",
+            "outcomes": [
+              {
+                "artist": "happydaze",
+                "date": "2027-03-11",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "norwich-the-nick-rayns-lcr-uea",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.livenation.co.uk/event/basement-norwich-tickets-edp1690619",
+            "outcomes": [
+              {
+                "artist": "Basement",
+                "date": "2027-02-17",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "norwich-voodoo-daddy-s",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/chuck-ragan-tickets/norwich-voodoo-daddy-s-showroom/2027-01-21-19-00",
+            "outcomes": [
+              {
+                "artist": "Chuck Ragan",
+                "date": "2027-01-21",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "st-albans-the-horn",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.thehorn.co.uk/full-listings/so-good",
+            "outcomes": [
+              {
+                "artist": "So Good",
+                "date": "2027-03-11",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "cambridge-the-junction",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/lambrini-girls-tickets/cambridge-cambridge-junction/2027-03-04-19-00",
+            "outcomes": [
+              {
+                "artist": "Lambrini Girls",
+                "date": "2027-03-04",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "colchester-colchester-arts-centre",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.eventim.co.uk/event/the-rezillos-colchester-arts-centre-21398498/",
+            "outcomes": [
+              {
+                "artist": "The Rezillos",
+                "date": "2027-01-16",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "colchester-three-wise-monkeys",
+            "checkedOn": "2026-12-13",
+            "url": "https://threewisemonkeyscolchester.com/events/new-years-eve-riot-bridget/",
+            "outcomes": [
+              {
+                "artist": "Bridget.",
+                "date": "2026-12-31",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "birmingham-o2-institute-birmingham",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-birmingham-tickets-edp1716102",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-04-28",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "The Menzingers",
+                "date": "2027-03-12",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "london-electric-ballroom",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-london-tickets-edp1719951",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-04-29",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-04-30",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "brighton-and-hove-chalk",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.loutpromotions.co.uk/events/2027-05-03-tonight-alive-chalk",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-05-03",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "The Skints",
+                "date": "2027-02-17",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "bristol-electric-bristol",
+            "checkedOn": "2026-12-13",
+            "url": "https://electricbristol.com/events/tonight-alive/",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-05-04",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "The Menzingers",
+                "date": "2027-03-05",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "manchester-o2-ritz-manchester",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-manchester-tickets-edp1716110",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-05-05",
+                "verdict": "accepted"
+              },
+              {
+                "artist": "The Menzingers",
+                "date": "2027-03-06",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "glasgow-galvanizers-swg3",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.livenation.co.uk/event/tonight-alive-glasgow-tickets-edp1717267",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-05-06",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "nottingham-rock-city",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ticketmaster.co.uk/tonight-alive-nottingham-08-05-2027/event/1F00657A0527A016",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-05-08",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "leeds-stylus",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/tonight-alive-tickets/leeds-stylus/2027-05-09-19-30",
+            "outcomes": [
+              {
+                "artist": "Tonight Alive",
+                "date": "2027-05-09",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "brighton-and-hove-green-door-store",
+            "checkedOn": "2026-12-13",
+            "url": "https://thegreendoorstore.co.uk/events/phinius-gage/",
+            "outcomes": [
+              {
+                "artist": "Phinius Gage",
+                "date": "2027-02-12",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "brighton-and-hove-the-prince-albert",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/chuck-ragan-tickets/brighton-the-prince-albert/2027-01-22-20-00",
+            "outcomes": [
+              {
+                "artist": "Chuck Ragan",
+                "date": "2027-01-22",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "brighton-and-hove-daltons",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.daltonsbrighton.com/event-details/garageland-presents-free-entry-19",
+            "outcomes": [
+              {
+                "artist": "Garageland Brighton",
+                "date": "2027-02-13",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "worthing-the-factory-live",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.thefactorylive.co.uk/event/uksubs",
+            "outcomes": [
+              {
+                "artist": "UK Subs",
+                "date": "2027-05-01",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "hastings-the-piper",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.tickettailor.com/events/thepiper/2274492",
+            "outcomes": [
+              {
+                "artist": "The Rezillos",
+                "date": "2027-02-13",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "ramsgate-the-music-hall-ramsgate",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ramsgatemusichall.com/tc-events/gbh-2/",
+            "outcomes": [
+              {
+                "artist": "GBH",
+                "date": "2027-04-03",
+                "verdict": "rejected"
+              },
+              {
+                "artist": "Jamie Lenman",
+                "date": "2027-01-22",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "sheffield-yellow-arch",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/oakwood-tickets/sheffield-yellow-arch-studios/2027-05-23-17-00",
+            "outcomes": [
+              {
+                "artist": "Oakwood + Kerosene Heights",
+                "date": "2027-05-23",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "leeds-the-key-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.crashrecords.co.uk/collections/gig-tickets/products/oakwood-kerosene-heights-25-05-27-the-key-club",
+            "outcomes": [
+              {
+                "artist": "Oakwood + Kerosene Heights",
+                "date": "2027-05-25",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "liverpool-quarry-liverpool",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.gigantic.com/oakwood-tickets/liverpool-quarry/2027-05-26-19-00",
+            "outcomes": [
+              {
+                "artist": "Oakwood + Kerosene Heights",
+                "date": "2027-05-26",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "liverpool-the-jacaranda",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Yee-Loi-Album-Launch-Show/43213554/",
+            "outcomes": [
+              {
+                "artist": "Yee Loi",
+                "date": "2027-01-15",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "liverpool-the-cavern-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.cavernclub.com/events/event/ruts-dc-the-ruts-liverpool/",
+            "outcomes": [
+              {
+                "artist": "Ruts DC",
+                "date": "2027-04-08",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "blackpool-bootleg-social",
+            "checkedOn": "2026-12-13",
+            "url": "https://bootlegsocial.co.uk/events/",
+            "outcomes": [
+              {
+                "artist": "Split Dogs",
+                "date": "2027-02-05",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "bolton-the-alma-inn",
+            "checkedOn": "2026-12-13",
+            "url": "https://ticketfest.co.uk/event/riskee-the-ridicule-live-at-the-alma-inn-bolton-support-sunday-may-30th-2027/",
+            "outcomes": [
+              {
+                "artist": "Riskee & The Ridicule",
+                "date": "2027-05-30",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "glasgow-swg3",
+            "checkedOn": "2026-12-13",
+            "url": "https://swg3.tv/events/2027/march/the-menzingers/",
+            "outcomes": [
+              {
+                "artist": "The Menzingers",
+                "date": "2027-03-07",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "belfast-the-limelight",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ticketmaster.ie/the-menzingers-the-flatliners-belfast-09-03-2027/event/38006512AC922D2F",
+            "outcomes": [
+              {
+                "artist": "The Menzingers",
+                "date": "2027-03-09",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "london-electric-brixton",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.electricbrixton.uk.com/events/the-menzingers/",
+            "outcomes": [
+              {
+                "artist": "The Menzingers",
+                "date": "2027-03-13",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "belfast-oh-yeah-music-centre",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ohyeahbelfast.com/events/300127",
+            "outcomes": [
+              {
+                "artist": "Motion Sickness Festival",
+                "date": "2027-01-30",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "belfast-the-black-box",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.ticketmaster.co.uk/black-box-tickets-belfast/venue/409781",
+            "outcomes": [
+              {
+                "artist": "AJJ",
+                "date": "2027-03-12",
+                "verdict": "unresolved"
+              }
+            ]
+          },
+          {
+            "venueId": "belfast-ulster-sports-club",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.eventbrite.co.uk/e/discharge-at-ulster-sports-club-belfast-5327-tickets-1994994081000",
+            "outcomes": [
+              {
+                "artist": "Discharge",
+                "date": "2027-03-05",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "bangor-northern-ireland-the-court-house",
+            "checkedOn": "2026-12-13",
+            "url": "https://courthousebangor.com/event/protex-2/",
+            "outcomes": [
+              {
+                "artist": "Protex",
+                "date": "2027-01-23",
+                "verdict": "rejected"
+              }
+            ]
+          },
+          {
+            "venueId": "belfast-the-deers-head",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.eventbrite.co.uk/e/dead-butterflies-tickets-2005474053881",
+            "outcomes": [
+              {
+                "artist": "Dead Butterflies",
+                "date": "2027-02-20",
+                "verdict": "unresolved"
+              }
+            ]
+          },
+          {
+            "venueId": "belfast-the-union-bar-belfast",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.skiddle.com/whats-on/Belfast/The-Union-Bar-Belfast/Mucker-EP-Launch-II/43047263/",
+            "outcomes": [
+              {
+                "artist": "Mucker",
+                "date": "2027-02-20",
+                "verdict": "accepted"
+              }
+            ]
+          },
+          {
+            "venueId": "newcastle-upon-tyne-digital",
+            "checkedOn": "2026-12-13",
+            "url": "https://www.fatsoma.com/e/ta91kg14/the-dickies",
+            "outcomes": [
+              {
+                "artist": "The Dickies",
+                "date": "2027-07-23",
+                "verdict": "rejected"
+              }
+            ]
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "pending": [
+          "Observed scheduled handoff and publication verification not yet complete; next scheduled sweep 21:00 Europe/London.",
+          "Start South Coast band-ready profile backlog after P13 actually verified. Keep known blocked/out-of-scope distinct; don't re-open solely for count."
+        ],
+        "notes": "Audit of pending cases rather than repeat regional discovery; no Guide edits or schedule changes."
       }
     ],
     "previousQueue": {
@@ -17026,6 +18084,2145 @@
         "distinctVenuesAcrossElevenPasses": 219,
         "newCandidates": 13,
         "publishingChanged": false
+      },
+      "candidateAudit": {
+        "date": "2026-12-13",
+        "status": "audit-complete-scheduled-integration-verification-pending",
+        "baselineCommit": "fd9cc3f6ed0726f60d0a37771ae2fdc3f4b907bc",
+        "registryRecords": 1366,
+        "sourceCheckMode": "94 pending row source attempts (80 registry venue IDs, plus Level 33) and alternative primary retries; prior listed rows deduped against both deployed guide baselines.",
+        "scope": "Pending queue through discovery-86; editorial decisions are for the saved 9pm publishing scope, not approval to expand it or auto-publish.",
+        "counts": {
+          "accepted": 57,
+          "already-listed": 32,
+          "rejected": 31,
+          "unresolved": 7,
+          "total": 127,
+          "nationalExisting": 118,
+          "southCoastExisting": 24
+        },
+        "nightlyEvidence": {
+          "schedule": "Daily 21:00 Europe/London (unchanged)",
+          "latestPreviousRun": "2026-12-12T20:59:51.933277Z",
+          "verifiedCommits": [
+            "ff767edccd0a47bb16fdc1da80756fa89b8beba4",
+            "5de18f962af89f39a338271bd8ce6994f3c0ecd3"
+          ],
+          "verifiedActions": [
+            49026178516,
+            49026279675
+          ],
+          "priorPrivateLogVerified": true,
+          "manualDaytimePublishVerified": true,
+          "verificationStillDue": "Observe the 13 Dec scheduled run handoff: use accepted candidates and prior retries within existing scope; check its private log and commit/deploy/live cards, or a logged, justified no-change result. Date conflict and sold out regressions must remain correct. Do not change schedule or trigger overlapping writer."
+        },
+        "records": [
+          {
+            "artist": "Snayx",
+            "date": "2027-03-21",
+            "venueId": "bournemouth-and-poole-bear-cave",
+            "venue": "Bear Cave (Bears Bar & Venue), Bournemouth and Poole",
+            "primary": "https://www.allotment.live/events/snayx-bear-cave-bournemouth-sun-21-mar-2027",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": true
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "No Future Punk Festival",
+            "date": "2027-02-06",
+            "venueId": "bristol-the-fleece",
+            "venue": "The Fleece, Bristol",
+            "primary": "https://www.eventbrite.co.uk/e/no-future-festival-2027-ft-anwl-patttbs-chelsea-gatecrash-more-tickets-2000324240651",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same festival, venue and date across Eventbrite ids 2000324240651 and 1997878022948. One event at most. Current bill is primarily broad punk with no confirmed qualifying act in the reviewed scope."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-06",
+            "venueId": "leeds-boom",
+            "venue": "Boom, Leeds",
+            "primary": "https://boomleeds.com/events/calling-all-captains-2027-02-06",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-07",
+            "venueId": "london-new-cross-inn",
+            "venue": "New Cross Inn, London",
+            "primary": "https://www.universe.com/events/calling-all-captains-tickets-B1J965",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-08",
+            "venueId": null,
+            "venue": "Level 33, Plymouth",
+            "primary": "https://www.bandsintown.com/e/109163531-chief-state-at-level-33-open-air-rooftop-venue-and-club",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Seller index confirms 8 Feb at Level 33 and operator confirms the separate rooftop. Direct See Tickets not readable; no verified venue entrance or primary inventory. Do not substitute DEPØ."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-09",
+            "venueId": "bristol-exchange",
+            "venue": "Exchange, Bristol",
+            "primary": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-9-feb-calling-all-captains-166816",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-10",
+            "venueId": "bridgwater-the-cobblestones",
+            "venue": "The Cobblestones, Bridgwater",
+            "primary": "https://ticket247.co.uk/Event/calling-all-captains-chief-state-at-the-cobblestones-bridgwater-657405",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-11",
+            "venueId": "newcastle-upon-tyne-the-cluny",
+            "venue": "The Cluny, Newcastle",
+            "primary": "https://www.bandsintown.com/e/109162846-calling-all-captains-at-cluny?came_from=251",
+            "previousSource": "https://www.universe.com/events/calling-all-captains-x-chief-state-x-spare-kid-tickets-RTCJGZ",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Artist-posted Bandsintown event confirms Feb 11 at The Cluny and support Spare Kid. Link to artist event; Universe returns shell, no stock/doors claim."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-12",
+            "venueId": "glasgow-audio",
+            "venue": "Audio, Glasgow",
+            "primary": "https://buytkts.co.uk/events/callingallcaptainschiefstate",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-13",
+            "venueId": "birmingham-birmingham-flapper",
+            "venue": "The Flapper, Birmingham",
+            "primary": "https://theflapper.co.uk/events/calling-all-captains-chief-state/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Calling All Captains",
+            "date": "2027-02-14",
+            "venueId": "liverpool-district",
+            "venue": "District, Liverpool",
+            "primary": "https://www.universe.com/events/calling-all-captains-x-chief-state-tickets-PQN50T",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Resolution 2027",
+            "date": "2027-01-07",
+            "venueId": "london-the-100-club",
+            "venue": "The 100 Club, London",
+            "primary": "https://wegottickets.com/f/30119",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Ticket seller lists eight separately ticketed January nights, not one continuous 7–17 Jan event. No qualifying pop-punk act in the reviewed bills; do not create one umbrella card."
+          },
+          {
+            "artist": "UK Subs",
+            "date": "2027-05-13",
+            "venueId": "reading-sub89",
+            "venue": "Sub89, Reading",
+            "primary": "https://www.fatsoma.com/e/hpovijmn/uk-subs",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Aerial Salad",
+            "date": "2027-02-02",
+            "venueId": "leeds-oporto",
+            "venue": "Oporto, Leeds",
+            "primary": "https://www.fatsoma.com/e/2j1kuar7/aerial-salad",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Aerial Salad",
+            "date": "2027-02-03",
+            "venueId": "brighton-and-hove-dust",
+            "venue": "DUST, Brighton and Hove",
+            "primary": "https://www.gigantic.com/aerial-salad-tickets/brighton-dust/2027-02-03-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": true
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Aerial Salad",
+            "date": "2027-02-05",
+            "venueId": "manchester-rebellion",
+            "venue": "Rebellion, Manchester",
+            "primary": "https://www.rebellion.club/event/aerial-salad/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "MattstaGraham",
+            "date": "2026-12-15",
+            "venueId": "manchester-the-deaf-institute",
+            "venue": "The Deaf Institute, Manchester",
+            "primary": "https://www.fatsoma.com/e/i60dmd2r/mattstagraham",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-05-26",
+            "venueId": "manchester-night-and-day",
+            "venue": "Night & Day Café, Manchester",
+            "primary": "https://www.eventim.co.uk/event/shonen-knife-night-and-day-cafe-22274927/",
+            "previousSource": "https://www.seetickets.com/event/shonen-knife/the-night-and-day-cafe/3735513",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Alternate Eventim and Skiddle confirm 26 May at Night & Day; original See Tickets link is blocked."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-05-27",
+            "venueId": "hebden-bridge-hebden-bridge-trades-club",
+            "venue": "The Trades Club, Hebden Bridge",
+            "primary": "https://www.tickettailor.com/events/thetradesclub/2463850",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-05-28",
+            "venueId": "glasgow-oran-mor",
+            "venue": "Òran Mór, Glasgow",
+            "primary": "https://www.gigantic.com/shonen-knife-tickets/glasgow-oran-mor/2027-05-28-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-05-29",
+            "venueId": "edinburgh-la-belle-angele",
+            "venue": "La Belle Angele, Edinburgh",
+            "primary": "https://www.gigantic.com/shonen-knife-tickets/edinburgh-la-belle-angele/2027-05-29-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-05-30",
+            "venueId": "newcastle-upon-tyne-gosforth-civic-theatre",
+            "venue": "Gosforth Civic Theatre, Newcastle upon Tyne",
+            "primary": "https://www.gosforthcivictheatre.co.uk/event-details/shonen-knife-osaka-ramones",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-01",
+            "venueId": "york-the-crescent",
+            "venue": "The Crescent, York",
+            "primary": "https://thecrescentyork.seetickets.com/event/shonen-knife/the-crescent/3735484",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Artist confirms York on 1 June, but both See Tickets and event-specific venue page failed. Retain exact show, do not claim ticket access."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-02",
+            "venueId": "leeds-brudenell-social-club",
+            "venue": "Brudenell Social Club, Leeds",
+            "primary": "https://www.brudenellsocialclub.co.uk/whats-on/shonen-knife6/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-03",
+            "venueId": "hull-the-new-adelphi-club",
+            "venue": "The New Adelphi Club, Hull",
+            "primary": "https://www.theadelphi.com/events/shonen-knife/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-04",
+            "venueId": "nottingham-rescue-rooms",
+            "venue": "Rescue Rooms, Nottingham",
+            "primary": "https://www.gigantic.com/shonen-knife-tickets/nottingham-rescue-rooms/2027-06-04-18-30",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-05",
+            "venueId": "sheffield-sidney-matilda",
+            "venue": "Sidney & Matilda, Sheffield",
+            "primary": "https://tickts.co.uk/events/shonen-knife",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-06",
+            "venueId": "birmingham-castle-falcon",
+            "venue": "Castle & Falcon, Birmingham",
+            "primary": "https://www.skiddle.com/whats-on/Birmingham/The-Castle-And-Falcon/Shonen-Knife/42823598/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-08",
+            "venueId": "exeter-exeter-phoenix",
+            "venue": "Exeter Phoenix, Exeter",
+            "primary": "https://exeterphoenix.org.uk/events/shonen-knife/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-09",
+            "venueId": "bristol-exchange",
+            "venue": "Exchange, Bristol",
+            "primary": "https://www.headfirstbristol.co.uk/whats-on/exchange/wed-9-jun-shonen-knife-163562",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-10",
+            "venueId": "cardiff-fuel-rock-club",
+            "venue": "Fuel Rock Club, Cardiff",
+            "primary": "https://www.universe.com/events/shonen-knife-tickets-T0Q8Y7",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Artist confirms Fuel 10 June. Direct Universe page has no event content in this check; no working alternate primary selling page confirmed."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-11",
+            "venueId": "oxford-the-bullingdon",
+            "venue": "The Bullingdon, Oxford",
+            "primary": "https://www.seetickets.com/event/shonen-knife/the-bullingdon/3732706",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Artist confirms Bullingdon 11 June. Event-specific See Tickets page inaccessible; general venue calendar is not event-specific."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-12",
+            "venueId": "reading-the-face-bar",
+            "venue": "The Face Bar, Reading",
+            "primary": "https://wegottickets.com/f/29442",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-13",
+            "venueId": "guildford-the-boileroom",
+            "venue": "The Boileroom, Guildford",
+            "primary": "https://www.tickettailor.com/events/boileroom/2447833",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-15",
+            "venueId": "portsmouth-and-southsea-the-wedgewood-rooms",
+            "venue": "The Wedgewood Rooms, Portsmouth",
+            "primary": "https://www.gigantic.com/shonen-knife-tickets/portsmouth-wedgewood-rooms/2027-06-15-19-30",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national",
+              "south-coast"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-16",
+            "venueId": "lewes-lewes-con-club",
+            "venue": "Lewes Con Club, Lewes",
+            "primary": "https://lovethyneighbourmusic.co.uk/event/shonen-knife-lewes",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national",
+              "south-coast"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-17",
+            "venueId": "ramsgate-ramsgate-music-hall",
+            "venue": "Ramsgate Music Hall, Ramsgate",
+            "primary": "https://www.ramsgatemusichall.com/tc-events/shonen-knife/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-18",
+            "venueId": "cambridge-the-portland-arms",
+            "venue": "The Portland Arms, Cambridge",
+            "primary": "https://wegottickets.com/greenmind/f/29289",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-19",
+            "venueId": "london-the-garage",
+            "venue": "The Garage, London",
+            "primary": "https://www.gigantic.com/shonen-knife-tickets/london-the-garage/2027-06-19-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Shonen Knife",
+            "date": "2027-06-20",
+            "venueId": "bedford-esquires-bedford",
+            "venue": "Bedford Esquires, Bedford",
+            "primary": "https://www.bedfordesquires.co.uk/events/shonen-knife/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Matt Embree & Vinnie Caruana",
+            "date": "2027-01-12",
+            "venueId": "nottingham-the-bodega",
+            "venue": "The Bodega, Nottingham",
+            "primary": "https://www.bodeganottingham.com/gigs/matt-embree-vinnie-caruana/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Shelf Lives + Be N!ce + Riot Weekend",
+            "date": "2027-04-30",
+            "venueId": "sheffield-corporation",
+            "venue": "Corporation, Sheffield",
+            "primary": "https://www.corporation.org.uk/event/shelf-lives/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "My Rushmore + Gegenpress + Mothers Day",
+            "date": "2027-01-29",
+            "venueId": "sheffield-sidney-matilda",
+            "venue": "Sidney & Matilda, Sheffield",
+            "primary": "https://www.sidneyandmatilda.com/events/my-rushmore",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "happydaze + KIDPUNK",
+            "date": "2027-03-09",
+            "venueId": "plymouth-caf-momus",
+            "venue": "Café Momus, Plymouth",
+            "primary": "https://www.skiddle.com/whats-on/Plymouth/Cafe-Momus/Happydaze-UK-tour/43125254/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Dead Pony",
+            "date": "2027-03-28",
+            "venueId": "exeter-cavern",
+            "venue": "Cavern, Exeter",
+            "primary": "https://wegottickets.com/f/34060",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Dead Pony",
+            "date": "2027-03-30",
+            "venueId": "plymouth-the-junction",
+            "venue": "The Junction, Plymouth",
+            "primary": "https://www.bandsintown.com/e/109258440-dead-pony-at-the-junction?came_from=253",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "UK Subs",
+            "date": "2027-05-14",
+            "venueId": "exeter-exeter-phoenix",
+            "venue": "Exeter Phoenix, Exeter",
+            "primary": "https://exeterphoenix.org.uk/events/uk-subs/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "The Rezillos",
+            "date": "2027-01-15",
+            "venueId": "bristol-thekla",
+            "venue": "Thekla, Bristol",
+            "primary": "https://www.theklabristol.co.uk/gigs/the-rezillos-3/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Rat Attack & Hole Tripper",
+            "date": "2027-02-06",
+            "venueId": "bristol-the-louisiana",
+            "venue": "The Louisiana, Bristol",
+            "primary": "https://www.thelouisiana.net/events/2027/02/rat-attack-and-hole-tripper-ditch-ep-launch",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "These New South Whales",
+            "date": "2027-02-13",
+            "venueId": "bristol-the-croft",
+            "venue": "The Croft, Bristol",
+            "primary": "https://www.headfirstbristol.co.uk/whats-on/the-croft/sat-13-feb-these-new-south-whales-161500",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Stiff Little Fingers",
+            "date": "2027-03-09",
+            "venueId": "bristol-o2-academy-bristol",
+            "venue": "O2 Academy Bristol, Bristol",
+            "primary": "https://www.academymusicgroup.com/o2academybristol/events/stiff-little-fingers-tickets-ae1552",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "happydaze",
+            "date": "2027-03-05",
+            "venueId": "sheffield-corporation",
+            "venue": "Corporation, Sheffield",
+            "primary": "https://www.fatsoma.com/e/aeecxlkl/happydaze",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "happydaze",
+            "date": "2027-03-07",
+            "venueId": "london-the-grace",
+            "venue": "The Grace, London",
+            "primary": "https://www.gigantic.com/happydaze-tickets/london-the-grace/2027-03-07-19-30",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "happydaze",
+            "date": "2027-03-12",
+            "venueId": "birmingham-birmingham-flapper",
+            "venue": "The Flapper, Birmingham",
+            "primary": "https://www.gigantic.com/happydaze-tickets/birmingham-the-flapper/2027-03-12-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "happydaze",
+            "date": "2027-03-13",
+            "venueId": "edinburgh-the-mash-house",
+            "venue": "The Mash House, Edinburgh",
+            "primary": "https://www.ticketmaster.co.uk/happydaze-edinburgh-13-03-2027/event/3600655708F0F867",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "TX2",
+            "date": "2027-03-04",
+            "venueId": "london-electric-ballroom",
+            "venue": "Electric Ballroom, London",
+            "primary": "https://www.ticketmaster.co.uk/tx2-london-04-03-2027/event/1F0064CAB24C9A62",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "TX2",
+            "date": "2027-03-06",
+            "venueId": "southampton-the-1865",
+            "venue": "The 1865, Southampton",
+            "primary": "https://www.the1865.live/events/tx2",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": true
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "TX2",
+            "date": "2027-03-07",
+            "venueId": "bristol-thekla",
+            "venue": "Thekla, Bristol",
+            "primary": "https://www.eventim.co.uk/artist/tx2/?affiliate=N2V&inApp=true",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "TX2",
+            "date": "2027-03-09",
+            "venueId": "manchester-manchester-academy-2",
+            "venue": "Manchester Academy 2, Manchester",
+            "primary": "https://www.ticketmaster.co.uk/tx2-manchester-09-03-2027/event/1F0064CAADC893A6",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "TX2",
+            "date": "2027-03-10",
+            "venueId": "glasgow-slay-glasgow",
+            "venue": "Slay Glasgow, Glasgow",
+            "primary": "https://tickets-scotland.com/whats-on/tx2",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "TX2",
+            "date": "2027-03-12",
+            "venueId": "nottingham-rescue-rooms",
+            "venue": "Rescue Rooms, Nottingham",
+            "primary": "https://www.rescuerooms.com/gigs/tx2-rescue-rooms-nottingham-tickets-2027/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Split Dogs",
+            "date": "2027-02-19",
+            "venueId": "glasgow-stereo",
+            "venue": "Stereo, Glasgow",
+            "primary": "https://www.eventim.co.uk/event/split-dogs-stereo-22195720/",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Glass Bridges + Glorious Failure",
+            "date": "2027-02-26",
+            "venueId": "dumfries-the-venue",
+            "venue": "The Venue, Dumfries",
+            "primary": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Glass Bridges + Glorious Failure",
+            "date": "2027-02-27",
+            "venueId": "glasgow-nice-n-sleazy",
+            "venue": "Nice'n'Sleazy, Glasgow",
+            "primary": "https://www.skiddle.com/whats-on/Glasgow/Nice-N-Sleazy/Glass-Bridges--Glorious-Failure---Glasgow/43232219/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Glass Bridges + Glorious Failure",
+            "date": "2027-02-28",
+            "venueId": "dundee-hidden-dundee",
+            "venue": "HIDDEN Dundee, Dundee",
+            "primary": "https://hiddendundee.com/event/glass-bridges-glorious-failure-dundee/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "So Good",
+            "date": "2027-03-13",
+            "venueId": "sunderland-independent",
+            "venue": "Independent, Sunderland",
+            "primary": "https://www.pinkdotlive.co.uk/events/so-good/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "happydaze",
+            "date": "2027-03-03",
+            "venueId": "newcastle-upon-tyne-zerox",
+            "venue": "Zerox, Newcastle upon Tyne",
+            "primary": "https://www.ticketmaster.co.uk/happydaze-tickets/artist/5493556",
+            "checkedOn": "2026-12-13",
+            "verdict": "already-listed",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Same artist/bill, date and venue checked against deployed guide content. Do not republish."
+          },
+          {
+            "artist": "Dream State",
+            "date": "2027-03-05",
+            "venueId": "birmingham-the-asylum",
+            "venue": "The Asylum, Birmingham",
+            "primary": "https://www.eventim.co.uk/event/dream-state-asylum-22310134/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Welsh post-hardcore with relevant emo crossover. Official Asylum calendar and Eventim agree; room number not confirmed."
+          },
+          {
+            "artist": "TRY2SMILE",
+            "date": "2027-01-08",
+            "venueId": "birmingham-deadwax-digbeth",
+            "venue": "Deadwax Digbeth, Birmingham",
+            "primary": "https://www.deadwaxdigbeth.pub/events/try2smile-2",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Early November",
+            "date": "2027-02-10",
+            "venueId": "birmingham-hare-and-hounds-kings-heath",
+            "venue": "Hare And Hounds Kings Heath, Birmingham",
+            "primary": "https://www.skiddle.com/whats-on/Birmingham/Hare-And-Hounds-Kings-Heath/The-Early-November--The-Spill-Canvas-Acoustic/43125234/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Ruts DC",
+            "date": "2027-04-24",
+            "venueId": "stoke-on-trent-the-sugarmill",
+            "venue": "The Sugarmill, Stoke-on-Trent",
+            "primary": "https://www.thesugarmill.co.uk/the-ruts-saturday-24th-april-2027/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "GBH",
+            "date": "2027-03-19",
+            "venueId": "stoke-on-trent-the-underground",
+            "venue": "The Underground, Stoke-on-Trent",
+            "primary": "https://www.undergroundstoke.co.uk/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Jamie Lenman",
+            "date": "2027-03-05",
+            "venueId": "leicester-the-big-difference",
+            "venue": "Forum Porcorum, Leicester",
+            "primary": "https://www.gigantic.com/jamie-lenman-tickets/leicester-forum-porcorum/2027-03-05-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Mistrusted",
+            "date": "2027-01-23",
+            "venueId": "wolverhampton-the-giffard-arms",
+            "venue": "The Giffard Arms, Wolverhampton",
+            "primary": "https://ticket247.co.uk/Event/livewire-presents-mistrusted-at-the-giffard-arms-wolverhampton-662668",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "The Early November",
+            "date": "2027-02-05",
+            "venueId": "newcastle-upon-tyne-the-grove",
+            "venue": "The Grove, Newcastle upon Tyne",
+            "primary": "https://www.gigantic.com/the-early-november-tickets/newcastle-upon-tyne-the-grove/2027-02-05-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Early November",
+            "date": "2027-02-06",
+            "venueId": "glasgow-room-2",
+            "venue": "Room 2, Glasgow",
+            "primary": "https://tickets-scotland.com/whats-on/the-early-november-the-spill-canvas",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Early November",
+            "date": "2027-02-07",
+            "venueId": "leeds-brudenell-social-club",
+            "venue": "Brudenell Social Club, Leeds",
+            "primary": "https://www.gigantic.com/the-early-november-the-spill-canvas-acoustic-tickets/leeds-brudenell-social-club/2027-02-07-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Early November",
+            "date": "2027-02-12",
+            "venueId": "london-the-garage",
+            "venue": "The Garage, London",
+            "primary": "https://www.gigantic.com/the-early-november-tickets/london-the-garage/2027-02-12-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "happydaze",
+            "date": "2027-03-11",
+            "venueId": "norwich-the-adrian-flux-waterfront",
+            "venue": "Waterfront Studio, Norwich",
+            "primary": "https://www.ueasu.org/ents/event/35964/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "UEA SU confirms The Waterfront Studio, not Waterfront main or Nick Rayns LCR."
+          },
+          {
+            "artist": "Basement",
+            "date": "2027-02-17",
+            "venueId": "norwich-the-nick-rayns-lcr-uea",
+            "venue": "Nick Rayns LCR, Norwich",
+            "primary": "https://www.livenation.co.uk/event/basement-norwich-tickets-edp1690619",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Original emo at Nick Rayns LCR. Promoter’s sold-out reference to Manchester does not apply to this Norwich date."
+          },
+          {
+            "artist": "Chuck Ragan",
+            "date": "2027-01-21",
+            "venueId": "norwich-voodoo-daddy-s",
+            "venue": "Voodoo Daddy's, Norwich",
+            "primary": "https://www.gigantic.com/chuck-ragan-tickets/norwich-voodoo-daddy-s-showroom/2027-01-21-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Save Ferris",
+            "date": "2027-07-23",
+            "venueId": "birmingham-castle-falcon",
+            "venue": "Castle & Falcon, Birmingham",
+            "primary": "https://www.thepadpresents.com/events/save-ferris-popes-of-chillitown-slackrr/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Birmingham Friday 23 July; promoter text and Skiddle agree. Slackrr on the bill. Saturday date from mixed snippets belongs to Bedford."
+          },
+          {
+            "artist": "Save Ferris",
+            "date": "2027-07-24",
+            "venueId": "bedford-esquires-bedford",
+            "venue": "Bedford Esquires, Bedford",
+            "primary": "https://www.bedfordesquires.co.uk/events/save-ferris-popes-of-chillitown-slackrr/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Bedford Saturday 24 July; venue confirms Slackrr. Different date/room from Birmingham."
+          },
+          {
+            "artist": "So Good",
+            "date": "2027-03-11",
+            "venueId": "st-albans-the-horn",
+            "venue": "The Horn, St Albans",
+            "primary": "https://www.thehorn.co.uk/full-listings/so-good",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Lambrini Girls",
+            "date": "2027-03-04",
+            "venueId": "cambridge-the-junction",
+            "venue": "Cambridge Junction (J1), Cambridge",
+            "primary": "https://www.gigantic.com/lambrini-girls-tickets/cambridge-cambridge-junction/2027-03-04-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Cambridge Junction J1, original UK punk, not unrelated Emo Festival covers."
+          },
+          {
+            "artist": "The Rezillos",
+            "date": "2027-01-16",
+            "venueId": "colchester-colchester-arts-centre",
+            "venue": "Colchester Arts Centre, Colchester",
+            "primary": "https://www.eventim.co.uk/event/the-rezillos-colchester-arts-centre-21398498/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Bridget.",
+            "date": "2026-12-31",
+            "venueId": "colchester-three-wise-monkeys",
+            "venue": "Three Wise Monkeys, Colchester",
+            "primary": "https://threewisemonkeyscolchester.com/events/new-years-eve-riot-bridget/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-04-28",
+            "venueId": "birmingham-o2-institute-birmingham",
+            "venue": "O2 Institute, Birmingham",
+            "primary": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-birmingham-tickets-edp1716102",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-04-29",
+            "venueId": "london-electric-ballroom",
+            "venue": "Electric Ballroom, London",
+            "primary": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-london-tickets-edp1719951",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "29 April is an extra London night, distinct from 30 April."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-04-30",
+            "venueId": "london-electric-ballroom",
+            "venue": "Electric Ballroom, London",
+            "primary": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-london-tickets-edp1716106",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "ticketStatus": "sold-out-details-only",
+            "reason": "Promoter marks 30 April London sold out. Keep only as event details, not a buy-tickets claim."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-05-03",
+            "venueId": "brighton-and-hove-chalk",
+            "venue": "CHALK, Brighton",
+            "primary": "https://www.loutpromotions.co.uk/events/2027-05-03-tonight-alive-chalk",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national",
+              "south-coast"
+            ],
+            "reason": "Brighton CHALK. Candidate for both guides; support from Hands Like Houses and Liam Cromby per Brighton promoter."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-05-04",
+            "venueId": "bristol-electric-bristol",
+            "venue": "Electric Bristol, Bristol",
+            "primary": "https://electricbristol.com/events/tonight-alive/",
+            "previousSource": "https://www.universe.com/events/tonight-alive-tickets-7QZSRJ",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Venue’s Electric Bristol date and Ticketmaster artist partner index corroborate 4 May despite Universe returning a shell. Use event-specific venue link."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-05-05",
+            "venueId": "manchester-o2-ritz-manchester",
+            "venue": "O2 Ritz, Manchester",
+            "primary": "https://www.livenation.co.uk/event/tonight-alive-the-farewell-tour-manchester-tickets-edp1716110",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-05-06",
+            "venueId": "glasgow-galvanizers-swg3",
+            "venue": "SWG3 Galvanizers, Glasgow",
+            "primary": "https://www.livenation.co.uk/event/tonight-alive-glasgow-tickets-edp1717267",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-05-08",
+            "venueId": "nottingham-rock-city",
+            "venue": "Rock City, Nottingham",
+            "primary": "https://www.ticketmaster.co.uk/tonight-alive-nottingham-08-05-2027/event/1F00657A0527A016",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Tonight Alive",
+            "date": "2027-05-09",
+            "venueId": "leeds-stylus",
+            "venue": "Stylus, Leeds",
+            "primary": "https://www.gigantic.com/tonight-alive-tickets/leeds-stylus/2027-05-09-19-30",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Different sellers list different door times; date and Stylus confirmed. Omit time pending recheck."
+          },
+          {
+            "artist": "Phinius Gage",
+            "date": "2027-02-12",
+            "venueId": "brighton-and-hove-green-door-store",
+            "venue": "Green Door Store, Brighton and Hove",
+            "primary": "https://thegreendoorstore.co.uk/events/phinius-gage/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national",
+              "south-coast"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Chuck Ragan",
+            "date": "2027-01-22",
+            "venueId": "brighton-and-hove-the-prince-albert",
+            "venue": "The Prince Albert, Brighton and Hove",
+            "primary": "https://www.gigantic.com/chuck-ragan-tickets/brighton-the-prince-albert/2027-01-22-20-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Garageland Brighton",
+            "date": "2027-02-13",
+            "venueId": "brighton-and-hove-daltons",
+            "venue": "Daltons, Brighton",
+            "primary": "https://www.daltonsbrighton.com/event-details/garageland-presents-free-entry-19",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national",
+              "south-coast"
+            ],
+            "reason": "Free entry confirmed by Daltons; original bill includes Tuesday Fall. One listing for 13 Feb, not 14 Feb after midnight."
+          },
+          {
+            "artist": "UK Subs",
+            "date": "2027-05-01",
+            "venueId": "worthing-the-factory-live",
+            "venue": "The Factory Live, Worthing",
+            "primary": "https://www.thefactorylive.co.uk/event/uksubs",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "The Rezillos",
+            "date": "2027-02-13",
+            "venueId": "hastings-the-piper",
+            "venue": "The Piper, Hastings",
+            "primary": "https://www.tickettailor.com/events/thepiper/2274492",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "GBH",
+            "date": "2027-04-03",
+            "venueId": "ramsgate-the-music-hall-ramsgate",
+            "venue": "The Music Hall Ramsgate, Ramsgate",
+            "primary": "https://www.ramsgatemusichall.com/tc-events/gbh-2/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Jamie Lenman",
+            "date": "2027-01-22",
+            "venueId": "ramsgate-the-music-hall-ramsgate",
+            "venue": "The Music Hall Ramsgate, Ramsgate",
+            "primary": "https://www.ramsgatemusichall.com/tc-events/jamie-lenman/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "The Skints",
+            "date": "2027-02-17",
+            "venueId": "brighton-and-hove-chalk",
+            "venue": "CHALK, Brighton and Hove",
+            "primary": "https://chalkvenue.com/event/the-skints-1",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Oakwood + Kerosene Heights",
+            "date": "2027-05-21",
+            "venueId": "brighton-and-hove-the-hope-ruin",
+            "venue": "The Hope & Ruin, Brighton",
+            "primary": "https://www.loutpromotions.co.uk/events/2027-05-21-oakwood-the-hope-and-ruin",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": true
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Already on South Coast page, absent from national. Official Lout confirms date and billing; national-only addition, not a South Coast duplicate."
+          },
+          {
+            "artist": "Oakwood + Kerosene Heights",
+            "date": "2027-05-22",
+            "venueId": "bristol-exchange",
+            "venue": "Exchange, Bristol",
+            "primary": "https://toutpartout.be/shows/",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Tour agent names Exchange on 22 May. Its linked Headfirst route is inaccessible, and alternate sellers not verified. Confirm event-specific link and room before listing."
+          },
+          {
+            "artist": "Oakwood + Kerosene Heights",
+            "date": "2027-05-23",
+            "venueId": "sheffield-yellow-arch",
+            "venue": "Yellow Arch Studios, Sheffield",
+            "primary": "https://www.gigantic.com/oakwood-tickets/sheffield-yellow-arch-studios/2027-05-23-17-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Oakwood + Kerosene Heights",
+            "date": "2027-05-25",
+            "venueId": "leeds-the-key-club",
+            "venue": "The Key Club, Leeds",
+            "primary": "https://www.crashrecords.co.uk/collections/gig-tickets/products/oakwood-kerosene-heights-25-05-27-the-key-club",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "Oakwood + Kerosene Heights",
+            "date": "2027-05-26",
+            "venueId": "liverpool-quarry-liverpool",
+            "venue": "QUARRY, Liverpool",
+            "primary": "https://www.gigantic.com/oakwood-tickets/liverpool-quarry/2027-05-26-19-00",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Current QUARRY room at 45 Hardman Street per operator; do not use a stale address or profile pin."
+          },
+          {
+            "artist": "Engelfest 2027",
+            "date": "2027-05-29",
+            "venueId": "stoke-on-trent-the-underground",
+            "venue": "The Underground, Stoke-on-Trent",
+            "primary": "https://www.undergroundstoke.co.uk/new-events/engelfest-2027",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Use Engelfest as the event name, one festival card for the bill (Oakwood, Kerosene Heights, Thistle, My Rushmore and others); direct event on venue page."
+          },
+          {
+            "artist": "Yee Loi",
+            "date": "2027-01-15",
+            "venueId": "liverpool-the-jacaranda",
+            "venue": "The Jacaranda Club (Slater Street), Liverpool",
+            "primary": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Yee-Loi-Album-Launch-Show/43213554/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Artist plus primary seller confirm original Liverpool punk and 15 Jan album launch at Slater Street, not Baltic."
+          },
+          {
+            "artist": "Ruts DC",
+            "date": "2027-04-08",
+            "venueId": "liverpool-the-cavern-club",
+            "venue": "The Cavern Club, Liverpool",
+            "primary": "https://www.cavernclub.com/events/event/ruts-dc-the-ruts-liverpool/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Split Dogs",
+            "date": "2027-02-05",
+            "venueId": "blackpool-bootleg-social",
+            "venue": "Bootleg Social, Blackpool",
+            "primary": "https://bootlegsocial.co.uk/events/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "Riskee & The Ridicule",
+            "date": "2027-05-30",
+            "venueId": "bolton-the-alma-inn",
+            "venue": "The Alma Inn, Bolton",
+            "primary": "https://ticketfest.co.uk/event/riskee-the-ridicule-live-at-the-alma-inn-bolton-support-sunday-may-30th-2027/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Real or adjacent event but no clear qualifying pop-punk/emo or watchlist billing in this sample; retain as off-scope evidence, not a cancellation."
+          },
+          {
+            "artist": "The Menzingers",
+            "date": "2027-03-05",
+            "venueId": "bristol-electric-bristol",
+            "venue": "Electric Bristol, Bristol",
+            "primary": "https://www.eventim.co.uk/event/the-menzingers-electric-bristol-22085375/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Menzingers",
+            "date": "2027-03-06",
+            "venueId": "manchester-o2-ritz-manchester",
+            "venue": "O2 Ritz, Manchester",
+            "primary": "https://www.ticketmaster.co.uk/the-menzingers-everything-i-ever-saw-manchester-06-03-2027/event/3E00650CAB6A1FF9",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Menzingers",
+            "date": "2027-03-07",
+            "venueId": "glasgow-swg3",
+            "venue": "SWG3 TV Studio, Glasgow",
+            "primary": "https://swg3.tv/events/2027/march/the-menzingers/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "SWG3 headline body has a year typo; event date block and Tickets Scotland corroborate 7 March 2027 at TV Studio."
+          },
+          {
+            "artist": "The Menzingers",
+            "date": "2027-03-09",
+            "venueId": "belfast-the-limelight",
+            "venue": "Limelight 2, Belfast",
+            "primary": "https://www.ticketmaster.ie/the-menzingers-the-flatliners-belfast-09-03-2027/event/38006512AC922D2F",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Menzingers",
+            "date": "2027-03-12",
+            "venueId": "birmingham-o2-institute-birmingham",
+            "venue": "O2 Institute2, Birmingham",
+            "primary": "https://www.livenation.co.uk/event/the-menzingers-everything-i-ever-saw-birmingham-tickets-edp1690272",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Event-specific primary evidence confirms a distinct upcoming date/venue and original pop-punk, emo or relevant related bill."
+          },
+          {
+            "artist": "The Menzingers",
+            "date": "2027-03-13",
+            "venueId": "london-electric-brixton",
+            "venue": "Electric Brixton, London",
+            "primary": "https://www.electricbrixton.uk.com/events/the-menzingers/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "ticketStatus": "sold-out-details-only",
+            "reason": "Electric Brixton official event title confirms sold out. Details only."
+          },
+          {
+            "artist": "Motion Sickness Festival",
+            "date": "2027-01-30",
+            "venueId": "belfast-oh-yeah-music-centre",
+            "venue": "Oh Yeah Music Centre, Belfast",
+            "primary": "https://www.ohyeahbelfast.com/events/300127",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "One all-ages original punk/emo/alternative festival card; supporting acts verified via venue."
+          },
+          {
+            "artist": "AJJ",
+            "date": "2027-03-12",
+            "venueId": "belfast-the-black-box",
+            "venue": "The Black Box, Belfast",
+            "primary": "https://www.ticketmaster.co.uk/black-box-tickets-belfast/venue/409781",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Date and Black Box confirmed in Ticketmaster venue roster but partner Universe returns shell; folk punk solo/act relevance requires editorial decision and a working primary event page."
+          },
+          {
+            "artist": "Discharge",
+            "date": "2027-03-05",
+            "venueId": "belfast-ulster-sports-club",
+            "venue": "Ulster Sports Club, Belfast",
+            "primary": "https://www.eventbrite.co.uk/e/discharge-at-ulster-sports-club-belfast-5327-tickets-1994994081000",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Protex",
+            "date": "2027-01-23",
+            "venueId": "bangor-northern-ireland-the-court-house",
+            "venue": "The Court House, Bangor (Northern Ireland)",
+            "primary": "https://courthousebangor.com/event/protex-2/",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          },
+          {
+            "artist": "Dead Butterflies",
+            "date": "2027-02-20",
+            "venueId": "belfast-the-deers-head",
+            "venue": "The Deers Head, Belfast",
+            "primary": "https://www.eventbrite.co.uk/e/dead-butterflies-tickets-2005474053881",
+            "checkedOn": "2026-12-13",
+            "verdict": "unresolved",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Primary Eventbrite only readable via affiliate variant. Date is supported, but original bill is not yet established as eligible PPP pop-punk/emo or watchlist crossover."
+          },
+          {
+            "artist": "Mucker",
+            "date": "2027-02-20",
+            "venueId": "belfast-the-union-bar-belfast",
+            "venue": "The Union Bar Belfast, Belfast",
+            "primary": "https://www.skiddle.com/whats-on/Belfast/The-Union-Bar-Belfast/Mucker-EP-Launch-II/43047263/",
+            "checkedOn": "2026-12-13",
+            "verdict": "accepted",
+            "existing": {
+              "national": false,
+              "southCoast": false
+            },
+            "targets": [
+              "national"
+            ],
+            "reason": "Original Belfast punk EP launch; Skiddle's organiser-supplied bill supports inclusion."
+          },
+          {
+            "artist": "The Dickies",
+            "date": "2027-07-23",
+            "venueId": "newcastle-upon-tyne-digital",
+            "venue": "Digital, Newcastle upon Tyne",
+            "primary": "https://www.fatsoma.com/e/ta91kg14/the-dickies",
+            "checkedOn": "2026-12-13",
+            "verdict": "rejected",
+            "existing": {
+              "national": true,
+              "southCoast": false
+            },
+            "targets": [],
+            "reason": "Traditional punk rather than a clearly qualifying pop-punk/emo bill under the unchanged nightly scope; no verified qualifying act on this bill. Not a cancellation."
+          }
+        ],
+        "retries": [
+          {
+            "act": "Slowly Slowly",
+            "date": "2027-03-16",
+            "venue": "YES Pink Room, Manchester",
+            "status": "unresolved",
+            "sources": [
+              "https://www.songkick.com/concerts/43562241-slowly-slowly-at-pink-room-yes",
+              "https://www.gigantic.com/the-reds-pinks-purples-tickets/manchester-yes-the-pink-room/2027-03-16-19-30"
+            ],
+            "reason": "Same room/date shows a different artist on primary seller; do not publish until venue or promoter reconciles."
+          },
+          {
+            "act": "happydaze",
+            "date": "2027-03-04",
+            "venue": "Gullivers, Manchester",
+            "status": "unresolved",
+            "sources": [
+              "https://bethefirst.com/event/happydaze-6000009120/",
+              "https://ticketday.co.uk/artist/happydaze"
+            ],
+            "reason": "Secondary feeds agree; no readable official event page or direct seller reached. Norwich separately accepted."
+          },
+          {
+            "act": "The Early November",
+            "date": "2027-02-09",
+            "venue": "New Century Locker, Manchester",
+            "status": "unresolved",
+            "sources": [
+              "https://bethefirst.com/event/the-early-november-and-the-spill-canvas-acoustic-6000009424/"
+            ],
+            "reason": "Listings vary on room; no primary ticket link verified in search. Do not merge older Hellogoodbye dates."
+          },
+          {
+            "act": "The Early November",
+            "date": "2027-02-11",
+            "venue": "Thekla, Bristol",
+            "status": "unresolved",
+            "sources": [
+              "https://www.ents24.com/bristol-events/thekla/the-early-november/7554342",
+              "https://www.alttickets.com/the-early-november-tickets"
+            ],
+            "reason": "Secondary feeds and resale indicate date; no event-specific primary listing verified."
+          },
+          {
+            "act": "Neck Deep",
+            "date": "2027-03-19",
+            "venue": "O2 Institute, Birmingham",
+            "status": "unresolved",
+            "sources": [
+              "https://lineupatlas.com/en/locations/west-midlands/genres/pop-punk",
+              "https://www.academymusicgroup.com/o2institutebirmingham"
+            ],
+            "reason": "Aggregator-only, exact original seller/date not established; separate from already listed Fall Out Boy support."
+          },
+          {
+            "act": "The Bottom Line",
+            "date": "2026-12-12",
+            "venue": "KOLA, Portsmouth",
+            "status": "rejected",
+            "sources": [
+              "https://divergentpromotions.com/h/bottom-line-lon"
+            ],
+            "reason": "Promoter cancellation; stale ticket listing may not override it. Do not relist."
+          },
+          {
+            "act": "Wide Awake Club",
+            "date": "2026-12-11",
+            "venue": "The Hobbit, Southampton",
+            "status": "rejected",
+            "sources": [
+              "https://www.eventbrite.co.uk/e/1998391839788"
+            ],
+            "reason": "Historical control: same numeric organiser event ID as old 7eventh Sea slug; amended bill, not duplicate or still upcoming."
+          }
+        ]
       }
     },
     "gigDiscoveryVenueLeads": [
