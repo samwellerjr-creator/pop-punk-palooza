@@ -9777,6 +9777,38 @@
         "url": "https://www.windsorcastlegosport.co.uk/",
         "note": "Operator identifies the Gosport pub; no standing number for its live floor found. Southampton namesake excluded.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://www.windsorcastlegosport.co.uk/",
+          "conditions": "Use Get in Touch on the pub website and specify a weekend band date. Check the start time with the pub before arranging travel."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.windsorcastlegosport.co.uk/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Windsor Castle advertises live bands on Friday and Saturday nights. Blackout listed a 9pm show on 18 December 2026. The balance of original songs and covers is unknown.",
+          "url": "https://www.windsorcastlegosport.co.uk/",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -12111,9 +12143,41 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 120,
-      "capacitySource": "https://gigxchange.app/gigs/venues/brighton/worthing/bar-orange-worthing",
-      "capacityNote": "Unconfirmed standing estimate. Directory gives approximately 120 standing for the Worthing site, not the similarly named London bar.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacitySource": "https://barorange.co.uk/",
+      "capacityNote": "120 guests overall according to the venue. Live standing capacity unconfirmed.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "participation",
+          "label": "Thursday open mic",
+          "url": "https://barorange.co.uk/",
+          "conditions": "The open mic runs on Thursday evenings in the front bar. The venue quotes 120 guests overall, so check the audience limit for a band setup."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://barorange.co.uk/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Bar Orange hosts open mic nights and has space for bands. BuNker11’s team mentions past shows here, but current original band bills are unconfirmed.",
+          "url": "https://barorange.co.uk/",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "horsham-the-rock-crafthouse",
@@ -12131,7 +12195,39 @@
       "capacity": 100,
       "capacitySource": "https://www.therockhorsham.com/private-hire",
       "capacityNote": "Operator confirms 100 standing in the Upper Dining Room, a semi-private hire space. Main pub layout is 50 standing. Full-band stage or PA not verified.",
-      "capacityStatus": "operator-confirmed-standing"
+      "capacityStatus": "operator-confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "mailto:therock@allourbars.com",
+          "conditions": "The Rock highlights local singer-songwriters, indie bands and acoustic sets. For music enquiries use therock@allourbars.com."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.therockhorsham.com/events",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Scaramouche and The Black Jacks appear in the December 2026 diary. The listed private hire limits apply to two different spaces. Capacity for a band night remains unknown.",
+          "url": "https://www.therockhorsham.com/events",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "chichester-the-showroom",
@@ -13522,7 +13618,44 @@
       "nation": "England",
       "capacity": 134,
       "capacitySource": "https://www.quayarts.org/about-heritage/",
-      "capacityNote": "Anthony Minghella Theatre seats, not the café stage."
+      "capacityNote": "Anthony Minghella Theatre seats, not the café stage.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://www.quayarts.org/contact-us/",
+          "conditions": "The theatre seats 134. Use the general enquiries option for performance questions. The separate hire address covers private functions, conferences and training."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.quayarts.org/contact-us/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.quayarts.org/about-heritage/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Anthony Minghella Theatre at Quay Arts hosted the Tom Ford Trio as part of Isle of Wight Jazz Weekend. Their set-up draws on jazz, surf rock and fusion.",
+          "url": "https://www.quayarts.org/event/isle-of-wight-jazz-weekend-tom-ford-trio/",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "isle-of-wight-the-blacksheep-bar",
@@ -35784,6 +35917,38 @@
         "url": "https://gigxchange.app/gigs/venues/bournemouth/christchurch/the-thomas-tripp-bournemouth",
         "note": "Active live pub; no published number on reviewed sources.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://thomastripp.co.uk/visit.html",
+          "conditions": "The pub lists open mic nights alongside booked bands. Check @thomastrippxchurch for dates and ask which night suits your set."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thomastripp.co.uk/whats-on.html",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The 19 December 2026 listing pairs nine-piece ska band Ratrace with Hangover Hill Showcase winners. Ratrace mix their own songs with Two Tone classics.",
+          "url": "https://www.thomastripp.co.uk/events/event.html?date=2026-12-19&slug=ratrace",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -42336,7 +42501,39 @@
       },
       "capacity": 1400,
       "capacitySource": "https://www.eastbournebandstand.co.uk/accessibility",
-      "capacityNote": "Licensed maximum across all levels; 500 seated in the main arena."
+      "capacityNote": "Licensed maximum across all levels; 500 seated in the main arena.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://www.eastbournebandstand.co.uk/",
+          "conditions": "The Bandstand lists dedicated tribute concerts. For a standalone date, call 01323 410611 and ask which team handles your type of show."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.eastbournebandstand.co.uk/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Beach Life’s May 2026 line-up included post-punk outfit Zachary Dogwood, party band Rewind 45 and an Elton John tribute. Capacity depends on which levels are open.",
+          "url": "https://www.visiteastbourne.com/plan-your-visit/trade-and-press/latest-news/2026/5/20/beach-life-festival-leads-bumper-weekend-of-events-a2916",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "edinburgh-b-bar-edinburgh",
@@ -60210,6 +60407,38 @@
         "url": "https://musicinthecity.org/2026/venues",
         "note": "Festival organiser gives 50 for its event space without standing layout; general standing figure not published.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://www.planetsounds.co.uk/",
+          "conditions": "Planet Sounds is run by SoCo Music Project. Contact planetsounds@socomusicproject.org.uk with the gig date and equipment you need. Rehearsal room kit may differ from the live setup."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.planetsounds.co.uk/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "This rehearsal studio also hosts DIY gigs. Tethered, Skulker and Dark Forest Theory were on the first Reconnections bill in May 2026. The September show featured Prey, Useful Arts and Skunk.",
+          "url": "https://happeningnext.com/event/reconnections-1-tethered-skulker-dark-forest-theory-eid3a0dko7wwp",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -60406,6 +60635,38 @@
         "url": "https://southamptonforward.org.uk/project_type/blog/page/6/",
         "note": "Operator interview describes about 100 for the pub, not specified as standing or the live room. Dining figures are separate.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "Performance enquiries",
+          "url": "https://www.platformtavern.com/",
+          "conditions": "The pub invites performance enquiries. Use the musician email link for a gig, or check the diary for the monthly rhythm and blues session."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.platformtavern.com/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "This Town Quay pub puts on blues and rock. Tom Davies & The Bluebirds’ December listing includes their own songs alongside covers, so a mixed set can work here.",
+          "url": "https://www.platformtavern.com/music",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -60536,7 +60797,44 @@
       },
       "capacity": 150,
       "capacitySource": "https://thestagedoor.org.uk/article.php/32/venue-hire",
-      "capacityNote": "Published maximum standing. Older venue tech drawing shows a 5 m × 3.8 m stage; verify current setup."
+      "capacityNote": "Published maximum standing. Older venue tech drawing shows a 5 m × 3.8 m stage; verify current setup.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show hire",
+          "url": "https://thestagedoor.org.uk/article.php/32/venue-hire",
+          "conditions": "The hire guide lists about 70 seats at cabaret tables or 150 standing. Sound, lighting, projection and a backstage dressing room are available."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thestagedoor.org.uk/article.php/32/venue-hire",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://thestagedoor.org.uk/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Junco Shakers have mixed their own songs with skiffle and rhythm and blues here. RSTE Promotions also booked full bands and an acoustic stage for its June 2026 launch.",
+          "url": "https://thestagedoor.org.uk/product.php/655/the-junco-shakers",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "southampton-vibrant-forest-brewery",
@@ -62595,7 +62893,44 @@
       },
       "capacity": 200,
       "capacitySource": "https://www.arcwinchester.org.uk/sites/default/files/ARC_TECH%20SPECS%202023_0.pdf#page=2",
-      "capacityNote": "Performance Hall standing; 175 seated. Stage 9 m wide × 4 m deep."
+      "capacityNote": "Performance Hall standing; 175 seated. Stage 9 m wide × 4 m deep.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show hire",
+          "url": "https://www.arcwinchester.org.uk/hiring-event-space",
+          "conditions": "The Performance Hall stage is 9 m wide and 4 m deep. Ask for a quote that includes a technician if you need someone to run sound or lights."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.arcwinchester.org.uk/hiring-event-space",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.arcwinchester.org.uk/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Arc’s Performance Hall can switch from a seated theatre to a standing gig. Brave Rival featured on the February 2026 programme. The stage is nine metres wide and four metres deep.",
+          "url": "https://www.arcwinchester.org.uk/event/brave-rival",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "woking-dramatize-community-centre",
@@ -62935,7 +63270,44 @@
       },
       "capacity": 750,
       "capacitySource": "https://wtm.uk/wp-content/uploads/2022/04/Youth-Ambassador-Trustee-Role-and-Info-Pack_compressed.pdf#page=2",
-      "capacityNote": "Pavilion Theatre seated, not the Atrium. 2022 operator document; confirm current layout."
+      "capacityNote": "Pavilion Theatre seated, not the Atrium. 2022 operator document; confirm current layout.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show hire",
+          "url": "https://wtm.uk/hire-our-venue/local-talent-community-performances/",
+          "conditions": "The local performance hire scheme includes the Pavilion. For stage, lighting or sound questions, email technical@wtm.uk and name the theatre."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://wtm.uk/hire-our-venue/local-talent-community-performances/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://wtm.uk/visit/our-venues/technical-info/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Pavilion Theatre has programmed Steeleye Span’s folk rock alongside touring shows such as Odyssey’s June 2027 anniversary concert. The smaller Pavilion Atrium is a separate room.",
+          "url": "https://wtm.uk/events/steeleye-span-in-concert/",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "wrexham-saith-seren",
@@ -64200,7 +64572,39 @@
       "capacity": 90,
       "capacitySource": "https://gigxchange.app/gigs/venues/bournemouth/buffalo",
       "capacityNote": "Unconfirmed standing estimate. Directory gives about 90 standing for Buffalo in Winton; actual gig allocation not verified.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "participation",
+          "label": "Monday open mic",
+          "url": "https://www.barbuffalo.co.uk/whats-on/",
+          "conditions": "Jordan’s open mic starts at 8.30pm on Mondays. Check with the host before bringing a full band."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.barbuffalo.co.uk/whats-on/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Buffalo lists Jordan’s open mic on Mondays and live music on alternate Wednesdays. The pub has yet to confirm whether it books full sets of original material.",
+          "url": "https://www.barbuffalo.co.uk/whats-on/",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bournemouth-and-poole-zephyr",
@@ -64264,7 +64668,44 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 130,
       "capacitySource": "https://www.brightonfringe.org/venues/a-l-p-h-a-b-e-t/",
-      "capacityNote": "Live Room: 130 standing or 85 seated. PA and lighting available."
+      "capacityNote": "Live Room: 130 standing or 85 seated. PA and lighting available.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "Venue bookings",
+          "url": "https://www.alphabetbrighton.com/enquiries",
+          "conditions": "Email bookings@alphabetbrighton.com for venue bookings. The Hi-Fi pub has separate arrangements for exclusive hire outside opening hours."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.alphabetbrighton.com/enquiries",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.alphabetbrighton.com/listings",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Love Thy Neighbour listed Iraina Mancini with Zo Lief for September 2026, with new songs from her second album on the bill.",
+          "url": "https://lovethyneighbourmusic.co.uk/event/iraina-mancini-brighton",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "brighton-and-hove-corn-exchange-brighton",
@@ -64356,7 +64797,44 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 215,
       "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/dead-wax-social",
-      "capacityNote": "Brighton Fringe lists 215 for the venue space; layout unspecified."
+      "capacityNote": "Brighton Fringe lists 215 for the venue space; layout unspecified.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "participation",
+          "label": "Kiki Sessions jam",
+          "url": "https://www.deadwaxsocial.pub/whats-on",
+          "conditions": "Kiki Sessions invites musicians to bring instruments from 8pm for its 17 December 2026 jam. The session welcomes originals, covers and improvisation across soul, funk, jazz and hip hop. Check the diary for subsequent dates."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.deadwaxsocial.pub/contact",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.deadwaxsocial.pub/whats-on",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Kymara and her band host Kiki Sessions, where musicians play originals and covers. The December programme also lists The Usual playing singalong classics. A dedicated originals bill is unconfirmed.",
+          "url": "https://www.deadwaxsocial.pub/whats-on",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "brighton-and-hove-dust",
@@ -64454,7 +64932,44 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 700,
       "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/quarters",
-      "capacityNote": "Main Space: Brighton Fringe lists 700 in its standard configuration."
+      "capacityNote": "Main Space: Brighton Fringe lists 700 in its standard configuration.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://quartersbrighton.co.uk/contact",
+          "conditions": "The diary includes nights from DOT Events and LWE. Quote the date and event name when asking info@quartersbrighton.co.uk who handles support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://quartersbrighton.co.uk/contact",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://quartersbrighton.co.uk/whatson",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The live listings include Death Of Guitar Pop in May 2027, bringing ska, punk and indie to the seafront. The calendar also includes club nights.",
+          "url": "https://quartersbrighton.co.uk/whatson",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "brighton-and-hove-tge-beach-the-deep-end",
@@ -64521,6 +65036,38 @@
         "url": "https://gigxchange.app/gigs/venues/brighton/the-bootlegger",
         "note": "No standing capacity located for this Brighton site. Do not use similarly named branches.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://bootleggerbars.com/venues/brighton/",
+          "conditions": "Friday and Saturday gigs feature rock ’n’ roll, jazz and blues. The Brighton bar has stairs, so discuss access and carrying equipment before agreeing a date."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bootleggerbars.com/venues/brighton/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Bootlegger’s Brighton bar puts on live music alongside a jazz, swing and blues soundtrack. The balance of originals and covers is unknown.",
+          "url": "https://bootleggerbars.com/venues/brighton/",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -64582,7 +65129,44 @@
       "capacity": 90,
       "capacitySource": "https://gigxchange.app/gigs/venues/brighton/the-lewes-road-inn",
       "capacityNote": "Unconfirmed standing estimate. Directory gives approximately 90 standing for the Lewes Road Inn; actual gig layout unconfirmed.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://www.thelewesroadinn.co.uk/contact",
+          "conditions": "For the blues jam, check the events page and ask the pub about joining in. The team monitors messages during weekday office hours."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thelewesroadinn.co.uk/contact",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.thelewesroadinn.co.uk/events",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Brighton rock band Tenderhooks were billed for a free December 2026 gig. Social Stereo also lists a Saturday series for indie and alternative bands.",
+          "url": "https://www.planomato.com/en/brighton/p/tenderhooks-final-gig-of-the-year-lewes-road-inn",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "brighton-and-hove-the-west-hill-tavern",
@@ -64650,7 +65234,44 @@
       "capacity": 120,
       "capacitySource": "https://gigxchange.app/gigs/venues/portsmouth/the-loft-portsmouth",
       "capacityNote": "Unconfirmed standing estimate. GigXchange gives about 120 standing for the upstairs Southsea room above the Kings pub. Not The Loft in Southampton.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "Private hire",
+          "url": "https://theloftsouthsea.co.uk/private-hire/",
+          "conditions": "The private hire form covers bespoke events and parties. For a programmed set, ask the Albert Road team separately about Soul Sundays."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theloftsouthsea.co.uk/private-hire/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://theloftsouthsea.co.uk/whats-on",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Loft on Albert Road runs Soul Sundays alongside brunch shows and DJs. Original band bookings at this Southsea venue are unconfirmed.",
+          "url": "https://theloftsouthsea.co.uk/whats-on",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "portsmouth-and-southsea-kola",
@@ -71978,7 +72599,39 @@
       ],
       "capacity": 50,
       "capacitySource": "https://www.nme.com/news/music/independent-venue-week-2026-venues-speak-out-survive-why-to-go-3925499",
-      "capacityNote": "Venue operator Simon Bentley gives 50 at capacity in an Independent Venue Week interview; artists perform at floor level. Confirm room layout and stage fit before booking."
+      "capacityNote": "Venue operator Simon Bentley gives 50 at capacity in an Independent Venue Week interview; artists perform at floor level. Confirm room layout and stage fit before booking.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "General enquiries",
+          "url": "https://www.thewightbear.co.uk/contact",
+          "conditions": "The pub’s live archive includes Claire Vine performing songs from a forthcoming album. For a similar set, mention your original material and how much space your setup needs."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thewightbear.co.uk/events-arts",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "This Southbourne micropub puts on intimate gigs. Irish duo Lemoncello were booked for October 2026, and the pub’s Independent Venue Week programme featured Elanor Moss.",
+          "url": "https://www.ticketsource.com/the-wight-bear/t-jxxoavr",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "swansea-ty-tawe",
@@ -72780,6 +73433,38 @@
         "url": "https://www.meltingvinyl.co.uk/event/port-of-cool/",
         "note": "Outdoor festival site with show-specific setups; no general standing figure verified.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "enquiry",
+          "label": "Undercurrents organiser",
+          "url": "https://www.lookagainnewhaven.co.uk/undercurrents",
+          "conditions": "For Undercurrents, use the Look Again programme contact and name the specific event. The outdoor site is on Railway Approach, two minutes on foot from Newhaven Town station."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.lookagainnewhaven.co.uk/undercurrents",
+              "checkedOn": "2026-12-13",
+              "sourceType": "promoter-website"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Port of Cool bill in July 2026 included MEMORIALS, The Baby Seals and Paddy Steer alongside DJs and independent traders.",
+          "url": "https://www.tickettailor.com/events/portofcool/2244032",
+          "checkedOn": "2026-12-12",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     }
   ],
