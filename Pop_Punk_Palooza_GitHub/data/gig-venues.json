@@ -27834,6 +27834,12 @@
           "kind": "venue",
           "url": "https://www.thewardrobe.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Wardrobe Leeds UK",
@@ -27859,7 +27865,44 @@
       },
       "capacity": 450,
       "capacitySource": "https://www.thewardrobe.co.uk/space/the-venue/",
-      "capacityNote": "Operator's layout-specific standing figure for downstairs live space. General About page advertises 500 without specifying configuration; use the 450 standing figure."
+      "capacityNote": "Operator hire sheet explicitly gives 450 standing for The Venue, with private entrance, house PA, lighting and technical staff. Its separate about page advertises 500 without a layout; retain the comparable 450 standing figure.",
+      "nationalBandResearch": {
+        "status": "operator-standing-rechecked",
+        "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+        "note": "Operator hire sheet explicitly gives 450 standing for The Venue, with private entrance, house PA, lighting and technical staff. Its separate about page advertises 500 without a layout; retain the comparable 450 standing figure.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+          "kind": "private-hire",
+          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+        "status": "confirmed-standing",
+        "note": "Operator hire sheet explicitly gives 450 standing for The Venue, with private entrance, house PA, lighting and technical staff. Its separate about page advertises 500 without a layout; retain the comparable 450 standing figure.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "leeds-belgrave-music-hall",
@@ -27944,6 +27987,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://headrowhouse.com/private-hire/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Headrow House Leeds UK",
@@ -27978,7 +28027,37 @@
       ],
       "capacity": 150,
       "capacitySource": "https://headrowhouse.com/about/",
-      "capacityNote": "Operator's purpose-built live event space figure, not the beer hall, restaurant or roof terraces."
+      "capacityNote": "Operator's purpose-built live event space figure, not the beer hall, restaurant or roof terraces.",
+      "nationalBandResearch": {
+        "status": "venue-operation",
+        "url": "https://headrowhouse.com/private-hire/",
+        "note": "Operator publishes private hire for a multi-floor venue. Do not extend the existing event-space capacity to the beer hall and roof terraces or treat private hire as an open artist application.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://headrowhouse.com/private-hire/",
+          "kind": "private-hire",
+          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://headrowhouse.com/private-hire/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "leeds-oporto",
@@ -28190,6 +28269,12 @@
           "url": "https://gotobeat.com/venue/the-lending-room/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/lending-room",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Lending Room Leeds UK",
@@ -28244,7 +28329,28 @@
       "capacity": 200,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gotobeat.com/venue/the-lending-room/",
-      "capacityNote": "Unconfirmed standing estimate for the upstairs gig room. Promoter gives around 200 standing; Not a Thing lists 200 without specifying layout. Current operator figure not independently verified."
+      "capacityNote": "Unconfirmed standing estimate for the upstairs gig room. Promoter gives around 200 standing; Not a Thing lists 200 without specifying layout. Current operator figure not independently verified.",
+      "nationalBandResearch": {
+        "status": "fair-play-room",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/lending-room",
+        "note": "Musicians’ Union names the Lending Room independently as a Fair Play venue. Retain the first-floor room identity and existing provisional 200 provenance; do not infer a currently open local or touring slot from the affiliation.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bradford-nightrain",
@@ -28294,6 +28400,12 @@
           "url": "https://nightrain.co.uk/tm-event/soil-adema/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "booking",
+          "url": "https://nightrain.co.uk/contact/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Nightrain Bradford UK",
@@ -28348,7 +28460,37 @@
           "note": "Operator lists original rock acts Soil, Adema and Breed 77 on 8 November 2026; dated historical listing, not an upcoming gig.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "stated-artist-policy",
+        "url": "https://nightrain.co.uk/contact/",
+        "note": "Operator explicitly invites live original artists to contact its booker about opportunities; publishes capacity 500 and direct stage access from band rooms. Do not equate the headline capacity to a show-specific standing allocation.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://nightrain.co.uk/contact/",
+          "kind": "direct-band-enquiry",
+          "conditions": "Operator invites live original artists to contact its booker; local support and new-band nights are distinct from touring slots."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://nightrain.co.uk/contact/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bradford-the-underground",
@@ -28427,7 +28569,38 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "provisional-standing",
+        "url": "https://gigxchange.app/gigs/venues/bradford/the-underground",
+        "note": "Approximately 350 standing in the public directory for the Duke Street room. Current operator site establishes venue identity but does not directly confirm a standing room limit. Keep separate from the Underground in Bournemouth.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 350,
+      "capacitySource": "https://gigxchange.app/gigs/venues/bradford/the-underground",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Approximately 350 standing in the public directory for the Duke Street room. Current operator site establishes venue identity but does not directly confirm a standing room limit. Keep separate from the Underground in Bournemouth.",
+      "capacityReview": {
+        "url": "https://gigxchange.app/gigs/venues/bradford/the-underground",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Approximately 350 standing in the public directory for the Duke Street room. Current operator site establishes venue identity but does not directly confirm a standing room limit. Keep separate from the Underground in Bournemouth.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bradford-the-1-in-12-club",
@@ -28471,6 +28644,12 @@
           "url": "https://1in12club.co.uk/events/d-o-v-e-u-s-a-omega-tribe-eng-nuclear-children-eng-matinee-gig/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://1in12club.co.uk/about/the-club/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The 1 in 12 Club Bradford UK",
@@ -28524,7 +28703,28 @@
           "note": "Official club listing for D.O.V.E., Omega Tribe and Nuclear Children on 15 November 2026; dated historical punk bill.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "venue-operation",
+        "url": "https://1in12club.co.uk/about/the-club/",
+        "note": "Member-run Bradford club describes its own operation. Do not infer a general walk-in commercial booking route or a standing certification from the 90 third-party estimate.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bradford-tapestry-arts",
@@ -28578,7 +28778,37 @@
       "capacity": 300,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
-      "capacityNote": "Operator lists up to 300 standing or 100 seated for the main event room. Not the Bunker Room; original-band fit remains unverified."
+      "capacityNote": "Operator lists up to 300 standing or 100 seated for the main event room. Not the Bunker Room; original-band fit remains unverified.",
+      "nationalBandResearch": {
+        "status": "operator-standing-rechecked",
+        "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
+        "note": "Operator publishes up to 300 standing, 100 seated and an in-house Meyer Sound system for its performance room. The public link is venue hire, not an open artist slot.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
+          "kind": "private-hire",
+          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "wakefield-the-establishment",
@@ -28586,13 +28816,47 @@
       "area": "Wakefield",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Establishment Wakefield UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Establishment%20Wakefield%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "closure-announced-recheck",
+        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+        "note": "Local reporting reproduces the venue’s June 2026 closure announcement; a premises licence and older events are not evidence of reopening. Flag inactive pending reliable current trading evidence; don't use as a booking lead.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "closed-reopening-unconfirmed",
+      "closureEvidence": {
+        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+        "checkedOn": "2026-12-13",
+        "note": "Closure announced in June 2026 with farewell weekend 10–11 July; no verified reopening. Preserve record pending stronger evidence of permanent closure or replacement."
+      }
     },
     {
       "id": "wakefield-the-red-shed",
@@ -28600,13 +28864,41 @@
       "area": "Wakefield",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/redshed",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Red Shed Wakefield UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Red%20Shed%20Wakefield%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "venue-operation",
+        "url": "https://linktr.ee/redshed",
+        "note": "Venue’s official links establish current identity as the Red Shed/Wakefield Labour Club, not a generic Wakefield pub. Older press estimates lack a standing layout; no original-band application verified.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "huddersfield-the-parish",
@@ -28708,7 +29000,38 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "provisional-standing",
+        "url": "https://gigxchange.app/gigs/venues/bradford/huddersfield/the-parish-huddersfield",
+        "note": "Approximately 200 standing, unconfirmed by operator. Operator lists original acts separately and distinguishes Parish at Old Courthouse from AMPED; do not import AMPED's equipment or capacity.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 200,
+      "capacitySource": "https://gigxchange.app/gigs/venues/bradford/huddersfield/the-parish-huddersfield",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Approximately 200 standing, unconfirmed by operator. Operator lists original acts separately and distinguishes Parish at Old Courthouse from AMPED; do not import AMPED's equipment or capacity.",
+      "capacityReview": {
+        "url": "https://gigxchange.app/gigs/venues/bradford/huddersfield/the-parish-huddersfield",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Approximately 200 standing, unconfirmed by operator. Operator lists original acts separately and distinguishes Parish at Old Courthouse from AMPED; do not import AMPED's equipment or capacity.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "halifax-the-grayston-unity",
@@ -28734,6 +29057,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Grayston Unity Halifax UK",
@@ -28759,7 +29088,38 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-standing",
+        "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
+        "note": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 110,
+      "capacitySource": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
+      "capacityReview": {
+        "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
+        "status": "confirmed-standing",
+        "note": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "halifax-the-piece-hall",
@@ -28779,6 +29139,12 @@
           "kind": "venue",
           "url": "http://www.thepiecehall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thepiecehall.co.uk/bastille-close-record-breaking-tk-maxx-presents-live-at-the-piece-hall-2026/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Piece Hall Halifax UK",
@@ -28799,6 +29165,27 @@
         "lng": -1.856919,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "seasonal-outdoor-stage",
+        "url": "https://www.thepiecehall.co.uk/bastille-close-record-breaking-tk-maxx-presents-live-at-the-piece-hall-2026/",
+        "note": "Operator confirms Cuffe and Taylor and Piece Hall Trust co-promote the live series, returning for 2027. This is an outdoor show configuration, not an open grassroots artist application or an indoor room.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -28863,6 +29250,12 @@
           "url": "https://www.thefulfordarms.com/about/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.thefulfordarms.com/contact/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Fulford Arms York UK",
@@ -28924,7 +29317,37 @@
       "capacity": 150,
       "capacitySource": "https://www.thefulfordarms.com/about/",
       "capacityNote": "Operator gives 150 capacity and says the majority of shows are standing room only; use the published venue number for its typical standing setup.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "status": "direct-artist-enquiry",
+        "url": "https://www.thefulfordarms.com/contact/",
+        "note": "Venue publishes a contact route and its own listing invites interested bands to submit a short pitch. Retain 150 standing for the mapped room, separate from the smaller seated layout.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.thefulfordarms.com/contact/",
+          "kind": "direct-band-enquiry",
+          "conditions": "Send a concise pitch to its published bookings contact; not a guaranteed slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thefulfordarms.com/contact/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "york-the-crescent",
@@ -29066,6 +29489,12 @@
           "url": "https://camra.org.uk/pubs/york-vaults-york-123467",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://democracy.york.gov.uk/ieListDocuments.aspx?MId=15775",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The York Vaults York UK",
@@ -29096,7 +29525,28 @@
         }
       ],
       "tradingStatus": "closed-long-term-future-uncertain",
-      "address": "47–49 Nunnery Lane"
+      "address": "47–49 Nunnery Lane",
+      "nationalBandResearch": {
+        "status": "closed-reopening-unconfirmed",
+        "url": "https://democracy.york.gov.uk/ieListDocuments.aspx?MId=15775",
+        "note": "Council's community-asset process is about the Victoria Vaults at 47–49 Nunnery Lane. Subsequent coverage describes reopening as a proposal; older listings are not evidence of trading. Do not infer permanent loss or a new booking route.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "harrogate-the-blues-bar",
@@ -50347,6 +50797,12 @@
           "kind": "venue",
           "url": "https://www.facebook.com/kingshead.huddersfield/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://realaletrail.uk/huddersfield-the-kings-head/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Kings Head Huddersfield UK",
@@ -50364,6 +50820,27 @@
         "lng": -1.78423,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "venue-operation",
+        "url": "https://realaletrail.uk/huddersfield-the-kings-head/",
+        "note": "Station pub identified on the Transpennine Real Ale Trail. Music leads exist but no room-specific original-band policy or standing figure was established.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -50392,6 +50869,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nqhudds.org.uk/get-involved/promoters",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Northern Quarter, Huddersfield Huddersfield UK",
@@ -50424,7 +50907,47 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-standing",
+        "url": "https://nqhudds.org.uk/get-involved/promoters",
+        "note": "Operator specifies 120 standing or 60 seated; ticket cap is 100, not physical room capacity. Publishes promoter hire, house PA and engineer. Do not imply guaranteed placement on an existing headline bill.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://nqhudds.org.uk/get-involved/promoters",
+          "kind": "private-hire",
+          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://nqhudds.org.uk/get-involved/promoters",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 120,
+      "capacitySource": "https://nqhudds.org.uk/get-involved/promoters",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator specifies 120 standing or 60 seated; ticket cap is 100, not physical room capacity. Publishes promoter hire, house PA and engineer. Do not imply guaranteed placement on an existing headline bill.",
+      "capacityReview": {
+        "url": "https://nqhudds.org.uk/get-involved/promoters",
+        "status": "confirmed-standing",
+        "note": "Operator specifies 120 standing or 60 seated; ticket cap is 100, not physical room capacity. Publishes promoter hire, house PA and engineer. Do not imply guaranteed placement on an existing headline bill.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "hull-asylum-hull-university-union",
@@ -51912,6 +52435,37 @@
         "lng": -1.570057,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "provisional-standing",
+        "url": "https://gigxchange.app/gigs/venues/leeds/royal-park-cellars",
+        "note": "Approximately 100 in the basement room at the Royal Park pub, 39 Queen's Road, listed by a standing-format directory. Operator standing limit and current support/application policy unverified; do not use whole building.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 100,
+      "capacitySource": "https://gigxchange.app/gigs/venues/leeds/royal-park-cellars",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Approximately 100 in the basement room at the Royal Park pub, 39 Queen's Road, listed by a standing-format directory. Operator standing limit and current support/application policy unverified; do not use whole building.",
+      "capacityReview": {
+        "url": "https://gigxchange.app/gigs/venues/leeds/royal-park-cellars",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Approximately 100 in the basement room at the Royal Park pub, 39 Queen's Road, listed by a standing-format directory. Operator standing limit and current support/application policy unverified; do not use whole building.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -51929,10 +52483,16 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.co.uk/e/petrol-bastard-matt-hart-leeds-santiagos-tickets-2003206727246",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Santiago Bar Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS1 6PG",
       "discoveryGenres": [
@@ -51946,6 +52506,38 @@
         "lng": -1.539804,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://www.eventbrite.co.uk/e/petrol-bastard-matt-hart-leeds-santiagos-tickets-2003206727246",
+        "note": "Organiser advertises Petrol Bastard and Matt Hart at Santiagos, an original alternative bill. No standing capacity or venue-wide artist submission policy confirmed.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://www.eventbrite.co.uk/e/petrol-bastard-matt-hart-leeds-santiagos-tickets-2003206727246",
+          "note": "Organiser advertises Petrol Bastard and Matt Hart at Santiagos, an original alternative bill. No standing capacity or venue-wide artist submission policy confirmed.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.eventbrite.co.uk/e/petrol-bastard-matt-hart-leeds-santiagos-tickets-2003206727246",
+        "note": "Organiser advertises Petrol Bastard and Matt Hart at Santiagos, an original alternative bill. No standing capacity or venue-wide artist submission policy confirmed.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -52243,6 +52835,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thefentonleeds.com/live-events.html",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Fenton Leeds UK",
@@ -52275,6 +52873,27 @@
         "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
         "note": "Slackrr listed in tour history at this venue (2025-03-26); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "venue-programme",
+        "url": "https://www.thefentonleeds.com/live-events.html",
+        "note": "Operator maintains a live events page; CAMRA identifies the upstairs room. Directory figure of about 150 does not identify upstairs reliably enough to set a standing limit in this pass.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -76678,6 +77297,12 @@
           "url": "https://shelteredlifepr.com/2026/07/15/diy-punk-project-the-burgers-announce-new-single-and-2026-uk-japan-tours/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tickets.notathing.co.uk/events/under-the-influence-ep-release-show-deadbeat-at-dawn-sighthound-fox-newt-leeds",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Fox & Newt Leeds UK",
@@ -76703,6 +77328,33 @@
         "url": "https://www.concertarchives.org/bands/slackrr?page=2&year=2025",
         "note": "Slackrr listed in tour history at this venue (2025-05-16); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://tickets.notathing.co.uk/events/under-the-influence-ep-release-show-deadbeat-at-dawn-sighthound-fox-newt-leeds",
+        "note": "Promoter’s upstairs Fox & Newt EP-release listing names Under The Influence, Deadbeat At Dawn and Sighthound. Published 80 versus 150 figures conflict by room/setup; leave standing figure blank.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://tickets.notathing.co.uk/events/under-the-influence-ep-release-show-deadbeat-at-dawn-sighthound-fox-newt-leeds",
+          "note": "Promoter’s upstairs Fox & Newt EP-release listing names Under The Influence, Deadbeat At Dawn and Sighthound. Published 80 versus 150 figures conflict by room/setup; leave standing figure blank.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
       }
     },
     {
