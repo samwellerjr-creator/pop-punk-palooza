@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "in-progress; 40 distinct venues tested in two shadow passes; scheduled validation and review queue still open"
+        "status": "in-progress; 59 distinct venues tested over three passes; tour review and scheduled publishing verification pending"
       },
       {
         "id": "P14",
@@ -13578,6 +13578,187 @@
           "publicSouthCoastPins": 77
         },
         "notes": "Second non-publishing source test. Three additional review candidates and useful alternate paths added; no schedule, guide cards or site configuration changed."
+      },
+      {
+        "id": "discovery-78",
+        "date": "2026-12-13",
+        "area": "UK tour reconciliation and national venue source checks",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "sourceCounts": {
+          "registryRecordsReviewed": 20,
+          "verifiedEventSpecificTourStops": 8,
+          "additionalArtistConfirmedStopWithBlockedTicketPage": 1,
+          "existingControlCardsMatched": 11
+        },
+        "reviews": [
+          {
+            "venueId": "leeds-boom",
+            "url": "https://boomleeds.com/events/calling-all-captains-2027-02-06",
+            "eventDate": "2027-02-06",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Venue lists both headliners and Spare Kid; Armley room."
+          },
+          {
+            "venueId": "bristol-exchange",
+            "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-9-feb-calling-all-captains-166816",
+            "eventDate": "2027-02-09",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Seller lists Exchange and the full bill. No Basement claim."
+          },
+          {
+            "venueId": "bridgwater-the-cobblestones",
+            "url": "https://ticket247.co.uk/Event/calling-all-captains-chief-state-at-the-cobblestones-bridgwater-657405",
+            "eventDate": "2027-02-10",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Ticket page explicitly identifies the two headliners; artist feed also names Spare Kid."
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-cluny",
+            "url": "https://www.universe.com/events/calling-all-captains-x-chief-state-x-spare-kid-tickets-RTCJGZ",
+            "eventDate": "2027-02-11",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Indexed Universe event and ticket search specify The Cluny, not Cluny 2; direct page returns a shell, recheck inventory before publish."
+          },
+          {
+            "venueId": "glasgow-audio",
+            "url": "https://buytkts.co.uk/events/callingallcaptainschiefstate",
+            "eventDate": "2027-02-12",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Event page names all three and 18:30. Universe also indexes the date."
+          },
+          {
+            "venueId": "birmingham-birmingham-flapper",
+            "url": "https://theflapper.co.uk/events/calling-all-captains-chief-state/",
+            "eventDate": "2027-02-13",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Venue shows 19:00; artist platform snippet gives 20:00, so prefer venue time if needed and distinguish doors from set time."
+          },
+          {
+            "venueId": "liverpool-district",
+            "url": "https://www.universe.com/events/calling-all-captains-x-chief-state-tickets-PQN50T",
+            "eventDate": "2027-02-14",
+            "checkedOn": "2026-12-13",
+            "status": "event-specific",
+            "note": "Indexed direct ticket listing gives 19:30 start and 61 Jordan Street; direct reload did not revalidate inventory."
+          },
+          {
+            "venueId": "brighton-and-hove-dust",
+            "url": "https://www.gigantic.com/slowly-slowly-tickets/brighton-dust/2027-03-12-19-00",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "Slowly Slowly 12 Mar already in the national and regional guide."
+          },
+          {
+            "venueId": "glasgow-king-tut-s-wah-wah-hut",
+            "url": "https://www.kingtuts.co.uk/all-events/king-tut-s-ha-ha-hut-tickets-ae1659792",
+            "checkedOn": "2026-12-13",
+            "status": "outside-scope",
+            "note": "Venue-branded Ha Ha Hut 21 Mar is comedy, not a music bill."
+          },
+          {
+            "venueId": "glasgow-the-garage",
+            "url": "https://garageglasgow.co.uk/gig/prince-daddy-the-hyena/",
+            "checkedOn": "2026-12-13",
+            "status": "room-precision",
+            "note": "Existing Prince Daddy card on 2 Feb uses building label. Official page specifies The Attic; queue room label rather than creating a second card."
+          },
+          {
+            "venueId": "leeds-the-key-club",
+            "url": "https://www.crashrecords.co.uk/products/prince-daddy-the-hyena-03-02-27-the-key-club",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "Prince Daddy 3 Feb already listed; shop ticket product is event evidence, not a duplicate event."
+          },
+          {
+            "venueId": "frome-cheese-grain",
+            "url": "https://www.cheeseandgrain.com/events/as-december-falls/",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "As December Falls 7 Mar already listed."
+          },
+          {
+            "venueId": "birkenhead-future-yard",
+            "url": "https://futureyard.org/listings/as-december-falls-27/",
+            "checkedOn": "2026-12-13",
+            "status": "room-retry",
+            "note": "As December Falls 6 Mar, 75 Argyle Street, already listed; the venue page omits FY2 while aggregator specifies it. Do not change or add a second card without explicit operator room confirmation."
+          },
+          {
+            "venueId": "carlisle-the-brickyard",
+            "url": "https://www.skiddle.com/whats-on/Carlisle/The-Brickyard/As-December-Falls-at-The-Brickyard-Carlisle/43198897/",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "As December Falls 5 Mar already listed."
+          },
+          {
+            "venueId": "newcastle-upon-tyne-anarchy-brew-co",
+            "url": "https://www.anarchybrewco.com/events/as-december-falls",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "Anarchy Brew Co and active guide’s Anarchy Live are alternate labels for this same 4 Mar gig."
+          },
+          {
+            "venueId": "swansea-sin-city",
+            "url": "https://www.fatsoma.com/e/rq2fjniz/as-december-falls-uk-27",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "As December Falls 27 Feb already listed; same show on venue calendar and ticket agent."
+          },
+          {
+            "venueId": "plymouth-the-dep",
+            "url": "https://www.asdecemberfalls.store/collections/all",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "As December Falls 26 Feb is listed on the artist store at The DEPØ; not the Level 33 rooftop event."
+          },
+          {
+            "venueId": "cardiff-clwb-ifor-bach",
+            "url": "https://clwb.net/events/as-december-falls/",
+            "checkedOn": "2026-12-13",
+            "status": "existing",
+            "note": "As December Falls 28 Feb already listed. Venue gives 19:30."
+          },
+          {
+            "venueId": "bristol-prospect-bristol",
+            "url": "https://www.theprospectbuilding.com/all-events/spanish-love-songs",
+            "checkedOn": "2026-12-13",
+            "status": "room-precision",
+            "note": "Spanish Love Songs 12 Feb already listed at the Prospect Building. Its venue page specifies Crane; treat the room as a refinement, not a second gig."
+          },
+          {
+            "venueId": "belfast-voodoo-belfast",
+            "url": "https://www.voodoobelfast.com/events/world-news",
+            "checkedOn": "2026-12-13",
+            "status": "editorial-hold",
+            "note": "World News 16 Dec is verified on the venue page, but genre fit was not established by this source check."
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "pending": [
+          "Plymouth direct ticket page and rooftop entrance details; no Level 33 public pin added.",
+          "Recheck Newcastle and Liverpool ticket inventory before publishing; primary ticket pages only exposed indexed evidence.",
+          "Possible profile refinements: Garage Attic, Crane at Prospect Building and FY2 if operator confirms."
+        ],
+        "notes": "Third non-publishing pass. 59 distinct registry venues tested overall. Calling All Captains tour reconciliation packaged as one review group; no gig cards or schedule changes."
       }
     ],
     "previousQueue": {
@@ -13681,12 +13862,86 @@
             "national"
           ],
           "tourFollowUp": {
-            "note": "Verify each show on its own event-specific venue, promoter or ticket source. Billing and advertised lineups vary.",
-            "existingLeads": "https://www.ents24.com/uk/tour-dates/chief-state",
-            "otherDirectSources": [
-              "https://www.universe.com/events/calling-all-captains-x-chief-state-x-spare-kid-tickets-RTCJGZ",
-              "https://www.universe.com/events/calling-all-captains-x-chief-state-tickets-PQN50T"
-            ]
+            "status": "8-event-specific-1-ticket-retry",
+            "bill": "Calling All Captains / Chief State; use each event's support billing",
+            "stops": [
+              {
+                "date": "2027-02-06",
+                "venueId": "leeds-boom",
+                "venue": "Boom, Leeds",
+                "url": "https://boomleeds.com/events/calling-all-captains-2027-02-06",
+                "status": "event-specific",
+                "evidence": "Venue lists both headliners and Spare Kid; Armley room."
+              },
+              {
+                "date": "2027-02-07",
+                "venueId": "london-new-cross-inn",
+                "venue": "New Cross Inn, London",
+                "url": "https://www.universe.com/events/calling-all-captains-tickets-B1J965",
+                "status": "event-specific",
+                "evidence": "New Cross Live listing names both acts and Spare Kid; carried over from pass 77."
+              },
+              {
+                "date": "2027-02-08",
+                "venueId": null,
+                "venue": "Level 33, Plymouth",
+                "url": "https://www.bandsintown.com/e/109163531-chief-state-at-level-33-open-air-rooftop-venue-and-club",
+                "status": "artist-date-ticket-retry",
+                "evidence": "Artist event feed confirms the date and bill, and operator confirms Level 33 is the separate rooftop venue. Direct See Tickets page inaccessible; do not substitute DEPØ main room.",
+                "ticketRetryUrl": "https://absoluteradio.seetickets.com/event/calling-all-captains-chief-state/level-33-open-air-rooftop-venue/3756205",
+                "venueSource": "https://www.thedepovenue.com/level-33"
+              },
+              {
+                "date": "2027-02-09",
+                "venueId": "bristol-exchange",
+                "venue": "Exchange, Bristol",
+                "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/tue-9-feb-calling-all-captains-166816",
+                "status": "event-specific",
+                "evidence": "Seller lists Exchange and the full bill. No Basement claim."
+              },
+              {
+                "date": "2027-02-10",
+                "venueId": "bridgwater-the-cobblestones",
+                "venue": "The Cobblestones, Bridgwater",
+                "url": "https://ticket247.co.uk/Event/calling-all-captains-chief-state-at-the-cobblestones-bridgwater-657405",
+                "status": "event-specific",
+                "evidence": "Ticket page explicitly identifies the two headliners; artist feed also names Spare Kid."
+              },
+              {
+                "date": "2027-02-11",
+                "venueId": "newcastle-upon-tyne-the-cluny",
+                "venue": "The Cluny, Newcastle",
+                "url": "https://www.universe.com/events/calling-all-captains-x-chief-state-x-spare-kid-tickets-RTCJGZ",
+                "status": "event-specific",
+                "evidence": "Indexed Universe event and ticket search specify The Cluny, not Cluny 2; direct page returns a shell, recheck inventory before publish."
+              },
+              {
+                "date": "2027-02-12",
+                "venueId": "glasgow-audio",
+                "venue": "Audio, Glasgow",
+                "url": "https://buytkts.co.uk/events/callingallcaptainschiefstate",
+                "status": "event-specific",
+                "evidence": "Event page names all three and 18:30. Universe also indexes the date."
+              },
+              {
+                "date": "2027-02-13",
+                "venueId": "birmingham-birmingham-flapper",
+                "venue": "The Flapper, Birmingham",
+                "url": "https://theflapper.co.uk/events/calling-all-captains-chief-state/",
+                "status": "event-specific",
+                "evidence": "Venue shows 19:00; artist platform snippet gives 20:00, so prefer venue time if needed and distinguish doors from set time."
+              },
+              {
+                "date": "2027-02-14",
+                "venueId": "liverpool-district",
+                "venue": "District, Liverpool",
+                "url": "https://www.universe.com/events/calling-all-captains-x-chief-state-tickets-PQN50T",
+                "status": "event-specific",
+                "evidence": "Indexed direct ticket listing gives 19:30 start and 61 Jordan Street; direct reload did not revalidate inventory."
+              }
+            ],
+            "completedOn": "2026-12-13",
+            "notes": "Nine distinct UK stops found. Plymouth is artist-confirmed, ticket inventory unresolved. Present the existing guide publication gate with the full set of sources rather than registering under a nearby room."
           }
         },
         {
@@ -13773,7 +14028,27 @@
         ],
         "extraCandidates": 3,
         "publishingChanged": false
+      },
+      "thirdPass": {
+        "date": "2026-12-13",
+        "recordsChecked": 20,
+        "distinctVenuesAcrossThreePasses": 59,
+        "tourDates": 9,
+        "eventSpecificTourDates": 8,
+        "directTicketRetry": 1,
+        "controlCardsMatched": 11,
+        "publishingChanged": false
       }
-    }
+    },
+    "gigDiscoveryVenueLeads": [
+      {
+        "name": "Level 33 Open-Air Rooftop Venue",
+        "city": "Plymouth",
+        "venueSource": "https://www.thedepovenue.com/level-33",
+        "licenceSource": "https://licensing.plymouth.gov.uk/1/LicensingActPremises/Search/4694/Detail?LIC_ID=23436",
+        "notes": "Operator lists 33 Union Street; Plymouth premises register lists 39–43 Union Street for Level 33 licence, same postcode. Do not merge with DEPØ main space or publish an entrance without reconciling the address. Tour evidence in pass 78.",
+        "checkedOn": "2026-12-13"
+      }
+    ]
   }
 }
