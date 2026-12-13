@@ -7,7 +7,17 @@
   border-radius: .4rem; overflow: hidden; border: 1px solid rgba(255,255,255,.22);
   color: #dedede; background: #241f29; font-size: .73rem;
 }
-.ppp-card-map__preview iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
+.ppp-card-map__tile {
+  position: absolute; top: 50%; left: 50%; width: 256px; height: 256px;
+  max-width: none; max-height: none; pointer-events: none;
+}
+.ppp-card-map__pin {
+  position: absolute; top: 50%; left: 50%; width: .8rem; height: .8rem;
+  transform: translate(-50%,-50%); border: 2px solid var(--ink);
+  background: var(--pink); border-radius: 50%; box-shadow: 0 0 0 1px #fff;
+  pointer-events: none;
+}
+.ppp-card-map__license { white-space: normal; }
 .ppp-card-map__link, .ppp-card-map__credit {
   display: block; width: fit-content; padding-top: .2rem; line-height: 1.35; font-size: .75rem;
 }

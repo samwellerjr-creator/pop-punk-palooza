@@ -33,30 +33,62 @@
       preview.className = 'ppp-card-map__preview';
       preview.setAttribute('aria-hidden', 'true');
       preview.textContent = 'Map preview';
-      const boundingBox = [lon - .0025, lat - .001, lon + .0025, lat + .001]
-        .map(x => x.toFixed(6)).join(',');
       const load = () => {
-        if (preview.firstElementChild) return;
-        const frame = document.createElement('iframe');
-        frame.title = 'Street map of ' + label;
-        frame.tabIndex = -1;
-        frame.loading = 'lazy';
-        frame.referrerPolicy = 'no-referrer';
-        frame.src = 'https://www.openstreetmap.org/export/embed.html?' +
-          new URLSearchParams({bbox: boundingBox, layer: 'mapnik', marker: lat + ',' + lon});
-        preview.replaceChildren(frame);
+        if (preview.dataset.loaded) return;
+        preview.dataset.loaded = 'true';
+        const zoom = 17;
+        const tileSize = 256;
+        const world = (2 ** zoom) * tileSize;
+        const rad = lat * Math.PI / 180;
+        const x = (lon + 180) / 360 * world;
+        const y = (1 - Math.asinh(Math.tan(rad)) / Math.PI) / 2 * world;
+        const colMin = Math.floor((x - 76) / tileSize);
+        const colMax = Math.floor((x + 76) / tileSize);
+        const rowMin = Math.floor((y - 44) / tileSize);
+        const rowMax = Math.floor((y + 44) / tileSize);
+        const tiles = [];
+        const unavailable = () => {
+          preview.replaceChildren(document.createTextNode('Map preview unavailable'));
+          preview.dataset.loaded = 'failed';
+        };
+        for (let col = colMin; col <= colMax; col++) {
+          for (let row = rowMin; row <= rowMax; row++) {
+            const tile = document.createElement('img');
+            tile.className = 'ppp-card-map__tile';
+            tile.alt = '';
+            tile.loading = 'lazy';
+            tile.decoding = 'async';
+            tile.draggable = false;
+            tile.style.transform = 'translate(' + (col * tileSize - x).toFixed(2) + 'px,' +
+              (row * tileSize - y).toFixed(2) + 'px)';
+            tile.addEventListener('error', unavailable, {once: true});
+            tile.src = 'https://tile.openstreetmap.org/' + zoom + '/' + col + '/' + row + '.png';
+            tiles.push(tile);
+          }
+        }
+        const pinDot = document.createElement('span');
+        pinDot.className = 'ppp-card-map__pin';
+        preview.replaceChildren(...tiles, pinDot);
       };
-      box.append(preview, link);
+      const license = document.createElement('a');
+      license.className = 'ppp-card-map__credit ppp-card-map__license';
+      license.href = 'https://www.openstreetmap.org/copyright';
+      license.target = '_blank';
+      license.rel = 'noopener noreferrer';
+      license.textContent = '© OpenStreetMap contributors';
+      box.append(preview, license, link);
       if ('IntersectionObserver' in window) {
         window.pppGigMapObserver ??= new IntersectionObserver(entries => {
           for (const entry of entries) if (entry.isIntersecting) {
             entry.target.pppLoadMap();
             window.pppGigMapObserver.unobserve(entry.target);
           }
-        }, {rootMargin: '80px'});
+        });
         preview.pppLoadMap = load;
         window.pppGigMapObserver.observe(preview);
-      } else load();
+      } else {
+        preview.textContent = 'Open map for this venue';
+      }
       if (directory) {
         const credit = document.createElement('a');
         credit.className = 'ppp-card-map__credit';
