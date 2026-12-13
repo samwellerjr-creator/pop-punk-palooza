@@ -25526,6 +25526,12 @@
           "kind": "venue",
           "url": "https://www.realtimelivechesterfield.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://realtimelive.co.uk/venue-information/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Real Time Live Chesterfield UK",
@@ -25548,6 +25554,42 @@
         "lng": -1.430254,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "conditional-artist-enquiry",
+        "url": "https://realtimelive.co.uk/venue-information/",
+        "note": "Operator states that it takes artist and promoter pitches, agreeing hire or ticket split case by case without guarantees. Offers PA and backline. 200 is published capacity but the standing layout is not specified.",
+        "checkedOn": "2026-12-13",
+        "operatorCapacityReference": {
+          "capacity": 200,
+          "layout": "unspecified",
+          "url": "https://realtimelive.co.uk/venue-information/",
+          "checkedOn": "2026-12-13"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://realtimelive.co.uk/venue-information/",
+          "kind": "booking-enquiry",
+          "conditions": "Operator states that it takes artist and promoter pitches, agreeing hire or ticket split case by case without guarantees. Offers PA and backline. 200 is published capacity but the standing layout is not specified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://realtimelive.co.uk/venue-information/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -26924,6 +26966,12 @@
           "url": "https://www.fatsoma.com/e/rcen0q8f/the-macc-lads",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.corporation.org.uk/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Corporation Sheffield UK",
@@ -26979,7 +27027,13 @@
       ],
       "capacity": 700,
       "capacitySource": "https://www.corporation.org.uk/about/",
-      "capacityNote": "Largest room figure published by operator, alongside separate 180- and 300-capacity spaces. This venue-level number is not a room allocation or guaranteed concert cap; confirm the event configuration."
+      "capacityNote": "Largest room figure published by operator, alongside separate 180- and 300-capacity spaces. This venue-level number is not a room allocation or guaranteed concert cap; confirm the event configuration.",
+      "nationalBandResearch": {
+        "status": "operator-room",
+        "url": "https://www.corporation.org.uk/about/",
+        "note": "The operator lists three rooms of 180, 300, and 700 and describes touring rock and metal programmes. Do not assign 700 to every event or confirm a standing layout from this page.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "sheffield-sidney-matilda",
@@ -27040,6 +27094,12 @@
           "url": "https://shelteredlifepr.com/2026/07/15/diy-punk-project-the-burgers-announce-new-single-and-2026-uk-japan-tours/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/upfnlex7/jarred-up-festival-2027",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Sidney & Matilda Sheffield UK",
@@ -27146,7 +27206,13 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "promoter-bill",
+        "url": "https://www.fatsoma.com/e/upfnlex7/jarred-up-festival-2027",
+        "note": "Jarred Up's October 2027 festival listing identifies Sidney & Matilda. Festival use does not resolve the exact individual room or competing capacity figures.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "sheffield-yellow-arch",
@@ -27177,6 +27243,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yellowarch.com/promoters/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Yellow Arch Sheffield UK",
@@ -27222,7 +27294,37 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://www.yellowarch.com/promoters/",
+        "note": "Operator publishes live-gig hire information and a promoter pack. This is a route for putting on a show, not a band support opportunity.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.yellowarch.com/promoters/",
+          "kind": "private-hire",
+          "conditions": "Hire or space request, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.yellowarch.com/promoters/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "sheffield-the-washington",
@@ -27248,6 +27350,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thewashington.pub/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Washington Sheffield UK",
@@ -27283,6 +27391,12 @@
         "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
         "note": "Slackrr listed in tour history at this venue (2025-10-30); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-programme",
+        "url": "https://thewashington.pub/events",
+        "note": "Operator maintains an events calendar for the pub. Verify exact bill and promoter on event-specific links; this page alone does not establish standing capacity or band intake.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -27303,6 +27417,12 @@
           "kind": "venue",
           "url": "https://www.mygreystones.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mygreystones.co.uk/info/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Greystones Sheffield UK",
@@ -27327,7 +27447,37 @@
       },
       "capacity": 150,
       "capacitySource": "https://www.myhallamshire.com/wp-content/uploads/2022/09/Events-brochure-HH.pdf#page=3",
-      "capacityNote": "Thornbridge's published Backroom hire upper limit; the separate Lounge is 40. Current operator programme confirms ongoing use, but actual event capacity can be lower."
+      "capacityNote": "Thornbridge's published Backroom hire upper limit; the separate Lounge is 40. Current operator programme confirms ongoing use, but actual event capacity can be lower.",
+      "nationalBandResearch": {
+        "status": "promoter-referral",
+        "url": "https://www.mygreystones.co.uk/info/",
+        "note": "Operator says it does not book gigs directly and points artists to Kit Bailey, Stuart Basford and Chris Wilson. The separate lounge seating number is not the Backroom standing limit.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.mygreystones.co.uk/info/",
+          "kind": "promoter-referral",
+          "conditions": "Operator says it does not book gigs directly and points artists to Kit Bailey, Stuart Basford and Chris Wilson. The separate lounge seating number is not the Backroom standing limit."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.mygreystones.co.uk/info/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "sheffield-the-hallamshire-hotel",
@@ -27341,6 +27491,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hallamshirehotel.pub/info",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Hallamshire Hotel Sheffield UK",
@@ -27360,7 +27516,37 @@
       ],
       "capacity": 100,
       "capacitySource": "https://hallamshirehotel.pub/info",
-      "capacityNote": "Operator's upstairs music hall at 182 West Street; not the downstairs bar or Thornbridge's Hallamshire House."
+      "capacityNote": "Operator's upstairs music hall at 182 West Street; not the downstairs bar or Thornbridge's Hallamshire House.",
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://hallamshirehotel.pub/info",
+        "note": "Operator publishes private hire details. Sources differ on room size, so retain existing provenance without claiming a new standing limit or open support slots.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://hallamshirehotel.pub/info",
+          "kind": "private-hire",
+          "conditions": "Hire or space request, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hallamshirehotel.pub/info",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "sheffield-network",
@@ -27393,6 +27579,12 @@
           "url": "https://www.skiddle.com/whats-on/Sheffield/Network-3/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.networksheffield.co.uk/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Network Sheffield UK",
@@ -27436,6 +27628,12 @@
         "url": "https://www.skiddle.com/whats-on/Sheffield/Network-3/Headwired-UK-Tour-2026---Sheffield/42340748/",
         "note": "Promoter's primary listing names Network 3 for the original indie rock headline tour.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "status": "general-route-only",
+        "url": "https://www.networksheffield.co.uk/contact/",
+        "note": "Operator has a general contact page. Main spaces and smaller rooms must be identified from the relevant listing or technical source; no general artist route established.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -27456,6 +27654,12 @@
           "kind": "venue",
           "url": "https://leopard-doncaster.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://leopard-doncaster.co.uk/perform-at-the-leopard/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Leopard Doncaster UK",
@@ -27478,6 +27682,36 @@
         "lng": -1.137668,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "direct-artist-enquiry",
+        "url": "https://leopard-doncaster.co.uk/perform-at-the-leopard/",
+        "note": "The operator provides a Perform at The Leopard form for artist enquiries. The calendar is separate; no confirmed slot or standing capacity in this source.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://leopard-doncaster.co.uk/perform-at-the-leopard/",
+          "kind": "booking-enquiry",
+          "conditions": "The operator provides a Perform at The Leopard form for artist enquiries. The calendar is separate; no confirmed slot or standing capacity in this source."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://leopard-doncaster.co.uk/perform-at-the-leopard/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -27519,6 +27753,12 @@
         "lng": -1.126491,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-identity",
+        "url": "https://www.thesalutationdoncaster.com/",
+        "note": "Operator confirms the pub and restaurant. No suitable recorded standing configuration or current original-band intake verified.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -27527,13 +27767,26 @@
       "area": "Rotherham",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Rotherham/The-Trades/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        }
+      ],
       "ticketSearch": "The Trades Rotherham UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Trades%20Rotherham%20UK%20live%20music%20upcoming%20events",
       "county": "South Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "legacy-listing-gap",
+        "url": "https://www.skiddle.com/whats-on/Rotherham/The-Trades/",
+        "note": "Ticketing page establishes historical venue identity; no verified contemporary originals programme, booking route or standing capacity in this source. Do not infer either active status or permanent closure.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "barnsley-the-underground",
@@ -27541,13 +27794,50 @@
       "area": "Barnsley",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://soho-social.com/the-underground/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        }
+      ],
       "ticketSearch": "The Underground Barnsley UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Underground%20Barnsley%20UK%20live%20music%20upcoming%20events",
       "county": "South Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://soho-social.com/the-underground/",
+        "note": "Operator identifies the Underground as Soho Social's basement with an event hire enquiry. Do not transfer a whole-venue figure to that room or count soul/DJ listings as original-band evidence.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://soho-social.com/the-underground/",
+          "kind": "private-hire",
+          "conditions": "Hire or space request, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://soho-social.com/the-underground/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "barnsley-the-old-school-house",
@@ -27555,13 +27845,26 @@
       "area": "Barnsley",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.co.uk/o/the-old-school-house-barnsley-69686805723",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        }
+      ],
       "ticketSearch": "The Old School House Barnsley UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Old%20School%20House%20Barnsley%20UK%20live%20music%20upcoming%20events",
       "county": "South Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "organiser-source",
+        "url": "https://www.eventbrite.co.uk/o/the-old-school-house-barnsley-69686805723",
+        "note": "Venue’s organiser page is a booking-evidence lead. No confirmed current intake or standing capacity; verify dated original-band listings separately.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "leeds-brudenell-social-club",
@@ -45707,6 +46010,12 @@
           "kind": "venue",
           "url": "https://www.chesterfieldtheatres.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://chesterfieldtheatres.co.uk/hire/winding-wheel-theatre/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Winding Wheel Chesterfield UK",
@@ -45725,6 +46034,36 @@
         "lng": -1.42436,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-layout",
+        "url": "https://chesterfieldtheatres.co.uk/hire/winding-wheel-theatre/",
+        "note": "Operator’s hire table differentiates auditorium, circle, ballroom and function room. 856 is seated with the circle; a removable seating layout is possible, but no comparable concert standing cap shown.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://chesterfieldtheatres.co.uk/hire/winding-wheel-theatre/",
+          "kind": "private-hire",
+          "conditions": "Hire or space request, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://chesterfieldtheatres.co.uk/hire/winding-wheel-theatre/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -64847,6 +65186,12 @@
           "url": "https://www.skiddle.com/whats-on/Sheffield/Alder/20ft-Squid-w-Lightning-Threads--Alder/43231452/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/location/25289",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Alder Bar Sheff Sheffield UK",
@@ -64886,6 +65231,12 @@
         "url": "https://www.skiddle.com/whats-on/Sheffield/Alder/20ft-Squid-w-Lightning-Threads--Alder/43231452/",
         "note": "Promoter listing explicitly notes original songs alongside some blues reworkings; pop-punk fit unverified.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "status": "ticketing-source",
+        "url": "https://wegottickets.com/location/25289",
+        "note": "Ticketing venue record confirms Alder Bar as a separate location. Do not infer original-band intake or independently verified standing capacity from venue metadata.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -64970,6 +65321,12 @@
           "url": "https://www.edcrisp.co.uk/projects/deliciousclam",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.deliciousclam.co.uk/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Delicious Clam Sheffield UK",
@@ -65007,6 +65364,12 @@
         "url": "https://www.skiddle.com/whats-on/Sheffield/Delicious-Clam/DC-Xmas-All-Girls-Arson-Club--Lanny--Rosey-PM--Nap-Hotel/43196608/",
         "note": "Promoter-listed charity originals bill.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "status": "operator-programme",
+        "url": "https://www.deliciousclam.co.uk/events",
+        "note": "Operator runs an events page for the DIY space. This gives a usable programming source, not a general promoter application or a standing certification.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -65162,6 +65525,12 @@
           "kind": "venue",
           "url": "https://gutlevel.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gutlevel.co.uk/request-use-of-the-space",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Gut Level Sheffield Sheffield UK",
@@ -65181,6 +65550,36 @@
         "lng": -1.467606,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "conditional-space-use",
+        "url": "https://gutlevel.co.uk/request-use-of-the-space",
+        "note": "Operator accepts space-use requests through its published process. This is a community space request, not a guaranteed place on an original-band bill.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://gutlevel.co.uk/request-use-of-the-space",
+          "kind": "private-hire",
+          "conditions": "Hire or space request, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://gutlevel.co.uk/request-use-of-the-space",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -65221,6 +65620,12 @@
           "url": "https://www.cvent.com/venues/sheffield/entertainment-venue/hagglers-corner/venue-0da38235-e26b-4655-8c04-dc9d518b8bbc",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hagglerscorner.co.uk/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Hagglers Corner Sheffield UK",
@@ -65261,6 +65666,12 @@
         "url": "https://hagglerscorner.co.uk/events/attikk-sessions-maar/",
         "note": "Original folk trio on the operator's dated Attikk Sessions listing; loud-band fit unverified.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "status": "general-route-only",
+        "url": "https://hagglerscorner.co.uk/contact-us/",
+        "note": "Operator provides general events and venue contact. No confirmed standing figure or published support application policy from that page.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -65473,6 +65884,12 @@
           "kind": "venue",
           "url": "https://plot22sheffield.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/192841",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Plot 22 Sheffield UK",
@@ -65494,7 +65911,13 @@
       },
       "capacity": 120,
       "capacitySource": "https://www.fatsoma.com/p/plot-22",
-      "capacityNote": "Venue-operated ticket profile lists 120, corroborated by the local visitor authority. Capacity is not proof of regular guitar-band programming or stage fit."
+      "capacityNote": "Venue-operated ticket profile lists 120, corroborated by the local visitor authority. Capacity is not proof of regular guitar-band programming or stage fit.",
+      "nationalBandResearch": {
+        "status": "electronic-programme",
+        "url": "https://ra.co/clubs/192841",
+        "note": "RA venue programme helps track events at Plot 22 but is not original guitar-band booking evidence. Preserve existing provenance rather than treating listings as standing verification.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "sheffield-rutland-arms",
@@ -65808,6 +66231,12 @@
           "url": "https://www.lughole.org/event-details/terraphile-promotions-presents-gbh-rat-cage-under-the-influence",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lughole.org/eventbooking",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Lughole Sheffield UK",
@@ -65843,6 +66272,42 @@
         "url": "https://www.lughole.org/event-details/terraphile-promotions-presents-gbh-rat-cage-under-the-influence",
         "note": "Venue-listed Terraphile hardcore punk bill.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "status": "members-only",
+        "url": "https://www.lughole.org/eventbooking",
+        "note": "Operator takes event requests only from club members and requires an events-subcommittee sponsor. Its overall 220 capacity is not labelled standing and may not be comparable to the old estimate. Keep as an explicit discrepancy, not an open band application.",
+        "checkedOn": "2026-12-13",
+        "operatorCapacityReference": {
+          "capacity": 220,
+          "layout": "unspecified",
+          "url": "https://www.lughole.org/eventbooking",
+          "checkedOn": "2026-12-13"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.lughole.org/eventbooking",
+          "kind": "member-event-enquiry",
+          "conditions": "Operator takes event requests only from club members and requires an events-subcommittee sponsor. Its overall 220 capacity is not labelled standing and may not be comparable to the old estimate. Keep as an explicit discrepancy, not an open band application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.lughole.org/eventbooking",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
