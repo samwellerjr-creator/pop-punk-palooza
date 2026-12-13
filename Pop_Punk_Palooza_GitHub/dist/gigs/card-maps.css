@@ -1,0 +1,19 @@
+/* Scoped to the gig card body; nothing added to directory pages. */
+.ppp-card-map-host { display: flow-root; min-width: 0; }
+.ppp-card-map { margin-top: .35rem; }
+.ppp-card-map--preview { float: right; width: 9.5rem; margin: 0 0 .25rem .8rem; }
+.ppp-card-map__preview {
+  position: relative; display: grid; place-items: center; min-height: 5.5rem;
+  border-radius: .4rem; overflow: hidden; border: 1px solid rgba(255,255,255,.22);
+  color: #dedede; background: #241f29; font-size: .73rem;
+}
+.ppp-card-map__preview iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
+.ppp-card-map__link, .ppp-card-map__credit {
+  display: block; width: fit-content; padding-top: .2rem; line-height: 1.35; font-size: .75rem;
+}
+.ppp-card-map__credit { font-size: .65rem; }
+@media (max-width: 540px) {
+  .ppp-card-map--preview { float: none; width: min(9.5rem, 100%); margin: .55rem 0 0; }
+  .ppp-card-map-host:has(.ppp-card-map--preview) { display: flex; flex-direction: column; }
+  .ppp-card-map--preview { order: 1; }
+}

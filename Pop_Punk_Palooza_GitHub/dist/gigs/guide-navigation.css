@@ -34,3 +34,25 @@
   .venue-directory li [data-map-venue] {min-height:44px}
   .venue-map-panel #venue-map {height:17.5rem}
 }
+
+/* Event-region controls; preserve venue discovery styling for other pages. */
+.gig-guide-navigation {margin:1.25rem 0 1.6rem}
+.gig-guide-region,.gig-region-options {display:flex;flex-wrap:wrap;gap:.45rem}
+.gig-guide-region {margin-top:.7rem}
+.gig-guide-region a,.gig-region-options button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.45rem .8rem;border:1px solid #858589;border-radius:.3rem;background:transparent;color:var(--paper);text-decoration:none;font:700 .9rem/1.2 system-ui,sans-serif;text-align:center}
+.gig-region-options button {cursor:pointer;max-width:100%}
+.gig-guide-region a[aria-current=page],.gig-region-options button[aria-pressed=true] {background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.gig-guide-region a:hover,.gig-region-options button:hover {border-color:var(--lime)}
+.gig-guide-region a:focus-visible,.gig-region-options button:focus-visible,#gig-south-coast-link:focus-visible {outline:2px solid var(--pink);outline-offset:2px}
+.gig-region-controls {margin:0 0 1.35rem}
+.gig-region-label {margin:0 0 .4rem;font-weight:750}
+#gig-south-coast-link {display:inline-flex;align-items:center;min-height:44px;margin-top:.3rem;color:var(--lime)}
+#gig-region-fallback[hidden],.gig-region-controls[hidden],#gig-south-coast-link[hidden] {display:none}
+#upcoming-gigs {scroll-margin-top:7rem}
+#gig-search .gig-weekend {display:flex;align-items:center;gap:.5rem;width:fit-content;min-height:44px;margin-top:.3rem;cursor:pointer}
+.gig-weekend input {width:1.15rem;height:1.15rem;accent-color:var(--lime)}
+.gig-submissions {margin-top:1.75rem}
+@media (max-width:600px) {
+  .gig-guide-region,.gig-region-options {gap:.35rem}
+  .gig-guide-region a,.gig-region-options button {padding-inline:.65rem}
+}
