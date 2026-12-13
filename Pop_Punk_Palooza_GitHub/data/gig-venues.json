@@ -1588,6 +1588,53 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.the-brook.com/tm-venue/suburbia/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://linktr.ee/Engineroomssouthampton",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Brook lists live shows at Suburbia, and EngineRooms links its listings. Neither establishes a venue-wide policy for unsolicited band pitches.",
+        "publicRoute": null,
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "booking model",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -4823,7 +4870,7 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "enquiry",
@@ -4848,7 +4895,56 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13",
-        "bookingModelBasis": "The contact route does not establish a public gig booking policy."
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://ventnorexchange.co.uk/contact/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://ventnorexchange.co.uk/opportunities/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://ventnorexchange.co.uk/yourvisit/ventnorexchange/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The operator has separate venue-hire enquiries and an opportunities page. Festival opportunities are not a rolling band submission for the Exchange room.",
+        "publicRoute": {
+          "url": "https://ventnorexchange.co.uk/contact/",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -7257,6 +7353,66 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/1186854360",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.westendcentre.co.uk/venue-info/venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.westendcentre.co.uk/venue-info/venue-hire",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Theatre can be hired for standing events; the bar is separately bookable. The official hire page links the technical pack.",
+        "publicRoute": {
+          "url": "https://www.westendcentre.co.uk/venue-info/venue-hire",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Main Theatre can be configured for standing or seated events; use its tech pack, not the bar layout.",
+          "pa": "Operator publishes technical specification and provides in-house technical staff.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.westendcentre.co.uk/venue-info/venue-hire"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -9601,7 +9757,45 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://thepointeastleigh.co.uk/venue-hire/the-point-theatre-2",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Main-theatre hire advertises a house rig and advisory duty technician. Hire is not an invitation to apply for the venue programme.",
+        "publicRoute": {
+          "url": "https://thepointeastleigh.co.uk/venue-hire/the-point-theatre-2",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Main stage maximum 12.5 m wide × 10.1 m deep; proscenium up to 10.4 m.",
+          "pa": "Standard PA, console, wired mic and lighting package listed; agree any extras.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": "Operator lists an accessible theatre and infrared hearing support; stage route not specified.",
+          "technicalSource": "https://thepointeastleigh.co.uk/venue-hire/the-point-theatre-2"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "backline",
+          "loadIn",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -9660,7 +9854,45 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://thepointeastleigh.co.uk/venue-hire/the-berry-theatre",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Berry has its own hire route and production configuration. Confirm the intended layout before comparing with The Point.",
+        "publicRoute": {
+          "url": "https://thepointeastleigh.co.uk/venue-hire/the-berry-theatre",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Stage maximum 8 m wide × 10 m deep, excluding wings.",
+          "pa": "Standard house PA, console and wired microphones listed with an advisory technician.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": "Operator lists an accessible auditorium and infrared hearing support; stage route not specified.",
+          "technicalSource": "https://thepointeastleigh.co.uk/venue-hire/the-berry-theatre"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "backline",
+          "loadIn",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -9729,6 +9961,10 @@
               "url": "https://trafalgartickets.com/fareham-live-fareham/en-GB/venue-hire",
               "checkedOn": "2026-12-13",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://trafalgar.events/venues/fareham-live-venue-hire/",
+              "checkedOn": "2026-12-13"
             }
           ],
           "checkedOn": "2026-12-13"
@@ -9740,7 +9976,55 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://trafalgar.events/venues/fareham-live-venue-hire/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.abtt.org.uk/theatres/fareham-live/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.fareham.gov.uk/leisure/farehamlivefaqs.aspx",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Hire is published separately from the ticket programme. Use Fareham Live’s own technical pack and verify the auditorium before comparing stage or audience capacities.",
+        "publicRoute": {
+          "url": "https://trafalgar.events/venues/fareham-live-venue-hire/",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "ABTT publishes a downloadable Fareham Live tech pack with stage dimensions; confirm the auditorium.",
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.abtt.org.uk/theatres/fareham-live/"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -10227,7 +10511,75 @@
       "capacitySource": "https://www.anvilarts.org.uk/",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.anvilarts.org.uk/about-us/hire-us",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.anvilarts.org.uk/about-us/hire-us",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.anvilarts.org.uk/visit-us/technical-information",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.anvilarts.org.uk/visit-us/how-to-get-here/the-anvil-and-the-forge",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Forge is the smaller studio within The Anvil. Official hire and a distinct Forge technical pack are available; do not use main-hall production figures.",
+        "publicRoute": {
+          "url": "https://www.anvilarts.org.uk/about-us/hire-us",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Forge-specific technical specification linked; other Anvil Arts rooms use different specifications.",
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": "Studio is off the ground-floor foyer; route onto the stage itself was not verified.",
+          "technicalSource": "https://www.anvilarts.org.uk/visit-us/technical-information"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "pa",
+          "backline",
+          "loadIn",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "bridgwater-the-cobblestones",
@@ -10590,7 +10942,71 @@
       "nation": "England",
       "capacity": 300,
       "capacitySource": "https://www.tagvenue.com/rooms/southampton/98544/the-social/the-loft",
-      "capacityNote": "Venue-hosted listing for the upstairs Loft at The Social: up to 300 with stage. Music in the City also lists the upstairs space at 300. Other configurations are not verified."
+      "capacityNote": "Venue-hosted listing for the upstairs Loft at The Social: up to 300 with stage. Music in the City also lists the upstairs space at 300. Other configurations are not verified.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.tagvenue.com/rooms/southampton/98544/the-social/the-loft",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.tagvenue.com/rooms/southampton/98544/the-social/the-loft",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://linktr.ee/thesocialsoton",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Social lists The Loft as a separate upstairs event room with its own stage and sound system. Use the hire route for your own gig, not as a support application.",
+        "publicRoute": {
+          "url": "https://www.tagvenue.com/rooms/southampton/98544/the-social/the-loft",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Dedicated stage in The Loft; dimensions not published.",
+          "pa": "A sound system is listed; full band PA inventory not published.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.tagvenue.com/rooms/southampton/98544/the-social/the-loft"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "portsmouth-and-southsea-the-gaiety",
@@ -10646,7 +11062,52 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.thegaietysouthsea.co.uk/hire.php",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thegaietysouthsea.co.uk/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The operator offers live/event hire at South Parade Pier. No band-submission policy or standard full-band backline inventory was verified.",
+        "publicRoute": {
+          "url": "https://www.thegaietysouthsea.co.uk/hire.php",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -10744,6 +11205,79 @@
         "sourceUrl": "https://www.openstreetmap.org/way/239069586",
         "checkedOn": "2026-12-13",
         "note": "Venue geometry matches the named site and street or nearby official postcode; retain operator postcode SP10 1AH rather than map tag SP10 1EJ."
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thelights.org.uk/hiring-us",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.thelights.org.uk/hiring-us",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thelights.org.uk/hiring-us/auditorium/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thelights.org.uk/hiring-us/arena-hall?displaypref=large",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thelights.org.uk/assets/attach/19033/Technical-Guide-Jun-2023-ver9.pdf",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Auditorium and Arena have separate hire routes. The Arena explicitly hosts live gig nights; the Auditorium’s stated 249 is raked seating.",
+        "publicRoute": {
+          "url": "https://www.thelights.org.uk/hiring-us",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Ask for the Arena or Auditorium by name; official technical guide covers separate layouts.",
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.thelights.org.uk/assets/attach/19033/Technical-Guide-Jun-2023-ver9.pdf"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -10806,6 +11340,71 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/380266480",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.altoncomcen.org.uk/community/alton-community-centre-6213/the-lounge-bar/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.altoncomcen.org.uk/community/alton-community-centre-6213/the-lounge-bar/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://linktr.ee/loungebaralton",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The community centre describes national bands and support for emerging local artists. The venue’s official link hub gives social routes, but a current open band policy or public tech pack was not verified.",
+        "publicRoute": {
+          "url": "https://linktr.ee/loungebaralton",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "originals/covers policy",
+          "stated genre preference",
+          "booking model",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -11214,7 +11813,76 @@
       },
       "capacity": 300,
       "capacitySource": "https://www.wiltshirecreative.co.uk/venue-hire/hire-us-sac",
-      "capacityNote": "Main space: 300 standing, 276 seated."
+      "capacityNote": "Main space: 300 standing, 276 seated.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.wiltshirecreative.co.uk/venue-hire",
+          "kind": "conditional-band-enquiry",
+          "label": "Programming proposal",
+          "conditions": "Wiltshire Creative invites pitches to its artistic programme; specify Salisbury Arts Centre and technical requirements. Commercial hire is separate from a programmed booking."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.wiltshirecreative.co.uk/venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.wiltshirecreative.co.uk/venue-hire",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.wiltshirecreative.co.uk/venue-hire/hire-us-sac",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Wiltshire Creative invites pitches to its artistic programme; specify Salisbury Arts Centre and technical requirements. Commercial hire is separate from a programmed booking.",
+        "publicRoute": {
+          "url": "https://www.wiltshirecreative.co.uk/venue-hire",
+          "kind": "conditional-band-enquiry"
+        },
+        "technical": {
+          "stage": "Operator publishes a site-specific hire pack; do not assume the smaller performance setup is the main stage.",
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.wiltshirecreative.co.uk/venue-hire/hire-us-sac"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "swindon-the-victoria",
@@ -13625,7 +14293,7 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "enquiry",
@@ -13644,6 +14312,10 @@
               "url": "https://www.quayarts.org/about-heritage/",
               "checkedOn": "2026-12-13",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.quayarts.org/venue-hire/",
+              "checkedOn": "2026-12-13"
             }
           ],
           "checkedOn": "2026-12-13"
@@ -13654,7 +14326,52 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.quayarts.org/venue-hire/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.quayarts.org/contact-us/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Contact the hire team for the Anthony Minghella Theatre specifically. Gallery, café and theatre hire are different; a general artist opportunity is not a band-slot policy.",
+        "publicRoute": {
+          "url": "https://www.quayarts.org/venue-hire/",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": "Operator describes building as accessible; confirm a route from load-in through to the specific performance space.",
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -60439,6 +61156,52 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.planetsounds.co.uk/rehearsal-rooms",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://thearthousesouthampton.org/planet-sounds/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.planetsounds.co.uk/contact-us",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The operator rents rehearsal rooms. The Art House documents using a performance setup at events, but rehearsal bookings and equipment are not a public gig route or gig tech spec.",
+        "publicRoute": null,
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": "Event organiser says toilets are not wheelchair accessible and the two event areas may require using different doors to avoid steps.",
+          "technicalSource": "https://thearthousesouthampton.org/planet-sounds/"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "booking model",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -60533,7 +61296,81 @@
           "note": "Independent performance venue with live music; current original-band booking evidence requires follow-up.",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://theatticsouthampton.co.uk/pages/contact",
+          "kind": "direct-band-enquiry",
+          "label": "Performer enquiries",
+          "conditions": "The performer form explicitly invites bands. Send genre, home town, socials and a live clip; hire is a separate option."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theatticsouthampton.co.uk/pages/contact",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://theatticsouthampton.co.uk/pages/contact",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://theatticsouthampton.co.uk/pages/tech-spec",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://theatticsouthampton.co.uk/pages/directions",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://theatticsouthampton.co.uk/pages/access",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The performer form explicitly invites bands. Send genre, home town, socials and a live clip; hire is a separate option.",
+        "publicRoute": {
+          "url": "https://theatticsouthampton.co.uk/pages/contact",
+          "kind": "direct-band-enquiry"
+        },
+        "technical": {
+          "stage": "Main stage 6 × 3.55 m, 20 cm high.",
+          "pa": "Main room spec lists an X32 Compact, 16-input stagebox and wedge monitors.",
+          "backline": null,
+          "loadIn": "Small on-site car park reserved for staff and band equipment load-in.",
+          "accessibility": "Main room is upstairs; ground-floor Attic 2 has accessible toilet and disabled access. Do not assume the same production spec.",
+          "technicalSource": "https://theatticsouthampton.co.uk/pages/tech-spec"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "backline",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "southampton-the-dolphin",
@@ -62900,7 +63737,7 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "venue-hire",
@@ -62929,7 +63766,51 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.arcwinchester.org.uk/hiring-event-space",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.arcwinchester.org.uk/sites/default/files/ARC_TECH%20SPECS%202023_0.pdf",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The operator hires the Performance Hall and publishes a separate technical sheet. Its 175 seated and 200 standing layouts are distinct.",
+        "publicRoute": {
+          "url": "https://www.arcwinchester.org.uk/hiring-event-space",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Stage 9 × 4 m in the Performance Hall.",
+          "pa": "Fixed PA, two flown tops, two ground subs and 16-input/8-return digital snake.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.arcwinchester.org.uk/sites/default/files/ARC_TECH%20SPECS%202023_0.pdf"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -64000,7 +64881,72 @@
       "seatedCapacitySource": "https://www.forest-arts.co.uk/about-us/venue-info",
       "capacity": 146,
       "capacitySource": "https://www.visit-hampshire.co.uk/things-to-do/forest-arts-centre-p1525471",
-      "capacityNote": "Theatre capacity from regional tourism listing; not a standing capacity."
+      "capacityNote": "Theatre capacity from regional tourism listing; not a standing capacity.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.forest-arts.co.uk/about-us/venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.forest-arts.co.uk/about-us/venue-hire",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.forest-arts.co.uk/about-us/venue-info",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Main performance room has a room-specific technical download and hire enquiry. Seating count on the hire page is not a standing capacity.",
+        "publicRoute": {
+          "url": "https://www.forest-arts.co.uk/about-us/venue-hire",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Theatre production specification linked from hire page; exact setup to be agreed.",
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.forest-arts.co.uk/about-us/venue-hire"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "unsolicited band applications",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "cowes-sounds-grounds",
@@ -64031,6 +64977,67 @@
         "url": "https://www.sounds-grounds.co.uk/products/mixed-messages-february-23rd-2027",
         "note": "Venue caps these ticketed gigs at 30 people; it does not specify a standing configuration.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.sounds-grounds.co.uk/collections/gigs",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.sounds-grounds.co.uk/policies/legal-notice",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The record shop advertises intimate in-store shows and publishes a general contact. No open call, backline or full-band stage fit verified.",
+        "publicRoute": {
+          "url": "https://www.sounds-grounds.co.uk/policies/legal-notice",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "booking model",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -64355,7 +65362,78 @@
       "notes": "Official programme includes emerging artists alongside tribute acts; check recent original-band bills.",
       "capacity": 600,
       "capacitySource": "https://www.thebarnringwood.co.uk/about-us/",
-      "capacityNote": "Auditorium standing; up to 500 seated."
+      "capacityNote": "Auditorium standing; up to 500 seated.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.thebarnringwood.co.uk/about-us/perform-here/",
+          "kind": "direct-band-enquiry",
+          "label": "Performer enquiries",
+          "conditions": "The operator invites performance proposals; most deals include the tech pack if technical support is booked. Room-only hire does not include equipment. Live music must finish by 10pm."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thebarnringwood.co.uk/about-us/perform-here/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.thebarnringwood.co.uk/about-us/perform-here/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thebarnringwood.co.uk/media/yhnis0tl/barn-tech-spec-may-2025.pdf",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thebarnringwood.co.uk/about-us/our-mission/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The operator invites performance proposals; most deals include the tech pack if technical support is booked. Room-only hire does not include equipment. Live music must finish by 10pm.",
+        "publicRoute": {
+          "url": "https://www.thebarnringwood.co.uk/about-us/perform-here/",
+          "kind": "direct-band-enquiry"
+        },
+        "technical": {
+          "stage": "Modular deployable stage; agree usable setup with technical team.",
+          "pa": "Published Nexo line-array system and Allen & Heath dLive; not included with auditorium-only hire.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": "Operator describes venue as accessible; artist-stage route and loading sequence not confirmed.",
+          "technicalSource": "https://www.thebarnringwood.co.uk/media/yhnis0tl/barn-tech-spec-may-2025.pdf"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "backline",
+          "loadIn",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "abingdon-the-northcourt-live",
@@ -64491,6 +65569,49 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.iowgigguide.uk/venues/coburgs-ryde",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.skiddle.com/whats-on/Portsmouth/Coburgs/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Island listings and ticket sources document recurring live music. Existing profile has no verified standard artist contact, and no current PA or load-in sheet was located.",
+        "publicRoute": null,
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "booking model",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
