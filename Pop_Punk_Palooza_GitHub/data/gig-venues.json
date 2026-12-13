@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -39,6 +39,12 @@
           "kind": "promoter",
           "url": "https://joiners.vticket.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.com/e/wide-awake-club-the-hobbit-tickets-1998391839788",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Hobbit Southampton",
@@ -58,7 +64,29 @@
       "capacitySource": "https://gigxchange.app/gigs/pop-bands-southampton",
       "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
       "county": "Hampshire",
-      "nation": "England"
+      "nation": "England",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The 11 December bill featured Wide Awake Club, with heavy acts also on the bill. No standing public band-application policy was verified.",
+          "url": "https://www.eventbrite.com/e/wide-awake-club-the-hobbit-tickets-1998391839788",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "southampton-heartbreakers",
@@ -112,6 +140,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.in-common.co.uk/2025/06/19/interview-ricky-bates-of-legendary-southampton-venue-the-joiners/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Heartbreakers Southampton",
@@ -170,7 +204,29 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Joiners booker describes working with Heartbreakers; a venue-specific unsolicited demo policy was not verified.",
+          "url": "https://www.in-common.co.uk/2025/06/19/interview-ricky-bates-of-legendary-southampton-venue-the-joiners/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "southampton-the-joiners",
@@ -249,6 +305,18 @@
           "kind": "venue",
           "url": "https://joinerslive.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/joiners",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.in-common.co.uk/2025/06/19/interview-ricky-bates-of-legendary-southampton-venue-the-joiners/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Joiners Southampton",
@@ -360,6 +428,42 @@
         "checkedOn": "2026-12-11",
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/joiners",
+          "conditions": "The venue’s Musicians’ Union listing asks bands to check the tech specs and email the named booker a short bio and links to music and socials."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/joiners",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.in-common.co.uk/2025/06/19/interview-ricky-bates-of-legendary-southampton-venue-the-joiners/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The official listings include DIY punk act Wonk Unit; the published venue contact is general, not a dedicated band submission route.",
+          "url": "https://joiners.vticket.co.uk/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
       }
     },
     {
@@ -416,6 +520,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.engineroomssouthampton.co.uk/live-shows",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.engineroomssouthampton.co.uk/venue-hire",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "EngineRooms Southampton",
@@ -493,7 +609,43 @@
       ],
       "capacity": 800,
       "capacitySource": "https://www.engineroomssouthampton.co.uk/venue-hire",
-      "capacityNote": "Largest published standing configuration. A separate standing layout holds 500."
+      "capacityNote": "Largest published standing configuration. A separate standing layout holds 500.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiries",
+          "url": "https://www.engineroomssouthampton.co.uk/venue-hire",
+          "conditions": "Use the venue’s hire enquiry for putting on your own event. It is not a band application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.engineroomssouthampton.co.uk/venue-hire",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.allotment.live/venues",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue publishes a live music calendar separately from clubs. Its venue-hire form does not confirm how to apply for a live slot.",
+          "url": "https://www.engineroomssouthampton.co.uk/live-shows",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "southampton-the-1865",
@@ -548,6 +700,18 @@
           "url": "https://www.eventbrite.co.uk/e/nozfest-2027-tickets-1996984050051",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.the1865.live/contact",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-1865",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The 1865 Southampton",
@@ -621,7 +785,42 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://www.the1865.live/contact",
+          "conditions": "Use the artists and promoters booking address. Include a website or social link, recent gigs and typical draw."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.the1865.live/contact",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-1865",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The listings include touring original artists and tribute acts.",
+          "url": "https://www.the1865.live/listings",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "southampton-the-brook",
@@ -664,6 +863,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.the-brook.com/about/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.the-brook.com/contact/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Brook Southampton",
@@ -715,7 +926,39 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://www.the-brook.com/contact/",
+          "conditions": "Choose Band or Artist Suggestion on the contact page rather than the general or box office form."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.the-brook.com/contact/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue describes a mix of touring artists, tributes and homegrown acts.",
+          "url": "https://www.the-brook.com/about/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "southampton-papillon",
@@ -781,6 +1024,12 @@
           "url": "https://www.gigantic.com/black-water-county-tickets/southampton-papillon/2027-03-05-20-00",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.in-common.co.uk/2025/06/19/interview-ricky-bates-of-legendary-southampton-venue-the-joiners/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Papillon Southampton",
@@ -848,7 +1097,29 @@
       ],
       "capacity": 300,
       "capacitySource": "https://papillon-southampton.co.uk/wp-content/uploads/2025/10/Papillon-Events-Summer-2025-Aug.pdf#page=8",
-      "capacityNote": "Published ground-floor standing layout; 100 seated. Whole-venue private hire figure is separate."
+      "capacityNote": "Published ground-floor standing layout; 100 seated. Whole-venue private hire figure is separate.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Joiners booker describes promoting Panic Shack at Papillon; no public act-submission policy was verified.",
+          "url": "https://www.in-common.co.uk/2025/06/19/interview-ricky-bates-of-legendary-southampton-venue-the-joiners/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "southampton-o2-guildhall-southampton",
@@ -904,6 +1175,12 @@
           "url": "https://www.concertarchives.org/bands/wide-awake-club",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.the-brook.com/tm-venue/suburbia/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Suburbia Southampton",
@@ -938,7 +1215,28 @@
       "capacity": 200,
       "capacitySource": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Suburbia-Presents-Mark-Breeze--Support/43127377/",
       "capacityNote": "Unconfirmed standing estimate. Venue-presented dancefloor event advertises a 200-capacity room; standing-format inference, not a confirmed live-band allocation. Other promoters cite 250.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "A live booking appears through The Brook's listings; the event page supplies a general venue contact, not a band submission route.",
+          "url": "https://www.the-brook.com/tm-venue/suburbia/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "portsmouth-and-southsea-the-wedgewood-rooms",
@@ -975,6 +1273,18 @@
           "url": "https://www.gigantic.com/gans-tickets/portsmouth-wedgewood-rooms/2027-03-15-19-30",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.wedgewood-rooms.co.uk/venue-info",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Wedgewood Rooms Portsmouth and Southsea",
@@ -1024,7 +1334,39 @@
         "note": "GANS advertised for 2027-03-15.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "Read the gig booking guidance",
+          "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+          "conditions": "Apply only when a touring support slot is advertised and follow that post's instructions. The venue asks bands not to cold-email demos or phone about support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue describes local band nights alongside touring acts and tributes.",
+          "url": "https://www.wedgewood-rooms.co.uk/venue-info",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "portsmouth-and-southsea-edge-of-the-wedge",
@@ -1049,6 +1391,18 @@
           "url": "https://www.wedgewood-rooms.co.uk/get-a-gig-and-venue-hire",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.wedgewood-rooms.co.uk/hire",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Edge of the Wedge Portsmouth and Southsea",
@@ -1088,7 +1442,43 @@
       },
       "capacity": 100,
       "capacitySource": "https://www.wedgewood-rooms.co.uk/get-a-gig-and-venue-hire",
-      "capacityNote": "Venue publishes 100 standing or 60 seated for the Edge."
+      "capacityNote": "Venue publishes 100 standing or 60 seated for the Edge.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "Read the gig booking guidance",
+          "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+          "conditions": "Approach a genre-matched promoter from the venue’s list, or use venue hire if putting on your own show. Do not send unsolicited links for touring support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.wedgewood-rooms.co.uk/hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue says local promoters book local bands and smaller touring acts in this room.",
+          "url": "https://www.wedgewood-rooms.co.uk/posts/get-a-gig",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "portsmouth-and-southsea-kola-basement",
@@ -1285,6 +1675,12 @@
           "kind": "venue",
           "url": "https://www.staggeringlygood.com/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.staggeringlygood.com/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Staggeringly Good Brewery Portsmouth and Southsea",
@@ -1307,6 +1703,27 @@
         "url": "https://www.staggeringlygood.com/taproom/",
         "note": "Identify stage and room for particular shows; no numerical capacity established.",
         "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The operator lists live events at the brewery; its table reservation and general contact options do not establish a band submission route.",
+          "url": "https://www.staggeringlygood.com/events/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -1326,6 +1743,12 @@
           "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/the-deco",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/g/neu-waves/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Deco Portsmouth and Southsea",
@@ -1340,7 +1763,29 @@
       "capacity": 60,
       "capacitySource": "https://gigxchange.app/gigs/venues/portsmouth/southsea/the-deco",
       "capacityNote": "Unconfirmed standing estimate. GigXchange gives about 60 standing for the Southsea live venue.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The neu waves listings document independent live music at The Deco; an open band application for the pub was not verified.",
+          "url": "https://www.skiddle.com/g/neu-waves/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "bournemouth-and-poole-the-anvil",
@@ -1377,6 +1822,12 @@
           "url": "https://www.fatsoma.com/e/hcuior3d/disorder-rod-hell-the-emu-s-kretinz",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/16764/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Anvil Bournemouth and Poole",
@@ -1424,7 +1875,29 @@
       "capacity": 120,
       "capacitySource": "https://gigxchange.app/gigs/venues/bournemouth/the-anvil",
       "capacityNote": "Unconfirmed standing estimate. GigXchange lists about 120 standing for the Bournemouth grassroots room; venue-operated figure not verified.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "An organiser listing documents Daily Thompson jointly presented by The Anvil and UMP. It does not establish a current open demo policy.",
+          "url": "https://wegottickets.com/f/16764/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "bournemouth-and-poole-the-old-fire-station",
@@ -1472,6 +1945,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oldfirestation.co.uk/group/67/live-music",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.bookings.oldfirestation.co.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Old Fire Station Bournemouth and Poole",
@@ -1528,7 +2013,39 @@
       ],
       "capacity": 550,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-      "capacityNote": "MU published capacity; layout may vary."
+      "capacityNote": "MU published capacity; layout may vary.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiries",
+          "url": "https://www.bookings.oldfirestation.co.uk/",
+          "conditions": "The venue offers live music hire for local and touring acts. That is a route for putting on your own show, not a confirmed application for an existing bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.bookings.oldfirestation.co.uk/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Separate official live music listings establish the programme, not a route for bands to request a slot.",
+          "url": "https://www.oldfirestation.co.uk/group/67/live-music",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "bournemouth-and-poole-bear-cave",
@@ -1564,6 +2081,12 @@
           "url": "https://www.allotment.live/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.allotment.live/venues/bear-cave-bournemouth",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Bear Cave Bears Bar & Venue Bournemouth",
@@ -1602,7 +2125,29 @@
       "verificationStatus": "original-band-event-evidence",
       "capacity": 150,
       "capacitySource": "https://hotvox.co.uk/event/141022/",
-      "capacityNote": "An event promoter and the venue’s public profile both give 150 for the Bear Cave basement live room. The upstairs bar or whole site is separate."
+      "capacityNote": "An event promoter and the venue’s public profile both give 150 for the Bear Cave basement live room. The upstairs bar or whole site is separate.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Allotment Live lists Bear Cave for its own shows; no open band application specific to the venue was verified.",
+          "url": "https://www.allotment.live/venues/bear-cave-bournemouth",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
+      }
     },
     {
       "id": "bournemouth-and-poole-o2-academy-bournemouth",
@@ -2572,6 +3117,12 @@
           "url": "https://www.stringsbarandvenue.com/contact-us",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/strings-bar-venue",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Strings Bar & Venue Isle of Wight",
@@ -2616,6 +3167,42 @@
         "production": "Capacity already recorded; confirm stage and PA for the proposed lineup.",
         "url": "https://www.stringsbarandvenue.com/contact-us",
         "checkedOn": "2026-12-08"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/strings-bar-venue",
+          "conditions": "The venue’s Musicians’ Union listing asks bands to email details and a link to their music. Use the venue contact form separately if you want to promote or hire the room."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/strings-bar-venue",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.stringsbarandvenue.com/contact-us",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The official programme includes a mix of local and touring shows; the venue's published enquiry is for promoting a show or hiring the space.",
+          "url": "https://www.stringsbarandvenue.com/events",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
       }
     },
     {
@@ -2724,6 +3311,18 @@
           "url": "https://railwayinn.pub/contact/artists",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://railwayinn.pub/venue-details",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://railwayinn.pub/contact/venue-hire",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Railway Inn Winchester",
@@ -2766,6 +3365,42 @@
         "production": "Capacity already recorded; confirm performance room, stage space and PA.",
         "url": "https://railwayinn.pub/contact/artists",
         "checkedOn": "2026-12-08"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://railwayinn.pub/contact/artists",
+          "conditions": "Use the Artist enquiries form. The venue warns that it cannot answer every submission."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://railwayinn.pub/contact/artists",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://railwayinn.pub/contact/venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue publishes separate artist enquiries and venue hire options; its hire page offers a reduced rate for some public new-music events.",
+          "url": "https://railwayinn.pub/venue-details",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "The sources document at least one route or a named promoter; it does not establish how all shows are booked."
       }
     },
     {
@@ -6481,7 +7116,28 @@
       },
       "capacity": 30,
       "capacitySource": "https://thewinchestergate.com/our-spaces/",
-      "capacityNote": "30 in the main indoor bar only, where the venue lists acoustic gigs and open mics. Not the capacity of The Tent, which is separate and remains unverified for full bands."
+      "capacityNote": "30 in the main indoor bar only, where the venue lists acoustic gigs and open mics. Not the capacity of The Tent, which is separate and remains unverified for full bands.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue has a dedicated Music Room. The published private-event information does not confirm a band application route.",
+          "url": "https://thewinchestergate.com/our-spaces/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "eastleigh-the-point",
@@ -6671,6 +7327,12 @@
           "url": "https://gigxchange.app/gigs/venues/bournemouth/chaplins-and-the-cellar-bar",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.chaplins-bar.co.uk/music",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Chaplin's Cellar Bar Bournemouth Boscombe",
@@ -6691,7 +7353,38 @@
         "note": "Operator explicitly takes originals-only submissions. Room-specific Cellar Bar figure retained rather than conflating wider venue capacity. Policy, not evidence of a newly dated band booking.",
         "checkedOn": "2026-12-11"
       },
-      "verificationStatus": "original-music-policy-evidence"
+      "verificationStatus": "original-music-policy-evidence",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "original music"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://www.chaplins-bar.co.uk/music",
+          "conditions": "Use the Artist Enquiry form for original music. Add links to your website or socials so the booker can listen."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.chaplins-bar.co.uk/music",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Cellar Bar publishes live music information; its separate artist page specifies originals only.",
+          "url": "https://www.chaplins-bar.co.uk/chaplins-1-1",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bournemouth-and-poole-the-underground",
@@ -6727,6 +7420,12 @@
           "url": "https://wegottickets.com/f/29847",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://the-underground.co.uk/bands.php",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Underground Bournemouth Boscombe",
@@ -6775,7 +7474,42 @@
       "capacity": 200,
       "capacitySource": "https://the-underground.co.uk/",
       "capacityNote": "Venue publishes 200 capacity.",
-      "postcode": "BH1 4BH"
+      "postcode": "BH1 4BH",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://the-underground.co.uk/bands.php",
+          "conditions": "Use Add Your Band. The form asks for home town, genre, covers or originals, and socials. It does not guarantee a booking."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://the-underground.co.uk/bands.php",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://the-underground.co.uk/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The operator describes a grassroots venue in Boscombe and publishes a separate sign-up for bands and musicians.",
+          "url": "https://the-underground.co.uk/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "southampton-northam-fan-zone",
