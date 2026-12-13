@@ -26914,13 +26914,44 @@
       "area": "Dundee",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://gigxchange.app/gigs/venues/dundee/beat-generator",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.beatgenerator.co.uk/live-gigs-tayside/dundee-metal-fest",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Beat Generator Live! Dundee UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Beat%20Generator%20Live!%20Dundee%20UK%20live%20music%20upcoming%20events",
       "county": "Dundee City",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "capacity": 180,
+      "capacitySource": "https://gigxchange.app/gigs/venues/dundee/beat-generator",
+      "capacityNote": "Unconfirmed standing estimate. Specialist listing gives about 180 standing; promoter and venue show active bookings but no public tech sheet confirms the exact room limit.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "Dundee Metal Fest",
+          "eventDate": "2026-12-05",
+          "url": "https://www.beatgenerator.co.uk/live-gigs-tayside/dundee-metal-fest",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.beatgenerator.co.uk/live-gigs-tayside/dundee-metal-fest",
+        "note": "Dundee Metal Fest listed for 2026-12-05; historical original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "dundee-church-dundee",
@@ -26933,7 +26964,7 @@
           "kind": "venue",
           "url": "https://musichalldundee.com/venue-hire/",
           "initialAccess": "reviewed",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "directory",
@@ -26946,10 +26977,16 @@
           "kind": "historical-venue",
           "url": "https://www.churchdundee.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://frightyearsband.com/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Music Hall Dundee Dundee UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://musichalldundee.com/venue-hire/",
       "county": "Dundee City",
@@ -26973,21 +27010,21 @@
           "note": "The Ward Road premises now operate as Music Hall Dundee. Historic Church promoter activity at other sites is not this venue.",
           "checkedOn": "2026-12-11"
         }
-      ]
-    },
-    {
-      "id": "dundee-the-reading-rooms",
-      "name": "The Reading Rooms",
-      "area": "Dundee",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
-      "ticketSearch": "The Reading Rooms Dundee UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Reading%20Rooms%20Dundee%20UK%20live%20music%20upcoming%20events",
-      "county": "Dundee City",
-      "nation": "Scotland"
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Fright Years",
+          "eventDate": "2027-03-12",
+          "url": "https://frightyearsband.com/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://frightyearsband.com/",
+        "note": "Fright Years listed for 2027-03-12; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "inverness-the-tooth-claw",
@@ -27097,9 +27134,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/dundee/perth/the-green-room-perth",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -27146,6 +27184,12 @@
           "kind": "venue",
           "url": "https://www.perththeatreandconcerthall.com",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Perth Theatre Perth UK",
@@ -27167,7 +27211,11 @@
         "lng": -3.431485,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 200,
+      "capacitySource": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire",
+      "capacityNote": "Operator specifies up to 200 seated or standing in Joan Knight Studio. Do not assign to Main Auditorium or Perth Concert Hall.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "dunfermline-pj-molloys",
@@ -27179,18 +27227,25 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/edinburgh/dunfermline/pj-molloys",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://pjmolloys.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://bigcountry.co.uk/thegigs/pj-molloys-26-2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "PJ Molloys Dunfermline UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=PJ%20Molloys%20Dunfermline%20UK%20live%20music%20upcoming%20events",
       "county": "Fife",
@@ -27209,6 +27264,24 @@
         "lng": -3.460151,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 350,
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/dunfermline/pj-molloys",
+      "capacityNote": "Unconfirmed standing estimate. Specialist listing explicitly estimates about 350 standing at 7 Canmore Street. Older Music Venue Trust-led coverage uses 300 without a comparable layout.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "Big Country",
+          "eventDate": "2026-12-17",
+          "url": "https://bigcountry.co.uk/thegigs/pj-molloys-26-2",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://bigcountry.co.uk/thegigs/pj-molloys-26-2",
+        "note": "Big Country listed for 2026-12-17; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -27217,7 +27290,14 @@
       "area": "Kirkcaldy",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "url": "https://thewindsorhotel.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Windsor Hotel Kirkcaldy UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -27249,10 +27329,22 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=15",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://stirlingevents.org/event/everywhere-at-once-vlure-insider-trading-533010/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tolbooth Stirling UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Tolbooth%20Stirling%20UK%20live%20music%20upcoming%20events",
       "county": "Stirling",
@@ -27277,7 +27369,25 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 200,
+      "capacitySource": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=15",
+      "capacityNote": "Operator gives 200 pure standing in Tolbooth Auditorium and 268 with balcony. The Attic is a separate 100-standing room.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "VLURE and Insider Trading",
+          "eventDate": "2026-06-26",
+          "url": "https://stirlingevents.org/event/everywhere-at-once-vlure-insider-trading-533010/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://stirlingevents.org/event/everywhere-at-once-vlure-insider-trading-533010/",
+        "note": "VLURE and Insider Trading listed for 2026-06-26; historical original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "falkirk-behind-the-wall",
@@ -27289,9 +27399,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/glasgow/falkirk/behind-the-wall",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -27319,7 +27430,11 @@
         "lng": -3.785339,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 120,
+      "capacitySource": "https://gigxchange.app/gigs/venues/glasgow/falkirk/behind-the-wall",
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 120 standing; operator gig pages do not confirm count or specify equivalent room setup. Tribute listing not counted as originals.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "bathgate-dreadnoughtrock",
@@ -34995,9 +35110,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/dundee/clark-s-on-lindsay-street",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -35023,7 +35139,11 @@
         "lng": -2.97658,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 280,
+      "capacitySource": "https://gigxchange.app/gigs/venues/dundee/clark-s-on-lindsay-street",
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 280 standing; do not treat as operator-confirmed or promote its historical artist example without the event source.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "dundee-duke-s-corner",
@@ -35037,9 +35157,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/dundee/dukes-corner",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -35062,7 +35183,11 @@
         "lng": -2.978889,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 90,
+      "capacitySource": "https://gigxchange.app/gigs/venues/dundee/dukes-corner",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists about 90 standing at Brown Street. Current operator confirms live music, DJs and karaoke but not a room number.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "dundee-fat-sam-s-live",
@@ -35084,6 +35209,12 @@
           "kind": "venue",
           "url": "http://www.fatsams.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.fatsams.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Fat Sam's Live Dundee UK",
@@ -35115,18 +35246,25 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/dundee/hidden",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://hiddendundee.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://tickets-scotland.com/whats-on/swim-school",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "HIDDEN Dundee Dundee UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "DD1 1ND",
       "discoveryGenres": [
@@ -35142,6 +35280,24 @@
         "lng": -2.97593,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 180,
+      "capacitySource": "https://gigxchange.app/gigs/venues/dundee/hidden",
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 180 standing specifically at HIDDEN. An operator interview mentions 200 capacity without specifying layout; do not import Music Hall's 250 downstairs private hire figure.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "swim school",
+          "eventDate": "2027-01-28",
+          "url": "https://tickets-scotland.com/whats-on/swim-school",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://tickets-scotland.com/whats-on/swim-school",
+        "note": "swim school listed for 2027-01-28; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -35159,6 +35315,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.dundeecity.gov.uk/sites/default/files/Events%20Strategy%20-%20Dundee%202024.pdf#page=36",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "SLESSOR GARDENS Dundee UK",
@@ -35190,9 +35352,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/edinburgh/dunfermline/fire-station-creative",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -35216,7 +35379,11 @@
         "lng": -3.462391,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 100,
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/dunfermline/fire-station-creative",
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 100 standing. Venue confirms regular music but accessible recent examples include covers; do not infer otherwise.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "dunfermline-pittencrieff-park",
@@ -35238,6 +35405,12 @@
           "kind": "venue",
           "url": "https://thebrucefestival.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://visitdunfermline.com/bruce-festival-live/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Pittencrieff Park Dunfermline UK",
@@ -35278,10 +35451,16 @@
           "kind": "venue",
           "url": "https://alhambradunfermline.com",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://alhambradunfermline.com/whats-on/the-view/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Alhambra Theatre Dunfermline UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "KY12 7NX",
       "discoveryGenres": [
@@ -35297,6 +35476,20 @@
         "lng": -3.457892,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The View",
+          "eventDate": "2027-04-17",
+          "url": "https://alhambradunfermline.com/whats-on/the-view/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://alhambradunfermline.com/whats-on/the-view/",
+        "note": "The View listed for 2027-04-17; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -36774,10 +36967,22 @@
           "kind": "venue",
           "url": "https://www.therockbottom.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Rock Bottom Falkirk UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "FK1 1XG",
       "discoveryGenres": [
@@ -36790,6 +36995,22 @@
         "lng": -3.779154,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "availabilityNote": "Published owner statement gives final public day 19 December 2026, with a final live show and possible private functions afterwards. Recheck after the final date; not archived early.",
+      "announcedFinalPublicDate": "2026-12-19",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr, Ratistas and Tequila Molotov",
+          "eventDate": "2026-12-18",
+          "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
+        "note": "Slackrr, Ratistas and Tequila Molotov listed for 2026-12-18; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -40259,6 +40480,12 @@
           "kind": "venue",
           "url": "https://www.kingstheatrekirkcaldy.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.kingstheatrekirkcaldy.com/events",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Kings Theatre Kirkcaldy UK",
@@ -50792,6 +51019,18 @@
           "url": "https://regularmusic.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.perththeatreandconcerthall.com/whats-on/the-proclaimers",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Perth Concert Hall Perth UK",
@@ -50823,10 +51062,23 @@
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://regularmusic.com/",
-        "note": "The Proclaimers listed at Perth Concert Hall (2026-12-11).",
-        "checkedOn": "2026-12-08"
-      }
+        "url": "https://www.perththeatreandconcerthall.com/whats-on/the-proclaimers",
+        "note": "The Proclaimers listed for 2026-12-11; historical original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 1600,
+      "capacitySource": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire",
+      "capacityNote": "Operator gives 1,600 standing in Gannochy Auditorium; 1,200 is seated. Ticket seller's 1,632 includes both seating and standing.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "The Proclaimers",
+          "eventDate": "2026-12-11",
+          "url": "https://www.perththeatreandconcerthall.com/whats-on/the-proclaimers",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "peterborough-new-theatre-peterborough",
@@ -53642,10 +53894,22 @@
           "kind": "venue",
           "url": "https://stirlingevents.org/albert-halls/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=15",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://stirlingevents.org/event/manran-kinnaris-q-454610/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Albert Halls Stirling Stirling UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "FK8 2QL",
       "discoveryGenres": [
@@ -53660,6 +53924,24 @@
         "lng": -3.941893,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 620,
+      "capacitySource": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=15",
+      "capacityNote": "Operator specifies 620 standing in Main Hall without balcony seating; 850 uses the balcony and the Lesser Hall has a different layout.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "Mànran and Kinnaris Q",
+          "eventDate": "2025-12-28",
+          "url": "https://stirlingevents.org/event/manran-kinnaris-q-454610/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://stirlingevents.org/event/manran-kinnaris-q-454610/",
+        "note": "Mànran and Kinnaris Q listed for 2025-12-28; historical original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -61285,6 +61567,12 @@
           "url": "https://regularmusic.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.dundeecity.gov.uk/reports/reports/326-2023.pdf#page=40",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Caird Hall Dundee UK",
@@ -61312,7 +61600,11 @@
         "url": "https://regularmusic.com/",
         "note": "Tide Lines listed at Caird Hall (2026-12-11).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 2300,
+      "capacitySource": "https://www.dundeecity.gov.uk/reports/reports/326-2023.pdf#page=40",
+      "capacityNote": "Unconfirmed standing estimate. Council event strategy identifies potential standing 2,300; operator technical material gives different seated layouts. Record the potential standing figure provisionally, not as a guaranteed allocation.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "dumfries-easterbrook-hall",
@@ -64827,6 +65119,12 @@
           "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%26apos%3Bs-%40-Coadys/Headsticks/42739301/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "McQ's at Coadys Dunfermline UK",
@@ -64841,11 +65139,20 @@
         }
       ],
       "originalMusicEvidence": {
-        "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%26apos%3Bs-%40-Coadys/Headsticks/42739301/",
-        "note": "Headsticks advertised for 2027-04-17; listing not proof of event occurrence.",
-        "checkedOn": "2026-12-08"
+        "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
+        "note": "Headsticks listed for 2027-04-17; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "tourEvidence": [
+        {
+          "artist": "Headsticks",
+          "eventDate": "2027-04-17",
+          "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "eastbourne-pur-pulse",
@@ -72601,6 +72908,39 @@
         "url": "https://edm.parliament.uk/early-day-motion/63208",
         "note": "UK Parliament motion records closure of the original Crafton Street West pub in 2025; the operator’s Companies House filings record liquidation. Keep historical listings; The International is a different site.",
         "checkedOn": "2026-12-12"
+      }
+    },
+    {
+      "id": "dundee-the-reading-rooms",
+      "name": "The Reading Rooms",
+      "area": "Dundee",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "url": "https://ra.co/clubs/4880",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://ra.co/news/78244",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Reading Rooms Dundee UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Reading%20Rooms%20Dundee%20UK%20live%20music%20upcoming%20events",
+      "county": "Dundee City",
+      "nation": "Scotland",
+      "tradingStatus": "closed",
+      "closureEvidence": {
+        "url": "https://ra.co/clubs/4880",
+        "note": "Permanent closure in 2019, corroborated by contemporary reporting and subsequent redevelopment reporting. The original Blackscroft venue is historical only.",
+        "checkedOn": "2026-12-13"
       }
     }
   ]
