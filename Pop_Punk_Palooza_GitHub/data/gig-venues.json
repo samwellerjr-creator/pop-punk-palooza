@@ -1343,6 +1343,13 @@
           "artist": "A.A. Williams",
           "eventDate": "2026-02",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Scruff of the Neck",
+          "url": "https://www.scruffoftheneck.com/live/",
+          "source": "https://www.scruffoftheneck.com/live/",
+          "kind": "promoter-confirmed-room",
+          "checkedOn": "2026-12-13"
         }
       ],
       "originalMusicEvidence": {
@@ -3489,7 +3496,30 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Lout Promotions",
+          "url": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "source": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "kind": "venue-partner",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "promoter": "Acid Box",
+          "url": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "source": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "kind": "venue-partner",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "promoter": "FORM Presents",
+          "url": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "source": "https://thegreendoorstore.co.uk/venue-info/play-here/",
+          "kind": "venue-partner",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-concorde-2",
@@ -3594,7 +3624,18 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Love Thy Neighbour",
+          "url": "https://lovethyneighbourmusic.co.uk/event/love-forever-changes-60th-anniversary-tour-brighton",
+          "source": "https://lovethyneighbourmusic.co.uk/event/love-forever-changes-60th-anniversary-tour-brighton",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "Love",
+          "eventDate": "2027-05-28"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-patterns",
@@ -3718,7 +3759,16 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Scruff of the Neck",
+          "url": "https://www.scruffoftheneck.com/live/",
+          "source": "https://www.scruffoftheneck.com/live/",
+          "kind": "promoter-confirmed-room",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-chalk",
@@ -3889,13 +3939,13 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Event proposals",
-          "url": "https://www.komedia.co.uk/venue-hire/",
-          "conditions": "For a show proposal, contact programming@komedia.co.uk. Specify which of the two performance spaces you have in mind."
+          "kind": "conditional-band-enquiry",
+          "label": "Promoter referrals",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
+          "conditions": "Artists may send music links and a short bio for guidance. Komedia says external promoters programme the shows; this does not book a slot. Venue hire remains separate."
         },
         "statedPolicy": {
           "sources": [
@@ -3903,6 +3953,10 @@
               "url": "https://www.komedia.co.uk/venue-hire/",
               "checkedOn": "2026-12-13",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
+              "checkedOn": "2026-12-13"
             }
           ],
           "checkedOn": "2026-12-13"
@@ -3913,7 +3967,8 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Venue-authored Musicians’ Union profile states it does not programme shows in-house."
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -3934,9 +3989,13 @@
           {
             "url": "https://www.komedia.co.uk/whats-on/music/",
             "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
+            "checkedOn": "2026-12-13"
           }
         ],
-        "finding": "Promoters and venue hire have their own published contact. The Studio spec is not the main-space spec.",
+        "finding": "Artists may send music links and a short bio for guidance. Komedia says external promoters programme the shows; this does not book a slot. Venue hire remains separate.",
         "publicRoute": {
           "url": "https://www.komedia.co.uk/venue-hire/",
           "kind": "venue-hire"
@@ -3957,7 +4016,6 @@
           "artist-origin preference",
           "originals/covers policy",
           "stated genre preference",
-          "unsolicited band applications",
           "backline",
           "loadIn",
           "accessibility",
@@ -4198,7 +4256,25 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Lout Promotions",
+          "url": "https://www.loutpromotions.co.uk/",
+          "source": "https://www.loutpromotions.co.uk/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "Chuck Ragan",
+          "eventDate": "2027-01-22"
+        },
+        {
+          "promoter": "LOUD WOMEN",
+          "url": "https://loudwomen.org/2026/01/28/brighton-band-call-out/",
+          "source": "https://loudwomen.org/2026/01/28/brighton-band-call-out/",
+          "kind": "venue-series",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-brighton-dome",
@@ -5112,7 +5188,18 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Melting Vinyl",
+          "url": "https://www.lewesconclub.com/events/lewes-psychedelic-festival-2027-day-1/",
+          "source": "https://www.lewesconclub.com/events/lewes-psychedelic-festival-2027-day-1/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "Lewes Psychedelic Festival",
+          "eventDate": "2027-01-22"
+        }
+      ]
     },
     {
       "id": "winchester-the-railway-inn",
@@ -5451,6 +5538,15 @@
           "artist": "Colossal Squid",
           "eventDate": "2027-02-18",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://www.eventbrite.co.uk/e/riskee-the-ridicule-live-at-the-exchange-bristol-tickets-2004117596681",
+          "source": "https://www.eventbrite.co.uk/e/riskee-the-ridicule-live-at-the-exchange-bristol-tickets-2004117596681",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "Riskee & The Ridicule",
+          "eventDate": "2027-01-31"
         }
       ],
       "originalMusicEvidence": {
@@ -5556,9 +5652,9 @@
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
           "kind": "conditional-band-enquiry",
-          "label": "How to apply",
-          "url": "https://exchangebristol.com/info/hire-the-venue/",
-          "conditions": "Use the linked Support Band Application Form. Exchange can forward suitable submissions to promoters. Hire is a separate enquiry."
+          "label": "Support band application",
+          "url": "https://exchangebristol.com/info/faq/",
+          "conditions": "Use the venue FAQ’s Support Band Application Form for general consideration. For a specific gig, contact the promoter named on that show; room hire is separate."
         },
         "statedPolicy": {
           "sources": [
@@ -5568,6 +5664,10 @@
             },
             {
               "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/exchange",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://exchangebristol.com/info/faq/",
               "checkedOn": "2026-12-13"
             }
           ],
@@ -5695,6 +5795,15 @@
           "artist": "She Wants Revenge",
           "eventDate": "2027-02-10",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Death or Glory Promotions",
+          "url": "https://www.eventbrite.co.uk/e/uk-subs-the-final-farewell-discharge-gbh-live-at-the-fleece-bristol-tickets-1994907900231",
+          "source": "https://www.eventbrite.co.uk/e/uk-subs-the-final-farewell-discharge-gbh-live-at-the-fleece-bristol-tickets-1994907900231",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "UK Subs / Discharge / GBH",
+          "eventDate": "2027-05-15"
         }
       ],
       "originalMusicEvidence": {
@@ -5897,9 +6006,9 @@
         "unsolicitedApplications": "yes",
         "submissionRoute": {
           "kind": "direct-band-enquiry",
-          "label": "Artist enquiries",
+          "label": "Perform at Thekla",
           "url": "https://www.theklabristol.co.uk/performatthekla/",
-          "conditions": "Choose Can We Get A Gig on the contact form. If asking for support, suggest a touring act you fit. Thekla says it does not book tribute bands through this route."
+          "conditions": "Thekla’s form accepts gig enquiries. For support, suggest an appropriate touring act and include music links and recent shows. This route excludes tribute acts."
         },
         "statedPolicy": {
           "sources": [
@@ -5918,7 +6027,27 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "DHP Family",
+          "url": "https://www.theklabristol.co.uk/gigs/bdrmm-2/",
+          "source": "https://www.theklabristol.co.uk/gigs/bdrmm-2/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "BDRMM",
+          "eventDate": "2027-04-26"
+        },
+        {
+          "promoter": "Gravy Train",
+          "url": "https://www.theklabristol.co.uk/gigs/bdrmm-2/",
+          "source": "https://www.theklabristol.co.uk/gigs/bdrmm-2/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "BDRMM",
+          "eventDate": "2027-04-26"
+        }
+      ]
     },
     {
       "id": "bristol-the-louisiana",
@@ -67018,7 +67147,18 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 200,
       "capacitySource": "https://mutationsfestival.com/venues",
-      "capacityNote": "Basement live room: Mutations Festival lists 200. Layout unspecified."
+      "capacityNote": "Basement live room: Mutations Festival lists 200. Layout unspecified.",
+      "promoterEvidence": [
+        {
+          "promoter": "Lout Promotions",
+          "url": "https://www.loutpromotions.co.uk/",
+          "source": "https://www.loutpromotions.co.uk/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13",
+          "artist": "Aerial Salad",
+          "eventDate": "2027-02-03"
+        }
+      ]
     },
     {
       "id": "brighton-and-hove-preston-park",

@@ -20895,14 +20895,43 @@
         "reviewed": 80,
         "bandReady": 1,
         "unreviewed": 55,
-        "directOrConditionalApplication": 20,
-        "hireOnly": 31,
+        "directOrConditionalApplication": 21,
+        "hireOnly": 30,
         "existingApprovedImage": 4,
         "backlineStillUnknown": 77
       },
       "readinessRule": "Separate venue records reviewed from profiles with a verified booking route or explicit policy and sufficient room-specific technical, load-in and access details to plan an approach. Record unknowns; routine advancing and fee or availability confirmation remain essential. No photo reuse without explicit licence or appropriate permission.",
       "publishStatus": "Band-ready evidence added to venue records. Public profile HTML not regenerated. No subscriber-directory content copied.",
       "next": "Continue remaining 55 with first-party booking and production evidence and existing approved venue/promoter form responses. P13 remains open pending scheduled 21:00 verification."
-    }
+    },
+    "publicGuideLeadVerification": [
+      {
+        "id": "unsigned-guide-public-leads-01",
+        "checkedOn": "2026-12-13",
+        "scope": "Promoter cross-check from public editorial leads; no membership listings accessed or copied. Separate from the 20-venue pass sequence.",
+        "discoverySources": [
+          "https://www.theunsignedguide.com/blog/644-gig-promoters-their-role--how-to-book-gigs-for-your-band",
+          "https://www.theunsignedguide.com/blog/288-path-to-success-is-still-there-but-just-harder",
+          "https://www.theunsignedguide.com/blog/146-get-your-first-gig-with-maxs-records",
+          "https://www.theunsignedguide.com/blog/571-find-the-best-gig-venues-thanks-to-the-mu-s-fair-play-venues-scheme"
+        ],
+        "promotersAdded": 2,
+        "promotersUpdated": 9,
+        "venuesUpdated": 11,
+        "venueEvidenceAdded": 14,
+        "venueBookingRoutesRefreshed": 3,
+        "unresolved": [
+          {
+            "lead": "Max’s Records, Southampton",
+            "note": "Old article surfaced the name. September 2026 local listings include two Heartbreakers bills, but the seller pages did not open and no current primary promoter route was verified. No booking policy or room inferred.",
+            "references": [
+              "https://heartbreakers.seetickets.com/event/max-s-records-presens-head-of-state-pedals-more/heartbreakers/3672679",
+              "https://heartbreakers.seetickets.com/event/max-s-records-presents-halt-the-common-more/heartbreakers/3701128"
+            ]
+          }
+        ],
+        "publishing": "Data only; no public profile or gig-guide changes, no outreach."
+      }
+    ]
   }
 }
