@@ -11468,18 +11468,23 @@
           "unknown"
         ],
         "bookingModel": "mixed",
-        "bookingModelBasis": "College programming and student-organised shows",
-        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Public gig hire, external promoters and college events",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "student-booking",
-          "label": "Student bookings",
-          "url": "https://waterbear.org.uk/brighton/facilities/waterbear-venue/",
-          "conditions": "WaterBear students can book their own gigs. The college also runs its own events. A submission route for outside bands is unconfirmed."
+          "kind": "email",
+          "label": "Touring proposals and gig hire",
+          "url": "https://waterbearvenue.com/venue-hire",
+          "conditions": "Touring acts can email events@waterbear.org.uk with show ideas and ask for help finding local support. For open mic and jam nights, check the public listings."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://waterbear.org.uk/brighton/facilities/waterbear-venue/",
+              "checkedOn": "2026-12-13",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://waterbearvenue.com/venue-hire",
               "checkedOn": "2026-12-13",
               "sourceType": "venue-website"
             }
