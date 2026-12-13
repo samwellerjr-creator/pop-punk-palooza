@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "in-progress; audited 127 queued rows with 57 eligible for nightly review; 13 Dec scheduled end-to-end run verification pending"
+        "status": "in-progress; scheduled 13 Dec 21:00 UK end-to-end publication verified; unresolved source retries and coverage evidence remain"
       },
       {
         "id": "P14",
@@ -19265,6 +19265,181 @@
           "Church Dundee operation still unresolved.",
           "Leith Depot’s combined 90 is not a gig-room standing limit."
         ]
+      },
+      {
+        "id": "national-east-anglia-106",
+        "date": "2026-12-13",
+        "area": "Norwich, Cambridge, Ipswich, Bury St Edmunds, Colchester and Peterborough",
+        "venuesReviewed": 20,
+        "sourceCounts": {
+          "distinctUrls": 19
+        },
+        "priorities": [
+          "P8",
+          "P9",
+          "P10",
+          "P12",
+          "P13"
+        ],
+        "reviews": [
+          {
+            "venueId": "norwich-norwich-arts-centre",
+            "url": "https://norwichartscentre.co.uk/about/supported-by-nac/support-for-artists/",
+            "status": "operator-development",
+            "note": "Published artist-development information is a route to learn about support, not an offer of a gig. Technical page hit an access challenge; keep prior standing provenance.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-epic-studios",
+            "url": "https://epic-tv.com/events/liveevents",
+            "status": "operator-hire",
+            "note": "Studio advertises a live events hire enquiry. Existing and directory figures differ; no comparable standing layout was established in the source read.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-voodoo-daddy-s-showroom",
+            "url": "https://www.voodoodaddysshowroom.co.uk/faqs/",
+            "status": "operator-identity",
+            "note": "Venue FAQ identifies Showroom operations. Leave separate Voodoo Daddy’s listing alone pending alias review; no standing figure or artist intake independently verified.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-the-waterfront-studio",
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "status": "operator-standing",
+            "note": "UEA Student Union publishes up to 200 for the Studio standing reception. This is a configuration-specific upper limit, not the main room limit or guaranteed gig ticket allocation.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-the-adrian-flux-waterfront",
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "status": "operator-hire",
+            "note": "UEA Student Union distinguishes the Waterfront main room from Studio and publishes external venue hire; do not apply the Studio figure to the main room.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-b2-the-brickmakers",
+            "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+            "status": "operator-standing",
+            "note": "B2 explicitly offers weekday and weekend dates for originals; published 150 standing includes bands and staff, not 150 sellable tickets. The published model is room hire with the bands responsible for bringing an audience.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-the-reindeer",
+            "url": "https://www.norwichgigs.com/venues/reindeer/",
+            "status": "directory-lead",
+            "note": "Recent local listing provides event leads, not operator-confirmed standing capacity or a public submissions policy.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "norwich-last-pub-standing",
+            "url": "https://lpsnorwich.co.uk/",
+            "status": "operator-identity",
+            "note": "Operator identifies the King Street venue. Its pub information does not establish a standing gig limit or an original-band intake route.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "cambridge-the-six-six-bar",
+            "url": "https://www.thesixsixbars.com/venue-hire",
+            "status": "operator-hire",
+            "note": "Operator publishes 160 as venue capacity and an event enquiry. The number is not labelled standing in the source accessed; a hire pitch is not the same as a support slot.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "cambridge-the-portland-arms",
+            "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-portland-arms",
+            "status": "fair-play-evidence",
+            "note": "Musicians’ Union confirms Fair Play affiliation. This is not a claim of open artist submissions or a newly verified standing layout.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "cambridge-the-blue-moon",
+            "url": "https://musiclivecambridge.com/venues/the-blue-moon",
+            "status": "directory-lead",
+            "note": "Local programme distinguishes this Cambridge pub from other Blue Moon venues. No operator-confirmed capacity or artist intake on the source read.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "cambridge-cambridge-junction",
+            "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+            "status": "operator-rooms",
+            "note": "Operator documentation distinguishes venue spaces. Potential alias of The Junction should be reconciled before changing pins or assigning J1 figures to the entire site.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "ipswich-the-smokehouse",
+            "url": "https://www.brightenthecorners.co.uk/the-smokehouse",
+            "status": "operator-venue-programme",
+            "note": "Operator gives 70 capacity and lists a raised stage, PA and lights. Standing is not explicit on this page; venue programme is not a general support application.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "ipswich-the-steamboat-tavern",
+            "url": "https://www.ipswich.camra.org.uk/pubguide",
+            "status": "coverage-gap",
+            "note": "Local pub guide is useful for identity only in this check. No live original bill, standing capacity or current band route independently verified.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "ipswich-corn-exchange-ipswich",
+            "url": "https://ipswichtheatres.co.uk/about-us/venue-hire/",
+            "status": "operator-hire",
+            "note": "Operator identifies theatre hire at the Corn Exchange. No single concert standing figure adopted where seated, flexible and combined numbers differ.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "bury-st-edmunds-the-hunter-club",
+            "url": "https://www.whatsonwestsuffolk.co.uk/whats-on/details.cfm?id=1079947&ins=1806190",
+            "status": "event-evidence",
+            "note": "Official local events service documents the BurySOUND heat as specific original-music programme evidence. No standing certification or open band policy inferred from a competition listing.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "colchester-colchester-arts-centre",
+            "url": "https://colchesterartscentre.com/hire-our-venue/",
+            "status": "operator-hire",
+            "note": "Operator offers public gig hire and confirms step-free entry. This does not establish an open support slot or clearly labelled standing limit on the hire page.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "colchester-coda",
+            "url": "https://www.codauk.com/event-list",
+            "status": "operator-programme",
+            "note": "Visible operator event list helps discover bills at Coda. No separate standing cap or general act application established.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "colchester-three-wise-monkeys",
+            "url": "https://threewisemonkeyscolchester.com/private-hire/",
+            "status": "operator-hire",
+            "note": "Operator offers hire at the Colchester venue. Separate basement and live-event spaces; avoid borrowing capacity from another location in the group.",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "venueId": "peterborough-the-met-lounge",
+            "url": "https://www.discoverpeterborough.co.uk/entertainment-and-nightlife/met-lounge/",
+            "status": "room-identity",
+            "note": "Local visitor body identifies the city-centre live music room and club nights. No room-specific standing certification or currently open band intake from this source.",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "coverage": {
+          "venues": 1368,
+          "withCapacity": 563,
+          "standingConfirmed": 98,
+          "standingProvisional": 137
+        },
+        "outcomes": {
+          "newCapacityFigures": 0,
+          "confirmedStandingAdded": 2,
+          "promotersReviewed": 2,
+          "newPromoters": 1,
+          "outreach": 0
+        },
+        "carryovers": [
+          "Reconcile the Voodoo Daddy’s, Cambridge Junction and B2 aliases before changing pins.",
+          "Retain B2’s 150 as inclusive standing and Waterfront Studio’s 200 as a standing-reception maximum, not a ticket count."
+        ]
       }
     ],
     "previousQueue": {
@@ -23275,6 +23450,19 @@
             "reason": "Historical control: same numeric organiser event ID as old 7eventh Sea slug; amended bill, not duplicate or still upcoming."
           }
         ]
+      },
+      "scheduledPublicationVerification": {
+        "checkedOn": "2026-12-13",
+        "scheduledFor": "2026-12-13T21:00:00+00:00",
+        "commit": "1f5df74505a1db6ea0c71a40e03cf8e990ba574f",
+        "workflow": "success",
+        "article": "https://www.poppunkpalooza.co.uk/news/social-distortion-uk-tour-june-2027/",
+        "newUKListings": 11,
+        "newSouthCoastListings": 1,
+        "liveNationalCards": 127,
+        "liveSouthCoastCards": 24,
+        "sourceLogSaved": true,
+        "coverage": "priority subset; no claim of complete watchlist coverage"
       }
     },
     "gigDiscoveryVenueLeads": [
