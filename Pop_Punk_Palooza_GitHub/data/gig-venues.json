@@ -25299,47 +25299,6 @@
       ]
     },
     {
-      "id": "derby-the-victoria-inn",
-      "name": "The Victoria Inn",
-      "area": "Derby",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://www.pizzatramp.com/gigs",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.thevicderby.co.uk/",
-          "checkedOn": "2026-12-12",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "The Victoria Inn Derby UK",
-      "verificationStatus": "original-band-event-evidence",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Victoria%20Inn%20Derby%20UK%20live%20music%20upcoming%20events",
-      "county": "Derbyshire",
-      "nation": "England",
-      "tourEvidence": [
-        {
-          "artist": "Pizzatramp",
-          "eventDate": null,
-          "url": "https://www.pizzatramp.com/gigs",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://www.pizzatramp.com/gigs",
-        "note": "Pizzatramp listed at venue; current operation unverified.",
-        "checkedOn": "2026-12-08"
-      }
-    },
-    {
       "id": "derby-the-last-post",
       "name": "The Last Post",
       "area": "Derby",
@@ -25371,7 +25330,39 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "stated-artist-policy",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-last-post",
+        "note": "Musicians’ Union Fair Play profile invites Friday pitches from local solo or duo Americana, folk/country and indie acts; not a full pop-punk band route. Its 25–30 figure lacks a clear standing layout.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "Americana",
+          "Folk/Country",
+          "Indie"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-last-post",
+          "conditions": "Local solo or duo, for a Friday gig. Use the contact given in the Musicians’ Union listing."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-last-post",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "chesterfield-real-time-live",
@@ -25936,6 +25927,12 @@
           "kind": "venue",
           "url": "http://www.fishergatepoint.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.imnotfromlondon.com/post/i-m-not-from-london-interviews-dense-ahead-of-their-headlining-gig-at-the-old-bus-depot",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old Bus Depot Nottingham UK",
@@ -25952,6 +25949,33 @@
         "lng": -1.138636,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "original-programming",
+        "url": "https://www.imnotfromlondon.com/post/i-m-not-from-london-interviews-dense-ahead-of-their-headlining-gig-at-the-old-bus-depot",
+        "note": "Promoter explicitly identifies DENSE in the room. Current promoter hub also lists events at other venues; do not assume new posts or enquiry routes refer to the original depot or Fisher Gate Point interchangeably.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://www.imnotfromlondon.com/post/i-m-not-from-london-interviews-dense-ahead-of-their-headlining-gig-at-the-old-bus-depot",
+          "note": "Promoter explicitly identifies DENSE in the room. Current promoter hub also lists events at other venues; do not assume new posts or enquiry routes refer to the original depot or Fisher Gate Point interchangeably.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
       }
     },
     {
@@ -25977,6 +26001,12 @@
           "kind": "promoter",
           "url": "https://www.hockleyhustle.co.uk/venues?access=stepFreeEntry",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+          "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
         }
       ],
@@ -26009,7 +26039,28 @@
           "eventDate": "2026-10-25",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "parent-premises",
+        "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+        "note": "Operator names The Chapel as the upstairs bookable room and describes the other spaces separately. Keep the pub as parent and do not add the Chapel's provisional 110 to the pub.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "mansfield-the-black-market-venue-warsop",
@@ -26049,6 +26100,12 @@
           "url": "https://www.eventim.co.uk/event/my-new-band-believe-the-soundhouse-22096597/?inApp=true",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ents24.com/leicester-events/the-soundhouse",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Soundhouse Leicester UK",
@@ -26074,7 +26131,28 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "booking-route-unresolved",
+        "url": "https://www.ents24.com/leicester-events/the-soundhouse",
+        "note": "Current public listings support a concert programme. No direct organiser or venue submission policy established in this pass; retain existing 200 provisional figure and evidence.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "leicester-firebug",
@@ -26259,20 +26337,6 @@
         "The Big Difference",
         "The Cookie"
       ]
-    },
-    {
-      "id": "leicester-the-international",
-      "name": "The International",
-      "area": "Leicester",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
-      "ticketSearch": "The International Leicester UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20International%20Leicester%20UK%20live%20music%20upcoming%20events",
-      "county": "Leicestershire",
-      "nation": "England"
     },
     {
       "id": "loughborough-the-organ-grinder",
@@ -44946,6 +45010,12 @@
           "kind": "venue",
           "url": "http://www.dubrek.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dubrek.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Dubrek Studios Derby UK",
@@ -44967,7 +45037,28 @@
       },
       "capacity": 100,
       "capacitySource": "https://dubrek.co.uk/#events",
-      "capacityNote": "Operator's Events section: flexible performance room holds up to 100. Smaller published rehearsal-room capacities do not apply."
+      "capacityNote": "Operator's Events section: flexible performance room holds up to 100. Smaller published rehearsal-room capacities do not apply.",
+      "nationalBandResearch": {
+        "status": "venue-operation",
+        "url": "https://dubrek.co.uk/",
+        "note": "Operator confirms performance space alongside its recording and rehearsal business. Its public rehearsal booking invitation is not an artist submission route; retain existing room capacity provenance.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "derby-electric-daisy",
@@ -45012,6 +45103,27 @@
         "lng": -1.480105,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "nonstandard-room",
+        "url": "https://electricdaisy.org/",
+        "note": "Operator presents a city garden and events space. Do not infer an enclosed stage, a house backline or a standing rock-show allocation.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -45039,6 +45151,12 @@
           "kind": "evidence",
           "url": "https://www.skiddle.com/whats-on/Derby/Mr-Shaws-House/Your-Mates-Ex--Lilly-Sphire--Mr-Shaws--IVW-2027/42828576/",
           "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitderby.co.uk/events-1/joe-solo-and-calum-baird-live-at-mr-shaws-house",
+          "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
         }
       ],
@@ -45076,7 +45194,34 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "original-programming",
+        "url": "https://www.visitderby.co.uk/events-1/joe-solo-and-calum-baird-live-at-mr-shaws-house",
+        "note": "City listings name Joe Solo and Calum Baird at the Sadler Gate venue. An original acoustic bill is not evidence for a full drum-kit show or an unsolicited route.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://www.visitderby.co.uk/events-1/joe-solo-and-calum-baird-live-at-mr-shaws-house",
+          "note": "City listings name Joe Solo and Calum Baird at the Sadler Gate venue. An original acoustic bill is not evidence for a full drum-kit show or an unsolicited route.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
+      }
     },
     {
       "id": "derby-ryans-bar",
@@ -45098,6 +45243,12 @@
           "kind": "venue",
           "url": "https://m.facebook.com/ryans.bar.90/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/ryans-derby-143438",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Ryans Bar Derby UK",
@@ -45116,6 +45267,27 @@
         "lng": -1.476074,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "unresolved-originals",
+        "url": "https://camra.org.uk/pubs/ryans-derby-143438",
+        "note": "Pub identity and live music confirmed by regional CAMRA; no first-party relevant original-band booking route or standing figure established.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -45162,6 +45334,12 @@
           "url": "https://www.findglocal.com/GB/Derby/102052179230906/The-Victoria-Inn-DE1",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.pizzatramp.com/gigs",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Vic Inn Derby UK",
@@ -45195,7 +45373,44 @@
           "url": "https://www.skiddle.com/whats-on/Derby/The-Victoria-Inn-/FLASH-featuring-Ghrul-Porcelain-Girl-and-Dissociates/43236473/",
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "artist": "Pizzatramp",
+          "eventDate": null,
+          "url": "https://www.pizzatramp.com/gigs",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
         }
+      ],
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://www.skiddle.com/whats-on/Derby/The-Victoria-Inn-/FLASH-featuring-Ghrul-Porcelain-Girl-and-Dissociates/43236473/",
+        "note": "Retain the mapped canonical room, current original-band bill and 120 provisional standing. The dated FLASH bill does not show a venue-wide unsolicited booking policy.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://www.skiddle.com/whats-on/Derby/The-Victoria-Inn-/FLASH-featuring-Ghrul-Porcelain-Girl-and-Dissociates/43236473/",
+          "note": "Retain the mapped canonical room, current original-band bill and 120 provisional standing. The dated FLASH bill does not show a venue-wide unsolicited booking policy.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
+      },
+      "aliases": [
+        "The Victoria Inn"
       ]
     },
     {
@@ -45218,6 +45433,12 @@
           "kind": "venue",
           "url": "https://vaillantlive.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://vaillantlive.co.uk/venue-info/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Vaillant Live, Derby Derby UK",
@@ -45237,7 +45458,28 @@
       },
       "capacity": 3500,
       "capacitySource": "https://vaillantlive.co.uk/venue-info/",
-      "capacityNote": "Operator's main auditorium headline capacity, not a guaranteed event allocation or meeting-room figure."
+      "capacityNote": "Operator's main auditorium headline capacity, not a guaranteed event allocation or meeting-room figure.",
+      "nationalBandResearch": {
+        "status": "large-room",
+        "url": "https://vaillantlive.co.uk/venue-info/",
+        "note": "Operator publishes a 3,500 auditorium headline and separately describes event layouts and accessibility. Do not treat the headline as standing-only or private-event hire as an application to play.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "doncaster-vintage-bar",
@@ -52385,10 +52627,16 @@
           "url": "https://www.skiddle.com/whats-on/Leicester/Duffys-Bar,-Leicester/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Leicester/Duffy%27s-Bar/Lost-Cherrees---Ginkgo-Cloud--TBC/43238741/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Duffys Bar, Leicester Leicester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LE1 6BU",
       "discoveryGenres": [
@@ -52403,6 +52651,38 @@
         "lng": -1.133993,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://www.skiddle.com/whats-on/Leicester/Duffy%27s-Bar/Lost-Cherrees---Ginkgo-Cloud--TBC/43238741/",
+        "note": "Organiser advertises original punk acts Lost Cherrees and Ginkgo Cloud on 5 June 2027. Not proof of an open submission or third act; room capacity unknown.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://www.skiddle.com/whats-on/Leicester/Duffy%27s-Bar/Lost-Cherrees---Ginkgo-Cloud--TBC/43238741/",
+          "note": "Organiser advertises original punk acts Lost Cherrees and Ginkgo Cloud on 5 June 2027. Not proof of an open submission or third act; room capacity unknown.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Leicester/Duffy%27s-Bar/Lost-Cherrees---Ginkgo-Cloud--TBC/43238741/",
+        "note": "Organiser advertises original punk acts Lost Cherrees and Ginkgo Cloud on 5 June 2027. Not proof of an open submission or third act; room capacity unknown.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -52425,6 +52705,12 @@
           "kind": "venue",
           "url": "http://theexchangebar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theexchangebar.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Exchange Bar Leicester UK",
@@ -52443,6 +52729,27 @@
         "lng": -1.128035,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "hold-genre-fit",
+        "url": "https://www.theexchangebar.co.uk/",
+        "note": "Operator confirms the Exchange Bar identity. Basements, comedy and open mics do not establish a current original pop-punk route.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -52483,6 +52790,12 @@
           "url": "https://the-international.gigantic.com/new-generation-superstars-tickets/leicester-the-international/2026-12-18-19-30",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "venue",
+          "url": "https://the-international.gigantic.com/venue/leicester/the-international",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The International Independent Music Leicester UK",
@@ -52516,6 +52829,9 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
+      ],
+      "aliases": [
+        "The International"
       ]
     },
     {
@@ -60553,6 +60869,27 @@
         "url": "https://www.thelevelnottingham.co.uk/listings/theview",
         "note": "Venue advertises The View’s Hats Off to the Buskers anniversary tour; announced, not assumed to have taken place.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "status": "operator-standing-rechecked",
+        "url": "https://www.thelevelnottingham.co.uk/venue",
+        "note": "Operator confirms 1,200 standing for The Level itself and distinguishes the 600-standing Landing. Combined figures on the page differ and do not replace the room-specific capacity.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -60767,6 +61104,36 @@
         "url": "https://www.hockleyhustle.co.uk/venues/the-carousel",
         "note": "Hockley Hustle’s dated festival programme lists original alternative rock band Luna and the Lime Slices at The Carousel; festival evidence, not regular availability.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "status": "venue-hire",
+        "url": "https://www.thecarousel.uk/hire-our-space",
+        "note": "Operator publishes a room-specific event-hire route and audio kit; audience limit remains 150 standing excluding performers, not the higher third-party figure. This does not confirm an open band call.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "private-hire",
+          "url": "https://www.thecarousel.uk/hire-our-space",
+          "conditions": "Public venue hire option only; no open artist application verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thecarousel.uk/hire-our-space",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -60851,7 +61218,37 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "venue-hire",
+        "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+        "note": "Operator provides a Chapel venue booking route and event tickets. This is promoter/host hire, not an open artist slot. Existing 110 estimate remains unconfirmed by operator.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "private-hire",
+          "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+          "conditions": "Public venue hire option only; no open artist application verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "nottingham-the-embankment",
@@ -61049,6 +61446,12 @@
           "url": "https://www.castlerockbrewery.co.uk/events/bag-egg-nog-ball-ocs/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old Cold Store At Castle Rock Brewery Nottingham UK",
@@ -61099,7 +61502,34 @@
       "capacity": 250,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://hirespace.com/Spaces/Nottingham/255527/The-Vat-Fiddle/The-Old-Cold-Store/Events",
-      "capacityNote": "Unconfirmed standing estimate for the Old Cold Store room. Hire Space lists 250 standing; Castle Rock confirms the room and stage but does not state a standing figure. Not the whole Vat & Fiddle."
+      "capacityNote": "Unconfirmed standing estimate for the Old Cold Store room. Hire Space lists 250 standing; Castle Rock confirms the room and stage but does not state a standing figure. Not the whole Vat & Fiddle.",
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
+        "note": "Operator lists UK Subs in The Old Cold Store, separate from the Vat & Fiddle taproom and other function rooms. Hire availability is not a guaranteed artist slot.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
+          "note": "Operator lists UK Subs in The Old Cold Store, separate from the Vat & Fiddle taproom and other function rooms. Hire availability is not a guaranteed artist slot.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
+      }
     },
     {
       "id": "nottingham-the-palais",
@@ -61121,6 +61551,12 @@
           "kind": "venue",
           "url": "https://www.thepalais.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thepalais.co.uk/hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Palais Nottingham UK",
@@ -61144,7 +61580,37 @@
       },
       "capacity": 1100,
       "capacitySource": "https://www.thepalais.co.uk/hire",
-      "capacityNote": "Operator's current Ballroom hire figure. Separate Disco is 450 and Lounge 250; 2,500 elsewhere is a broader venue figure, not this room."
+      "capacityNote": "Operator's current Ballroom hire figure. Separate Disco is 450 and Lounge 250; 2,500 elsewhere is a broader venue figure, not this room.",
+      "nationalBandResearch": {
+        "status": "venue-hire",
+        "url": "https://www.thepalais.co.uk/hire",
+        "note": "Operator distinguishes Ballroom 1,100, Disco 450 and Lounge 250 and confirms Ballroom stage and step-free entry. Do not substitute whole-building estimates or treat hire as a band submission.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "private-hire",
+          "url": "https://www.thepalais.co.uk/hire",
+          "conditions": "Public venue hire option only; no open artist application verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thepalais.co.uk/hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "nottingham-the-southbank-bar",
@@ -61205,6 +61671,12 @@
           "kind": "venue",
           "url": "https://www.thetapandtumbler.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/nottingham/the-tap-tumbler",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tap & Tumbler Nottingham UK",
@@ -61222,7 +61694,32 @@
         "lng": -1.153414,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "provisional-standing",
+        "url": "https://gigxchange.app/gigs/venues/nottingham/the-tap-tumbler",
+        "note": "Directory explicitly gives about 120 standing; nearby gig listings show live bands but not an operator-confirmed room standing limit or a current band application route.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacity": 120,
+      "capacitySource": "https://gigxchange.app/gigs/venues/nottingham/the-tap-tumbler",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate; GigXchange gives about 120 standing. No operator-verified layout or capacity."
     },
     {
       "id": "nottingham-the-vat-fiddle",
@@ -61325,6 +61822,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/salutation-inn-nottingham-162680",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Ye Olde Salutation Inn Nottingham UK",
@@ -61356,6 +61859,27 @@
         "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
         "note": "Slackrr listed in tour history at this venue (2026-08-12); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "unresolved-originals",
+        "url": "https://camra.org.uk/pubs/salutation-inn-nottingham-162680",
+        "note": "CAMRA documents the pub; third-party gig guides provide leads but an official original-band booking policy or room limit was not established.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -74567,6 +75091,12 @@
           "url": "https://wegottickets.com/f/16608/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/event/678657/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "JT Soar Nottingham UK",
@@ -74586,6 +75116,33 @@
         "url": "https://wegottickets.com/f/16608/",
         "note": "Real Farmer listed at JT Soar.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://wegottickets.com/event/678657/",
+        "note": "Promoter lists Fortitude Valley and describes a standing, single-level gig room without a raised stage; step at entrance, portable ramp on request. Source does not establish a numerical room limit or suitability for seven performers.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13",
+        "observedProgramming": {
+          "url": "https://wegottickets.com/event/678657/",
+          "note": "Promoter lists Fortitude Valley and describes a standing, single-level gig room without a raised stage; step at entrance, portable ramp on request. Source does not establish a numerical room limit or suitability for seven performers.",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        }
       }
     },
     {
@@ -88052,6 +88609,124 @@
         "additionalUrl": "https://search.savills.com/com/en/property-detail/gb0457s390023",
         "checkedOn": "2026-12-13",
         "note": "The pub at 73 Commercial Road closed in June 2026 and is marketed for sale. Its reopening is unconfirmed. Level 3 is a separately identifiable stage in the same property, also reported closed. One legacy record contains a conflicting postcode."
+      }
+    },
+    {
+      "id": "derby-the-victoria-inn",
+      "name": "The Victoria Inn",
+      "area": "Derby",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.pizzatramp.com/gigs",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thevicderby.co.uk/",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Victoria Inn Derby UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Victoria%20Inn%20Derby%20UK%20live%20music%20upcoming%20events",
+      "county": "Derbyshire",
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Pizzatramp",
+          "eventDate": null,
+          "url": "https://www.pizzatramp.com/gigs",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.pizzatramp.com/gigs",
+        "note": "Pizzatramp listed at venue; current operation unverified.",
+        "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "merged-alias",
+        "url": "https://www.thevicderby.co.uk/",
+        "note": "Operator uses The Vic and The Victoria Inn for 12 Midland Place; this duplicate's Pizzatramp history belongs to the same premises.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "derby-the-vic-inn",
+      "archiveEvidence": {
+        "url": "https://www.thevicderby.co.uk/",
+        "note": "Operator uses The Vic and The Victoria Inn for 12 Midland Place; this duplicate's Pizzatramp history belongs to the same premises.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "leicester-the-international",
+      "name": "The International",
+      "area": "Leicester",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://the-international.gigantic.com/venue/leicester/the-international",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The International Leicester UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20International%20Leicester%20UK%20live%20music%20upcoming%20events",
+      "county": "Leicestershire",
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "merged-alias",
+        "url": "https://the-international.gigantic.com/venue/leicester/the-international",
+        "note": "Venue-branded ticket page places The International at the Garden Street room already mapped as The International Independent Music. Retain canonical room and its provisional figure.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "leicester-the-international-independent-music",
+      "archiveEvidence": {
+        "url": "https://the-international.gigantic.com/venue/leicester/the-international",
+        "note": "Venue-branded ticket page places The International at the Garden Street room already mapped as The International Independent Music. Retain canonical room and its provisional figure.",
+        "checkedOn": "2026-12-13"
       }
     }
   ]
