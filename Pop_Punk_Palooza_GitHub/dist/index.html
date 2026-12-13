@@ -87,14 +87,10 @@
 @media (max-width:760px) {.home-scene-grid {grid-template-columns:1fr}}
 </style>
 <style id="ppp-social-flyer-style">
-.ppp-social-flyer{margin-block:clamp(2rem,5vw,4rem);padding-block:.25rem}
-.ppp-social-flyer details{max-width:52rem;margin-inline:auto}
-.ppp-flyer-trigger{display:flex;align-items:center;justify-content:space-between;gap:.75rem;width:fit-content;max-width:100%;margin-inline:auto;list-style:none;cursor:pointer}
-.ppp-flyer-trigger::-webkit-details-marker{display:none}
-.ppp-flyer-toggle::before{content:"+";font-size:1.15em}
-.ppp-social-flyer details[open] .ppp-flyer-toggle::before{content:"−"}
-.ppp-flyer-content{margin-top:1.4rem;background:#19191c;border:1px solid #69686a;box-shadow:5px 5px 0 var(--pink)}
-.ppp-flyer-content>p{padding:clamp(1rem,3vw,1.6rem);margin:0}
+.ppp-social-flyer{width:100%;margin-block:clamp(2rem,5vw,4rem)}
+.ppp-flyer-content{background:#19191c;border-block:1px solid #69686a;box-shadow:0 5px 0 var(--pink)}
+#ppp-flyer-title{padding:clamp(1.4rem,5vw,3.5rem) max(1.25rem,calc((100% - 1140px)/2));margin:0;color:var(--lime);font-size:clamp(2.5rem,7.5vw,6.5rem);line-height:.9;padding-bottom:.5rem;overflow-wrap:anywhere}
+.ppp-flyer-content>p{padding:clamp(1rem,3vw,1.6rem) max(1.25rem,calc((100% - 1140px)/2));margin:0}
 .ppp-flyer-tabs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .ppp-flyer-tabs li{min-width:0;perspective:420px;background:#242427}
 .ppp-flyer-tab{min-height:7.8rem;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:.55rem;padding:clamp(.85rem,2.4vw,1.45rem) 1rem;background:var(--lime);color:var(--ink);font:800 clamp(1.3rem,3vw,2rem)/1.02 var(--display);text-decoration:none;border-top:2px dashed var(--ink);transform-origin:top center}
@@ -116,7 +112,7 @@
 @media(prefers-reduced-motion:no-preference){
   .ppp-flyer-tab:active{transform:rotateX(-13deg) translateY(2px)}
   .ppp-flyer-tab.is-tearing{animation:ppp-flyer-tear .33s ease-out}
-  @keyframes ppp-flyer-tear{0%,100%{transform:none;opacity:1}55%{transform:rotateX(-34deg) translateY(8px) rotate(1.5deg);opacity:.77}}
+  @keyframes ppp-flyer-tear{from{transform:none;opacity:1}to{transform:rotateX(-42deg) translateY(10px) rotate(1.5deg);opacity:.62}}
 }
 </style>
 </head>
@@ -254,6 +250,18 @@
     <p>Fancy helping out on the day? Got an idea for the next Palooza? Get in touch.</p>
     <a class="button" href="/contact/">Contact us</a>
   </section>
+  <section class="ppp-social-flyer" id="follow-ppp" aria-labelledby="ppp-flyer-title">
+      <div class="ppp-flyer-content">
+        <h2 id="ppp-flyer-title">Follow Pop Punk Palooza</h2>
+        <p>Pick a platform and give us a follow. Fancy being extra awesome? Follow us on all three.</p>
+        <ul class="ppp-flyer-tabs">
+          <li><a class="ppp-flyer-tab" href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M60 15 105 60 60 105 15 60Z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/></svg><span>Follow on Instagram</span><span class="ppp-flyer-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="ppp-flyer-tab" href="https://www.facebook.com/poppunkpaloozauk" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M70 6 22 65H55L43 115 100 49H67L83 6Z" fill="currentColor"/></svg><span>Follow on Facebook</span><span class="ppp-flyer-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="ppp-flyer-tab" href="https://www.tiktok.com/@pop.punk.palooza" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M30 94C16 94 7 85 7 73s9-22 22-23c5-15 17-24 32-24 16 0 28 9 33 22 13 1 22 10 22 23 0 14-10 23-25 23Z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/></svg><span>Follow on TikTok</span><span class="ppp-flyer-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+        <p class="ppp-flyer-quip">Take one. Take three. We’re not the flyer police.</p>
+      </div>
+  </section>
   <section class="wrap section" id="faq" aria-labelledby="faq-heading">
     <h2 id="faq-heading">FAQs</h2>
     <details>
@@ -287,20 +295,7 @@
       <p>If you fancy helping on the day or have an idea for Palooza, <a href="/contact/">get in touch</a>.</p>
     </details>
   </section>
-  <section class="wrap ppp-social-flyer" aria-label="Follow Pop Punk Palooza">
-    <details id="follow-ppp">
-      <summary class="button ppp-flyer-trigger"><span>Follow Pop Punk Palooza</span><span class="ppp-flyer-toggle" aria-hidden="true"></span></summary>
-      <div class="ppp-flyer-content">
-        <p>Pick a platform and give us a follow. Fancy being extra awesome? Follow us on all three.</p>
-        <ul class="ppp-flyer-tabs">
-          <li><a class="ppp-flyer-tab" href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M60 15 105 60 60 105 15 60Z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/></svg><span>Follow on Instagram</span><span class="ppp-flyer-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a class="ppp-flyer-tab" href="https://www.facebook.com/poppunkpaloozauk" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M70 6 22 65H55L43 115 100 49H67L83 6Z" fill="currentColor"/></svg><span>Follow on Facebook</span><span class="ppp-flyer-arrow" aria-hidden="true">↗</span></a></li>
-          <li><a class="ppp-flyer-tab" href="https://www.tiktok.com/@pop.punk.palooza" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path d="M30 94C16 94 7 85 7 73s9-22 22-23c5-15 17-24 32-24 16 0 28 9 33 22 13 1 22 10 22 23 0 14-10 23-25 23Z" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/></svg><span>Follow on TikTok</span><span class="ppp-flyer-arrow" aria-hidden="true">↗</span></a></li>
-        </ul>
-        <p class="ppp-flyer-quip">Take one. Take three. We’re not the flyer police.</p>
-      </div>
-    </details>
-  </section>
+
 </main>
 <footer class="site-footer"><div class="wrap footer"><a href="#top" class="brand" aria-label="Pop Punk Palooza, back to top">POP PUNK<span>PALOOZA</span></a><p class="footer-location">Southampton, UK</p><div class="footer-socials"><a class="footer-social" href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="footer-social" href="https://www.facebook.com/poppunkpaloozauk" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M14 21v-8h2.75l.42-3H14V8.1c0-.87.24-1.46 1.5-1.46H17V4.02A20 20 0 0 0 14.76 4C12.54 4 11 5.36 11 7.86V10H8.5v3H11v8z"/></svg></a><a class="footer-social" href="https://www.tiktok.com/@pop.punk.palooza" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on TikTok"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.6 2a4.7 4.7 0 0 0 4.7 4.7v3.4a8.1 8.1 0 0 1-4.7-1.5v7.1a6.3 6.3 0 1 1-6.3-6.3c.4 0 .8.04 1.2.12V13a2.9 2.9 0 1 0 1.7 2.65V2z"/></svg></a></div></div></footer>
 <script>
@@ -388,13 +383,37 @@
   const flyer = document.querySelector('.ppp-social-flyer');
   if (!flyer) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  flyer.querySelectorAll('.ppp-flyer-tab').forEach(link => {
-    link.addEventListener('animationend', () => link.classList.remove('is-tearing'));
-    link.addEventListener('click', () => {
-      if (reduce.matches) return;
+  let pending = false;
+  flyer.addEventListener('click', event => {
+    const link = event.target.closest('.ppp-flyer-tab');
+    if (!link || event.defaultPrevented || reduce.matches || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (pending) return;
+    pending = true;
+    let done = false;
+    let timer;
+    function finish() {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      link.removeEventListener('animationend', onEnd);
       link.classList.remove('is-tearing');
-      requestAnimationFrame(() => link.classList.add('is-tearing'));
-    });
+      pending = false;
+      const tab = window.open('about:blank', '_blank');
+      if (tab) {
+        tab.opener = null;
+        tab.location.replace(link.href);
+      } else {
+        window.location.assign(link.href);
+      }
+    }
+    function onEnd(event) {
+      if (event.target === link && event.animationName === 'ppp-flyer-tear') finish();
+    }
+    link.addEventListener('animationend', onEnd);
+    link.classList.add('is-tearing');
+    timer = setTimeout(finish, 420);
   });
 })();
 </script>
