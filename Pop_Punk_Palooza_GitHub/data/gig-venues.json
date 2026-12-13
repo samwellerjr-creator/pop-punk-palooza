@@ -8226,12 +8226,18 @@
           "url": "https://www.theunderworldcamden.co.uk/privacy-policy/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theunderworldcamden.co.uk/production/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Underworld Camden London",
       "capacity": 500,
-      "capacitySource": "https://www.theunderworldcamden.co.uk/about/",
-      "capacityNote": "Operator confirms 500 capacity; confirm show-specific allocation.",
+      "capacitySource": "https://www.theunderworldcamden.co.uk/production/",
+      "capacityNote": "The production page gives an upper limit of 500 and separate stage-access dressing rooms. The operator’s About page specifies standing only. Use the tech page for advancing, not as a band application.",
       "county": "Greater London",
       "nation": "England",
       "tourEvidence": [
@@ -8355,6 +8361,24 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.theunderworldcamden.co.uk/production/",
+        "status": "operator-production",
+        "note": "The production page gives an upper limit of 500 and separate stage-access dressing rooms. The operator’s About page specifies standing only. Use the tech page for advancing, not as a band application.",
+        "checkedOn": "2026-12-13"
+      },
+      "capacityPrevious": {
+        "capacity": 500,
+        "capacitySource": "https://www.theunderworldcamden.co.uk/about/",
+        "capacityNote": "Operator confirms 500 capacity; confirm show-specific allocation."
+      },
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.theunderworldcamden.co.uk/production/",
+        "status": "confirmed-standing",
+        "note": "The production page gives an upper limit of 500 and separate stage-access dressing rooms. The operator’s About page specifies standing only. Use the tech page for advancing, not as a band application.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -8464,6 +8488,12 @@
         {
           "kind": "promoter",
           "url": "https://www.universe.com/events/calling-all-captains-tickets-B1J965",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/new-cross-inn",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
         }
@@ -8599,7 +8629,7 @@
           "kind": "conditional-band-enquiry",
           "label": "Band submissions instructions",
           "url": "https://www.newcrossinn.com/contact/",
-          "conditions": "The venue publishes instructions for representatives: include band name, current socials and a recording link, preferably Bandcamp or YouTube."
+          "conditions": "Send band name, current socials and a listening link; fit with the bill matters."
         },
         "statedPolicy": {
           "sources": [
@@ -8609,6 +8639,10 @@
             },
             {
               "url": "https://www.newcrossinn.com/about/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/new-cross-inn",
               "checkedOn": "2026-12-13"
             }
           ],
@@ -8633,7 +8667,13 @@
           "replacedOn": "2026-12-13"
         }
       ],
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/new-cross-inn",
+        "status": "conditional-support",
+        "note": "Fair Play profile describes support slots chosen to fit larger or touring acts and asks for the band name, socials and a listening link. The venue's own contact page also invites band pitches; use that route where addresses differ.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-signature-brew-haggerston",
@@ -9589,6 +9629,12 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegarage.london/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Garage London",
@@ -9647,7 +9693,37 @@
       ],
       "capacity": 600,
       "capacitySource": "https://www.thegarage.london/hire/",
-      "capacityNote": "Operator gives 600 for the main room; The Grace is a separate bookable space."
+      "capacityNote": "Operator gives 600 for the main room; The Grace is a separate bookable space.",
+      "nationalBandResearch": {
+        "url": "https://www.thegarage.london/hire/",
+        "status": "operator-hire",
+        "note": "The 600-capacity main room is offered to local and national promoters for public music events with house PA, lights and dressing room. This hire figure is not explicitly a standing layout or an artist-origin policy.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.thegarage.london/hire/",
+          "conditions": "Concert hire offered to local and national promoters. Does not establish artist preference."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thegarage.london/hire/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-black-heart",
@@ -9709,6 +9785,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ourblackheart.com/info",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Black Heart London",
@@ -9800,7 +9882,37 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.ourblackheart.com/info",
+        "status": "operator-event-enquiry",
+        "note": "Venue lists a dedicated event-booking contact and an 18+ policy. Public information does not specify whether unsolicited support pitches are welcome.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "event-enquiry",
+          "url": "https://www.ourblackheart.com/info",
+          "conditions": "Dedicated event contact; no stated open support policy."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ourblackheart.com/info",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-lexington",
@@ -9839,6 +9951,12 @@
           "url": "https://thelexington.co.uk/events.php",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://shop.thelexington.co.uk/bookings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Lexington London",
@@ -9908,18 +10026,21 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Live-room hire enquiry",
-          "url": "https://www.thelexington.co.uk/",
-          "conditions": "Contact the venue for hire details and availability. This is a room-hire route, not confirmation of direct artist submissions."
+          "url": "https://shop.thelexington.co.uk/bookings/",
+          "kind": "direct-band-enquiry",
+          "conditions": "Use the dedicated upstairs band route; 18+ venue."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.thelexington.co.uk/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://shop.thelexington.co.uk/bookings/",
               "checkedOn": "2026-12-13"
             }
           ],
@@ -9931,6 +10052,12 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
+        "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://shop.thelexington.co.uk/bookings/",
+        "status": "direct-band-enquiry",
+        "note": "The operator explicitly invites bands to enquire about playing upstairs, separately from party bookings and room hire. The page states an 18+ policy and links its tech pack.",
         "checkedOn": "2026-12-13"
       }
     },
@@ -18793,6 +18920,12 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://bugbearbookings.com/dublin-castle/",
+        "status": "promoter-programme",
+        "note": "Bugbear’s own December programme confirms it still puts independent bands on at the Dublin Castle. The licensed room limit and application route stay separate.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -18843,6 +18976,12 @@
           "url": "https://www.barflycamden.com/whats-on/event-info-hot-vox-presents-concrete-forest-the-listening-board-more-tba",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hotvox.co.uk/event/103911/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Camden Assembly London UK",
@@ -18935,6 +19074,12 @@
         "url": "https://www.barflycamden.com/about",
         "checkedOn": "2026-12-13",
         "note": "Former Camden Assembly restored its Barfly name at the same Chalk Farm Road address; keep stable ID and path."
+      },
+      "nationalBandResearch": {
+        "url": "https://hotvox.co.uk/event/103911/",
+        "status": "promoter-bill",
+        "note": "HOT VOX’s original-music bill includes East London punk band The Neversheds. Historical Camden Assembly booking evidence, not proof of current branding or of an open slot.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -18969,6 +19114,12 @@
           "kind": "venue",
           "url": "https://www.thegrace.london/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegrace.london/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Grace London UK",
@@ -18988,7 +19139,37 @@
       "sourceVerification": "unverified",
       "capacity": 150,
       "capacitySource": "https://www.thegarage.london/hire/",
-      "capacityNote": "Operator gives 150 for The Grace, separate from The Garage’s main room."
+      "capacityNote": "Operator gives 150 for The Grace, separate from The Garage’s main room.",
+      "nationalBandResearch": {
+        "url": "https://www.thegrace.london/hire/",
+        "status": "operator-hire",
+        "note": "The Grace offers hire for gigs and other events. The public form is for putting a show on and does not establish an unsolicited support route or validate a standing capacity.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.thegrace.london/hire/",
+          "conditions": "For putting on your own show; no open support application established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thegrace.london/hire/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-old-queen-s-head",
@@ -19081,6 +19262,12 @@
           "url": "https://www.ticketfairy.com/events-in-london--england--gb/amersham-arms?locale=en",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://amershamarms.co.uk/event-dates",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Amersham Arms London UK",
@@ -19150,7 +19337,13 @@
           "replacedOn": "2026-12-13"
         }
       ],
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "url": "https://amershamarms.co.uk/event-dates",
+        "status": "operator-programme",
+        "note": "The venue’s calendar documents The Ondines headlining 24 October 2026, useful historical band-programming evidence. No fixed band intake policy or operator standing limit established by this calendar.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-100-club",
@@ -19334,6 +19527,12 @@
           "url": "https://www.thewaterratsvenue.london/listings/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thewaterratsvenue.london/tech-spec/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Water Rats London UK",
@@ -19412,6 +19611,12 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published booking/hire routes and programme evidence; this label is not a promise of any arrangement for applicants."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thewaterratsvenue.london/tech-spec/",
+        "status": "operator-technical",
+        "note": "Operator tech spec confirms 200 standing and a 6.5 × 3.5 m stage with front corners cut away. Backline is listed as subject to change; do not infer stage fit or a booked date.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -19583,6 +19788,12 @@
           "url": "https://www.badvibrations.co.uk/about",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.shacklewellarms.com/info",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Shacklewell Arms London UK",
@@ -19635,6 +19846,12 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
+        "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.shacklewellarms.com/info",
+        "status": "operator-access",
+        "note": "Operator reports step-free entry to the bar with a small step on the way to the gig room. This is visitor access, not a verified stage or load-in route.",
         "checkedOn": "2026-12-13"
       }
     },
@@ -19802,6 +20019,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sebrightarms.com/sebright-arms-private-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Sebright Arms London UK",
@@ -19853,9 +20076,27 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 120,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-      "capacityNote": "MU published capacity; layout may vary."
+      "capacity": 150,
+      "capacitySource": "https://www.sebrightarms.com/sebright-arms-private-hire",
+      "capacityNote": "The operator explicitly lists 150 standing for the basement Live Room with a private bar and fitted sound and lights. This supersedes the previous 120 figure for that room, not for the building.",
+      "nationalBandResearch": {
+        "url": "https://www.sebrightarms.com/sebright-arms-private-hire",
+        "status": "operator-standing",
+        "note": "The operator explicitly lists 150 standing for the basement Live Room with a private bar and fitted sound and lights. This supersedes the previous 120 figure for that room, not for the building.",
+        "checkedOn": "2026-12-13"
+      },
+      "capacityPrevious": {
+        "capacity": 120,
+        "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
+        "capacityNote": "MU published capacity; layout may vary."
+      },
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.sebrightarms.com/sebright-arms-private-hire",
+        "status": "confirmed-standing",
+        "note": "The operator explicitly lists 150 standing for the basement Live Room with a private bar and fitted sound and lights. This supersedes the previous 120 figure for that room, not for the building.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-paper-dress-vintage",
@@ -19899,6 +20140,12 @@
           "url": "https://paperdressvintage.co.uk/by-night",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://paperdressvintage.co.uk/faqs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Paper Dress Vintage London UK",
@@ -19939,10 +20186,10 @@
         "bookingModel": "mixed",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "open-mic-only",
+          "kind": "conditional-band-enquiry",
           "label": "Noteworthy sign-up / general venue booking",
-          "url": "https://paperdressvintage.co.uk/noteworthy",
-          "conditions": "The venue’s Noteworthy event takes sign-ups and welcomes full bands; that is an open mic route, not a confirmed route for advertised gig slots. Use the venue pack for general event booking."
+          "url": "https://paperdressvintage.co.uk/faqs",
+          "conditions": "Send streaming links and band details; most bills are booked by external promoters."
         },
         "statedPolicy": {
           "sources": [
@@ -19952,6 +20199,10 @@
             },
             {
               "url": "https://paperdressvintage.co.uk/noteworthy",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://paperdressvintage.co.uk/faqs",
               "checkedOn": "2026-12-13"
             }
           ],
@@ -19965,6 +20216,12 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published booking/hire routes and programme evidence; this label is not a promise of any arrangement for applicants."
+      },
+      "nationalBandResearch": {
+        "url": "https://paperdressvintage.co.uk/faqs",
+        "status": "conditional-band-enquiry",
+        "note": "The venue invites music links and band details, but says most dates are externally programmed and only a small number are in-house. Its standing-only room description does not state a numerical limit.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -19973,13 +20230,26 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.jaguarshoes.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        }
+      ],
       "ticketSearch": "The Victoria London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Victoria%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.jaguarshoes.com/",
+        "status": "operator-identity",
+        "note": "Operator identifies The Victoria in Dalston as an active grassroots music venue, distinct from the group's other East London pubs. No explicit standing number or unsolicited band route on this page.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-moth-club",
@@ -20012,6 +20282,12 @@
           "url": "https://mothclub.co.uk/contact/1000",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mothclub.co.uk/Save-MOTH-Club",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Moth Club London UK",
@@ -20073,7 +20349,13 @@
       "capacity": 300,
       "capacityStatus": "confirmed-standing",
       "capacityNote": "Operator confirms 300 standing, 150 seated in the live hall.",
-      "capacitySource": "https://mothclub.co.uk/Private-Hire"
+      "capacitySource": "https://mothclub.co.uk/Private-Hire",
+      "nationalBandResearch": {
+        "url": "https://mothclub.co.uk/Save-MOTH-Club",
+        "status": "operator-status",
+        "note": "Operator says it is trading normally despite concern about nearby planning applications. Listed as open, with the operator's statement dated 24 September 2026; current planning outcome not separately verified.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-waiting-room",
@@ -20099,6 +20381,12 @@
           "url": "https://www.concertarchives.org/bands/downcast",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thewaitingroomn16.com/waitingroomtech2025.pdf#page=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Waiting Room London UK",
@@ -20129,6 +20417,40 @@
         "url": "https://www.concertarchives.org/bands/downcast",
         "note": "Downcast listed in tour history at this venue (2026-06-12); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thewaitingroomn16.com/waitingroomtech2025.pdf#page=1",
+        "status": "operator-technical",
+        "note": "Venue pack states a 4.8 × 2.2 m stage and lists house drums and amps. The document gives capacity of 120 without confirming standing, so retain the gap for standing and verify fit before pitching a seven-piece.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.thewaitingroomn16.com/about.php",
+          "conditions": "Independent promoters programme gigs and there is a dedicated live-hire enquiry."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thewaitingroomn16.com/about.php",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.thewaitingroomn16.com/waitingroomtech2025.pdf#page=1",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -20286,6 +20608,12 @@
           "url": "https://thegeorgetavern.london/venue",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegeorgetavern.london/contact-us",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The George Tavern London UK",
@@ -20366,7 +20694,13 @@
       "capacity": 150,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacityNote": "Unconfirmed standing estimate. Specialist standing estimate matches the operator's 150 venue-wide figure; the operator does not label the figure as standing.",
-      "capacitySource": "https://gigxchange.app/gigs/venues/london/george-tavern-stepney"
+      "capacitySource": "https://gigxchange.app/gigs/venues/london/george-tavern-stepney",
+      "nationalBandResearch": {
+        "url": "https://thegeorgetavern.london/contact-us",
+        "status": "operator-event-enquiry",
+        "note": "Operator’s contact page confirms an event and venue enquiry route at the Stepney address. Use the separate Playing or hiring page to distinguish showcase pitches from room hire.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-windmill",
@@ -20453,13 +20787,13 @@
         "preferredGenresOrTypes": [
           "genre-matched bills"
         ],
-        "bookingModel": "mixed",
+        "bookingModel": "in-house-booking",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
           "kind": "conditional-band-enquiry",
           "label": "Demo email on Band Info page",
           "url": "https://www.windmillbrixton.co.uk/band-info",
-          "conditions": "Email listening links, a brief bio and upcoming dates. No attachments or EPKs. The venue says it replies only if it has a gig to offer."
+          "conditions": "Provide listening and social links, brief background and dates; no attachments, including EPKs."
         },
         "statedPolicy": {
           "sources": [
@@ -20478,6 +20812,12 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published booking/hire routes and programme evidence; this label is not a promise of any arrangement for applicants."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.windmillbrixton.co.uk/band-info",
+        "status": "conditional-band-enquiry",
+        "note": "The venue publishes a links-only gig pitch, no attachments or EPKs. It lists house drums without breakables, amps and stage measurements; verify usable width for a large lineup.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -59867,7 +60207,7 @@
           "kind": "conditional-band-enquiry",
           "label": "Band questionnaire by email",
           "url": "https://www.thefiddlerselbow.co.uk/bandapplicationform/play-at-the-fiddlers-elbow-wn686",
-          "conditions": "Email the completed questionnaire. It asks for preferred dates, genre and home town, requires adult performers, and asks whether you can bring at least 15 people."
+          "conditions": "Read published show terms: at least 15 attendees attributed to your act, 18+, and no London gig within two weeks either side."
         },
         "statedPolicy": {
           "sources": [
@@ -59890,6 +60230,12 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published booking/hire routes and programme evidence; this label is not a promise of any arrangement for applicants."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thefiddlerselbow.co.uk/bandapplicationform/gig-terms-and-conditions-gnal8",
+        "status": "conditional-band-enquiry",
+        "note": "Terms require at least 15 attendees attributed to the act, 18+ performers and audience, and no London gigs two weeks either side. House kit and amps listed; artists bring drum breakables.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -59981,6 +60327,12 @@
           "url": "https://wegottickets.com/location/24858",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hopeandanchor.info/developers/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Hope And Anchor London UK",
@@ -60075,7 +60427,13 @@
       "capacity": 80,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacityNote": "Unconfirmed standing estimate. Specialist lists 80 standing. Scope is basement live room, not the separate upstairs theatre.",
-      "capacitySource": "https://gigxchange.app/gigs/venues/london/the-hope-and-anchor"
+      "capacitySource": "https://gigxchange.app/gigs/venues/london/the-hope-and-anchor",
+      "nationalBandResearch": {
+        "url": "https://hopeandanchor.info/developers/",
+        "status": "operator-discovery-feed",
+        "note": "Venue documents a public JSON feed with event dates, booking links and cancellation status. A useful monitored source; endpoint performance and individual events not tested in this pass.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "london-the-jago",
