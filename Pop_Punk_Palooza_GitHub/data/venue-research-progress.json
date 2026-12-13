@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "in-progress; 59 distinct venues tested over three passes; tour review and scheduled publishing verification pending"
+        "status": "in-progress; 79 distinct venues tested over four passes; candidate review and scheduled publishing verification pending"
       },
       {
         "id": "P14",
@@ -13759,6 +13759,189 @@
           "Possible profile refinements: Garage Attic, Crane at Prospect Building and FY2 if operator confirms."
         ],
         "notes": "Third non-publishing pass. 59 distinct registry venues tested overall. Calling All Captains tour reconciliation packaged as one review group; no gig cards or schedule changes."
+      },
+      {
+        "id": "discovery-79",
+        "date": "2026-12-13",
+        "area": "Leeds, Manchester, Nottingham and Sheffield original-gig discovery",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "sourceCounts": {
+          "registryRecordsReviewed": 20,
+          "newCandidates": 8,
+          "unresolvedSearchLeads": 2
+        },
+        "reviews": [
+          {
+            "venueId": "leeds-brudenell-social-club",
+            "url": "https://www.brudenellsocialclub.co.uk/whats-on/back-back-festival-2027/",
+            "checkedOn": "2026-12-13",
+            "status": "editorial-hold",
+            "note": "23 Jan mixed noise rock, power pop, folk and post-punk bill; not a clear genre match."
+          },
+          {
+            "venueId": "leeds-hyde-park-book-club",
+            "url": "https://www.hydeparkbookclub.co.uk/new-events-3",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Spite House surfaced in calendar; confirm Leeds room/date and bill before adding. Exclude cover-only Caught In The Middle launch."
+          },
+          {
+            "venueId": "leeds-belgrave-music-hall",
+            "url": "https://www.belgravemusichall.com/events/",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Official upcoming calendar found; no qualifying dated original bill verified in sample."
+          },
+          {
+            "venueId": "leeds-wharf-chambers",
+            "url": "https://www.dirtyotter.co.uk/",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Official promoter explicitly covers emo/punk/screamo; Feb 11 Wharf lead needs individual bill and ticket check."
+          },
+          {
+            "venueId": "leeds-oporto",
+            "url": "https://www.fatsoma.com/e/2j1kuar7/aerial-salad",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "Aerial Salad 2 Feb in Leeds corroborated by Jumbo/Crash; doors 19:30.",
+            "eventDate": "2027-02-02"
+          },
+          {
+            "venueId": "manchester-gullivers",
+            "url": "https://www.twickets.live/en/event/2115247427203112960",
+            "checkedOn": "2026-12-13",
+            "status": "retry",
+            "note": "happydaze 4 Mar indicated by resale and aggregators; need original seller/artist listing. 6 Mar Southampton already live.",
+            "eventDate": "2027-03-04"
+          },
+          {
+            "venueId": "manchester-rebellion",
+            "url": "https://www.rebellion.club/event/aerial-salad/",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "Moving North album release party, 5 Feb. Official venue says 18:00, not aggregator's 19:00; support TBA.",
+            "eventDate": "2027-02-05"
+          },
+          {
+            "venueId": "manchester-the-star-garter",
+            "url": "https://www.starandgarter.co.uk/",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Official programme surfaced Punk for Pam; retain as adjacent traditional punk, not a leading pop-punk pick."
+          },
+          {
+            "venueId": "manchester-the-deaf-institute",
+            "url": "https://www.thedeafinstitute.co.uk/event/mattstagraham/",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "Pop-punk original show with primary ticket links; 15 Dec Tuesday. Recheck status early in nightly sweep.",
+            "eventDate": "2026-12-15"
+          },
+          {
+            "venueId": "manchester-yes",
+            "url": "https://www.gigantic.com/the-reds-pinks-purples-tickets/manchester-yes-the-pink-room/2027-03-16-19-30",
+            "checkedOn": "2026-12-13",
+            "status": "conflict",
+            "note": "A live original ticket listing puts another act in the same Pink Room on 16 Mar. Slowly Slowly appears only in aggregators checked; hold until venue or original seller reconciles.",
+            "eventDate": "2027-03-16"
+          },
+          {
+            "venueId": "nottingham-rock-city",
+            "url": "https://rock-city.co.uk/gig-guide/",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Official guide read; Bowling for Soup result is a 2018 archive, not a 2027 listing."
+          },
+          {
+            "venueId": "nottingham-rescue-rooms",
+            "url": "https://www.shonenknife.net/live.html",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "Artist and venue announcement agree on Nottingham on 4 Jun. The Meffs 6 Mar venue page retained as separate adjacent punk lead.",
+            "eventDate": "2027-06-04"
+          },
+          {
+            "venueId": "nottingham-the-bodega",
+            "url": "https://www.bodeganottingham.com/gigs/matt-embree-vinnie-caruana/",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "12 Jan official date. Adjacent punk/emo acoustic songwriter bill; do not imply full-band sets.",
+            "eventDate": "2027-01-12"
+          },
+          {
+            "venueId": "nottingham-metronome",
+            "url": "https://metronome.uk.com/whats-on-nottingham/",
+            "checkedOn": "2026-12-13",
+            "status": "editorial-hold",
+            "note": "Ruts DC 7 Apr primary seller verified; roots punk/reggae, not core. Reject The Specials Ltd tribute."
+          },
+          {
+            "venueId": "nottingham-the-grove",
+            "url": "https://thegrovenotts.co.uk/events",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Official calendar offers genre grouping; reviews found original adjacent acts but no individual in-scope date confirmed."
+          },
+          {
+            "venueId": "sheffield-corporation",
+            "url": "https://www.corporation.org.uk/event/shelf-lives/",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "30 Apr bill includes Guildford pop-punk opener Riot Weekend; preserve its credit in card. Exclude separately ticketed tribute Emo Festival.",
+            "eventDate": "2027-04-30"
+          },
+          {
+            "venueId": "sheffield-sidney-matilda",
+            "url": "https://www.sidneyandmatilda.com/events/my-rushmore",
+            "checkedOn": "2026-12-13",
+            "status": "candidate",
+            "note": "Glasgow emo act My Rushmore with Gegenpress and Mothers Day in Basement; different same-day show is not a duplicate.",
+            "eventDate": "2027-01-29"
+          },
+          {
+            "venueId": "sheffield-yellow-arch",
+            "url": "https://www.yellowarch.com/event/the-cloverhearts/",
+            "checkedOn": "2026-12-13",
+            "status": "editorial-hold",
+            "note": "Venue describes Celtic punk with a skate-punk influence; confirm exact date on ticket link and judge genre fit separately."
+          },
+          {
+            "venueId": "sheffield-the-washington",
+            "url": "https://thewashington.pub/events",
+            "checkedOn": "2026-12-13",
+            "status": "calendar",
+            "note": "Venue event page found; no dated qualifying act verified from accessible results, not evidence of no gigs."
+          },
+          {
+            "venueId": "sheffield-the-hallamshire-hotel",
+            "url": "https://leadmill.co.uk/event/bex-hallamshire-hotel/",
+            "checkedOn": "2026-12-13",
+            "status": "editorial-hold",
+            "note": "Promoter confirms BEX 15 Feb; adjacent alt/punk rather than unqualified pop-punk. Separate Jan 9 Skiddle bill is noise/doom/outsider punk.",
+            "eventDate": "2027-02-15"
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "pending": [
+          "Slowly Slowly, Manchester 16 Mar: Songkick says YES Pink Room but Gigantic lists The Reds, Pinks & Purples in the exact room and date. No direct Slowly Slowly ticket found; verify moved room/date or venue corroboration before publication.",
+          "happydaze, Manchester 4 Mar: original seller or artist evidence needed; do not use resale as primary ticketing.",
+          "Next 9pm check: start with MattstaGraham on 15 Dec, recheck all seven other candidates and keep artist/ticket/room evidence. Aerial Salad Southampton 8 Feb is already in the South Coast guide but not the national snapshot; reconcile independently."
+        ],
+        "notes": "Non-publishing discovery pass. Both Gig Finder snapshots checked for duplicate artist/room/date. Three new Aerial Salad stops tracked individually; Southampton was not added again. No guide, schedule or outreach changes."
       }
     ],
     "previousQueue": {
@@ -13964,6 +14147,87 @@
           "guidesToCompare": [
             "national"
           ]
+        },
+        {
+          "venueId": "leeds-oporto",
+          "event": "Aerial Salad",
+          "date": "2027-02-02",
+          "classification": "Hook-driven Manchester punk; official seller + Jumbo/Crash.",
+          "source": "https://www.fatsoma.com/e/2j1kuar7/aerial-salad",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "brighton-and-hove-dust",
+          "event": "Aerial Salad",
+          "date": "2027-02-03",
+          "classification": "Independent punk tour; official ticket event, not 8 Feb Joiners.",
+          "source": "https://www.gigantic.com/aerial-salad-tickets/brighton-dust/2027-02-03-19-00",
+          "guidesToCompare": [
+            "national",
+            "south-coast"
+          ]
+        },
+        {
+          "venueId": "manchester-rebellion",
+          "event": "Aerial Salad",
+          "date": "2027-02-05",
+          "classification": "Moving North album release party; venue lists 18:00.",
+          "source": "https://www.rebellion.club/event/aerial-salad/",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "manchester-the-deaf-institute",
+          "event": "MattstaGraham",
+          "date": "2026-12-15",
+          "classification": "Urgent dated original pop-punk, venue corroborates; confirm The Lodge with seller before naming the room.",
+          "source": "https://www.fatsoma.com/e/i60dmd2r/mattstagraham",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "nottingham-rescue-rooms",
+          "event": "Shonen Knife",
+          "date": "2027-06-04",
+          "classification": "Pop-punk; official artist and venue announcement corroborate.",
+          "source": "https://www.gigantic.com/shonen-knife-tickets/nottingham-rescue-rooms/2027-06-04-18-30",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "nottingham-the-bodega",
+          "event": "Matt Embree & Vinnie Caruana",
+          "date": "2027-01-12",
+          "classification": "Acoustic songwriter bill with emo/punk history; flag as adjacent.",
+          "source": "https://www.bodeganottingham.com/gigs/matt-embree-vinnie-caruana/",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "sheffield-corporation",
+          "event": "Shelf Lives + Be N!ce + Riot Weekend",
+          "date": "2027-04-30",
+          "classification": "Women Plus in Music showcase; Riot Weekend is the pop-punk opener, not headliner.",
+          "source": "https://www.corporation.org.uk/event/shelf-lives/",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "sheffield-sidney-matilda",
+          "event": "My Rushmore + Gegenpress + Mothers Day",
+          "date": "2027-01-29",
+          "classification": "DIY emo/post-hardcore in the Basement; Fatsoma 2qacvl54.",
+          "source": "https://www.sidneyandmatilda.com/events/my-rushmore",
+          "guidesToCompare": [
+            "national"
+          ]
         }
       ],
       "workflow": {
@@ -14037,6 +14301,14 @@
         "eventSpecificTourDates": 8,
         "directTicketRetry": 1,
         "controlCardsMatched": 11,
+        "publishingChanged": false
+      },
+      "fourthPass": {
+        "date": "2026-12-13",
+        "recordsChecked": 20,
+        "distinctVenuesAcrossFourPasses": 79,
+        "newCandidates": 8,
+        "unresolvedSearchLeads": 2,
         "publishingChanged": false
       }
     },
