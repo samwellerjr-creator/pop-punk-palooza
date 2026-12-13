@@ -19,6 +19,15 @@
 <meta property="og:image:alt" content="Pop Punk Palooza over a black-and-white live gig photo">
 <meta name="twitter:card" content="summary_large_image">
 <style>
+.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.contact-grid>section{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.contact-grid #contact-email{overflow-wrap:anywhere}
+.contact-grid .contact-card-action{margin-top:auto;position:relative}
+.contact-grid #copy-status{position:absolute;top:100%;left:0;width:max-content;max-width:calc(100vw - 3rem);margin:.35rem 0 0;font-size:.875rem}
+.contact-submission-guide{padding-left:1.2em;margin:0 0 1rem;max-width:75ch}
+.contact-submission-guide li+li{margin-top:.65rem}
+@media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
+
 .contact-submission{margin-block:clamp(1.75rem,5vw,3.5rem);padding:clamp(1.25rem,4vw,2.25rem);border:1px solid #565659;border-top:4px solid var(--pink);background:#19191c;scroll-margin-top:1.25rem}
 .contact-submission h2{font-size:clamp(2rem,4.5vw,3.6rem);line-height:1;margin-bottom:.85rem}
 .contact-submission summary{cursor:pointer;width:fit-content;max-width:100%;background:var(--lime);color:var(--ink);padding:.75rem 1rem;font:700 .91rem/1.4 var(--mono);box-shadow:4px 4px 0 var(--pink)}
@@ -44,28 +53,25 @@
       <h2 id="general">GENERAL ENQUIRIES</h2>
       <p>Got a question about the all-dayer, volunteering or the Dreamflight fundraiser? Drop us an email and tell us how you’d like to get involved.</p>
       <p id="contact-email"><a href="mailto:info@poppunkpalooza.co.uk">info@poppunkpalooza.co.uk</a></p>
-      <button class="button" type="button" id="copy-email" hidden>Copy email address</button>
-      <p id="copy-status" role="status"></p>
+      <div class="contact-card-action">
+        <button class="button" type="button" id="copy-email" hidden>Copy email address</button>
+        <p id="copy-status" role="status"></p>
+      </div>
     </section>
     <section aria-labelledby="bands">
       <h2 id="bands">BAND APPLICATIONS</h2>
       <p>Fancy playing Pop Punk Palooza? Tell us your band’s name, where you’re based and which track we should listen to first.</p>
-      <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdcTWkUsluZQicJdTWAdeQ-EzkwZTRHAE2u-erjKvR9YJbs5Q/viewform" target="_blank" rel="noopener noreferrer">Apply to play</a>
-    </section>
-    <section aria-labelledby="gig-submissions">
-      <h2 id="gig-submissions">GOT A GIG FOR THE GUIDE?</h2>
-      <p>Send us the date, venue, town, full line-up and a ticket link or official flyer. Free-entry and pay-on-the-door gigs are welcome too. If there’s a published door price, include that as well.</p>
-      <a class="button" href="#send-an-update">Send a gig listing</a>
-    </section>
-    <section aria-labelledby="news-submissions">
-      <h2 id="news-submissions">NEWS &amp; PLAYLIST</h2>
-      <p>Got a new release or something the UK pop-punk scene should hear about? Send us your band name, a music link, the release or announcement date and links to any artwork or video you’d like us to use. Please include the artwork credit if you have it.</p>
-      <a class="button" href="#send-an-update">Send us your news</a>
+      <div class="contact-card-action"><a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSdcTWkUsluZQicJdTWAdeQ-EzkwZTRHAE2u-erjKvR9YJbs5Q/viewform" target="_blank" rel="noopener noreferrer">Apply to play</a></div>
     </section>
   </div>
   <section class="contact-submission" id="send-an-update" aria-labelledby="contact-submission-title">
     <h2 id="contact-submission-title">SEND US A GIG OR RELEASE</h2>
-    <p>Use the same form for a gig listing, a release or a playlist tip. We’ll review it before anything goes on the site.</p>
+    <p>Putting on a show, releasing music or got a track for our playlist? Send it over. Here’s what helps:</p>
+    <ul class="contact-submission-guide">
+      <li><strong>Gigs:</strong> Date, venue and town, full line-up, plus a ticket link or official flyer. Free-entry and pay-on-the-door shows are welcome. Include the door price if it’s been announced.</li>
+      <li><strong>News and playlist tips:</strong> Band name, music link, release or announcement date, and links to any artwork or video we can use. Include the artwork credit if you have it.</li>
+    </ul>
+    <p>We’ll review your submission before anything goes on the site.</p>
     <details id="contact-submission-form"><summary>Open submission form</summary>
       <iframe title="Submit a gig or release to Pop Punk Palooza" src="https://docs.google.com/forms/d/e/1FAIpQLSea2UNhctzkwhd9FQTQGaoCQicTJwwblZS3CB_yqbg1yYmctQ/viewform?embedded=true" loading="lazy" width="640" height="830"></iframe>
       <p class="form-fallback">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLSea2UNhctzkwhd9FQTQGaoCQicTJwwblZS3CB_yqbg1yYmctQ/viewform" target="_blank" rel="noopener noreferrer">Open it in a new tab</a>.</p>
@@ -117,9 +123,6 @@
   const form = document.getElementById('contact-submission-form');
   if (!form) return;
   const openForLink = () => { if (location.hash === '#send-an-update') form.open = true; };
-  document.querySelectorAll('.contact-grid a[href="#send-an-update"]').forEach(link => {
-    link.addEventListener('click', () => { form.open = true; });
-  });
   addEventListener('hashchange', openForLink);
   openForLink();
 })();
