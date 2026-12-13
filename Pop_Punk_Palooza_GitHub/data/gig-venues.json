@@ -11810,6 +11810,12 @@
           "url": "https://gigxchange.app/gigs/venues/coventry/arches",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Coventry/Arches-Venue/MC-Devvo-20th-Anniversary-One-Last-Tour--Stray-Wolf/42611240/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Arches Venue Coventry",
@@ -11834,7 +11840,13 @@
       "capacity": 90,
       "capacitySource": "https://gigxchange.app/gigs/venues/coventry/arches",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate for the Spon End main floor; the specialist listing identifies the Coventry room, not a similarly named Arches venue."
+      "capacityNote": "Unconfirmed standing estimate for the Spon End main floor; the specialist listing identifies the Coventry room, not a similarly named Arches venue.",
+      "nationalBandResearch": {
+        "status": "programme-evidence",
+        "url": "https://www.skiddle.com/whats-on/Coventry/Arches-Venue/MC-Devvo-20th-Anniversary-One-Last-Tour--Stray-Wolf/42611240/",
+        "note": "Dated December listing names Arches Venue and support Stray Wolf. Does not certify the standing limit or imply open artist intake; similarly named ticket profiles need deduplication.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "southampton-the-loft",
@@ -23769,6 +23781,12 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theasylumvenue.com/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Asylum Birmingham UK",
@@ -23801,7 +23819,37 @@
       ],
       "capacity": 420,
       "capacitySource": "https://www.theasylumvenue.com/hire/",
-      "capacityNote": "Operator hire cap for Asylum 1; Asylum 2 is a distinct 120-capacity room. Do not use third-party 600 or add the rooms together."
+      "capacityNote": "Operator hire cap for Asylum 1; Asylum 2 is a distinct 120-capacity room. Do not use third-party 600 or add the rooms together.",
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://www.theasylumvenue.com/hire/",
+        "note": "Operator publishes separate Asylum 1 (420) and Asylum 2 (120) rooms and hire route. The figures are not explicitly standing on this source; no support-slot intake inferred.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.theasylumvenue.com/hire/",
+          "kind": "private-hire",
+          "conditions": "Venue hire, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theasylumvenue.com/hire/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-the-sunflower-lounge",
@@ -23839,6 +23887,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/sunflower-lounge-entradas-birmingham/venue/256387",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Sunflower Lounge Birmingham UK",
@@ -23892,7 +23946,13 @@
       "capacity": 120,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://evenitto.com/gb/en/venues/sunflower-lounge-birmingham",
-      "capacityNote": "Unconfirmed standing estimate: 120 in basement gig layout; promoter also lists 120, operator confirmation of current standing limit not found."
+      "capacityNote": "Unconfirmed standing estimate: 120 in basement gig layout; promoter also lists 120, operator confirmation of current standing limit not found.",
+      "nationalBandResearch": {
+        "status": "programme-evidence",
+        "url": "https://www.ticketmaster.co.uk/sunflower-lounge-entradas-birmingham/venue/256387",
+        "note": "Ticket seller confirms the 76 Smallbrook Queensway venue and scheduled original artists. No published unsolicited application route or independently confirmed standing limit in this source.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-actress-bishop",
@@ -23918,6 +23978,12 @@
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theactressandbishop.co.uk/private-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Actress & Bishop Birmingham UK",
@@ -23955,7 +24021,37 @@
       "capacity": 150,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://theactressandbishop.co.uk/private-hire/",
-      "capacityNote": "Up to 150 standing in the lower-ground stage space, 120 standing in the upstairs private room; not whole-building capacity."
+      "capacityNote": "Up to 150 standing in the lower-ground stage space, 120 standing in the upstairs private room; not whole-building capacity.",
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://theactressandbishop.co.uk/private-hire/",
+        "note": "Operator publishes private hire, not a promise of artist placement. Keep upstairs room and full-venue figures distinct.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://theactressandbishop.co.uk/private-hire/",
+          "kind": "private-hire",
+          "conditions": "Venue hire, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theactressandbishop.co.uk/private-hire/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-o2-institute-birmingham",
@@ -24009,6 +24105,12 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Birmingham/The-Castle-And-Falcon/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Castle & Falcon Birmingham UK",
@@ -24036,7 +24138,13 @@
       "capacity": 400,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://www.tagvenue.com/rooms/birmingham/40982/the-castle-falcon/live-musicclub-space",
-      "capacityNote": "Unconfirmed standing estimate: 400 standing for the live music room; room listing separately says 120 seated."
+      "capacityNote": "Unconfirmed standing estimate: 400 standing for the live music room; room listing separately says 120 seated.",
+      "nationalBandResearch": {
+        "status": "programme-evidence",
+        "url": "https://www.skiddle.com/whats-on/Birmingham/The-Castle-And-Falcon/",
+        "note": "Current ticket calendar confirms identity and a mix of events. Do not use the tribute bill as originals proof or infer a room-specific limit or artist policy.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-the-victoria",
@@ -24197,6 +24305,12 @@
           "kind": "venue",
           "url": "https://www.kkssteelmill.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kkssteelmill.co.uk/venue",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "KK's Steel Mill Wolverhampton UK",
@@ -24221,7 +24335,13 @@
       },
       "capacity": 2000,
       "capacitySource": "https://www.kkssteelmill.co.uk/venue",
-      "capacityNote": "Operator's largest format. 550 and 1,100 also offered; separate lounge up to 200. Show-specific allocation and band fit are unverified."
+      "capacityNote": "Operator's largest format. 550 and 1,100 also offered; separate lounge up to 200. Show-specific allocation and band fit are unverified.",
+      "nationalBandResearch": {
+        "status": "operator-room",
+        "url": "https://www.kkssteelmill.co.uk/venue",
+        "note": "Operator lists formats of 550, 1,100 and 2,000, plus a separate 200-capacity lounge. Not all shows use the maximum, and the source does not label them as standing.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "wolverhampton-the-giffard-arms",
@@ -24247,6 +24367,12 @@
           "url": "https://ticket247.co.uk/Event/livewire-presents-mistrusted-at-the-giffard-arms-wolverhampton-662668",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/KMSEvents",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Giffard Arms Wolverhampton UK",
@@ -24286,7 +24412,13 @@
       "capacity": 80,
       "capacitySource": "https://gigxchange.app/gigs/venues/wolverhampton/giffard-arms",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate for the first-floor live room. The specialist directory gives about 80 standing; not verified by the venue."
+      "capacityNote": "Unconfirmed standing estimate for the first-floor live room. The specialist directory gives about 80 standing; not verified by the venue.",
+      "nationalBandResearch": {
+        "status": "promoter-source",
+        "url": "https://wegottickets.com/KMSEvents",
+        "note": "KMS Events is an organiser source for Black Country live listings. A ticket calendar is not evidence of a venue-wide direct booking route or a standing capacity.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "stourbridge-katie-fitzgerald-s",
@@ -24306,6 +24438,12 @@
           "url": "https://www.katiessecretgarden.com/spaces",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.katiessecretgarden.com/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Katie Fitzgerald's Stourbridge UK",
@@ -24320,7 +24458,13 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-room",
+        "url": "https://www.katiessecretgarden.com/about",
+        "note": "Operator identifies the Secret Garden at Katie Fitzgerald’s. Keep garden and indoor room identities separate; no comparable room-specific standing figure or general band intake verified.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "leamington-spa-the-assembly",
@@ -41967,6 +42111,12 @@
           "url": "https://theflapper.co.uk/events/calling-all-captains-chief-state/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theflapper.co.uk/faqs/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Flapper Birmingham",
@@ -42054,7 +42204,37 @@
           "note": "Chuck Ragan listed at this venue (2027-01-13).",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "direct-artist-enquiry",
+        "url": "https://theflapper.co.uk/faqs/",
+        "note": "Operator asks bands for social and music links and proposed dates. Band members must be 18+. Operator and third-party promoters present different shows; steps to the music room, no accessible toilet.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://theflapper.co.uk/faqs/",
+          "kind": "booking-enquiry",
+          "conditions": "Operator asks bands for social and music links and proposed dates. Band members must be 18+. Operator and third-party promoters present different shows; steps to the music room, no accessible toilet."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theflapper.co.uk/faqs/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-cherry-reds",
@@ -42131,6 +42311,12 @@
           "url": "https://www.gigantic.com/gans-tickets/birmingham-dead-wax/2027-02-24-19-00",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.deadwaxdigbeth.pub/hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Deadwax Digbeth Birmingham UK",
@@ -42187,7 +42373,37 @@
       "capacity": 120,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://www.tagvenue.com/rooms/birmingham/102923/dead-wax-digbeth/function-room",
-      "capacityNote": "Unconfirmed standing estimate: 120 standing for the Adderley Street function room, corroborated by GigXchange. Do not substitute site-wide private-hire numbers."
+      "capacityNote": "Unconfirmed standing estimate: 120 standing for the Adderley Street function room, corroborated by GigXchange. Do not substitute site-wide private-hire numbers.",
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://www.deadwaxdigbeth.pub/hire",
+        "note": "Operator offers hire enquiries. No standing limit or open route for support pitches established in this source; keep bar and gig room separate.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.deadwaxdigbeth.pub/hire",
+          "kind": "private-hire",
+          "conditions": "Venue hire, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.deadwaxdigbeth.pub/hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-great-barr-library",
@@ -42258,6 +42474,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hareandhoundskingsheath.co.uk/the-venue/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Hare And Hounds Kings Heath Birmingham UK",
@@ -42306,7 +42528,13 @@
         "note": "The Schemers listed at this venue (2026-12-11).",
         "checkedOn": "2026-12-08"
       },
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "status": "operator-rooms",
+        "url": "https://hareandhoundskingsheath.co.uk/the-venue/",
+        "note": "Official page establishes distinct performance rooms and tech information. Don't apply one room's capacity to the whole site or infer a currently open artist slot.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-joe-joe-jim-s-bar",
@@ -42369,6 +42597,12 @@
           "kind": "venue",
           "url": "https://www.mamarouxs.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/event/1F006583EBAE88A1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Mama Roux's Birmingham UK",
@@ -42385,6 +42619,12 @@
         "lng": -1.882516,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "original-band-event",
+        "url": "https://www.ticketmaster.co.uk/event/1F006583EBAE88A1",
+        "note": "Ticket seller confirms The Rare Occasions on 10 March 2027 at Mama Roux’s. A named touring original act confirms programming, not a pitch policy.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -42527,6 +42767,12 @@
           "url": "https://www.concertarchives.org/bands/downcast",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.subsidebar.co.uk/bands.html",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Subside Bar Birmingham UK",
@@ -42564,6 +42810,37 @@
         "url": "https://www.concertarchives.org/bands/downcast",
         "note": "Downcast listed in tour history at this venue (2026-08-26); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "conditional-artist-enquiry",
+        "url": "https://www.subsidebar.co.uk/bands.html",
+        "note": "Operator invites local rock and alternative bands to apply via Surprise You’re Dead Music; touring eligibility not stated. Separate outside-promoter hire is available Sunday to Tuesday, with house engineer and PA.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "rock",
+          "alternative"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.subsidebar.co.uk/bands.html",
+          "kind": "booking-enquiry",
+          "conditions": "Operator invites local rock and alternative bands to apply via Surprise You’re Dead Music; touring eligibility not stated. Separate outside-promoter hire is available Sunday to Tuesday, with house engineer and PA."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.subsidebar.co.uk/bands.html",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -42592,6 +42869,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecrossingdigbeth.co.uk/venue-info/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Crossing Digbeth Birmingham UK",
@@ -42616,7 +42899,7 @@
       },
       "capacity": 600,
       "capacitySource": "https://www.thecrossingdigbeth.co.uk/venue-info/",
-      "capacityNote": "Official main auditorium standing maximum 600; up to 350 seated with retractable furniture.",
+      "capacityNote": "Operator specifies up to 600 standing or 350 seated in the main auditorium, with retractable seating. This is not an artist intake or a support vacancy.",
       "promoterEvidence": [
         {
           "promoter": "Crosstown Concerts",
@@ -42639,7 +42922,19 @@
           "note": "The Felice Brothers listed at The Crossing (2027-02-20).",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-standing",
+        "url": "https://www.thecrossingdigbeth.co.uk/venue-info/",
+        "note": "Operator specifies up to 600 standing or 350 seated in the main auditorium, with retractable seating. This is not an artist intake or a support vacancy.",
+        "checkedOn": "2026-12-13"
+      },
+      "capacityReview": {
+        "url": "https://www.thecrossingdigbeth.co.uk/venue-info/",
+        "status": "confirmed-standing",
+        "note": "Operator specifies up to 600 standing or 350 seated in the main auditorium, with retractable seating. This is not an artist intake or a support vacancy.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "birmingham-the-dark-horse",
@@ -42661,6 +42956,12 @@
           "kind": "venue",
           "url": "http://www.darkhorsemoseley.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://darkhorsemoseley.co.uk/bookings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Dark Horse Birmingham UK",
@@ -42679,6 +42980,12 @@
         "lng": -1.88875,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "general-route-only",
+        "url": "https://darkhorsemoseley.co.uk/bookings/",
+        "note": "Operator's public bookings page is not an open artist call. No specific standing figure verified; keep existing blank rather than promote directory estimate.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -45601,6 +45908,12 @@
           "kind": "venue",
           "url": "https://hmvempire.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hmvempire.com/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "hmv Empire Coventry UK",
@@ -45624,7 +45937,44 @@
       },
       "capacity": 1000,
       "capacitySource": "https://www.hmvempire.com/venue-hire",
-      "capacityNote": "Operator Main Stage standing; main stage seated 600. Stage 2 is 350 standing / 180 seated and balcony bar is separate. Do not use complex-wide tourism maximum."
+      "capacityNote": "Main stage 1,000 standing; stage two 350 standing and staff bar 150 standing are separate configurations. Official hire route is distinct from band placement.",
+      "nationalBandResearch": {
+        "status": "operator-standing",
+        "url": "https://www.hmvempire.com/venue-hire",
+        "note": "Main stage 1,000 standing; stage two 350 standing and staff bar 150 standing are separate configurations. Official hire route is distinct from band placement.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.hmvempire.com/venue-hire",
+          "kind": "private-hire",
+          "conditions": "Venue hire, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.hmvempire.com/venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.hmvempire.com/venue-hire",
+        "status": "confirmed-standing",
+        "note": "Main stage 1,000 standing; stage two 350 standing and staff bar 150 standing are separate configurations. Official hire route is distinct from band placement.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "coventry-just-dropped-in",
@@ -45670,6 +46020,12 @@
           "url": "https://justdroppedin.co.uk/pages/contact",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://justdroppedin.co.uk/pages/about-us",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Just Dropped In Coventry UK",
@@ -45723,7 +46079,13 @@
           "note": "Wonk Unit listed at venue (2025-02-01); current operation unverified.",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-room",
+        "url": "https://justdroppedin.co.uk/pages/about-us",
+        "note": "Operator identifies FarGo Village record shop and its live-event role. General shop contact does not establish unsolicited artist applications or a standing limit.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "coventry-kasbah-nightclub",
@@ -45792,6 +46154,12 @@
           "kind": "venue",
           "url": "https://thetinmusicandarts.org.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-tin-music-and-arts",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Tin Music & Arts Coventry UK",
@@ -45827,7 +46195,13 @@
           "note": "Same Coal Vaults venue at the Canal Basin, Coventry.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "network-evidence",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-tin-music-and-arts",
+        "note": "Musicians’ Union lists it as a Fair Play venue. Affiliation alone does not prove open submissions or an operator-confirmed standing figure.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "coventry-warwick-arts-centre-coventry",
@@ -67330,6 +67704,12 @@
           "url": "https://wegottickets.com/f/34169",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.claptrapthevenue.com/artiste-area",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Claptrap the Venue Stourbridge UK",
@@ -67366,6 +67746,36 @@
       "originalMusicEvidence": {
         "url": "https://wegottickets.com/f/34169",
         "note": "Venue-submitted bill with two original alternative bands; separate DJ segment is not counted.",
+        "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "status": "direct-artist-enquiry",
+        "url": "https://www.claptrapthevenue.com/artiste-area",
+        "note": "Venue publishes an artist enquiry form and explicitly directs musicians there rather than relying on Facebook messages. Availability and preferred genres not stated.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.claptrapthevenue.com/artiste-area",
+          "kind": "booking-enquiry",
+          "conditions": "Venue publishes an artist enquiry form and explicitly directs musicians there rather than relying on Facebook messages. Availability and preferred genres not stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.claptrapthevenue.com/artiste-area",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
         "checkedOn": "2026-12-13"
       }
     },
@@ -76407,6 +76817,12 @@
           "url": "https://linktr.ee/wakethedeadpromotions",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://centrala-space.org.uk/space/hire-our-space-centrala-birmingham/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "Centrala Birmingham UK",
@@ -76426,6 +76842,36 @@
         "url": "https://linktr.ee/wakethedeadpromotions",
         "note": "Keep Flying listed at Centrala (2026-10-15).",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://centrala-space.org.uk/space/hire-our-space-centrala-birmingham/",
+        "note": "Operator offers event-space hire. Do not infer a standing room limit or booking slots for bands from the hire page.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://centrala-space.org.uk/space/hire-our-space-centrala-birmingham/",
+          "kind": "private-hire",
+          "conditions": "Venue hire, not artist placement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://centrala-space.org.uk/space/hire-our-space-centrala-birmingham/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
