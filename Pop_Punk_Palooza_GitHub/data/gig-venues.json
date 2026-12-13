@@ -3833,9 +3833,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/bath/frome/cheese-and-grain",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -3859,6 +3860,18 @@
           "url": "https://wegottickets.com/f/22497",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cheeseandgrain.com/accessibility/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cheeseandgrain.com/events/as-december-falls/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cheese & Grain Frome",
@@ -3911,8 +3924,18 @@
         }
       ],
       "capacity": 835,
-      "capacitySource": "https://www.cheeseandgrain.com/invitation-to-tender-sound-light-engineering/",
-      "capacityNote": "Main hall: operator states 835 standing or 500 seated, corroborated by Frome Town Council. Tree House and bar are separate."
+      "capacitySource": "https://gigxchange.app/gigs/venues/bath/frome/cheese-and-grain",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists around 835 standing. Operator identifies the room as primarily standing; an older council brief cites 830 without specifying layout.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "As December Falls",
+          "eventDate": "2027-03-07",
+          "url": "https://www.cheeseandgrain.com/events/as-december-falls/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "oxford-o2-academy-oxford",
@@ -8824,13 +8847,40 @@
       "area": "Bridgwater",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.bridgwaterartscentre.co.uk/events/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bridgwaterartscentre.co.uk/event/sounds-of-the-sirens-the-house-that-i-grew-in-album-launch-tour-27/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Bridgwater Arts Centre Bridgwater UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=Bridgwater%20Arts%20Centre%20Bridgwater%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Sounds of the Sirens",
+          "eventDate": "2027-04-17",
+          "url": "https://www.bridgwaterartscentre.co.uk/event/sounds-of-the-sirens-the-house-that-i-grew-in-album-launch-tour-27/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.bridgwaterartscentre.co.uk/event/sounds-of-the-sirens-the-house-that-i-grew-in-album-launch-tour-27/",
+        "note": "Album-launch tour stop listed by the operator; original folk, not a pop-punk claim.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bath-the-royal-oak",
@@ -28795,10 +28845,28 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://courthousebangor.com/event-room/court-room/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-court-house",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://courthousebangor.com/event/protex-2/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Court House Bangor (Northern Ireland) UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Court%20House%20Bangor%20(Northern%20Ireland)%20UK%20live%20music%20upcoming%20events",
       "capacity": 200,
@@ -28821,7 +28889,21 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Protex",
+          "eventDate": "2027-01-23",
+          "url": "https://courthousebangor.com/event/protex-2/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://courthousebangor.com/event/protex-2/",
+        "note": "Operator lists original Belfast punk band in the Drawing Room; mixed seating and standing.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "derry-nerve-centre",
@@ -28846,15 +28928,33 @@
           "kind": "venue",
           "url": "https://www.nervecentre.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.countrymusic.co.uk/locations/nerve-centre-derry/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/nerve-centre",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/north-coast-noise%3A-live-in-derry/1035271",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Nerve Centre Derry UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Nerve%20Centre%20Derry%20UK%20live%20music%20upcoming%20events",
       "capacity": 550,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.countrymusic.co.uk/locations/nerve-centre-derry/",
+      "capacityNote": "Unconfirmed standing estimate. Specialist standing listing agrees with the Musicians’ Union number; council confirms standing gigs but not the capacity.",
       "county": "Londonderry",
       "nation": "Northern Ireland",
       "postcode": "BT48 6HJ",
@@ -28872,7 +28972,22 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "North Coast Noise: The Dirty Vultures, Deadly Sons, Wohn and String Cut Puppets",
+          "eventDate": "2026-04-03",
+          "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/north-coast-noise%3A-live-in-derry/1035271",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/north-coast-noise%3A-live-in-derry/1035271",
+        "note": "Council explicitly describes a standing showcase of new original music; past event.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "derry-new-gate-arts-culture-centre",
@@ -28885,15 +29000,27 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.newgatearts.com/facilities",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.newgatearts.com/events/cherym-one-last-show",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "New Gate Arts & Culture Centre Derry UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=New%20Gate%20Arts%20%26%20Culture%20Centre%20Derry%20UK%20live%20music%20upcoming%20events",
       "capacity": 150,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.newgatearts.com/facilities",
+      "capacityNote": "Black Box Theatre: 150 standing, 130 flat seated, 100 tiered; standard stage 8 m wide × 4 m deep × 0.6 m high, configurable. Operator lists professional sound and lighting.",
       "county": "Londonderry",
       "nation": "Northern Ireland",
       "networkEvidence": [
@@ -28902,7 +29029,22 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "CHERYM",
+          "eventDate": "2026-05-30",
+          "url": "https://www.newgatearts.com/events/cherym-one-last-show",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.newgatearts.com/events/cherym-one-last-show",
+        "note": "Historical original pop-punk homecoming, listed as all standing.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "derry-sandinos",
@@ -28914,16 +29056,40 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/derry/londonderry/sandinos-derry",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/flyte/1114201",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Sandinos Derry UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Sandinos%20Derry%20UK%20live%20music%20upcoming%20events",
       "county": "Londonderry",
-      "nation": "Northern Ireland"
+      "nation": "Northern Ireland",
+      "capacity": 400,
+      "capacitySource": "https://gigxchange.app/gigs/venues/derry/londonderry/sandinos-derry",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates approximately 400 standing; venue has separate lounge and live back bar, and room-specific limit has not been confirmed.",
+      "tourEvidence": [
+        {
+          "artist": "Flyte",
+          "eventDate": "2027-02-03",
+          "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/flyte/1114201",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/flyte/1114201",
+        "note": "Council lists original indie-folk tour stop at Sandino’s.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "coleraine-the-diamond",
@@ -28931,7 +29097,14 @@
       "area": "Coleraine",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/location/GB/Coleraine",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Diamond Coleraine UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -28957,6 +29130,12 @@
           "kind": "venue",
           "url": "https://struleartscentre.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://struleartscentre.co.uk/venue-hire/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Strule Arts Centre Omagh UK",
@@ -28987,7 +29166,14 @@
       "area": "Enniskillen",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://ardhowen.com/venue-hire/the-auditorium/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Ardhowen Enniskillen UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -29490,6 +29676,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hophousebangor.com/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://courthousebangor.com/bangor-gig-guide/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hop House Bangor (Northern Ireland) UK",
@@ -29796,14 +29994,21 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/belfast/ballymena/braid-arts",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "http://www.thebraid.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/thebraidartscentre/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Ballymena Braid Arts Centre Ballymena UK",
@@ -49145,14 +49350,21 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/newry/bellinis",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://www.bellinisnewry.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bellinisnewry.com/contact-us/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Bellini's Newry UK",
@@ -49171,7 +49383,11 @@
         "lng": -6.339841,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 500,
+      "capacitySource": "https://gigxchange.app/gigs/venues/newry/bellinis",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates 500 standing; operator confirms the active address but no room-specific number was found. Do not assume it applies to the cafe/bar layout."
     },
     {
       "id": "newton-abbot-forde-hall-social-club",
@@ -56443,6 +56659,12 @@
           "kind": "venue",
           "url": "https://www.westlandsyeovil.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.westlandsyeovil.co.uk/conferencing-and-events/ballroom/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Westlands Entertainment Venue Yeovil UK",
@@ -56462,7 +56684,8 @@
       },
       "capacity": 1000,
       "capacitySource": "https://www.westlandsyeovil.co.uk/conferencing-and-events/ballroom/",
-      "capacityNote": "Ballroom: up to 1,000 standing for the operator's current hire layout. House PA, lighting and stage; do not use older complex-wide plans to determine sellable capacity."
+      "capacityNote": "Current operator labels Ballroom as up to 1,000 standing, rather than 850 seated or whole-complex totals. Alternate Westlands lead is a potential alias; not counted separately.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "york-dusk",
@@ -57189,6 +57412,12 @@
           "url": "https://causewaycoastandglens.gov.uk/news/atlantic-sessions-2026-turns-up-the-volume-with-almost-40-gigs-across-the-north-coast",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ww.atlanticsessions.com/event-detail.php?se=295",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Portrush Playhouse Portrush UK",
@@ -57198,7 +57427,16 @@
         "note": "2026 Atlantic Sessions opening concert with Joachim Cooder. Festival evidence, regular bookings unverified.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "2026 Atlantic Sessions opening concert with Joachim Cooder. Festival evidence, regular bookings unverified."
+      "notes": "2026 Atlantic Sessions opening concert with Joachim Cooder. Festival evidence, regular bookings unverified.",
+      "tourEvidence": [
+        {
+          "artist": "Joachim Cooder & Adriano Viterbini",
+          "eventDate": "2026-11-12",
+          "url": "https://ww.atlanticsessions.com/event-detail.php?se=295",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "godalming-the-three-lions",
@@ -58140,6 +58378,18 @@
           "url": "https://www.visitcausewaycoastandglens.com/whats-on/lore-live-at-roe-valley-arts-and-cultural-centre-p1098041",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://roevalleyarts.com/about-us/venue-hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://roevalleyarts.com/events/lore-2",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Roe Valley Arts & Cultural Centre Limavady UK",
@@ -58273,6 +58523,12 @@
           "url": "https://stayhappening.com/cookstown--performances",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://timebarandvenue.com/our-family/time-venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "TIME Cookstown Cookstown UK",
@@ -58367,8 +58623,8 @@
         {
           "kind": "evidence",
           "url": "https://cellarbar.net/",
-          "initialAccess": "reviewed-search-excerpt",
-          "checkedOn": "2026-12-08"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Cellar Bar Lurgan UK",
@@ -58489,6 +58745,12 @@
           "url": "https://www.visitmidulster.com/food-and-drink/dormans-bar-p787981",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.irishnews.com/news/business/the-blind-piglet-dormans-prepare-to-unveil-new-750k-live-music-street-food-venue-in-magherafelt-7DZUH6YH6BGSFI4UVCD5W5KGSE/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Blind Piglet Magherafelt UK",
@@ -60355,8 +60617,8 @@
         {
           "kind": "venue",
           "url": "https://www.cheeseandgrain.com/events/sumo-cycle/",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         },
         {
           "kind": "promoter",
@@ -60369,6 +60631,18 @@
           "url": "https://www.allotment.live/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cheeseandgrain.com/hire/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cheeseandgrain.com/events/tom-mcrae/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tree House Frome UK",
@@ -60376,7 +60650,7 @@
       "notes": "Promoter or dated event discovery; room identity and location need further checking.",
       "capacity": 110,
       "capacitySource": "https://www.cheeseandgrain.com/hire/",
-      "capacityNote": "Published figure; layout may vary.",
+      "capacityNote": "Unconfirmed standing estimate. Operator gives 110 as the current room capacity and advertises all-standing events; it does not explicitly give a 110 standing layout. The old 100 launch figure is not substituted.",
       "postcode": "BA11 2EH",
       "promoterEvidence": [
         {
@@ -60400,7 +60674,17 @@
         "url": "https://www.allotment.live/",
         "note": "Sumo Cyco listed at this venue (2026-12-12).",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "Sumo Cyco",
+          "eventDate": "2026-12-12",
+          "url": "https://www.cheeseandgrain.com/events/sumo-cycle/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "manchester-o2-ritz-manchester",
@@ -62097,10 +62381,22 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.newry.ie/events/2227-yew-tree-debut-battle-of-the-bands-grand-final",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.newry.ie/articles/the-arts/what-will-you-do-to-boost-newrys-nightlife-its-time-we-all-took-responsibility",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Nan Rice's Newry UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
       "promoterEvidence": [
         {
@@ -62111,7 +62407,21 @@
           "eventDate": null,
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "tourEvidence": [
+        {
+          "artist": "Yew Tree Debut Battle of the Bands Grand Final",
+          "eventDate": "2026-08-01",
+          "url": "https://www.newry.ie/events/2227-yew-tree-debut-battle-of-the-bands-grand-final",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.newry.ie/events/2227-yew-tree-debut-battle-of-the-bands-grand-final",
+        "note": "Historical original local-band showcase; not an upcoming gig.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "newry-finegan-son-s",
@@ -62127,6 +62437,12 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://fineganandson.com/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Finegan & Son's Newry UK",
