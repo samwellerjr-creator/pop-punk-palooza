@@ -220,7 +220,7 @@ def booking_facts(venue):
         raw = suitability.get(key, 'unknown')
         return labels.get(key, {}).get(raw, raw.replace('-', ' ').capitalize())
     genres = suitability.get('preferredGenresOrTypes') or ['unknown']
-    genres_text = ', '.join(genres)
+    genres_text = 'Unknown' if genres == ['unknown'] else ', '.join(genres)
     rows = [
         ('Artist origin', value('preferredArtistOrigin')),
         ('Act type', value('preferredActType')),
@@ -235,9 +235,7 @@ def booking_facts(venue):
     policy = suitability.get('statedPolicy', {})
     direct = any(source.get('sourceType') == 'venue-email-reply' for source in policy.get('sources', []))
     observed = suitability.get('observedProgramming')
-    evidence_note = '<p class="meta">Directly confirmed by the venue</p>' if direct else '<p class="meta">Published booking policy</p>' if policy else ''
-    if observed and observed.get('notBookingPolicy'):
-        evidence_note += '<p class="meta">Observed programming is shown separately and does not prove booking policy</p>'
+    evidence_note = '<p class="meta">Direct enquiries confirmed by the venue</p>' if direct else ''
     return f'<h3>Booking suitability</h3>{evidence_note}<dl class="booking-facts">{details}</dl>{guidance}'
 
 
