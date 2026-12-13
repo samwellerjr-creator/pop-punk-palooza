@@ -15387,6 +15387,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.katiessecretgarden.com/spaces",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Katie Fitzgerald's Stourbridge UK",
@@ -15632,26 +15638,25 @@
       "nation": "England"
     },
     {
-      "id": "kidderminster-45-live",
-      "name": "45 Live",
-      "area": "Kidderminster",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
-      "ticketSearch": "45 Live Kidderminster UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=45%20Live%20Kidderminster%20UK%20live%20music%20upcoming%20events",
-      "county": "Worcestershire",
-      "nation": "England"
-    },
-    {
       "id": "hereford-the-venue",
       "name": "The Venue",
       "area": "Hereford",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://trilogyhereford.com/the-venue/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.herefordcitylife.co.uk/experience/food-and-drink/the-venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Venue Hereford UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -15665,13 +15670,40 @@
       "area": "Hereford",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.thejam-factory.com/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thejam-factory.com/event-details/high-dive-apparel-xmas-bash-snake-eyes-guillotine-buds-live-the-jam-factory",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Jam Factory Hereford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Jam%20Factory%20Hereford%20UK%20live%20music%20upcoming%20events",
       "county": "Herefordshire",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "snake eyes + Guillotine + Buds.",
+          "eventDate": "2026-12-12",
+          "url": "https://www.thejam-factory.com/event-details/high-dive-apparel-xmas-bash-snake-eyes-guillotine-buds-live-the-jam-factory",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.thejam-factory.com/event-details/high-dive-apparel-xmas-bash-snake-eyes-guillotine-buds-live-the-jam-factory",
+        "note": "Venue archive of original punk-adjacent local Christmas show; not an upcoming card.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "shrewsbury-albert-s-shed",
@@ -15856,18 +15888,31 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/stoke-on-trent/the-sugarmill",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://www.thesugarmill.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesugarmill.co.uk/doves/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesugarmill.co.uk/gig-guide/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Sugarmill Stoke-on-Trent UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Sugarmill%20Stoke-on-Trent%20UK%20live%20music%20upcoming%20events",
       "county": "Staffordshire",
@@ -15883,6 +15928,24 @@
         "lng": -2.178341,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 400,
+      "capacitySource": "https://gigxchange.app/gigs/venues/stoke-on-trent/the-sugarmill",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists about 400 standing; the operator’s Doves listing gives 400 but does not specify the layout.",
+      "tourEvidence": [
+        {
+          "artist": "Adult DVD + Bathing Suits",
+          "eventDate": "2027-03-25",
+          "url": "https://www.thesugarmill.co.uk/gig-guide/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.thesugarmill.co.uk/gig-guide/",
+        "note": "Dork tour original alternative bill, listed by the venue.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -15903,10 +15966,22 @@
           "kind": "venue",
           "url": "https://undergroundstoke.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.undergroundstoke.co.uk/new-events/formal-sppeedwear-2",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.undergroundstoke.co.uk/accessability",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Underground Stoke-on-Trent UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Underground%20Stoke-on-Trent%20UK%20live%20music%20upcoming%20events",
       "county": "Staffordshire",
@@ -15924,6 +15999,20 @@
         "lng": -2.180527,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Formal Sppeedwear + Christian Music",
+          "eventDate": "2026-09-11",
+          "url": "https://www.undergroundstoke.co.uk/new-events/formal-sppeedwear-2",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.undergroundstoke.co.uk/new-events/formal-sppeedwear-2",
+        "note": "Operator archive: original album launch in Stoke.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -15944,10 +16033,22 @@
           "kind": "venue",
           "url": "https://rifffactory.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://rifffactory.co.uk/venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/blitzkrieg-and-instant-agony-double-headline-tickets/stoke-on-trent-riff-factory/2027-02-26-19-30",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Riff Factory Stoke-on-Trent UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Riff%20Factory%20Stoke-on-Trent%20UK%20live%20music%20upcoming%20events",
       "county": "Staffordshire",
@@ -15966,6 +16067,20 @@
         "lng": -2.175734,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Blitzkrieg + Instant Agony",
+          "eventDate": "2027-02-26",
+          "url": "https://www.gigantic.com/blitzkrieg-and-instant-agony-double-headline-tickets/stoke-on-trent-riff-factory/2027-02-26-19-30",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/blitzkrieg-and-instant-agony-double-headline-tickets/stoke-on-trent-riff-factory/2027-02-26-19-30",
+        "note": "Promoter ticket listing for an original punk double-header.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -15974,13 +16089,50 @@
       "area": "Newcastle-under-Lyme",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/stoke-on-trent/newcastle/the-rigger-venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theriggervenue.co.uk/venue-info",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theriggervenue.co.uk/events/all-the-young",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Rigger Newcastle-under-Lyme UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Rigger%20Newcastle-under-Lyme%20UK%20live%20music%20upcoming%20events",
       "county": "Staffordshire",
-      "nation": "England"
+      "nation": "England",
+      "capacity": 200,
+      "capacitySource": "https://gigxchange.app/gigs/venues/stoke-on-trent/newcastle/the-rigger-venue",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists about 200 standing. Operator publishes live music hire information and an original-material preference, but no exact standing figure was found.",
+      "tourEvidence": [
+        {
+          "artist": "All the Young",
+          "eventDate": "2026-03-14",
+          "url": "https://www.theriggervenue.co.uk/events/all-the-young",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.theriggervenue.co.uk/events/all-the-young",
+        "note": "Operator archive of the local original indie rock band.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "cannock-the-station",
@@ -15988,13 +16140,40 @@
       "area": "Cannock",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Walsall/The-Station/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Walsall/The-Station-Cannock/REAL-Goths-UK-presents-Insurgency-2027/42509492/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Station Cannock UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Station%20Cannock%20UK%20live%20music%20upcoming%20events",
       "county": "Staffordshire",
-      "nation": "England"
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "Insurgency 2027",
+          "eventDate": "2027-05-08",
+          "url": "https://www.skiddle.com/whats-on/Walsall/The-Station-Cannock/REAL-Goths-UK-presents-Insurgency-2027/42509492/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Walsall/The-Station-Cannock/REAL-Goths-UK-presents-Insurgency-2027/42509492/",
+        "note": "Promoter-submitted original goth/alternative band bill; not a new gig card.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "derby-the-hairy-dog",
@@ -31001,10 +31180,28 @@
           "kind": "venue",
           "url": "https://www.therobin.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therobin.co.uk/frequently-asked-questions/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therobin.co.uk/wp-content/uploads/2024/09/The-Robin-Venue-Spec-2024-Sep.pdf#page=3",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therobin.co.uk/js_events/johnny-dowd/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Robin 2 Bilston UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "WV14 7LJ",
       "discoveryGenres": [
@@ -31019,6 +31216,24 @@
         "lng": -2.074291,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 700,
+      "capacitySource": "https://therobin.co.uk/frequently-asked-questions/",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator explicitly states 700 standing. Technical spec: 7.5 m wide × 4.2 m deep usable stage and house production.",
+      "tourEvidence": [
+        {
+          "artist": "Johnny Dowd",
+          "eventDate": "2027-04-29",
+          "url": "https://therobin.co.uk/js_events/johnny-dowd/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://therobin.co.uk/js_events/johnny-dowd/",
+        "note": "Operator lists an original alternative-country touring artist and band.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -33268,18 +33483,25 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/birmingham/bromsgrove/stoke-prior-sports-and-country-club-stoke-on-trent",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://stokeprior.club/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.beermageddon.co.uk/lineup-tickets",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Stoke Prior Sports And Country Club Bromsgrove UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "B60 4AL",
       "discoveryGenres": [
@@ -33295,6 +33517,20 @@
         "lng": -2.084338,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Beermageddon",
+          "eventDate": "2027-08-26",
+          "url": "https://www.beermageddon.co.uk/lineup-tickets",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.beermageddon.co.uk/lineup-tickets",
+        "note": "Promoter confirms a 26–29 August original metal festival at this location, not room capacity or year-round availability.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -39783,6 +40019,18 @@
           "kind": "venue",
           "url": "https://www.theglobeathay.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theglobeathay.org/hire/spaces/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.globeathay.org/hire/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Globe Hereford UK",
@@ -40766,10 +41014,22 @@
           "kind": "venue",
           "url": "https://www.thechurchvenue.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thechurchvenue.com/about",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rrevival.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Church Venue Kidderminster Kidderminster UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "DY10 2AR",
       "discoveryGenres": [
@@ -40784,6 +41044,20 @@
         "lng": -2.248875,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "Chris Helme (full band)",
+          "eventDate": "2027-04-17",
+          "url": "https://www.rrevival.co.uk/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.rrevival.co.uk/",
+        "note": "Promoter lists a full-band original repertoire/career-spanning show.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -42203,18 +42477,31 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/stoke-on-trent/leek/foxlowe-arts-centre",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://foxloweartscentre.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cvent.com/venues/leek/entertainment-venue/foxlowe-arts-centre/venue-9a913c65-152e-4ed8-bfe9-cb1d40cd2a3d",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/17350",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Foxlowe Arts Centre Leek UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "ST13 6AD",
       "discoveryGenres": [
@@ -42230,6 +42517,24 @@
         "lng": -2.025173,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 150,
+      "capacitySource": "https://gigxchange.app/gigs/venues/stoke-on-trent/leek/foxlowe-arts-centre",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist and venue marketplace both show 150 standing. The redevelopment proposal describes later seated arrangements, not a verified current standing change.",
+      "tourEvidence": [
+        {
+          "artist": "Angie Palmer & Band",
+          "eventDate": "2027-02-26",
+          "url": "https://wegottickets.com/f/17350",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/17350",
+        "note": "Venue-submitted ticket listing for an original singer-songwriter and band.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -49275,6 +49580,18 @@
           "kind": "venue",
           "url": "https://keelesu.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://keelesu.com/pageassets/yoursu/aboutus/governance/Venue-Policies.pdf#page=31",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://keelesu.com/shopsandservices/venues/ballroom/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Keele Students Union Newcastle-under-Lyme UK",
@@ -49292,7 +49609,11 @@
         "lng": -2.270664,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 900,
+      "capacitySource": "https://keelesu.com/pageassets/yoursu/aboutus/governance/Venue-Policies.pdf#page=31",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator’s admissions policy gives 900 standing in Ballroom alone; 500 seated and 1,100 for Ballroom and Blueprint combined are different configurations."
     },
     {
       "id": "newport-the-corn-exchange",
@@ -54612,9 +54933,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/stoke-on-trent/the-artisan-tap",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -54626,6 +54948,12 @@
           "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.artisantap.com/venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Artisan Tap Stoke-on-Trent UK",
@@ -54661,7 +54989,11 @@
         "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
         "note": "Millie Manders and The Shutup listed at this venue (2026-06-05); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 100,
+      "capacitySource": "https://gigxchange.app/gigs/venues/stoke-on-trent/the-artisan-tap",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists about 100 standing for the live room; operator confirms the gig venue without publishing a matching standing limit."
     },
     {
       "id": "stoke-on-trent-victoria-hall",
@@ -54675,18 +55007,26 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/stoke-on-trent/victoria-hall",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://www.atgentertainment.com/aka_venues/victoria-hall/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.atgtickets.com/shows/10cc/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Victoria Hall Stoke-on-Trent UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "ST1 3AD",
       "discoveryGenres": [
@@ -54699,6 +55039,24 @@
         "lng": -2.175231,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 1600,
+      "capacitySource": "https://gigxchange.app/gigs/venues/stoke-on-trent/victoria-hall",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists about 1,600 standing; operator’s 1,467 is seated and does not confirm the standing arrangement.",
+      "tourEvidence": [
+        {
+          "artist": "10cc",
+          "eventDate": "2027-03-06",
+          "url": "https://www.atgtickets.com/shows/10cc/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.atgtickets.com/shows/10cc/",
+        "note": "Operator lists the established original act at Victoria Hall, Stoke.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -54713,18 +55071,31 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/wolverhampton/stourbridge/claptrap-the-venue-birmingham",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "http://www.claptrapthevenue.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.claptrapthevenue.com/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/34169",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Claptrap the Venue Stourbridge UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "DY8 1EE",
       "discoveryGenres": [
@@ -54740,6 +55111,24 @@
         "lng": -2.144538,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 100,
+      "capacitySource": "https://gigxchange.app/gigs/venues/wolverhampton/stourbridge/claptrap-the-venue-birmingham",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist lists about 100 standing for first-floor room; operator confirms performance space but does not publish the number.",
+      "tourEvidence": [
+        {
+          "artist": "PLAY/DEAD + Falling Still",
+          "eventDate": "2027-02-13",
+          "url": "https://wegottickets.com/f/34169",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/34169",
+        "note": "Venue-submitted bill with two original alternative bands; separate DJ segment is not counted.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -55400,10 +55789,22 @@
           "kind": "venue",
           "url": "https://www.no18coffeeandwinebar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Birmingham/No18-Coffee-House-Lichfield-Street-Tamworth-B79-7QD/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://community.tamworth.gov.uk/licensing/alcohol-and-premises/public-register-licences",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "No18 Coffee House Lichfield Street Tamworth B79 7QD Tamworth UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "B79 7QD",
       "discoveryGenres": [
@@ -55418,6 +55819,20 @@
         "lng": -1.699404,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tourEvidence": [
+        {
+          "artist": "The Milk (acoustic)",
+          "eventDate": "2027-02-19",
+          "url": "https://www.skiddle.com/whats-on/Birmingham/No18-Coffee-House-Lichfield-Street-Tamworth-B79-7QD/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Birmingham/No18-Coffee-House-Lichfield-Street-Tamworth-B79-7QD/",
+        "note": "Acoustic original repertoire; no full-band standing claim.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -58231,6 +58646,24 @@
           "url": "https://redditchrevival.co.uk/whats-on",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://redditchrevival.co.uk/venue/the-hart-redditch",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visitworcestershire.org/events/john-lennons-original-quarrymen-at-redditch-revival",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://redditchrevival.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Hart Redditch UK",
@@ -58239,7 +58672,16 @@
         "url": "https://redditchrevival.co.uk/whats-on",
         "note": "Original songs from Rachel Croft listed for April 2027; acoustic show.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "tourEvidence": [
+        {
+          "artist": "Rachel Croft",
+          "eventDate": "2027-04-28",
+          "url": "https://redditchrevival.co.uk/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "llandrindod-wells-pavilion-mid-wales",
@@ -63863,40 +64305,6 @@
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/leeds/brudenell-social-club",
       "capacityNote": "Unconfirmed standing estimate for the Community Room only. Recent local gig guide also lists 400; older Music Venue Trust case study lists 400 and 350 without a current room-specific layout."
-    },
-    {
-      "id": "stafford-redrum",
-      "name": "Redrum",
-      "area": "Stafford",
-      "county": "Staffordshire",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        }
-      ],
-      "ticketSearch": "Redrum Stafford UK",
-      "notes": "Event listing evidence; current trading and booking status not verified.",
-      "tourEvidence": [
-        {
-          "artist": "Riskee & The Ridicule",
-          "eventDate": "2025-06-20",
-          "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
-        "note": "Riskee & The Ridicule listed at this venue (2025-06-20); listing is not assurance of occurrence or current availability.",
-        "checkedOn": "2026-12-08"
-      },
-      "verificationStatus": "original-band-event-evidence"
     },
     {
       "id": "margate-olby-s-music-room",
@@ -73650,6 +74058,91 @@
       "closureEvidence": {
         "url": "https://www.highland.gov.uk/download/downloads/id/31204/hldp_evidence_report_chapter_8_-_economy_business_tourism_and_productive_places_-_draft.pdf#page=66",
         "note": "Highland Council records the Academy Street venue's closure in early 2023. Subsequent planning coverage identifies the original site as former venue and earmarked for redevelopment.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "kidderminster-45-live",
+      "name": "45 Live",
+      "area": "Kidderminster",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.asap-pr.com/john-truslove-brings-former-kidderminster-music-venue-to-marke/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.solsticeprog.uk/news-reviews/newsletters?catid=8&id=181%3Aclann-tour-review&view=article",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "45 Live Kidderminster UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=45%20Live%20Kidderminster%20UK%20live%20music%20upcoming%20events",
+      "county": "Worcestershire",
+      "nation": "England",
+      "tradingStatus": "closed",
+      "closureEvidence": {
+        "url": "https://www.asap-pr.com/john-truslove-brings-former-kidderminster-music-venue-to-marke/",
+        "note": "The original 45 Live at 4–5 Oxford Street closed in April 2025. The selling agent’s announcement and a touring artist’s relocation corroborate closure.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "stafford-redrum",
+      "name": "Redrum",
+      "area": "Stafford",
+      "county": "Staffordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://buttersjohnbee.com/listings/commercial_rental-34645024-stafford",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.glartent.com/GB/Stafford/108970441743824/Tonight-Is-Alive",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Redrum Stafford UK",
+      "notes": "Event listing evidence; current trading and booking status not verified.",
+      "tourEvidence": [
+        {
+          "artist": "Riskee & The Ridicule",
+          "eventDate": "2025-06-20",
+          "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
+        "note": "Riskee & The Ridicule listed at this venue (2025-06-20); listing is not assurance of occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "tradingStatus": "closed",
+      "closureEvidence": {
+        "url": "https://buttersjohnbee.com/listings/commercial_rental-34645024-stafford",
+        "note": "The former Red Rum music venue at 36 Crabbery Street is marketed to let; a promoter cancelled its May booking citing closure. An extant licence and stale listings do not establish current trading.",
         "checkedOn": "2026-12-13"
       }
     }
