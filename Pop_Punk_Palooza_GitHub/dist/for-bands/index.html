@@ -22,6 +22,13 @@
 .bands-tool p{margin:0 0 1.4rem}
 .bands-tool .button{margin-top:auto}
 @media(max-width:700px){.bands-intro,.bands-tools{grid-template-columns:1fr}}
+.bands-submissions{min-width:0}
+.bands-form{margin-top:auto;width:100%;min-width:0}
+.bands-form summary{cursor:pointer;width:fit-content;background:var(--lime);color:var(--ink);padding:.75rem 1rem;font:700 .91rem/1.4 var(--mono);box-shadow:4px 4px 0 var(--pink)}
+.bands-form summary:focus-visible{outline:3px solid var(--paper);outline-offset:5px}
+.bands-form iframe{display:block;width:100%;max-width:100%;border:0;margin:1.25rem 0 0;border-radius:.35rem;background:#f5f0ff}
+.bands-form .bands-form-fallback{margin:.8rem 0 0;font-size:.9rem}
+.bands-tools:has(.bands-form[open]){align-items:start}
 </style>
 </head>
 <body>
@@ -45,7 +52,12 @@
   </div>
   <div class="bands-tools">
     <section class="bands-tool"><h2>Find a venue</h2><p>Search the venue directory by town or room size. Choose <strong>Originals</strong> for venues with evidence of original music, or <strong>Named promoter</strong> to see who’s put on shows there.</p><a class="button" href="/venues/">Browse venue profiles →</a></section>
-    <section class="bands-tool"><h2>Tell us what you’re up to</h2><p>Send us a gig for the guide or a release for UK Pop Punk News. A bill, date and ticket link or a link to the music is a good start.</p><a class="button" href="/contact/">Send an update →</a></section>
+    <section class="bands-tool bands-submissions" id="send-an-update"><h2>Tell us what you’re up to</h2><p>Send us a gig for the guide or a release for UK Pop Punk News. We’ll review it before anything goes on the site.</p>
+      <details class="bands-form"><summary>Send a gig or release</summary>
+        <iframe title="Submit a gig or release to Pop Punk Palooza" src="https://docs.google.com/forms/d/e/1FAIpQLSea2UNhctzkwhd9FQTQGaoCQicTJwwblZS3CB_yqbg1yYmctQ/viewform?embedded=true" loading="lazy" width="640" height="960"></iframe>
+        <p class="bands-form-fallback">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLSea2UNhctzkwhd9FQTQGaoCQicTJwwblZS3CB_yqbg1yYmctQ/viewform" target="_blank" rel="noopener noreferrer">Open it in a new tab</a>.</p>
+      </details>
+    </section>
   </div>
 </main>
 <footer class="site-footer"><div class="wrap footer"><a href="#top" class="brand" aria-label="Pop Punk Palooza, back to top">POP PUNK<span>PALOOZA</span></a><p class="footer-location">Southampton, UK</p><div class="footer-socials"><a class="footer-social" href="https://www.instagram.com/poppunkpaloozauk/" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="footer-social" href="https://www.facebook.com/poppunkpaloozauk" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M14 21v-8h2.75l.42-3H14V8.1c0-.87.24-1.46 1.5-1.46H17V4.02A20 20 0 0 0 14.76 4C12.54 4 11 5.36 11 7.86V10H8.5v3H11v8z"/></svg></a><a class="footer-social" href="https://www.tiktok.com/@pop.punk.palooza" target="_blank" rel="noopener noreferrer" aria-label="Pop Punk Palooza on TikTok"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.6 2a4.7 4.7 0 0 0 4.7 4.7v3.4a8.1 8.1 0 0 1-4.7-1.5v7.1a6.3 6.3 0 1 1-6.3-6.3c.4 0 .8.04 1.2.12V13a2.9 2.9 0 1 0 1.7 2.65V2z"/></svg></a></div></div></footer>
