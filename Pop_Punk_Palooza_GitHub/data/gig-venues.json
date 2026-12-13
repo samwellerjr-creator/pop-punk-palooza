@@ -8098,12 +8098,12 @@
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
       },
-      "capacity": 200,
+      "capacity": 250,
       "capacitySource": "https://the-underground.co.uk/",
-      "capacityNote": "Venue publishes 200 capacity.",
+      "capacityNote": "Hayley at the venue directly confirmed a 250-person capacity on 12 December 2026. The public website still displayed 200 when checked on 13 December 2026, so confirm the permitted layout for a specific show.",
       "postcode": "BH1 4BH",
       "bookingSuitability": {
-        "preferredArtistOrigin": "local",
+        "preferredArtistOrigin": "both",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
           "unknown"
@@ -8112,12 +8112,17 @@
         "unsolicitedApplications": "yes",
         "submissionRoute": {
           "kind": "direct-band-enquiry",
-          "label": "Artist enquiries",
-          "url": "https://the-underground.co.uk/bands.php",
-          "conditions": "Use Add Your Band. The form asks for home town, genre, covers or originals, and socials. It does not guarantee a booking."
+          "label": "Email Hayley about a gig",
+          "url": "mailto:hayley@the-underground.co.uk",
+          "conditions": "The venue welcomes direct enquiries from bands. Send technical sheets to tech@the-underground.co.uk. The separate Add Your Band form can register an act for future bookings but does not guarantee a show."
         },
         "statedPolicy": {
           "sources": [
+            {
+              "sourceType": "venue-email-reply",
+              "confirmedByRole": "venue operator",
+              "checkedOn": "2026-12-12"
+            },
             {
               "url": "https://the-underground.co.uk/bands.php",
               "checkedOn": "2026-12-13"
@@ -8130,12 +8135,23 @@
           "checkedOn": "2026-12-13"
         },
         "observedProgramming": {
-          "note": "The operator describes a grassroots venue in Boscombe and publishes a separate sign-up for bands and musicians.",
+          "note": "The operator describes a grassroots venue for local bands and touring artists. This supports the artist-origin field but does not establish preferred genres or originals-versus-covers policy.",
           "url": "https://the-underground.co.uk/",
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "capacityConfirmation": {
+        "value": 250,
+        "sourceType": "venue-email-reply",
+        "confirmedByRole": "venue operator",
+        "checkedOn": "2026-12-12",
+        "publicConflict": {
+          "value": 200,
+          "url": "https://the-underground.co.uk/",
+          "checkedOn": "2026-12-13"
+        }
       }
     },
     {
