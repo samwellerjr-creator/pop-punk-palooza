@@ -295,3 +295,21 @@ body:has(.site-footer) {--footer-height:3.75rem;padding-bottom:calc(var(--footer
 @media (max-width:520px) {
   .bar nav .fta-preview {flex:1 0 auto;padding-inline:.2rem;font:700 clamp(.72rem,2.6vw,.875rem)/1.2 system-ui,sans-serif}
 }
+
+/* Five-link header: keep the tabs on one row on narrow screens. */
+@media (max-width:520px) {
+  .bar nav:has(> a[href="/for-bands/"]) {
+    display:flex;
+    flex-wrap:nowrap;
+    min-width:0;
+    gap:clamp(2px,1vw,6px);
+    overflow-x:auto;
+  }
+  .bar nav:has(> a[href="/for-bands/"]) > a {
+    flex:1 0 auto;
+    white-space:nowrap;
+  }
+  .bar nav:has(> a[href="/for-bands/"]) > a:focus-visible {
+    outline-offset:-4px;
+  }
+}
