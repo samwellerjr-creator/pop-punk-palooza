@@ -1,10 +1,8 @@
 (() => {
-  const searchPanel = document.querySelector('#gig-search');
-  const search = document.querySelector('#gig-query');
   const weekend = document.querySelector('#gig-weekend');
   const status = document.querySelector('#gig-status');
-  if (!searchPanel || !search || !status) return;
-
+  if (!weekend || !status) return;
+  const defaultRegion = document.querySelector('[data-gig-guide-region]')?.dataset.gigGuideRegion || 'all-uk';
   const regionPanel = document.querySelector('#gig-region-controls');
   const regionButtons = [...document.querySelectorAll('#gig-region-controls button[data-gig-region]')];
   const southCoastLink = document.querySelector('#gig-south-coast-link');
@@ -22,7 +20,6 @@
     'northern-ireland': 'belfast|derry|londonderry|lisburn|newry|bangor northern ireland|enniskillen|armagh|omagh|coleraine|ballymena|portrush'
   };
   const cities = new Map(Object.entries(cityGroups).flatMap(([region, names]) => names.split('|').map(name => [name, region])));
-  const normalise = value => value.toLowerCase().replaceAll('&', 'and').trim();
   const cityKey = city => city.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
   const cards = [...document.querySelectorAll('#gig-list .gig-card')].map(card => {
     const venueLine = card.querySelector('p')?.textContent || '';
@@ -30,8 +27,7 @@
     const explicit = card.dataset.region;
     const region = explicit !== 'all-uk' && regionCodes.has(explicit) ? explicit : cities.get(cityKey(city));
     const date = card.querySelector('time')?.dateTime?.match(/^\d{4}-\d{2}-\d{2}(?=$|T)/)?.[0];
-    const text = normalise(card.querySelector('div')?.textContent || card.textContent);
-    return {card, region, text, date};
+    return {card, region, date};
   });
   const dateFormat = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit'
@@ -48,36 +44,36 @@
     day.setUTCDate(day.getUTCDate() + 2);
     return [friday, day.toISOString().slice(0, 10)];
   }
-  let active = 'all-uk';
+  let active = defaultRegion;
   const route = new URL(location.href);
   if (regionCodes.has(route.searchParams.get('region'))) active = route.searchParams.get('region');
 
   function filterGigs() {
     const today = getDateKey(new Date());
     const [friday, sunday] = weekendRange(today);
-    const terms = normalise(search.value).split(/\s+/).filter(Boolean);
     const selected = regionButtons.find(button => button.dataset.gigRegion === active);
-    const regionLabel = active === 'all-uk' ? '' : ' · ' + selected.textContent.trim();
-    let count = 0;
-    for (const {card, region, text, date} of cards) {
-      const matches = terms.every(term => text.includes(term));
+    const label = selected?.textContent.trim() || (defaultRegion === 'south-coast' ? 'South Coast' : 'All UK');
+    const regionLabel = active === 'all-uk' ? '' : ' · ' + label;
+    const visible = [];
+    for (const {card, region, date} of cards) {
       const inRange = !weekend?.checked || (date >= friday && date <= sunday);
-      card.hidden = !date || date < today || !matches || !inRange || (active !== 'all-uk' && active !== region);
-      if (!card.hidden) count++;
+      card.hidden = !date || date < today || !inRange || (defaultRegion === 'all-uk' && active !== 'all-uk' && active !== region);
+      if (!card.hidden) visible.push(card);
     }
+    const count = visible.length;
     if (count) {
       status.textContent = count + (count === 1 ? ' upcoming gig' : ' upcoming gigs') + (weekend?.checked ? ' this weekend' : '') + regionLabel;
     } else {
-      const where = active === 'all-uk' ? '' : ' for ' + selected.textContent.trim();
-      const clear = weekend?.checked ? ' Untick “This weekend” to see more dates.' : terms.length ? ' Try another search.' : active === 'all-uk' ? '' : ' Choose All UK to widen your search.';
-      status.textContent = 'No upcoming gigs' + where + (weekend?.checked ? ' this weekend' : '') + (terms.length ? ' match your search' : ' are listed') + '.' + clear;
+      const where = active === 'all-uk' ? '' : ' for ' + label;
+      const clear = weekend?.checked ? ' Untick “This weekend” to see more dates.' : active === 'all-uk' ? '' : ' Choose All UK to widen your search.';
+      status.textContent = 'No upcoming gigs' + where + (weekend?.checked ? ' this weekend' : '') + ' are listed' + '.' + clear;
     }
     for (const button of regionButtons) button.setAttribute('aria-pressed', String(button.dataset.gigRegion === active));
     if (southCoastLink) southCoastLink.hidden = active !== 'south-coast';
+    document.dispatchEvent(new CustomEvent('ppp:gigs-filtered', { detail: {cards: visible, region: active, label} }));
   }
 
-  searchPanel.hidden = false;
-  if (regionPanel && regionButtons.length) {
+  if (regionPanel) {
     regionPanel.hidden = false;
     const fallback = document.querySelector('#gig-region-fallback');
     if (fallback) fallback.hidden = true;
@@ -92,7 +88,6 @@
       });
     }
   }
-  search.addEventListener('input', filterGigs);
   weekend?.addEventListener('change', filterGigs);
   filterGigs();
 })();

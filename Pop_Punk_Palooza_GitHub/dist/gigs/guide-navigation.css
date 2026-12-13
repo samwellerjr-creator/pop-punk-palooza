@@ -8,7 +8,7 @@
 .gig-guide-region a {font-size:.9rem;color:var(--paper)}
 .gig-guide-region a[aria-current=page] {border-color:var(--lime);color:var(--lime)}
 #upcoming-gigs,#national-venues,#south-coast-venues {scroll-margin-top:7rem}
-#gig-search .gig-weekend {display:flex;align-items:center;gap:.5rem;width:fit-content;margin-top:.3rem;cursor:pointer}
+#gig-region-controls .gig-weekend {display:flex;align-items:center;gap:.5rem;width:fit-content;margin-top:.3rem;cursor:pointer}
 .gig-weekend input {width:1.15rem;height:1.15rem;accent-color:var(--lime)}
 .venue-search {margin:1.1rem 0 .3rem}.venue-search label {display:block;font-weight:750;margin-bottom:.35rem}
 .venue-search-input {display:flex;gap:.5rem;align-items:center;max-width:35rem}
@@ -56,3 +56,14 @@
   .gig-guide-region,.gig-region-options {gap:.35rem}
   .gig-guide-region a,.gig-region-options button {padding-inline:.65rem}
 }
+
+/* The filter rail stays on one line at every viewport, with local scrolling if needed. */
+.gig-region-options { flex-wrap: nowrap; overflow-x: auto; padding: .25rem .25rem .6rem; margin-inline: -.25rem; max-width: calc(100% + .5rem); scrollbar-color: var(--pink) #29252c; }
+.gig-region-options>* { flex: none; white-space: nowrap; }
+.gig-region-options button, .gig-region-options a, .gig-region-options span[aria-current] {padding-inline:.57rem; font-size:.82rem;}
+#gig-region-controls .gig-weekend, .gig-region-options>a, .gig-region-options span[aria-current] { display: inline-flex; align-items: center; border: 1px solid #858589; border-radius: .3rem; padding: .45rem .57rem; color: var(--paper); text-decoration: none; font-weight:700; min-height:44px; margin:0; }
+.gig-region-options span[aria-current] {border-color:var(--lime); color:var(--lime);}
+.gig-weekend:has(input:checked) {border-color:var(--lime) !important;}
+.gig-weekend:focus-within {outline:2px solid var(--pink); outline-offset:2px;}
+.gig-guide-navigation:has(#gig-region-fallback[hidden]) { display:none; }
+.gig-map-credits {font-size:.8rem; margin-block: .4rem 0; padding-bottom: .6rem;}
