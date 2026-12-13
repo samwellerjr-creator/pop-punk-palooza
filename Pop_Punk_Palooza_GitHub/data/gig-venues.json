@@ -1,5 +1,5 @@
 {
-  "version": 56,
+  "version": 57,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -3498,6 +3498,18 @@
           "url": "https://www.fatsoma.com/e/djvgmxqg/attitude-festival-2027",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://exchangebristol.com/info/hire-the-venue/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/exchange",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Exchange Bristol",
@@ -3642,6 +3654,42 @@
         "checkedOn": "2026-12-11",
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "How to apply",
+          "url": "https://exchangebristol.com/info/hire-the-venue/",
+          "conditions": "Use the linked Support Band Application Form. Exchange can forward suitable submissions to promoters. Hire is a separate enquiry."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://exchangebristol.com/info/hire-the-venue/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/exchange",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Exchange hosts touring and DIY bills in separate rooms.",
+          "url": "https://exchangebristol.com/whats-on/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
       }
     },
     {
@@ -3692,6 +3740,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.co.uk/e/up-next-ft-tickets-2003702030712",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://thefleece.co.uk/faqs/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-fleece",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fleece Bristol",
@@ -3773,6 +3839,42 @@
         "checkedOn": "2026-12-11",
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "How to apply",
+          "url": "https://thefleece.co.uk/faqs/",
+          "conditions": "For local scouting sessions, use the local band form or the email in the FAQ. The venue does not take band bookings by phone or Facebook."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thefleece.co.uk/faqs/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-fleece",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The organiser’s Up Next listing documents a local showcase.",
+          "url": "https://www.eventbrite.co.uk/e/up-next-ft-tickets-2003702030712",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
       }
     },
     {
@@ -3822,6 +3924,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.theklabristol.co.uk/performatthekla/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Thekla Bristol",
@@ -3881,7 +3989,39 @@
       ],
       "capacity": 400,
       "capacitySource": "https://www.theklabristol.co.uk/hire/",
-      "capacityNote": "Main room for public live gigs; Top Deck and whole-boat club hire are separate."
+      "capacityNote": "Main room for public live gigs; Top Deck and whole-boat club hire are separate.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://www.theklabristol.co.uk/performatthekla/",
+          "conditions": "Choose Can We Get A Gig on the contact form. If asking for support, suggest a touring act you fit. Thekla says it does not book tribute bands through this route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theklabristol.co.uk/performatthekla/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Thekla’s main listings feature touring acts; its artist guidance specifically invites new local artists.",
+          "url": "https://www.theklabristol.co.uk/live/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "bristol-the-louisiana",
@@ -3942,6 +4082,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thelouisiana.net/events",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.thelouisiana.net/about",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Louisiana Bristol",
@@ -4015,7 +4167,39 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://www.thelouisiana.net/about",
+          "conditions": "The venue lists a contact for both bands looking to play and people putting on their own gig. Say which you’re asking about."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thelouisiana.net/about",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Louisiana Presents listings identify venue-promoted shows.",
+          "url": "https://www.thelouisiana.net/events",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "bristol-the-croft",
@@ -4064,6 +4248,18 @@
           "kind": "evidence",
           "url": "https://www.concertarchives.org/bands/wide-awake-club",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.thecroftbristol.co.uk/faqs",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecroftbristol.co.uk/contact",
+          "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -4156,6 +4352,41 @@
         "checkedOn": "2026-12-11",
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "information-only",
+          "label": "Booking contact",
+          "url": "https://www.thecroftbristol.co.uk/faqs",
+          "conditions": "Use the live-gig address, not the club-night address. The contact page frames it as a promoter enquiry; an artist demo policy is not published."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thecroftbristol.co.uk/faqs",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.thecroftbristol.co.uk/contact",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue describes a mixed programme including punk, metal and indie.",
+          "url": "https://www.thecroftbristol.co.uk/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -4176,6 +4407,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.thelanesbristol.com/groups",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lanes Bristol",
@@ -4199,7 +4436,39 @@
         "note": "Promoter Gravy Train lists BE N!CE at The Lanes on Saturday 30 January 2027. Original punk bill; WKJ stage fit unverified.",
         "checkedOn": "2026-12-11"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiries",
+          "url": "https://www.thelanesbristol.com/groups",
+          "conditions": "Use the venue-hire email for gigs or club nights you are organising. A route to apply for an existing bill is not stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thelanesbristol.com/groups",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The operator lists live bands alongside club nights.",
+          "url": "https://www.thelanesbristol.com/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "bristol-electric-bristol",
@@ -4389,6 +4658,18 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://komediabath.co.uk/the-electric-bar/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-bath",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Komedia Bath Bath",
@@ -4405,7 +4686,39 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "How to apply",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-bath",
+          "conditions": "The venue’s Musicians’ Union listing points artists to its Introducing Night on the café stage. Send music, live video and socials; this is not a direct main-room support application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-bath",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Komedia has an intimate bar stage separate from its main auditorium.",
+          "url": "https://komediabath.co.uk/the-electric-bar/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "bath-the-bell-inn",
@@ -4430,6 +4743,12 @@
           "kind": "venue",
           "url": "https://www.thebellinnbath.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bell-inn",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bell Inn Bath",
@@ -4451,7 +4770,42 @@
       },
       "capacity": 100,
       "capacitySource": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bell-inn",
-      "capacityNote": "Venue profile in the Musicians’ Union Fair Play directory gives 100; configuration unspecified."
+      "capacityNote": "Venue profile in the Musicians’ Union Fair Play directory gives 100; configuration unspecified.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "jazz",
+          "blues",
+          "folk",
+          "roots"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "How to apply",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bell-inn",
+          "conditions": "Generally not a fit for Pop Punk Palooza bands: the pub programme excludes punk and rock. Its stated genres include blues, folk and roots. Eligible acts should email three live tracks. Separate room hire is available."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bell-inn",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue’s Musicians’ Union profile states that the pub programme focuses on roots music and excludes punk, rock and cover or tribute acts.",
+          "url": "https://thebellinnbath.co.uk/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "frome-cheese-grain",
@@ -9975,6 +10329,18 @@
           "url": "https://www.blocbath.co.uk/whats-on/corvid",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blocbath.co.uk/whats-on",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.blocbath.co.uk/about-us",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Burdall's Yard Bath UK",
@@ -10009,7 +10375,39 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiries",
+          "url": "https://www.blocbath.co.uk/about-us",
+          "conditions": "BLOC publishes a room-hire and event booking contact. A public application for a support slot on its programme was not verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.blocbath.co.uk/about-us",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "BLOC advertises an Independent Venue Week hard-rock night and other live events.",
+          "url": "https://www.blocbath.co.uk/whats-on",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "bath-chapel-arts-centre",
@@ -10041,6 +10439,12 @@
           "url": "https://chapelarts.org/events/tankus-live-album-show/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://chapelarts.org/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Chapel Arts Centre Bath UK",
@@ -10080,7 +10484,33 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://chapelarts.org/about/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The programme includes songwriters and tributes. Its venue specification sets a 95 dBA average at the mix position; don’t assume a loud amplified lineup is suitable.",
+          "url": "https://chapelarts.org/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "frome-the-tunnels",
@@ -10410,6 +10840,18 @@
           "kind": "venue",
           "url": "http://www.thethunderbolt.net/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thethunderbolt.net/new-events",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thethunderbolt.net/locationandcontact",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Thunderbolt Bristol UK",
@@ -10432,7 +10874,33 @@
       },
       "capacity": 150,
       "capacitySource": "https://www.thethunderbolt.net/hire",
-      "capacityNote": "Operator lists 150 and provides a stage, house PA and lights. Confirm sellable capacity for a specific gig."
+      "capacityNote": "Operator lists 150 and provides a stage, house PA and lights. Confirm sellable capacity for a specific gig.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thethunderbolt.net/locationandcontact",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue’s listings include original Bristol bands and touring acts.",
+          "url": "https://www.thethunderbolt.net/new-events",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bristol-the-crown",
@@ -10709,6 +11177,18 @@
           "url": "https://www.outertownfest.com/outertownvenues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thejamjarbristol.com/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.thejamjarbristol.com/music-venue-hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Jam Jar Bristol UK",
@@ -10746,7 +11226,39 @@
       ],
       "capacity": 240,
       "capacitySource": "https://www.thejamjarbristol.com/music-venue-hire",
-      "capacityNote": "Operator lists 210–240 for music venue hire. Confirm layout and ticket allocation for the show."
+      "capacityNote": "Operator lists 210–240 for music venue hire. Confirm layout and ticket allocation for the show.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiries",
+          "url": "https://www.thejamjarbristol.com/music-venue-hire",
+          "conditions": "For a weekday live hire, the venue asks organisers for a full event pitch. That is separate from applying to play on an existing bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thejamjarbristol.com/music-venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The Jam Jar is a community arts space with diverse live programming.",
+          "url": "https://www.thejamjarbristol.com/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "bristol-the-stag-hounds",
@@ -10819,6 +11331,18 @@
           "kind": "venue",
           "url": "https://canteenbristol.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.canteenbristol.co.uk/live-music/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.canteenbristol.co.uk/contact-the-canteen-bristol/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Canteen Bristol UK",
@@ -10841,6 +11365,37 @@
         "lng": -2.589691,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://www.canteenbristol.co.uk/contact-the-canteen-bristol/",
+          "conditions": "Use the Band Request Form on the contact page rather than the restaurant bookings route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.canteenbristol.co.uk/contact-the-canteen-bristol/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue describes a programme of new and original live music.",
+          "url": "https://www.canteenbristol.co.uk/live-music/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -10867,6 +11422,18 @@
           "url": "https://www.thegallimaufry.co.uk/function-room/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegallimaufry.co.uk/about/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegallimaufry.co.uk/contact/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Gallimaufry Bristol UK",
@@ -10888,6 +11455,32 @@
         "lng": -2.59268,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thegallimaufry.co.uk/contact/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue highlights neo-soul, jazz, hip-hop, folk, jams and open mics. No public artist form for an advertised bill was verified.",
+          "url": "https://www.thegallimaufry.co.uk/about/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -25864,6 +26457,24 @@
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://clwb.net/about/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/clwb-ifor-bach",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://clwb.net/contact/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Clwb Ifor Bach Cardiff UK",
@@ -25922,7 +26533,43 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/clwb-ifor-bach",
+          "conditions": "Use the address on the venue’s Musicians’ Union listing and include your plans and the relevant details. Its separate artist development programme is not a gig application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/clwb-ifor-bach",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://clwb.net/contact/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue describes local, emerging and international programming.",
+          "url": "https://clwb.net/about/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      }
     },
     {
       "id": "cardiff-fuel-rock-club",
@@ -25945,6 +26592,24 @@
           "kind": "evidence",
           "url": "https://www.concertarchives.org/bands/save-our-ships",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fuelrockclub.co.uk/events/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.fuelrockclub.co.uk/contact/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fuelrockclub.co.uk/about/",
+          "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -25984,6 +26649,43 @@
         "url": "https://www.concertarchives.org/bands/save-our-ships",
         "note": "Save Our Ships listed at this venue (2023-08-25); historical listing, not current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "rock",
+          "metal"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "information-only",
+          "label": "Booking contact",
+          "url": "https://www.fuelrockclub.co.uk/contact/",
+          "conditions": "Use the published booking address for enquiries. The venue does not specify an open support-slot application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.fuelrockclub.co.uk/contact/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.fuelrockclub.co.uk/about/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The official listings include heavy originals and tribute nights. The operator describes itself as a rock and metal venue.",
+          "url": "https://www.fuelrockclub.co.uk/events/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
       }
     },
     {
@@ -26021,6 +26723,18 @@
           "kind": "evidence",
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.globecardiff.co.uk/live-music/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.globecardiff.co.uk/venue-hire/",
+          "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -26075,7 +26789,38 @@
       ],
       "capacity": 350,
       "capacitySource": "https://www.globecardiff.co.uk/wp-content/uploads/2025/01/The-Globe-Venue-Guide-December-2024.pdf#page=2",
-      "capacityNote": "Venue guide: 350 standing across floor and balcony."
+      "capacityNote": "Venue guide: 350 standing across floor and balcony.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "information-only",
+          "label": "Booking contact",
+          "url": "https://www.globecardiff.co.uk/venue-hire/",
+          "conditions": "Use the Live Programming and Diary contact, not Club Programming. The page does not explicitly invite unsolicited artist applications."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.globecardiff.co.uk/venue-hire/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The official calendar includes tribute shows; it does not establish a tribute-only booking policy.",
+          "url": "https://www.globecardiff.co.uk/live-music/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "cardiff-tramshed",
@@ -26225,6 +26970,18 @@
           "url": "https://www.skiddle.com/whats-on/Cardiff/Porters/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.porterscardiff.org/events-1",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.porterscardiff.org/performers",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Porter's Cardiff UK",
@@ -26253,6 +27010,42 @@
         "url": "https://www.porterscardiff.org/presents",
         "note": "Operator explicitly confirms a recurring original-music programme (Porter's Presents). Performer guidance includes punk and metal; no dated bill was verified in this pass.",
         "checkedOn": "2026-12-12"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "How to apply",
+          "url": "https://www.porterscardiff.org/performers",
+          "conditions": "For Porter’s Presents, use the performers page and read the guidance. Approach one of its listed promoters if you want someone else to organise the show."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.porterscardiff.org/performers",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.porterscardiff.org/presents",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Porter’s Presents and Beacons showcase emerging original acts; open mics are a separate programme.",
+          "url": "https://www.porterscardiff.org/events-1",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
       }
     },
     {
@@ -34414,6 +35207,18 @@
           "kind": "venue",
           "url": "https://www.mothersruinbristol.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mothersruinbristol.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mothersruinbristol.co.uk/rathouse",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Mother's Ruin Bristol UK",
@@ -34446,7 +35251,33 @@
           "note": "Historical original pop-punk bill: The Young Hearts and Gold Bloom, 19 February 2020. Recent original-band suitability still to verify.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.mothersruinbristol.co.uk/rathouse",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue promotes live music; its Rathouse page is about a basement dance programme. A general contact and table form do not establish a band route.",
+          "url": "https://www.mothersruinbristol.co.uk/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bristol-mr-wolfs",
@@ -34468,6 +35299,18 @@
           "kind": "venue",
           "url": "http://www.mrwolfs.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mrwolfs.com/the-venue/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://mrwolfs.com/faq/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Mr Wolfs Bristol UK",
@@ -34498,6 +35341,38 @@
         "note": "Direct live band submissions; confirm stage and inputs before considering this for the seven-piece.",
         "checkedOn": "2026-12-11",
         "email": "musicbookings@mrwolfs.com"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Artist enquiries",
+          "url": "https://mrwolfs.com/faq/",
+          "conditions": "Email the dedicated music bookings address with your band details, where you’re based and links to your music."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://mrwolfs.com/faq/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "The venue highlights homegrown and up-and-coming acts.",
+          "url": "https://mrwolfs.com/the-venue/",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13",
+        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
       }
     },
     {
