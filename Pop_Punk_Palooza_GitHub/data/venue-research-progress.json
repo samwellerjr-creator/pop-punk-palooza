@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "pending"
+        "status": "in-progress; first 20-venue shadow test complete; test across a scheduled cycle before handover"
       },
       {
         "id": "P14",
@@ -13176,6 +13176,206 @@
           "publicSouthCoastPins": 77
         },
         "notes": "Ten alias merges preserve archived source records, canonical pages and valid map points. Removed two closed-site entries for the Rolleston Arms. Exchange main room and basement remain separate."
+      },
+      {
+        "id": "discovery-76",
+        "date": "2026-12-13",
+        "area": "South Coast and Bristol venue discovery shadow test",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "sourceCounts": {
+          "attempted": 20,
+          "eventSpecific": 14,
+          "calendarRead": 2,
+          "fallbackOnly": 1,
+          "blocked": 2,
+          "landingOnly": 1
+        },
+        "candidateCount": 2,
+        "pending": [
+          "Review Snayx and No Future Punk Festival within the existing publishing gate.",
+          "Try alternatives for Heartbreakers, Railway Inn, Winchester Gate, and EngineRooms primary access.",
+          "Run the same checks against a later scheduled sweep before calling integration complete."
+        ],
+        "reviews": [
+          {
+            "venueId": "southampton-the-hobbit",
+            "url": "https://www.eventbrite.com/e/wide-awake-club-the-hobbit-tickets-1998391839788",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "past-lineup-change",
+            "note": "Wide Awake Club replaced 7eventh Sea on 11 Dec. Both ticket slugs share Eventbrite ID 1998391839788; retain one historical event, never add either as upcoming."
+          },
+          {
+            "venueId": "southampton-the-joiners",
+            "url": "https://www.gigantic.com/slowly-slowly-tickets/southampton-the-joiners/2027-03-13-19-00",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "existing",
+            "note": "Slowly Slowly 13 Mar 2027 is already present in both guides."
+          },
+          {
+            "venueId": "southampton-heartbreakers",
+            "url": "https://joiners.vticket.co.uk/product.php/3199/happydaze-at-heartbreakers",
+            "checkedOn": "2026-12-13",
+            "status": "blocked",
+            "decision": "retry",
+            "note": "Direct promoter product could not be opened in this test. Secondary sources corroborate the existing happydaze listing; do not count primary as reached or change the card."
+          },
+          {
+            "venueId": "southampton-enginerooms",
+            "url": "https://www.engineroomssouthampton.co.uk/live-shows",
+            "checkedOn": "2026-12-13",
+            "status": "fallback-confirmed",
+            "decision": "existing",
+            "note": "Main venue calendar exposed no usable content; artist’s tour page confirms existing Spanish Love Songs date. Do not call the calendar empty.",
+            "fallbackUrl": "https://spanishlovesongs.com/pages/tour"
+          },
+          {
+            "venueId": "southampton-the-1865",
+            "url": "https://www.the1865.live/listings",
+            "checkedOn": "2026-12-13",
+            "status": "calendar-read",
+            "decision": "retry",
+            "note": "Calendar exposed event titles and links. UK Subs tour candidate requires a standalone event check; search results from the venue-wide ticket index have neighbouring dates."
+          },
+          {
+            "venueId": "southampton-the-brook",
+            "url": "https://www.the-brook.com/tm-event/downloaded/",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "exclude-cover",
+            "note": "Downloaded 20 Feb 2027 is a cover event despite its pop-punk description. No new original gig from this example."
+          },
+          {
+            "venueId": "southampton-papillon",
+            "url": "https://www.gigantic.com/black-water-county-tickets/southampton-papillon/2027-03-05-20-00",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "existing",
+            "note": "Black Water County 5 Mar 2027 is already in both gig guides."
+          },
+          {
+            "venueId": "southampton-o2-guildhall-southampton",
+            "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/events/frank-turner-and-the-sleeping-souls-tickets-ae227561",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "editorial-hold",
+            "note": "Frank Turner 2 Nov 2027 is dated and official. Hold for the guide’s genre/artist-fit decision rather than treating all rock listings as relevant."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-the-wedgewood-rooms",
+            "url": "https://www.wedgewood-rooms.co.uk/events/2027-01-25-grrls-to-the-front-the-wedgewood-rooms",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "exclude-workshop",
+            "note": "The event describes a singing and harmony workshop, not an original-band concert. One direct open failed; official indexed page exposed the format."
+          },
+          {
+            "venueId": "portsmouth-and-southsea-edge-of-the-wedge",
+            "url": "https://www.eventim.co.uk/event/low-girl-edge-of-the-wedge-wedgewood-rooms-22420637/",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "editorial-hold",
+            "note": "Low Girl 1 Feb 2027 verified via ticket page and promoter. Use Edge as the room, not the main Wedge. Gigantic URL embeds an old November date; title and direct promoter date agree on 1 Feb. Genre fit still to assess.",
+            "fallbackUrl": "https://linktr.ee/abhpromotions"
+          },
+          {
+            "venueId": "portsmouth-and-southsea-kola-basement",
+            "url": "https://divergentpromotions.com/h/bottom-line-lon",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "exclude-cancelled",
+            "note": "Promoter marks 12 Dec Portsmouth cancelled while other artist/aggregator result pages still show it. Do not resurrect it or infer a basement-specific identity from KOLA alone."
+          },
+          {
+            "venueId": "bournemouth-and-poole-the-anvil",
+            "url": "https://wegottickets.com/location/10014",
+            "checkedOn": "2026-12-13",
+            "status": "calendar-read",
+            "decision": "retry",
+            "note": "Inventory has a cancelled event; listing snapshots vary. Resolve the exact event page, performer and date before taking anything from the venue index."
+          },
+          {
+            "venueId": "bournemouth-and-poole-bear-cave",
+            "url": "https://www.allotment.live/events/snayx-bear-cave-bournemouth-sun-21-mar-2027",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "review-candidate",
+            "note": "Snayx 21 Mar 2027, 19:00, promoter identifies electronic alt-punk and provides ticket link. Missing from both guides at readback."
+          },
+          {
+            "venueId": "bournemouth-and-poole-the-old-fire-station",
+            "url": "https://www.oldfirestation.co.uk/event/florence-black-2/287425",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "editorial-hold",
+            "note": "Florence Black 26 Feb 2027 verified as rock, but this listing does not establish a fit with the pop-punk guide."
+          },
+          {
+            "venueId": "winchester-the-railway-inn",
+            "url": "https://railwayinn.pub/shows/category/music/ska",
+            "checkedOn": "2026-12-13",
+            "status": "blocked",
+            "decision": "retry",
+            "note": "Direct page open failed; search-index snippets and Winchester Gig Guide support the existing Dakka Skanks 19 Feb card. Support billing varies between sources; no amendments."
+          },
+          {
+            "venueId": "salisbury-the-winchester-gate",
+            "url": "https://thewinchestergate.com/",
+            "checkedOn": "2026-12-13",
+            "status": "partial",
+            "decision": "retry",
+            "note": "Landing page readable but no current usable venue calendar was exposed in this test. Retry public organiser calendar or event ticket page."
+          },
+          {
+            "venueId": "bristol-exchange",
+            "url": "https://www.headfirstbristol.co.uk/whats-on/exchange/thu-4-feb-prince-daddy-the-hyena-165025",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "existing",
+            "note": "Prince Daddy & The Hyena 4 Feb is already listed as Exchange. Do not map to the distinct Exchange Basement record."
+          },
+          {
+            "venueId": "bristol-exchange-basement",
+            "url": "https://go.crosstownconcerts.com/your-mate-s-ex-2027",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "existing",
+            "note": "Your Mate’s Ex 11 Mar is already listed as Exchange Basement. Promoter confirms the room; apostrophe variations are not separate gigs."
+          },
+          {
+            "venueId": "bristol-the-fleece",
+            "url": "https://www.eventbrite.co.uk/e/no-future-festival-2027-ft-anwl-patttbs-chelsea-gatecrash-more-tickets-2000324240651",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "review-candidate",
+            "note": "Death Or Glory identifies No Future Punk Festival, 6 Feb 2027. Not in either guide. A second ticket listing for the same named festival, venue and date must be consolidated before editorial review.",
+            "fallbackUrl": "https://www.eventbrite.co.uk/e/no-future-punk-festival-2027-tickets-1997878022948"
+          },
+          {
+            "venueId": "brighton-and-hove-the-hope-ruin",
+            "url": "https://www.hope.pub/event/burglar/",
+            "checkedOn": "2026-12-13",
+            "status": "event-confirmed",
+            "decision": "reschedule-hold",
+            "note": "The venue page retains an October heading but explicitly says rescheduled to 22 Mar 2027. Never use the old heading as the event date; corroborate current ticket date and genre before considering it."
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "notes": "Non-publishing test. Live guide snapshots remained unchanged."
       }
     ],
     "previousQueue": {
@@ -13195,6 +13395,100 @@
         "remainingUnreviewed": 0
       },
       "completionRule": "Every South Coast record has a sourced numeric reference or an explicit reviewed-without-standing-figure outcome. Prior historical numeric figures retain their layout notes; provisional standing estimates are counted separately. Revisit no-number records only if a stronger source appears."
+    },
+    "gigDiscoveryShadow": {
+      "status": "shadow-test-only",
+      "lastCheckedOn": "2026-12-13",
+      "baselineCommit": "2f9de4f86288dcc9b6e56f9b97328af3f799cfa9",
+      "counts": {
+        "attempted": 20,
+        "eventSpecific": 14,
+        "calendarRead": 2,
+        "fallbackOnly": 1,
+        "blocked": 2,
+        "landingOnly": 1
+      },
+      "ruleChecks": [
+        {
+          "test": "Stale headline URL and current headline have the same event ID",
+          "pass": true
+        },
+        {
+          "test": "Past Hobbit event is outside active window",
+          "pass": true
+        },
+        {
+          "test": "Explicit promoter cancellation outranks stale listing",
+          "pass": true
+        },
+        {
+          "test": "Already published on both guides",
+          "pass": true
+        },
+        {
+          "test": "Separate Bristol rooms and ignore apostrophe spelling",
+          "pass": true
+        },
+        {
+          "test": "No draft duplicates an existing card",
+          "pass": true
+        },
+        {
+          "test": "Exclude cover bands and workshops",
+          "pass": true
+        },
+        {
+          "test": "Incomplete reads retained for retry",
+          "pass": true
+        },
+        {
+          "test": "Hold reschedule when page date conflicts",
+          "pass": true
+        }
+      ],
+      "reviewQueue": [
+        {
+          "venueId": "bournemouth-and-poole-bear-cave",
+          "event": "Snayx",
+          "date": "2027-03-21",
+          "classification": "alternative punk; editorial fit review",
+          "source": "https://www.allotment.live/events/snayx-bear-cave-bournemouth-sun-21-mar-2027",
+          "guidesToCompare": [
+            "national",
+            "south-coast"
+          ]
+        },
+        {
+          "venueId": "bristol-the-fleece",
+          "event": "No Future Punk Festival",
+          "date": "2027-02-06",
+          "classification": "punk festival; editorial fit review",
+          "source": "https://www.eventbrite.co.uk/e/no-future-festival-2027-ft-anwl-patttbs-chelsea-gatecrash-more-tickets-2000324240651",
+          "otherListing": "https://www.eventbrite.co.uk/e/no-future-punk-festival-2027-tickets-1997878022948",
+          "guidesToCompare": [
+            "national"
+          ]
+        }
+      ],
+      "workflow": {
+        "sourceRegistry": "data/gig-venues.json",
+        "existingRun": "9pm Europe/London gig sweep",
+        "publishingChanged": false,
+        "inputs": [
+          "Current registry and live-card snapshots",
+          "Event-specific organiser, artist or ticket evidence",
+          "Previous unresolved leads"
+        ],
+        "rules": [
+          "Keep calendar fetch failure distinct from no events.",
+          "Prefer event-specific source and stable vendor ID; include canonical room and local date for cross-source matching.",
+          "Check known aliases without collapsing separately identified rooms.",
+          "Official cancellation wins over stale listings. Require corroborated new dates for reschedules.",
+          "Past, tribute-only, workshop and unrelated shows are not eligible.",
+          "Candidates stay for editorial review where genre fit is uncertain."
+        ]
+      },
+      "notes": "No gig cards, schedules or publishing rules changed. The classifications are curated observations with deterministic regression checks, not proof of broad unattended coverage."
     }
   }
 }
