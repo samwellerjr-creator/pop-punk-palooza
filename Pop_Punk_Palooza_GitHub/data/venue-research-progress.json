@@ -1645,7 +1645,7 @@
       {
         "id": "P11",
         "title": "Addresses and coordinates",
-        "status": "pending"
+        "status": "in-progress; venue addresses and missing map pins"
       },
       {
         "id": "P12",
@@ -12787,6 +12787,197 @@
           "bookingSuitabilityReviewed": 60
         },
         "notes": "5 direct and 5 conditional routes, including genre restrictions at The Bell Inn and distinct local-support routes at Thekla and The Fleece. No capacity, map, gig card or outreach changes."
+      },
+      {
+        "id": "mapping-74",
+        "date": "2026-12-13",
+        "area": "South Coast, Oxford, Bath, Surrey, London and Milton Keynes",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "addressesVerified": 20,
+        "venuePinsAdded": 20,
+        "approximatePinsAdded": 1,
+        "pending": [
+          "Replace approximate MK11 postcode point if a venue-level point is independently verified.",
+          "Keep operator postcodes where OpenStreetMap uses a different number for the same building or access road.",
+          "Continue the mapping queue towards 95%; do not treat a mapped venue as a booking or a current gig."
+        ],
+        "reviews": [
+          {
+            "venueId": "bath-komedia-bath",
+            "url": "https://komediabath.co.uk/about/contact-us/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "22–23 Westgate Street, Bath, BA1 1EP. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/94822980"
+          },
+          {
+            "venueId": "oxford-o2-academy-oxford",
+            "url": "https://www.academymusicgroup.com/o2academyoxford/getting-here",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "190 Cowley Road, Oxford, OX4 1UE. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/node/175707022"
+          },
+          {
+            "venueId": "oxford-jericho-tavern",
+            "url": "https://www.thejerichooxford.co.uk/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "56 Walton Street, Oxford, OX2 6AE. Venue geometry matches the named site and street or nearby official postcode; retain operator postcode OX2 6AE rather than map tag OX2 6BU.",
+            "locationSource": "https://www.openstreetmap.org/way/111835063"
+          },
+          {
+            "venueId": "aldershot-west-end-centre",
+            "url": "https://www.westendcentre.co.uk/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "48 Queens Road, Aldershot, GU11 3JD. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/1186854360"
+          },
+          {
+            "venueId": "guildford-the-boileroom",
+            "url": "https://www.theboileroom.net/contact",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "13 Stoke Fields, Guildford, GU1 4LS. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/69891505"
+          },
+          {
+            "venueId": "london-electric-ballroom",
+            "url": "https://electricballroom.co.uk/contact/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "184 Camden High Street, London, NW1 8QP. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/node/14206898628"
+          },
+          {
+            "venueId": "london-roundhouse",
+            "url": "https://www.roundhouse.org.uk/visit/travel/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "Chalk Farm Road, London, NW1 8EH. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/1110282368"
+          },
+          {
+            "venueId": "london-o2-forum-kentish-town",
+            "url": "https://www.academymusicgroup.com/o2forumkentishtown/getting-here",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "9–17 Highgate Road, London, NW5 1JY. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/27924865"
+          },
+          {
+            "venueId": "london-o2-academy-brixton",
+            "url": "https://www.academymusicgroup.com/o2academybrixton/getting-here",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "211 Stockwell Road, London, SW9 9SL. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/30104578"
+          },
+          {
+            "venueId": "london-alexandra-palace",
+            "url": "https://www.alexandrapalace.com/contact/get-in-touch/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "Alexandra Palace Way, London, N22 7AY. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/4768526"
+          },
+          {
+            "venueId": "london-ovo-arena-wembley",
+            "url": "https://www.ovoarena.co.uk/getting-here-accommodation",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "Arena Square, Engineers Way, Wembley, HA9 0AA. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/relation/12935232"
+          },
+          {
+            "venueId": "london-the-fighting-cocks",
+            "url": "https://the-fighting-cocks.co.uk/events/antony-szmierek-2/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "56 Old London Road, Kingston upon Thames, KT2 6QA. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/87524436"
+          },
+          {
+            "venueId": "milton-keynes-mk11",
+            "url": "https://www.mk11kilnfarm.com/venue-info",
+            "checkedOn": "2026-12-13",
+            "status": "postcode-pin-approximate",
+            "note": "Keller Close, Kiln Farm, Milton Keynes, MK11 3LH. Approximate postcode pin; no named venue point verified.",
+            "locationSource": "https://api.postcodes.io/postcodes/MK11%203LH"
+          },
+          {
+            "venueId": "andover-the-lights",
+            "url": "https://www.thelights.org.uk/assets/attach/22056/Technical-Guide-May-2024-ver12.pdf",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "West Street, Andover, SP10 1AH. Venue geometry matches the named site and street or nearby official postcode; retain operator postcode SP10 1AH rather than map tag SP10 1EJ.",
+            "locationSource": "https://www.openstreetmap.org/way/239069586"
+          },
+          {
+            "venueId": "alton-the-lounge-bar",
+            "url": "https://www.altoncomcen.org.uk/community/alton-community-centre-6213/the-lounge-bar/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "Alton Community Centre, Amery Street, Alton, GU34 1HN. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/380266480"
+          },
+          {
+            "venueId": "bournemouth-and-poole-the-four-horsemen",
+            "url": "https://ratings.food.gov.uk/business/342181",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "77–79 Commercial Road, Bournemouth, BH2 5RT. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/1537211683"
+          },
+          {
+            "venueId": "bridport-electric-palace",
+            "url": "https://www.electricpalace.org.uk/contact/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "35 South Street, Bridport, DT6 3NY. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/402051820"
+          },
+          {
+            "venueId": "bridport-bridport-arts-centre",
+            "url": "https://www.bridport-arts.com/visit/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "9 South Street, Bridport, DT6 3NR. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/176386258"
+          },
+          {
+            "venueId": "dorchester-the-corn-exchange",
+            "url": "https://www.dorchesterarts.org.uk/contact/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "High East Street, Dorchester, DT1 1HF. Venue geometry matches the named site and street or nearby official postcode; retain operator postcode DT1 1HF rather than map tag DT1 1HB.",
+            "locationSource": "https://www.openstreetmap.org/way/446549714"
+          },
+          {
+            "venueId": "lyme-regis-marine-theatre",
+            "url": "https://www.marinetheatre.com/how-to-get-here/",
+            "checkedOn": "2026-12-13",
+            "status": "venue-address-and-map-point-checked",
+            "note": "Church Street, Lyme Regis, DT7 3QB. Named OpenStreetMap venue or host-building match; not a surveyed entrance.",
+            "locationSource": "https://www.openstreetmap.org/way/176714806"
+          }
+        ],
+        "coverage": {
+          "total": 1378,
+          "withCapacity": 553,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 924,
+          "mappedShare": 0.6705370101596516,
+          "publicNationalPins": 923,
+          "publicSouthCoastPins": 77
+        },
+        "notes": "First focused P11 mapping phase. All map points route through the existing road-mile flow; public pins use a named venue/host building where possible. No calendar, existing capacity or outreach changes."
       }
     ],
     "previousQueue": {
