@@ -75,7 +75,7 @@ def national(v):
         'london-the-lexington':dict(stage='5 × 3–3.6 m',enquiry='The published contact is for room hire. For a support slot, approach the promoter of the specific show.'),
         'bristol-mr-wolfs':dict(contact='mailto:musicbookings@mrwolfs.com',enquiry='The venue accepts direct live band submissions.'),
         'bristol-the-croft':dict(contact='mailto:live@thecroftbristol.co.uk',enquiry='Use the live music address for band enquiries.'),
-        'bournemouth-and-poole-the-underground':dict(enquiry='The form adds your band to the directory. Contact the promoter separately about a particular show.',contactLabel='Add your band ↗'),
+        'bournemouth-and-poole-the-underground':dict(contact='mailto:hayley@the-underground.co.uk',enquiry='The venue welcomes direct band enquiries. Send technical sheets to tech@the-underground.co.uk.',contactLabel='Email Hayley about a gig ↗'),
         'torquay-the-apple-parrot':dict(contactLabel='Submit your band ↗'),
         'eastbourne-pur-pulse':dict(enquiry='Eastbourne Music Collective asks bands to introduce themselves at a show.'),
     }.get(v['id'],{}))
@@ -195,6 +195,52 @@ def show_list(info, room_names):
 </section>'''
 
 
+def booking_facts(venue):
+    suitability = venue.get('bookingSuitability')
+    if not suitability:
+        return ''
+    labels = {
+        'preferredArtistOrigin': {
+            'local': 'Local artists', 'touring': 'Touring artists',
+            'both': 'Local and touring', 'no-preference': 'No preference'
+        },
+        'preferredActType': {
+            'originals': 'Originals', 'covers-tributes': 'Covers and tributes',
+            'both': 'Originals and covers', 'no-preference': 'No preference'
+        },
+        'bookingModel': {
+            'self-promoted-hire': 'Self-promoted hire', 'in-house': 'In-house booking',
+            'independent-promoters': 'Independent promoters', 'mixed': 'Mixed'
+        },
+        'unsolicitedApplications': {
+            'yes': 'Yes', 'no': 'No', 'conditional': 'Conditional'
+        }
+    }
+    def value(key):
+        raw = suitability.get(key, 'unknown')
+        return labels.get(key, {}).get(raw, raw.replace('-', ' ').capitalize())
+    genres = suitability.get('preferredGenresOrTypes') or ['unknown']
+    genres_text = ', '.join(genres)
+    rows = [
+        ('Artist origin', value('preferredArtistOrigin')),
+        ('Act type', value('preferredActType')),
+        ('Preferred music', genres_text),
+        ('Booking model', value('bookingModel')),
+        ('Unsolicited applications', value('unsolicitedApplications')),
+    ]
+    details = ''.join(f'<div><dt>{esc(label)}</dt><dd class="{"unknown" if val.lower()=="unknown" else ""}">{esc(val)}</dd></div>' for label, val in rows)
+    route = suitability.get('submissionRoute') or {}
+    conditions = route.get('conditions')
+    guidance = f'<p>{esc(conditions)}</p>' if conditions else ''
+    policy = suitability.get('statedPolicy', {})
+    direct = any(source.get('sourceType') == 'venue-email-reply' for source in policy.get('sources', []))
+    observed = suitability.get('observedProgramming')
+    evidence_note = '<p class="meta">Directly confirmed by the venue</p>' if direct else '<p class="meta">Published booking policy</p>' if policy else ''
+    if observed and observed.get('notBookingPolicy'):
+        evidence_note += '<p class="meta">Observed programming is shown separately and does not prove booking policy</p>'
+    return f'<h3>Booking suitability</h3>{evidence_note}<dl class="booking-facts">{details}</dl>{guidance}'
+
+
 def build_page(key, info):
     venue = venues[key]
     name = venue['name']
@@ -226,6 +272,9 @@ def build_page(key, info):
     contact = info['contact']
     action = link(contact, info.get('contactLabel', contact[7:] if contact.startswith('mailto:') else 'Venue enquiries ↗')) if contact else 'Booking contact unknown'
     articles = f'<article><h3>Getting a gig</h3><p>{esc(info["enquiry"])}</p>{action}</article>'
+    suitability = booking_facts(venue)
+    if suitability:
+        articles += f'<article>{suitability}</article>'
     promoters = promoters_for(venue, info)
     for title, note, url in promoters:
         articles += f'<article><h3>{esc(title)}</h3><p>{esc(note)}</p>{link(url,"See the bill ↗" if title=="Groundbreaker Promotions" else "More about this promoter ↗")}</article>'
