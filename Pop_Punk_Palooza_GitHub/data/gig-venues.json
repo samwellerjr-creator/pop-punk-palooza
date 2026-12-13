@@ -1458,6 +1458,18 @@
           "kind": "venue",
           "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/events",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/venue-hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/accessibility",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Guildhall Southampton Southampton",
@@ -1503,6 +1515,48 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/venue-hire",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/accessibility",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator publishes corporate/private hire and a separate access contact. Neither is an open support-slot application.",
+        "publicRoute": {
+          "url": "https://www.academymusicgroup.com/o2guildhallsouthampton/venue-hire",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -2097,6 +2151,24 @@
           "url": "https://www.portsmouthguildhall.org.uk/whats-on/event/takedown-festival-2027/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.portsmouthguildhall.org.uk/about-guildhall/about-us/promoter-info/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.portsmouthguildhall.org.uk/conferencing/technical-spec-support/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.portsmouthguildhall.org.uk/your-visit/access/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Portsmouth Guildhall Portsmouth and Southsea",
@@ -2185,7 +2257,85 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.portsmouthguildhall.org.uk/about-guildhall/about-us/promoter-info/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.portsmouthguildhall.org.uk/conferencing/technical-spec-support/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.portsmouthguildhall.org.uk/your-visit/access/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator has a dedicated promoter hire and technical-spec route; hire and box-office accessibility channels are separate.",
+        "publicRoute": {
+          "url": "https://www.portsmouthguildhall.org.uk/about-guildhall/about-us/promoter-info/",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "Ramped public foyer access to auditorium stalls, Guildhall Studio and lifts. Performer access requires confirmation."
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show and venue hire enquiries",
+          "url": "https://www.portsmouthguildhall.org.uk/about-guildhall/about-us/promoter-info/",
+          "conditions": "Operator has a dedicated promoter hire and technical-spec route; hire and box-office accessibility channels are separate."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.portsmouthguildhall.org.uk/about-guildhall/about-us/promoter-info/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.portsmouthguildhall.org.uk/conferencing/technical-spec-support/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.portsmouthguildhall.org.uk/your-visit/access/",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "portsmouth-and-southsea-staggeringly-good-brewery",
@@ -2952,6 +3102,18 @@
           "url": "https://www.concertarchives.org/bands/the-bottom-line-uk?date=past",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academybournemouth/accessibility",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Academy Bournemouth Bournemouth and Poole",
@@ -3010,7 +3172,77 @@
       ],
       "capacity": 1800,
       "capacitySource": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
-      "capacityNote": "Published maximum for standing gigs; 700 seated."
+      "capacityNote": "Published maximum for standing gigs; 700 seated.",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.academymusicgroup.com/o2academybournemouth/accessibility",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Corporate/private hire is published. No general unsolicited support application found; identify the promoter for a specific bill.",
+        "publicRoute": {
+          "url": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "Operator describes level-access public entrance to the auditorium; performer routes not verified."
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show and venue hire enquiries",
+          "url": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+          "conditions": "Corporate/private hire is published. No general unsolicited support application found; identify the promoter for a specific bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.academymusicgroup.com/o2academybournemouth/venue-hire",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.academymusicgroup.com/o2academybournemouth/accessibility",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bournemouth-and-poole-bournemouth-international-centre",
@@ -3023,6 +3255,18 @@
           "kind": "venue",
           "url": "https://www.bic.co.uk/whats-on",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.bic.co.uk/conferencing/windsor-hall",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bic.co.uk/visit/access",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bournemouth International Centre Bournemouth and Poole",
@@ -3035,7 +3279,76 @@
       "nation": "England",
       "capacity": 4000,
       "capacitySource": "https://www.bic.co.uk/conferencing/windsor-hall",
-      "capacityNote": "Windsor Hall theatre-style configuration with floor and raked seating. Standing concert maximum unverified."
+      "capacityNote": "Windsor Hall theatre-style configuration with floor and raked seating. Standing concert maximum unverified.",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.bic.co.uk/conferencing/windsor-hall",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.bic.co.uk/visit/access",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Windsor Hall enquiry is a room hire route, not a support application. The promoted 4,000 theatre configuration is not an independently verified standing-only figure.",
+        "publicRoute": {
+          "url": "https://www.bic.co.uk/conferencing/windsor-hall",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Operator can provide an optional stage; performance dimensions not verified.",
+          "pa": "Windsor Hall specifies a d&b sound system; inclusions and staffing depend on the event.",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show and venue hire enquiries",
+          "url": "https://www.bic.co.uk/conferencing/windsor-hall",
+          "conditions": "Windsor Hall enquiry is a room hire route, not a support application. The promoted 4,000 theatre configuration is not an independently verified standing-only figure."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.bic.co.uk/conferencing/windsor-hall",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.bic.co.uk/visit/access",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "bournemouth-and-poole-lighthouse-poole",
@@ -4287,6 +4600,24 @@
           "kind": "venue",
           "url": "https://brightondome.org/whats-on/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "booking",
+          "url": "https://brightondome.org/venue-hire/concerts-and-performances/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brightondome.org/concert-hall/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brightondome.org/access/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brighton Dome Brighton and Hove",
@@ -4332,6 +4663,52 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://brightondome.org/venue-hire/concerts-and-performances/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://brightondome.org/concert-hall/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://brightondome.org/access/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Concert Hall hire accepts show enquiries. Operator distinguishes 1,700 seated from 1,860 part-standing, neither a pure standing floor capacity.",
+        "publicRoute": {
+          "url": "https://brightondome.org/venue-hire/concerts-and-performances/",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -10289,6 +10666,12 @@
           "kind": "venue",
           "url": "https://www.windsorcastlegosport.co.uk/",
           "initialAccess": "indexed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.windsorcastlegosport.co.uk/contact-us",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Windsor Castle Gosport",
@@ -10338,6 +10721,48 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.windsorcastlegosport.co.uk/contact-us",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.windsorcastlegosport.co.uk/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator promotes music and publishes a venue contact. No public originals-only policy, performance application or technical specification located.",
+        "publicRoute": {
+          "url": "https://www.windsorcastlegosport.co.uk/contact-us",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -10352,6 +10777,12 @@
           "kind": "gig-guide",
           "url": "https://www.lemonrock.com/farehamfareham",
           "initialAccess": "indexed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.portsmouth.co.uk/business/the-fareham-pub-to-re-open-as-the-swallow-inn-landlady-takes-over-beloved-hampshire-venue-4417724",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fareham Fareham",
@@ -10369,6 +10800,54 @@
         "url": "https://www.stonegatepubpartners.co.uk/find-a-pub/fareham-fareham_023140",
         "note": "Pub on Trinity Street is not Fareham Live; operator property details do not establish a standing gig number.",
         "checkedOn": "2026-12-11"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.lemonrock.com/farehamfareham",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.portsmouth.co.uk/business/the-fareham-pub-to-re-open-as-the-swallow-inn-landlady-takes-over-beloved-hampshire-venue-4417724",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Old closure announcement was followed by reopening plans. Current Lemonrock page is unclaimed; no current first-party bookings or original band programme verified. Do not infer permanent closure.",
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -10709,6 +11188,18 @@
           "kind": "organiser",
           "url": "https://www.southamptonfc.com/en/matchday-information-saints-vs-derby-county-2627",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.southamptonfc.com/en/matchday-information-saints-vs-portsmouth",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.southamptonfc.com/en/events/spaces/northam-fan-zone",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Southampton FC Northam Fan Zone live music",
@@ -10724,7 +11215,86 @@
       "nation": "England",
       "capacity": 750,
       "capacitySource": "https://www.southamptonfc.com/en/events/spaces/northam-fan-zone",
-      "capacityNote": "Northam Fan Zone standing."
+      "capacityNote": "Northam Fan Zone standing.",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.southamptonfc.com/en/matchday-music",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.southamptonfc.com/en/matchday-information-saints-vs-portsmouth",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.southamptonfc.com/en/events/spaces/northam-fan-zone",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Southampton FC invites band enquiries for Northam Fan Zone matchday performances, before and after kick-off. Not a normal ticketed support route; submission page is indexed but the form itself was not tested.",
+        "publicRoute": {
+          "url": "https://www.southamptonfc.com/en/matchday-music",
+          "kind": "conditional-band-enquiry"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "originals/covers preference",
+          "form submission not tested",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "label": "Matchday performer enquiry",
+          "url": "https://www.southamptonfc.com/en/matchday-music",
+          "conditions": "Southampton FC invites band enquiries for Northam Fan Zone matchday performances, before and after kick-off. Not a normal ticketed support route; submission page is indexed but the form itself was not tested."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.southamptonfc.com/en/matchday-music",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.southamptonfc.com/en/matchday-information-saints-vs-portsmouth",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.southamptonfc.com/en/events/spaces/northam-fan-zone",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "basingstoke-the-forge",
@@ -13456,6 +14026,18 @@
           "kind": "venue",
           "url": "https://barorange.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://barorange.co.uk/contact.php",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://worthingwave.com/venues/bar-orange/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bar Orange Worthing UK",
@@ -13512,6 +14094,48 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://barorange.co.uk/contact.php",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://worthingwave.com/venues/bar-orange/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator gives a public contact and points to its social calendar for music. Live music and open mics do not establish an originals-only policy or 120 standing in the live room.",
+        "publicRoute": {
+          "url": "https://barorange.co.uk/contact.php",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -13716,7 +14340,20 @@
       "area": "Crawley",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://greyhoundtinsleygreen.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://spw.restaurantcollective.org.uk/17917-the-greyhound/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Greyhound Crawley UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -13728,6 +14365,58 @@
         "url": "https://www.accessable.co.uk/crawley-borough-council/access-guides/the-greyhound",
         "note": "Radford Road premise identified; no live-room standing figure corroborated.",
         "checkedOn": "2026-12-11"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://greyhoundtinsleygreen.co.uk/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://spw.restaurantcollective.org.uk/17917-the-greyhound/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator verifies the Tinsley Green premises and general contact. Live music is reported in hospitality listings; no dated original band, submission route or stage spec confirmed.",
+        "publicRoute": {
+          "url": "https://greyhoundtinsleygreen.co.uk/",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -13940,7 +14629,14 @@
       "area": "Bognor Regis",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://bognorpier.co.uk/venue-24/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Venue 24 Bognor Regis UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -13985,6 +14681,44 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://bognorpier.co.uk/venue-24/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Pier operator describes live entertainment and sends visitors to social listings. No open originals submission, performer access or room-specific PA specification found.",
+        "publicRoute": {
+          "url": "https://bognorpier.co.uk/venue-24/",
+          "kind": "live-programming"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -15019,7 +15753,32 @@
       "area": "Hastings",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://thecrypt.uk/contact-us/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecrypt.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecrypt.uk/gigs/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hastingscomedyfestival.com/the-crypt",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Crypt Hastings UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -15028,7 +15787,66 @@
       "nation": "England",
       "capacity": 450,
       "capacitySource": "https://thecrypt.uk/",
-      "capacityNote": "Venue's published figure; festival page quotes 600 (120 seated), so confirm event setup."
+      "capacityNote": "Venue's published figure; festival page quotes 600 (120 seated), so confirm event setup.",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://thecrypt.uk/contact-us/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://thecrypt.uk/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://thecrypt.uk/gigs/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.hastingscomedyfestival.com/the-crypt",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "The Crypt publicly promotes gigs and has a general contact; no published unsolicited band policy. Operator’s 450 venue figure does not resolve the 600 quoted by the comedy festival or identify a standing-only layout.",
+        "publicRoute": {
+          "url": "https://thecrypt.uk/contact-us/",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "Operator lists a Void Acoustics sound system; band inputs and engineer arrangements not stated.",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "hastings-the-pig",
@@ -15047,6 +15865,24 @@
           "kind": "evidence",
           "url": "https://guestpectacular.com/artists/wonk-unit",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/event/687405/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/thepigvenuehastings",
+          "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -15079,7 +15915,90 @@
       },
       "capacity": 150,
       "capacitySource": "https://www.tagvenue.com/venues/hastings/64026/the-pig",
-      "capacityNote": "Main Bar: host lists 150 standing or 100 seated. Stage measures 2.5 m × 3.5 m; PA and lighting provided."
+      "capacityNote": "Main Bar: host lists 150 standing or 100 seated. Stage measures 2.5 m × 3.5 m; PA and lighting provided.",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://wegottickets.com/event/687405/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://linktr.ee/thepigvenuehastings",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Host advertises separate room hire; Grow Your Own ticket evidence shows a DIY bill. Hiring the room is not applying to the promoter for a set.",
+        "publicRoute": {
+          "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Host lists a 2.5 m × 3.5 m Main Bar stage.",
+          "pa": "Host states PA and lighting are available; exact kit and engineer to advance.",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [
+          {
+            "name": "Grow Your Own",
+            "url": "https://wegottickets.com/event/687405/",
+            "relationship": "dated-event-only"
+          }
+        ],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show and venue hire enquiries",
+          "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+          "conditions": "Host advertises separate room hire; Grow Your Own ticket evidence shows a DIY bill. Hiring the room is not applying to the promoter for a set."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://wegottickets.com/event/687405/",
+              "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://linktr.ee/thepigvenuehastings",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "hastings-the-brass-monkey",
@@ -15087,7 +16006,20 @@
       "area": "Hastings",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.sussexexpress.co.uk/news/people/plans-to-turn-former-hastings-music-venue-into-cafe-drinking-establishment-and-retail-space-unveiled-8885834",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Brass Monkey Hastings UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -15099,7 +16031,56 @@
         "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
         "note": "Sale announcement mentions a historic 300 total, not a standing layout. Current operation should be checked separately before using historic figures.",
         "checkedOn": "2026-12-11"
-      }
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.sussexexpress.co.uk/news/people/plans-to-turn-former-hastings-music-venue-into-cafe-drinking-establishment-and-retail-space-unveiled-8885834",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "A 2026 planning report describes the former Havelock Road venue and a redevelopment application; the proposal is not evidence of permission, reopening or a new gig venue. Treat as historical only pending a new operator.",
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingTradingStatus": "historical-unconfirmed-current-operation"
     },
     {
       "id": "eastbourne-the-grove-theatre",
@@ -15107,16 +16088,41 @@
       "area": "Eastbourne",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "booking",
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=6",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=7",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=10",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Grove Theatre Eastbourne UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Grove%20Theatre%20Eastbourne%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
       "nation": "England",
-      "capacity": 130,
-      "capacitySource": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=2",
-      "capacityNote": "Main House seated.",
+      "capacity": 180,
+      "capacitySource": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+      "capacityNote": "Main House: operator states 180 standing / 130 seated. The Box: 80 standing / 30 seated.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -15149,7 +16155,55 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
-      }
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=6",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=7",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=10",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Eastbourne operator publishes flat hire and 60/40 box office options. Main House is 180 standing and 130 seated; The Box is 80 standing and 30 seated. Do not use the unrelated Dunstable theatre pack.",
+        "publicRoute": {
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Front performance area in the Main House; usable dimensions unverified.",
+          "pa": "Main House has a Soundcraft Signature 22 desk, two Yamaha speakers and basic mics; operator advises more complex acts to supplement it.",
+          "backline": "unknown",
+          "loadIn": "Loading bays by Grove Road stage door; public parking nearby. Stage access and timings must be advanced.",
+          "accessibility": "Operator pack says there is no independent step-free access route; arrange individual access and evacuation requirements in advance.",
+          "technicalSource": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=6"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "backline",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "isle-of-wight-quay-arts",
@@ -15260,7 +16314,20 @@
       "area": "Isle of Wight",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "booking",
+          "url": "https://www.theblacksheepbar.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitisleofwight.co.uk/things-to-do/the-blacksheep-bar-p1104181",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Blacksheep Bar Isle of Wight UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -15302,6 +16369,46 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "The contact route does not establish a public gig booking policy."
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.theblacksheepbar.co.uk/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.visitisleofwight.co.uk/things-to-do/the-blacksheep-bar-p1104181",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator advertises hire for the Ryde Club Lounge with a stage and sound and lighting. Its 125 capacity does not specify standing or seated, and no open band application was verified.",
+        "publicRoute": {
+          "url": "https://www.theblacksheepbar.co.uk/",
+          "kind": "venue-hire"
+        },
+        "technical": {
+          "stage": "Club Lounge has a stage area; dimensions unknown.",
+          "pa": "Operator advertises PA and lighting for the hireable Club Lounge.",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -15310,7 +16417,20 @@
       "area": "Isle of Wight",
       "type": "unclassified",
       "guide": "south-coast",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://ryde.cafe/events",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitisleofwight.co.uk/things-to-do/the-star-coffee-and-ale-house-p2136221",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Star Coffee & Ale House Isle of Wight UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -15322,6 +16442,58 @@
         "url": "https://www.visitisleofwight.co.uk/things-to-do/the-star-coffee-and-ale-house-p2136221",
         "note": "Ryde live-music café identified; no published standing number located.",
         "checkedOn": "2026-12-11"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://ryde.cafe/events",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.visitisleofwight.co.uk/things-to-do/the-star-coffee-and-ale-house-p2136221",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator and Isle of Wight tourism describe live sessions; tourism specifies acoustic and jazz. No full-band original music submission policy or staging verified.",
+        "publicRoute": {
+          "url": "https://ryde.cafe/events",
+          "kind": "live-programming"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -37435,6 +38607,18 @@
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/aldershot/fleet/propaganda-music-canteen-fleet",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.musiccanteen.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://forfleetssake.co.uk/fleet-pub-calls-time-as-propaganda-bows-out-after-twenty-years-fleet-hampshire/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Propaganda Music Canteen Fleet UK",
@@ -37462,7 +38646,56 @@
         "url": "https://camra.org.uk/pubs/propaganda-music-canteen-fleet-150583",
         "note": "Current CAMRA entry identifies the operator and DJ programme, not a standing gig-room capacity.",
         "checkedOn": "2026-12-11"
-      }
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.musiccanteen.co.uk/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://forfleetssake.co.uk/fleet-pub-calls-time-as-propaganda-bows-out-after-twenty-years-fleet-hampshire/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Local closure reporting conflicts with a still-indexed operator site. No current first-party booking information or dated original shows verified; suppress as a live booking lead pending status confirmation.",
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingTradingStatus": "closure-reported-current-status-unconfirmed"
     },
     {
       "id": "christchurch-the-thomas-tripp",
@@ -37489,6 +38722,18 @@
           "kind": "venue",
           "url": "http://www.thomastripp.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thomastripp.co.uk/about.html",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thomastripp.co.uk/whats-on.html",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Thomas Tripp Christchurch UK",
@@ -37546,6 +38791,48 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.thomastripp.co.uk/about.html",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://thomastripp.co.uk/whats-on.html",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator advertises touring and local bands alongside parties and open mics. Calendar does not establish a set originals policy or a route to apply as a band; table bookings are separate.",
+        "publicRoute": {
+          "url": "https://www.thomastripp.co.uk/about.html",
+          "kind": "live-programming"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -37653,6 +38940,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rushmoor.gov.uk/licensedpremisesmap",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Tracks Aldershot UK",
@@ -37673,6 +38966,58 @@
         "url": "https://gigxchange.app/gigs/venues/aldershot/tracks",
         "note": "Venue listing marks capacity to be confirmed; no sourced standing number found.",
         "checkedOn": "2026-12-11"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://tracksaldershot.co.uk/",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.rushmoor.gov.uk/licensedpremisesmap",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "Operator promotes live music locally; council licensing corroborates the Tracks/The Funky End identity. Open mic or private-enquiry forms are not a confirmed original-band route.",
+        "publicRoute": {
+          "url": "https://tracksaldershot.co.uk/",
+          "kind": "live-programming"
+        },
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
       }
     },
     {
