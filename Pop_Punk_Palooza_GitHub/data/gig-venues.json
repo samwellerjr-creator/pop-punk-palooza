@@ -26697,15 +26697,27 @@
           "kind": "venue",
           "url": "http://www.aberdeenperformingarts.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://boxofficeaberdeen.com/index_venueid-281",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/ChooseSeats.aspx?EventInstanceId=1484602&resize=true",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Lemon Tree Aberdeen UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Lemon%20Tree%20Aberdeen%20UK%20live%20music%20upcoming%20events",
       "capacity": 550,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://boxofficeaberdeen.com/index_venueid-281",
+      "capacityNote": "Lounge standing configuration, not the separate Studio.",
       "location": {
         "lat": 57.149914,
         "lng": -2.094869,
@@ -26729,7 +26741,22 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "Dean Owens & The Sinners",
+          "eventDate": "2027-04-29",
+          "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/ChooseSeats.aspx?EventInstanceId=1484602&resize=true",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/ChooseSeats.aspx?EventInstanceId=1484602&resize=true",
+        "note": "Original Americana band; Lemon Tree Lounge.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "aberdeen-tunnels-aberdeen",
@@ -26755,6 +26782,18 @@
           "url": "https://www.skiddle.com/whats-on/Aberdeen/The-Tunnels/The-Rumpled/43021210/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thetunnels.co.uk/venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thetunnels.co.uk/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Tunnels Aberdeen Aberdeen UK",
@@ -26792,7 +26831,20 @@
         "url": "https://www.skiddle.com/whats-on/Aberdeen/The-Tunnels/The-Rumpled/43021210/",
         "note": "The Rumpled advertised for 2027-04-17; listing not proof of event occurrence.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://www.thetunnels.co.uk/venue",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "300 in Tunnel 1; Tunnel 2 is separately 300. Do not sum the rooms.",
+      "tourEvidence": [
+        {
+          "artist": "Mrs Frighthouse + She the Throne + Holy Wounds",
+          "eventDate": "2027-02-20",
+          "url": "https://www.thetunnels.co.uk/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "aberdeen-drummonds",
@@ -26811,11 +26863,18 @@
         {
           "kind": "venue",
           "url": "https://www.drummondsaberdeen.com/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.drummondsaberdeen.com/venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Drummonds Aberdeen UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Drummonds%20Aberdeen%20UK%20live%20music%20upcoming%20events",
       "county": "Aberdeen City",
@@ -26834,6 +26893,24 @@
         "lng": -2.100931,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 300,
+      "capacitySource": "https://www.drummondsaberdeen.com/venue",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Upstairs live room; separately, D2 holds 80 standing.",
+      "tourEvidence": [
+        {
+          "artist": "Malfunction + Closed For Business + Dead Cell",
+          "eventDate": "2026-12-23",
+          "url": "https://www.drummondsaberdeen.com/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.drummondsaberdeen.com/",
+        "note": "Operator lists the Punxmas local punk bill, distinct from its tribute nights.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -26846,9 +26923,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/aberdeen/krakatoa",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -26891,22 +26969,9 @@
         }
       ],
       "capacity": 200,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU published capacity; layout may vary."
-    },
-    {
-      "id": "aberdeen-the-blue-lamp",
-      "name": "The Blue Lamp",
-      "area": "Aberdeen",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
-      "ticketSearch": "The Blue Lamp Aberdeen UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Blue%20Lamp%20Aberdeen%20UK%20live%20music%20upcoming%20events",
-      "county": "Aberdeen City",
-      "nation": "Scotland"
+      "capacitySource": "https://gigxchange.app/gigs/venues/aberdeen/krakatoa",
+      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates 200 standing; the operator confirms a grassroots room, not a published limit.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "dundee-beat-generator-live",
@@ -27036,18 +27101,31 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/inverness/tooth-and-claw",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://www.thetoothandclaw.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thetoothandclaw.co.uk/venue-hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Inverness/The-Tooth-And-Claw/Primitive-Vices---Inverness/43156305/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tooth & Claw Inverness UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Tooth%20%26%20Claw%20Inverness%20UK%20live%20music%20upcoming%20events",
       "county": "Highland",
@@ -27068,7 +27146,27 @@
         "lng": -4.223809,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 75,
+      "capacitySource": "https://gigxchange.app/gigs/venues/inverness/tooth-and-claw",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist source specifies standing; operator confirms 75 in the upstairs live room but does not explicitly state the layout. House PA and backline listed.",
+      "tourEvidence": [
+        {
+          "artist": "Primitive Vices",
+          "eventDate": "2026-12-05",
+          "url": "https://www.skiddle.com/whats-on/Inverness/The-Tooth-And-Claw/Primitive-Vices---Inverness/43156305/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Inverness/The-Tooth-And-Claw/Primitive-Vices---Inverness/43156305/",
+        "note": "Past original alternative bill, not an upcoming listing.",
+        "checkedOn": "2026-12-13"
+      },
+      "housePA": true,
+      "housePASource": "https://www.thetoothandclaw.co.uk/venue-hire"
     },
     {
       "id": "inverness-hootananny",
@@ -27080,9 +27178,10 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/inverness/hootananny",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
@@ -27116,13 +27215,34 @@
       "area": "Inverness",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://eden-court.co.uk/event/calum-macphail-and-his-band-1",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Eden Court Inverness UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Eden%20Court%20Inverness%20UK%20live%20music%20upcoming%20events",
       "county": "Highland",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "tourEvidence": [
+        {
+          "artist": "Calum MacPhail and his band",
+          "eventDate": "2027-03-05",
+          "url": "https://eden-court.co.uk/event/calum-macphail-and-his-band-1",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://eden-court.co.uk/event/calum-macphail-and-his-band-1",
+        "note": "Official programme identifies the Empire Theatre; Celtic folk, not an alternative-genre claim.",
+        "checkedOn": "2026-12-13"
+      }
     },
     {
       "id": "perth-the-green-room",
@@ -27887,6 +28007,18 @@
           "url": "https://www.discoverbanchory.co.uk/things-to-do/events/ryan-young-live-the-barn/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musicaberdeen.com/venues/the-barn",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musicaberdeen.com/events/2026/peatbog-faeries",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Barn Banchory UK",
@@ -27899,7 +28031,20 @@
         "url": "https://www.discoverbanchory.co.uk/things-to-do/events/ryan-young-live-the-barn/",
         "note": "November 2026 touring fiddler; original-band programming needs checking.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 300,
+      "capacitySource": "https://musicaberdeen.com/venues/the-barn",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Local music network publishes attributed venue specifications: up to 300 standing, separately 240 theatre and 150 cabaret.",
+      "tourEvidence": [
+        {
+          "artist": "Peatbog Faeries",
+          "eventDate": "2026-11-13",
+          "url": "https://musicaberdeen.com/events/2026/peatbog-faeries",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "stornoway-an-lanntair",
@@ -27913,6 +28058,12 @@
           "url": "https://lanntair.com/events/event/generation-xyz/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lanntair.com/conferences-hires/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "An Lanntair Stornoway UK",
@@ -27939,6 +28090,12 @@
           "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://shetlandarts.org/venue-hire/performances/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Mareel Lerwick UK",
@@ -27951,7 +28108,11 @@
         "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
         "note": "August 2026 Rising North festival with local bands.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "capacity": 600,
+      "capacitySource": "https://shetlandarts.org/venue-hire/performances/",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator specifies 600 standing in the auditorium; published seated and balcony configurations are separate."
     },
     {
       "id": "belfast-voodoo-belfast",
@@ -29365,6 +29526,18 @@
           "kind": "venue",
           "url": "https://www.aberdeencity.gov.uk/beach-ballroom",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/beach-ballroom-tickets-aberdeen/venue/443869",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sites.aberdeencity.gov.uk/beach-ballroom/our-rooms",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Beach Ballroom Aberdeen UK",
@@ -29381,7 +29554,11 @@
         "lng": -2.079724,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 1000,
+      "capacitySource": "https://www.ticketmaster.co.uk/beach-ballroom-tickets-aberdeen/venue/443869",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Ticket seller specifies 1,000 all standing versus 845 all seated. Council room documents use other event layouts; current operator confirmation of concert figure remains pending."
     },
     {
       "id": "aberdeen-cellar-35",
@@ -29395,14 +29572,21 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/aberdeen/cellar-35",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://www.cellar35.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Aberdeen/The-Cellar/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cellar 35 Aberdeen UK",
@@ -29421,7 +29605,11 @@
         "lng": -2.108138,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 80,
+      "capacitySource": "https://gigxchange.app/gigs/venues/aberdeen/cellar-35",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Basement beneath Noose & Monkey: specialist estimates 80 standing; ticket venue page corroborates room and numeric capacity without a layout."
     },
     {
       "id": "aberdeen-music-hall",
@@ -29443,6 +29631,18 @@
           "kind": "venue",
           "url": "https://www.aberdeenperformingarts.com/music-hall/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musicaberdeen.com/venues/music-hall",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://eventsreview.co.uk/listing/aberdeen-performing-arts/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Music Hall Aberdeen UK",
@@ -37324,6 +37524,18 @@
           "kind": "venue",
           "url": "https://forresarea.org/forres-town-hall/about/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://forresarea.org/forres-town-hall/spaces/main-hall/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://forresarea.org/whatson/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Forres Town Hall Forres UK",
@@ -37363,6 +37575,12 @@
           "kind": "venue",
           "url": "https://www.neviscentre.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.neviscentre.co.uk/main-hall",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Nevis Centre Fort William UK",
@@ -37381,7 +37599,11 @@
         "lng": -5.103809,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 800,
+      "capacitySource": "https://www.neviscentre.co.uk/main-hall",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "800 standing in the main hall, explicitly listed by its operator."
     },
     {
       "id": "gateshead-the-glasshouse-international-centre-for-music",
@@ -39813,10 +40035,22 @@
           "kind": "venue",
           "url": "http://anseomar.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.anseomar.com/venue-hire",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.anseomar.com/what-is-on",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "An Seomar Inverness UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "IV1 1DZ",
       "discoveryGenres": [
@@ -39829,6 +40063,24 @@
         "lng": -4.225917,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 450,
+      "capacitySource": "https://www.anseomar.com/venue-hire",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Current operator hire page says 450 standing; older promoter and directory references to 400 may be event-specific.",
+      "tourEvidence": [
+        {
+          "artist": "Lional",
+          "eventDate": "2026-12-29",
+          "url": "https://www.anseomar.com/what-is-on",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.anseomar.com/what-is-on",
+        "note": "Operator bills Inverness alternative band Lional on 29 December.",
+        "checkedOn": "2026-12-13"
       }
     },
     {
@@ -39873,47 +40125,6 @@
       }
     },
     {
-      "id": "inverness-ironworks",
-      "name": "Ironworks",
-      "area": "Inverness",
-      "county": "Highland",
-      "nation": "Scotland",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/inverness/ironworks",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.ironworksvenue.com",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "Ironworks Inverness UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "IV1 1LX",
-      "discoveryGenres": [
-        "rock",
-        "metal",
-        "indie",
-        "dj",
-        "comedy"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 57.480981,
-        "lng": -4.228317,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "inverness-northern-meeting-park",
       "name": "Northern Meeting Park",
       "area": "Inverness",
@@ -39933,6 +40144,12 @@
           "kind": "venue",
           "url": "http://www.highland.gov.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.highland.gov.uk/news/article/16832/official_re-opening_of_bught_park_and_northern_meeting_park_in_inverness",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Northern Meeting Park Inverness UK",
@@ -39963,14 +40180,16 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/inverness/the-botanic-house-inverness",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
         },
         {
           "kind": "venue",
           "url": "https://www.thebotanic.co.uk/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
         }
       ],
       "ticketSearch": "The Botanic House Inverness UK",
@@ -39991,7 +40210,11 @@
         "lng": -4.224368,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 600,
+      "capacitySource": "https://gigxchange.app/gigs/venues/inverness/the-botanic-house-inverness",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate. Specialist gives 600 standing; operator publishes 600 for this venue without explicitly calling it a standing layout."
     },
     {
       "id": "inverness-upstairs-inverness",
@@ -40013,6 +40236,18 @@
           "kind": "venue",
           "url": "https://www.upstairsinverness.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.upstairsinverness.com/past",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.upstairsinverness.com/tech-spec",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Upstairs Inverness Inverness UK",
@@ -40035,7 +40270,11 @@
         "lng": -4.225921,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 120,
+      "capacitySource": "https://www.upstairsinverness.com/past",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Current hire page explicitly gives 120 standing. Separate live technical spec is published."
     },
     {
       "id": "ipswich-corn-exchange-ipswich",
@@ -57824,8 +58063,14 @@
         {
           "kind": "evidence",
           "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
-          "initialAccess": "reviewed-search-excerpt",
-          "checkedOn": "2026-12-08"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://risingnorthfestival.com/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Thule Lerwick UK",
@@ -57850,15 +58095,36 @@
           "url": "https://oneshetland.com/editions/christmas-new-year-shetland-2026/whats-on",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/30192",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.shetnews.co.uk/2026/11/13/nomadia-reunion-catches-eye-riffmas/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Lerwick British Legion Lerwick UK",
-      "verificationStatus": "original-band-research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "originalMusicEvidence": {
-        "url": "https://oneshetland.com/editions/christmas-new-year-shetland-2026/whats-on",
-        "note": "RIFFMAS rock and metal festival; individual repertoire unverified.",
-        "checkedOn": "2026-12-08"
-      }
+        "url": "https://wegottickets.com/f/30192",
+        "note": "Past multi-day local rock/metal festival. Nomadia reunion reported by Shetland News; not an upcoming gig.",
+        "checkedOn": "2026-12-13"
+      },
+      "tourEvidence": [
+        {
+          "artist": "RIFFMAS / Nomadia",
+          "eventDate": "2026-12-04",
+          "url": "https://wegottickets.com/f/30192",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "limavady-roe-valley-arts-cultural-centre",
@@ -58306,6 +58572,12 @@
           "url": "https://purchase.seetickets.com/venue/rapture/44082",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.orkney.com/listings/rapture",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Rapture Kirkwall UK",
@@ -59049,17 +59321,32 @@
           "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/?o=560",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Unit 51 Aberdeen UK",
       "postcode": "AB10 1BF",
       "verificationStatus": "original-band-event-evidence",
       "originalMusicEvidence": {
-        "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/?o=560",
-        "note": "Hellripper original metal tour listed for April 2027.",
-        "checkedOn": "2026-12-08"
+        "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/",
+        "note": "Promoter-submitted original metal and hardcore punk bill.",
+        "checkedOn": "2026-12-13"
       },
-      "notes": "Hellripper original metal tour listed for April 2027."
+      "notes": "Hellripper original metal tour listed for April 2027.",
+      "tourEvidence": [
+        {
+          "artist": "Hellripper + Devil Master + Eternal Evil + Gype",
+          "eventDate": "2027-04-02",
+          "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "glasgow-mcchuill-s",
@@ -59670,6 +59957,12 @@
           "url": "https://www.oldbridgeinn.co.uk/events",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oldbridgeinn.co.uk/events/lucia-the-best-boys",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old Bridge Inn Aviemore UK",
@@ -59680,7 +59973,16 @@
         "note": "Official listing for Glasgow indie band Haiver on 30 November 2026.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Official listing for Glasgow indie band Haiver on 30 November 2026."
+      "notes": "Official listing for Glasgow indie band Haiver on 30 November 2026.",
+      "tourEvidence": [
+        {
+          "artist": "Lucia & The Best Boys",
+          "eventDate": "2026-08-12",
+          "url": "https://www.oldbridgeinn.co.uk/events/lucia-the-best-boys",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "barnard-castle-the-witham",
@@ -72940,6 +73242,98 @@
       "closureEvidence": {
         "url": "https://ra.co/clubs/4880",
         "note": "Permanent closure in 2019, corroborated by contemporary reporting and subsequent redevelopment reporting. The original Blackscroft venue is historical only.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "aberdeen-the-blue-lamp",
+      "name": "The Blue Lamp",
+      "area": "Aberdeen",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.agcc.co.uk/news-article/the-blue-lamp-to-close-after-more-than-70-years",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://news.stv.tv/north/aberdeen-jazz-festival-strikes-new-note-after-loss-of-blue-lamp-venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Blue Lamp Aberdeen UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Blue%20Lamp%20Aberdeen%20UK%20live%20music%20upcoming%20events",
+      "county": "Aberdeen City",
+      "nation": "Scotland",
+      "tradingStatus": "closed",
+      "closureEvidence": {
+        "url": "https://www.agcc.co.uk/news-article/the-blue-lamp-to-close-after-more-than-70-years",
+        "note": "Operator announced its last trading night on 30 December 2025; STV subsequently confirmed the venue had closed.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "inverness-ironworks",
+      "name": "Ironworks",
+      "area": "Inverness",
+      "county": "Highland",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/inverness/ironworks",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.ironworksvenue.com",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.highland.gov.uk/download/downloads/id/31204/hldp_evidence_report_chapter_8_-_economy_business_tourism_and_productive_places_-_draft.pdf#page=66",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://news.stv.tv/highlands-islands/plans-to-extend-timeline-for-demolition-of-former-music-venue-in-inverness",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Ironworks Inverness UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "IV1 1LX",
+      "discoveryGenres": [
+        "rock",
+        "metal",
+        "indie",
+        "dj",
+        "comedy"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 57.480981,
+        "lng": -4.228317,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "closed",
+      "closureEvidence": {
+        "url": "https://www.highland.gov.uk/download/downloads/id/31204/hldp_evidence_report_chapter_8_-_economy_business_tourism_and_productive_places_-_draft.pdf#page=66",
+        "note": "Highland Council records the Academy Street venue's closure in early 2023. Subsequent planning coverage identifies the original site as former venue and earmarked for redevelopment.",
         "checkedOn": "2026-12-13"
       }
     }
