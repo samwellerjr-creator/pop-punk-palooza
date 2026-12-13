@@ -1650,7 +1650,7 @@
       {
         "id": "P12",
         "title": "Remove duplicates and closed/unsuitable venues",
-        "status": "in-progress; first closures and identity batches complete; remaining aliases and suitability verification outstanding"
+        "status": "in-progress; pass 75 merged ten aliases and removed two closed-site listings; further checks outstanding"
       },
       {
         "id": "P13",
@@ -12978,6 +12978,204 @@
           "publicSouthCoastPins": 77
         },
         "notes": "First focused P11 mapping phase. All map points route through the existing road-mile flow; public pins use a named venue/host building where possible. No calendar, existing capacity or outreach changes."
+      },
+      {
+        "id": "identity-75",
+        "date": "2026-12-13",
+        "area": "UK-wide venue aliases and closure checks",
+        "venuesReviewed": 24,
+        "duplicatesMerged": 10,
+        "closedRecordsArchived": 2,
+        "distinctRoomsRetained": 2,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "pending": [
+          "Check for a confirmed Rolleston Arms or Level 3 reopening; closure is not marked permanent.",
+          "Check whether both QUARRY records point to the current Hardman Street venue before merging."
+        ],
+        "reviews": [
+          {
+            "venueId": "oxford-jericho-tavern",
+            "url": "https://www.oxford.gov.uk/directory-record/2789/minor-variation-application-jericho-tavern-56-walton-street-oxford-ox2-6ae",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "Both names identify 56 Walton Street; keep the recently verified building pin."
+          },
+          {
+            "venueId": "oxford-the-jericho",
+            "url": "https://www.oxford.gov.uk/directory-record/2789/minor-variation-application-jericho-tavern-56-walton-street-oxford-ox2-6ae",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "Both names identify 56 Walton Street; keep the recently verified building pin."
+          },
+          {
+            "venueId": "penzance-the-acorn-penzance",
+            "url": "https://www.theacornpenzance.com/your-visit/how-to-find-us/",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "The Acorn is the Parade Street theatre. The unlocated name-only lead does not represent a different room."
+          },
+          {
+            "venueId": "penzance-the-acorn",
+            "url": "https://www.theacornpenzance.com/your-visit/how-to-find-us/",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "The Acorn is the Parade Street theatre. The unlocated name-only lead does not represent a different room."
+          },
+          {
+            "venueId": "luton-hat-factory-arts-centre",
+            "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "The operator uses both names for the arts centre; separate performance rooms are not merged by this decision."
+          },
+          {
+            "venueId": "luton-the-hat-factory",
+            "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "The operator uses both names for the arts centre; separate performance rooms are not merged by this decision."
+          },
+          {
+            "venueId": "birmingham-the-victoria",
+            "url": "https://www.thevictoriabirmingham.co.uk/contact/",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "The two records share the venue profile for 48 John Bright Street."
+          },
+          {
+            "venueId": "birmingham-the-victoria-birmingham",
+            "url": "https://www.thevictoriabirmingham.co.uk/contact/",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "The two records share the venue profile for 48 John Bright Street."
+          },
+          {
+            "venueId": "lincoln-the-drill",
+            "url": "https://www.lincs-chamber.co.uk/you-know-the-drill-lincoln-drill-hall-returns-as-the-drill/",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "Lincoln Drill Hall was refurbished and reopened as The Drill at the same site."
+          },
+          {
+            "venueId": "lincoln-the-drill-hall",
+            "url": "https://www.lincs-chamber.co.uk/you-know-the-drill-lincoln-drill-hall-returns-as-the-drill/",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "Lincoln Drill Hall was refurbished and reopened as The Drill at the same site."
+          },
+          {
+            "venueId": "morecambe-the-platform",
+            "url": "https://www.lancaster.gov.uk/sites/the-platform/how-to-find-us",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "Both names point to the former station venue on Marine Road Central."
+          },
+          {
+            "venueId": "morecambe-the-platform-morecambe",
+            "url": "https://www.lancaster.gov.uk/sites/the-platform/how-to-find-us",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "Both names point to the former station venue on Marine Road Central."
+          },
+          {
+            "venueId": "carlisle-old-fire-station",
+            "url": "https://www.ofscarlisle.co.uk/contact.html",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "Both records refer to Peter Street CA3 8QP; retain the confirmed standing figure and existing pin."
+          },
+          {
+            "venueId": "carlisle-old-fire-station-carlisle",
+            "url": "https://www.ofscarlisle.co.uk/contact.html",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "Both records refer to Peter Street CA3 8QP; retain the confirmed standing figure and existing pin."
+          },
+          {
+            "venueId": "inverness-eden-court",
+            "url": "https://eden-court.co.uk/your-visit/getting-here",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "The duplicate is a second site-level label for Bishop’s Road; the Empire Theatre evidence remains room-specific."
+          },
+          {
+            "venueId": "inverness-eden-court-inverness",
+            "url": "https://eden-court.co.uk/your-visit/getting-here",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "The duplicate is a second site-level label for Bishop’s Road; the Empire Theatre evidence remains room-specific."
+          },
+          {
+            "venueId": "dumfries-the-venue",
+            "url": "https://www.thevenuedumfries.co.uk/accessibility-information/",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "Both names refer to 6–7 Church Place; preserve the provisional capacity and the original-band bill."
+          },
+          {
+            "venueId": "dumfries-venue-dumfries",
+            "url": "https://www.thevenuedumfries.co.uk/accessibility-information/",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "Both names refer to 6–7 Church Place; preserve the provisional capacity and the original-band bill."
+          },
+          {
+            "venueId": "belfast-voodoo-belfast",
+            "url": "https://www.voodoobelfast.com/venue",
+            "checkedOn": "2026-12-13",
+            "status": "canonical-record-retained",
+            "note": "Both names refer to the Fountain Street venue; keep the technical page and existing pin."
+          },
+          {
+            "venueId": "belfast-voodoo",
+            "url": "https://www.voodoobelfast.com/venue",
+            "checkedOn": "2026-12-13",
+            "status": "alias-merged",
+            "note": "Both names refer to the Fountain Street venue; keep the technical page and existing pin."
+          },
+          {
+            "venueId": "swindon-the-rolleston-arms",
+            "url": "https://www.hellorayo.co.uk/hits-radio/swindon/news/group-wants-to-reopen-swindons-rolleston-arms",
+            "checkedOn": "2026-12-13",
+            "status": "removed-from-active-guide-reopening-unconfirmed",
+            "note": "The pub at 73 Commercial Road closed in June 2026 and is marketed for sale. Its reopening is unconfirmed. Level 3 is a separately identifiable stage in the same property, also reported closed. One legacy record contains a conflicting postcode."
+          },
+          {
+            "venueId": "swindon-rolleston",
+            "url": "https://www.hellorayo.co.uk/hits-radio/swindon/news/group-wants-to-reopen-swindons-rolleston-arms",
+            "checkedOn": "2026-12-13",
+            "status": "removed-from-active-guide-reopening-unconfirmed",
+            "note": "The pub at 73 Commercial Road closed in June 2026 and is marketed for sale. Its reopening is unconfirmed. Level 3 is a separately identifiable stage in the same property, also reported closed. One legacy record contains a conflicting postcode."
+          },
+          {
+            "venueId": "bristol-exchange",
+            "url": "https://exchangebristol.com/info/hire-the-venue/",
+            "checkedOn": "2026-12-13",
+            "status": "distinct-room-retained",
+            "note": "The operator lists two separate stages. Retain both records; a shared address is not a duplicate."
+          },
+          {
+            "venueId": "bristol-exchange-basement",
+            "url": "https://exchangebristol.com/info/hire-the-venue/",
+            "checkedOn": "2026-12-13",
+            "status": "distinct-room-retained",
+            "note": "The operator lists two separate stages. Retain both records; a shared address is not a duplicate."
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "notes": "Ten alias merges preserve archived source records, canonical pages and valid map points. Removed two closed-site entries for the Rolleston Arms. Exchange main room and basement remain separate."
       }
     ],
     "previousQueue": {

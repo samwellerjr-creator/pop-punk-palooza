@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -5113,6 +5113,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/oxford/the-jericho",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.thejerichooxford.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oxford.gov.uk/directory-record/2789/minor-variation-application-jericho-tavern-56-walton-street-oxford-ox2-6ae",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Jericho Tavern Oxford",
@@ -5140,7 +5158,27 @@
         "sourceUrl": "https://www.openstreetmap.org/way/111835063",
         "checkedOn": "2026-12-13",
         "note": "Venue geometry matches the named site and street or nearby official postcode; retain operator postcode OX2 6AE rather than map tag OX2 6BU."
-      }
+      },
+      "sourceVerification": "verified",
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "alternative rock",
+        "acoustic"
+      ],
+      "aliases": [
+        "The Jericho"
+      ],
+      "mergedVenueIds": [
+        "oxford-the-jericho"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.oxford.gov.uk/directory-record/2789/minor-variation-application-jericho-tavern-56-walton-street-oxford-ox2-6ae",
+          "note": "Both names identify 56 Walton Street; keep the recently verified building pin.",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "oxford-the-library",
@@ -9109,54 +9147,6 @@
       "location": {
         "lat": 51.556563,
         "lng": -1.780957,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
-      "id": "swindon-the-rolleston-arms",
-      "name": "The Rolleston Arms",
-      "area": "Swindon",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/swindon/the-rolleston-arms",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://level3swindon.com/",
-          "initialAccess": "pending"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://camra.org.uk/pubs/rolleston-arms-swindon-138769",
-          "checkedOn": "2026-12-12",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "The Rolleston Arms Swindon UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Rolleston%20Arms%20Swindon%20UK%20live%20music%20upcoming%20events",
-      "county": "Wiltshire",
-      "nation": "England",
-      "postcode": "SN1 5JU",
-      "discoveryGenres": [
-        "rock",
-        "metal",
-        "punk",
-        "blues",
-        "ska"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 51.55914,
-        "lng": -1.788238,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       }
@@ -14801,20 +14791,6 @@
       "capacityNote": "Unconfirmed standing estimate. Specialist directory explicitly estimates 200 standing. Venue listings confirm recent surf punk/originals; operator does not state room maximum."
     },
     {
-      "id": "penzance-the-acorn",
-      "name": "The Acorn",
-      "area": "Penzance",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
-      "ticketSearch": "The Acorn Penzance UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Acorn%20Penzance%20UK%20live%20music%20upcoming%20events",
-      "county": "Cornwall",
-      "nation": "England"
-    },
-    {
       "id": "redruth-the-ladder",
       "name": "The Ladder",
       "area": "Redruth",
@@ -17112,20 +17088,6 @@
       "capacityNote": "MU directory published capacity; room configuration may vary."
     },
     {
-      "id": "luton-the-hat-factory",
-      "name": "The Hat Factory",
-      "area": "Luton",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
-      "ticketSearch": "The Hat Factory Luton UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Hat%20Factory%20Luton%20UK%20live%20music%20upcoming%20events",
-      "county": "Bedfordshire",
-      "nation": "England"
-    },
-    {
       "id": "st-albans-the-horn",
       "name": "The Horn",
       "area": "St Albans",
@@ -17798,6 +17760,24 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/birmingham/the-victoria-birmingham",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "http://www.thevictoriabirmingham.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thevictoriabirmingham.co.uk/contact/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Victoria Birmingham UK",
@@ -17813,6 +17793,34 @@
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
+        }
+      ],
+      "location": {
+        "lat": 52.476077,
+        "lng": -1.900757,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "B1 1BN",
+      "sourceVerification": "verified",
+      "discoveryGenres": [
+        "alternative",
+        "dj",
+        "indie",
+        "pop",
+        "rock"
+      ],
+      "aliases": [
+        "The Victoria Birmingham"
+      ],
+      "mergedVenueIds": [
+        "birmingham-the-victoria-birmingham"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.thevictoriabirmingham.co.uk/contact/",
+          "note": "The two records share the venue profile for 48 John Bright Street.",
+          "checkedOn": "2026-12-13"
         }
       ]
     },
@@ -20050,6 +20058,24 @@
           "url": "https://www.lincolnshire.gov.uk/directory-record/80694/the-drill-lincoln",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/lincoln/drill-hall",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.lincolndrill.co.uk",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lincs-chamber.co.uk/you-know-the-drill-lincoln-drill-hall-returns-as-the-drill/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Drill Lincoln UK",
@@ -20093,6 +20119,35 @@
           "status": "announced-participant",
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
+        }
+      ],
+      "location": {
+        "lat": 53.229826,
+        "lng": -0.537234,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "LN2 1EY",
+      "sourceVerification": "verified",
+      "discoveryGenres": [
+        "comedy",
+        "folk",
+        "indie",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "aliases": [
+        "The Drill Hall"
+      ],
+      "mergedVenueIds": [
+        "lincoln-the-drill-hall"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.lincs-chamber.co.uk/you-know-the-drill-lincoln-drill-hall-returns-as-the-drill/",
+          "note": "Lincoln Drill Hall was refurbished and reopened as The Drill at the same site.",
+          "checkedOn": "2026-12-13"
         }
       ]
     },
@@ -25384,13 +25439,69 @@
       "area": "Morecambe",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/blackpool/morecambe/platform",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.lancaster.gov.uk/sites/the-platform",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lancaster.gov.uk/sites/the-platform/hire-the-platform",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lancaster.gov.uk/sites/the-platform/how-to-find-us",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Platform Morecambe UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Platform%20Morecambe%20UK%20live%20music%20upcoming%20events",
       "county": "Lancashire",
-      "nation": "England"
+      "nation": "England",
+      "location": {
+        "lat": 54.071314,
+        "lng": -2.874916,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "LA4 4DB",
+      "sourceVerification": "verified",
+      "discoveryGenres": [
+        "blues",
+        "classical",
+        "comedy",
+        "folk",
+        "indie",
+        "jazz",
+        "rock",
+        "world"
+      ],
+      "aliases": [
+        "The Platform Morecambe"
+      ],
+      "mergedVenueIds": [
+        "morecambe-the-platform-morecambe"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.lancaster.gov.uk/sites/the-platform/how-to-find-us",
+          "note": "Both names point to the former station venue on Marine Road Central.",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "blackburn-the-bureau-centre-for-the-arts",
@@ -25661,10 +25772,40 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/carlisle/old-fire-station-carlisle",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.ofscarlisle.co.uk",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ofscarlisle.co.uk/ofs-tech-spec-june-2025.pdf#page=1",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ofscarlisle.co.uk/contact.html",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Old Fire Station Carlisle UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Old%20Fire%20Station%20Carlisle%20UK%20live%20music%20upcoming%20events",
       "county": "Cumbria",
@@ -25675,6 +25816,51 @@
           "url": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        }
+      ],
+      "capacity": 420,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.ofscarlisle.co.uk/ofs-tech-spec-june-2025.pdf#page=1",
+      "capacityNote": "Current Engine Room spec gives 420 standing and 220 seated, superseding the 2018 council layout. Stage 9 × 5 m; house PA.",
+      "location": {
+        "lat": 54.897063,
+        "lng": -2.936501,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "CA3 8QP",
+      "originalMusicEvidence": {
+        "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
+        "note": "Malcom (live support at Tim Burgess Indie Britpop Night) listed on 2027-04-02; dated original-band programme evidence, not a current booking guarantee.",
+        "checkedOn": "2026-12-13"
+      },
+      "sourceVerification": "verified",
+      "tourEvidence": [
+        {
+          "artist": "Malcom (live support at Tim Burgess Indie Britpop Night)",
+          "eventDate": "2027-04-02",
+          "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "dj",
+        "comedy"
+      ],
+      "aliases": [
+        "Old Fire Station Carlisle"
+      ],
+      "mergedVenueIds": [
+        "carlisle-old-fire-station-carlisle"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.ofscarlisle.co.uk/contact.html",
+          "note": "Both records refer to Peter Street CA3 8QP; retain the confirmed standing figure and existing pin.",
+          "checkedOn": "2026-12-13"
         }
       ]
     },
@@ -30265,6 +30451,24 @@
           "url": "https://eden-court.co.uk/event/calum-macphail-and-his-band-1",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/inverness/eden-court-inverness",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.eden-court.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://eden-court.co.uk/your-visit/getting-here",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Eden Court Inverness UK",
@@ -30286,7 +30490,35 @@
         "url": "https://eden-court.co.uk/event/calum-macphail-and-his-band-1",
         "note": "Official programme identifies the Empire Theatre; Celtic folk, not an alternative-genre claim.",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "location": {
+        "lat": 57.472864,
+        "lng": -4.230915,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "IV3 5SA",
+      "sourceVerification": "verified",
+      "discoveryGenres": [
+        "folk",
+        "rock",
+        "pop",
+        "classical",
+        "comedy"
+      ],
+      "aliases": [
+        "Eden Court Inverness."
+      ],
+      "mergedVenueIds": [
+        "inverness-eden-court-inverness"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://eden-court.co.uk/your-visit/getting-here",
+          "note": "The duplicate is a second site-level label for Bishop’s Road; the Empire Theatre evidence remains room-specific.",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "perth-the-green-room",
@@ -30725,13 +30957,82 @@
       "area": "Dumfries",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/carlisle/dumfries/venue-dumfries",
+          "initialAccess": "reviewed",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.thevenuedumfries.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thevenuedumfries.co.uk/accessibility-information/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Venue Dumfries UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Venue%20Dumfries%20UK%20live%20music%20upcoming%20events",
       "county": "Dumfries and Galloway",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "capacity": 350,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/carlisle/dumfries/venue-dumfries",
+      "capacityNote": "Unconfirmed standing estimate. Operator tech spec gives a 350-capacity concert hall at 6–7 Church Place but does not specify layout. Specialist directory identifies approximately 350 standing; record provisionally.",
+      "location": {
+        "lat": 55.07009,
+        "lng": -3.611879,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "DG1 1BW",
+      "originalMusicEvidence": {
+        "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+        "note": "Glass Bridges, echochamber and Glorious Failure listed on 2027-02-26; dated original-band programme evidence, not a current booking guarantee.",
+        "checkedOn": "2026-12-13"
+      },
+      "sourceVerification": "verified",
+      "tourEvidence": [
+        {
+          "artist": "Glass Bridges, echochamber and Glorious Failure",
+          "eventDate": "2027-02-26",
+          "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "discoveryGenres": [
+        "rock",
+        "pop"
+      ],
+      "aliases": [
+        "Venue, Dumfries"
+      ],
+      "mergedVenueIds": [
+        "dumfries-venue-dumfries"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.thevenuedumfries.co.uk/accessibility-information/",
+          "note": "Both names refer to 6–7 Church Place; preserve the provisional capacity and the original-band bill.",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "dumfries-the-stove",
@@ -31181,6 +31482,24 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/belfast/voodoo",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "http://www.voodoobelfast.com/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.voodoobelfast.com/venue",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Voodoo Belfast Belfast UK",
@@ -31220,6 +31539,35 @@
           "network": "Musicians Union Fair Play",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
+        }
+      ],
+      "location": {
+        "lat": 54.598787,
+        "lng": -5.931742,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "postcode": "BT1 5EA",
+      "sourceVerification": "verified",
+      "discoveryGenres": [
+        "rock",
+        "hip-hop",
+        "drum-and-bass",
+        "bluegrass",
+        "indie",
+        "punk"
+      ],
+      "aliases": [
+        "Voodoo"
+      ],
+      "mergedVenueIds": [
+        "belfast-voodoo"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.voodoobelfast.com/venue",
+          "note": "Both names refer to the Fountain Street venue; keep the technical page and existing pin.",
+          "checkedOn": "2026-12-13"
         }
       ]
     },
@@ -33891,51 +34239,6 @@
       }
     },
     {
-      "id": "belfast-voodoo",
-      "name": "Voodoo",
-      "area": "Belfast",
-      "county": "Antrim",
-      "nation": "Northern Ireland",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/belfast/voodoo",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "http://www.voodoobelfast.com/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "Voodoo Belfast UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "BT1 5EA",
-      "discoveryGenres": [
-        "rock",
-        "hip-hop",
-        "drum-and-bass",
-        "bluegrass",
-        "indie",
-        "punk"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 54.598787,
-        "lng": -5.931742,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      },
-      "capacity": 200,
-      "capacitySource": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/voodoo-belfast",
-      "capacityNote": "Venue’s Musicians’ Union Fair Play profile lists 200. Actual ticket allocation may be smaller. The operator confirms the music room is on the first floor, with a stepped load-in; confirm stage fit and layout before booking."
-    },
-    {
       "id": "bideford-bideford-pannier-market",
       "name": "Bideford Pannier Market",
       "area": "Bideford",
@@ -34917,47 +35220,6 @@
       "capacity": 605,
       "capacitySource": "https://thejamhouse.com/birmingham/frequently-asked-questions/",
       "capacityNote": "Operator Birmingham FAQ states 605 standing, also used in venue events pack. An older/general hire presentation gives 550; confirm event layout, policy and allocation."
-    },
-    {
-      "id": "birmingham-the-victoria-birmingham",
-      "name": "The Victoria Birmingham",
-      "area": "Birmingham",
-      "county": "West Midlands",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/birmingham/the-victoria-birmingham",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "http://www.thevictoriabirmingham.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "The Victoria Birmingham Birmingham UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "B1 1BN",
-      "discoveryGenres": [
-        "alternative",
-        "dj",
-        "indie",
-        "pop",
-        "rock"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 52.476077,
-        "lng": -1.900757,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
     },
     {
       "id": "birmingham-town-hall-birmingham",
@@ -37172,76 +37434,6 @@
       "capacityNote": "Cardiff function room: 80 with furniture removed for gigs, 60 in furnished layouts."
     },
     {
-      "id": "carlisle-old-fire-station-carlisle",
-      "name": "Old Fire Station Carlisle",
-      "area": "Carlisle",
-      "county": "Cumbria",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/carlisle/old-fire-station-carlisle",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.ofscarlisle.co.uk",
-          "initialAccess": "pending"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.ofscarlisle.co.uk/ofs-tech-spec-june-2025.pdf#page=1",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "Old Fire Station Carlisle Carlisle UK",
-      "verificationStatus": "original-band-event-evidence",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "CA3 8QP",
-      "discoveryGenres": [
-        "indie",
-        "rock",
-        "dj",
-        "comedy"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 54.897063,
-        "lng": -2.936501,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      },
-      "capacity": 420,
-      "capacitySource": "https://www.ofscarlisle.co.uk/ofs-tech-spec-june-2025.pdf#page=1",
-      "capacityNote": "Current Engine Room spec gives 420 standing and 220 seated, superseding the 2018 council layout. Stage 9 × 5 m; house PA.",
-      "capacityStatus": "confirmed-standing",
-      "tourEvidence": [
-        {
-          "artist": "Malcom (live support at Tim Burgess Indie Britpop Night)",
-          "eventDate": "2027-04-02",
-          "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
-          "kind": "dated-original-band-event",
-          "checkedOn": "2026-12-13"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
-        "note": "Malcom (live support at Tim Burgess Indie Britpop Night) listed on 2027-04-02; dated original-band programme evidence, not a current booking guarantee.",
-        "checkedOn": "2026-12-13"
-      }
-    },
-    {
       "id": "carlisle-the-sands-centre",
       "name": "The Sands Centre",
       "area": "Carlisle",
@@ -38572,69 +38764,6 @@
       "capacitySource": "https://www.thebookinghall.com/venue-hire",
       "capacityNote": "Current operator hire/about pages give 330 standing; access page lists 300 and older technical material 280. Confirm event-specific limit.",
       "capacityStatus": "confirmed-standing"
-    },
-    {
-      "id": "dumfries-venue-dumfries",
-      "name": "Venue, Dumfries",
-      "area": "Dumfries",
-      "county": "Dumfries and Galloway",
-      "nation": "Scotland",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/carlisle/dumfries/venue-dumfries",
-          "initialAccess": "reviewed",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.thevenuedumfries.co.uk/",
-          "initialAccess": "pending"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "Venue, Dumfries Dumfries UK",
-      "verificationStatus": "original-band-event-evidence",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "DG1 1BW",
-      "discoveryGenres": [
-        "rock",
-        "pop"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 55.07009,
-        "lng": -3.611879,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      },
-      "capacity": 350,
-      "capacitySource": "https://gigxchange.app/gigs/venues/carlisle/dumfries/venue-dumfries",
-      "capacityNote": "Unconfirmed standing estimate. Operator tech spec gives a 350-capacity concert hall at 6–7 Church Place but does not specify layout. Specialist directory identifies approximately 350 standing; record provisionally.",
-      "capacityStatus": "unconfirmed-standing-estimate",
-      "tourEvidence": [
-        {
-          "artist": "Glass Bridges, echochamber and Glorious Failure",
-          "eventDate": "2027-02-26",
-          "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
-          "kind": "dated-original-band-event",
-          "checkedOn": "2026-12-13"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
-        "note": "Glass Bridges, echochamber and Glorious Failure listed on 2027-02-26; dated original-band programme evidence, not a current booking guarantee.",
-        "checkedOn": "2026-12-13"
-      }
     },
     {
       "id": "dundee-clark-s-on-lindsay-street",
@@ -43434,47 +43563,6 @@
       }
     },
     {
-      "id": "inverness-eden-court-inverness",
-      "name": "Eden Court Inverness.",
-      "area": "Inverness",
-      "county": "Highland",
-      "nation": "Scotland",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/inverness/eden-court-inverness",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.eden-court.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "Eden Court Inverness. Inverness UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "IV3 5SA",
-      "discoveryGenres": [
-        "folk",
-        "rock",
-        "pop",
-        "classical",
-        "comedy"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 57.472864,
-        "lng": -4.230915,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "inverness-northern-meeting-park",
       "name": "Northern Meeting Park",
       "area": "Inverness",
@@ -45686,48 +45774,6 @@
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://hallmatch.co.uk/venues/the-blue-room-ln1",
       "capacityNote": "Unconfirmed standing estimate. Venue-hire directory gives 150 standing for the Blue Room in The Lawn complex, not 130 banquet. Operator confirms room and programme, without verifying the maximum."
-    },
-    {
-      "id": "lincoln-the-drill-hall",
-      "name": "The Drill Hall",
-      "area": "Lincoln",
-      "county": "Lincolnshire",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/lincoln/drill-hall",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.lincolndrill.co.uk",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "The Drill Hall Lincoln UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "LN2 1EY",
-      "discoveryGenres": [
-        "comedy",
-        "folk",
-        "indie",
-        "jazz",
-        "pop",
-        "rock"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 53.229826,
-        "lng": -0.537234,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
     },
     {
       "id": "lincoln-the-komodo",
@@ -50216,16 +50262,23 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "aliases": [
-        "Luton Hat Factory"
+        "Luton Hat Factory",
+        "The Hat Factory"
       ],
       "mergedVenueIds": [
-        "luton-luton-hat-factory"
+        "luton-luton-hat-factory",
+        "luton-the-hat-factory"
       ],
       "identityEvidence": [
         {
           "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
           "note": "Same arts centre; does not collapse individually named hire spaces.",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
+          "note": "The operator uses both names for the arts centre; separate performance rooms are not merged by this decision.",
+          "checkedOn": "2026-12-13"
         }
       ]
     },
@@ -52352,56 +52405,6 @@
       "location": {
         "lat": 51.743469,
         "lng": -3.375927,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
-      "id": "morecambe-the-platform-morecambe",
-      "name": "The Platform Morecambe",
-      "area": "Morecambe",
-      "county": "Lancashire",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/blackpool/morecambe/platform",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.lancaster.gov.uk/sites/the-platform",
-          "initialAccess": "pending"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://lancaster.gov.uk/sites/the-platform/hire-the-platform",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-12"
-        }
-      ],
-      "ticketSearch": "The Platform Morecambe Morecambe UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "LA4 4DB",
-      "discoveryGenres": [
-        "blues",
-        "classical",
-        "comedy",
-        "folk",
-        "indie",
-        "jazz",
-        "rock",
-        "world"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 54.071314,
-        "lng": -2.874916,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       }
@@ -54566,46 +54569,6 @@
       }
     },
     {
-      "id": "oxford-the-jericho",
-      "name": "The Jericho",
-      "area": "Oxford",
-      "county": "Oxfordshire",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/oxford/the-jericho",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.thejerichooxford.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "The Jericho Oxford UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "OX2 6AE",
-      "discoveryGenres": [
-        "indie",
-        "rock",
-        "alternative rock",
-        "acoustic"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 51.760176,
-        "lng": -1.266435,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "oxford-the-royal-blenheim",
       "name": "The Royal Blenheim",
       "area": "Oxford",
@@ -54751,6 +54714,12 @@
           "kind": "venue",
           "url": "https://www.theacornpenzance.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theacornpenzance.com/your-visit/how-to-find-us/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Acorn Penzance Penzance UK",
@@ -54772,7 +54741,20 @@
       },
       "capacity": 170,
       "capacitySource": "https://www.bookpenzance.com/culture/",
-      "capacityNote": "Main theatre: 170 seats per local tourism listing. The separate basement space seats 80; the standing layout is unverified."
+      "capacityNote": "Main theatre: 170 seats per local tourism listing. The separate basement space seats 80; the standing layout is unverified.",
+      "aliases": [
+        "The Acorn"
+      ],
+      "mergedVenueIds": [
+        "penzance-the-acorn"
+      ],
+      "identityEvidence": [
+        {
+          "url": "https://www.theacornpenzance.com/your-visit/how-to-find-us/",
+          "note": "The Acorn is the Parade Street theatre. The unlocated name-only lead does not represent a different room.",
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "perth-perth-concert-hall",
@@ -58738,38 +58720,6 @@
       "location": {
         "lat": 51.618366,
         "lng": -3.9667,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
-      "id": "swindon-rolleston",
-      "name": "Rolleston",
-      "area": "Swindon",
-      "county": "Wiltshire",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/swindon/rolleston",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        }
-      ],
-      "ticketSearch": "Rolleston Swindon UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "SN1 5NX",
-      "discoveryGenres": [
-        "rock"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 51.557007,
-        "lng": -1.781096,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       }
@@ -77199,6 +77149,590 @@
         "url": "https://buttersjohnbee.com/listings/commercial_rental-34645024-stafford",
         "note": "The former Red Rum music venue at 36 Crabbery Street is marketed to let; a promoter cancelled its May booking citing closure. An extant licence and stale listings do not establish current trading.",
         "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "oxford-the-jericho",
+      "name": "The Jericho",
+      "area": "Oxford",
+      "county": "Oxfordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/oxford/the-jericho",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.thejerichooxford.co.uk/?utm_source=google&utm_medium=organic&utm_campaign=gmb-homepage",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "The Jericho Oxford UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "OX2 6AE",
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "alternative rock",
+        "acoustic"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 51.760176,
+        "lng": -1.266435,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "oxford-jericho-tavern",
+      "archiveEvidence": {
+        "url": "https://www.oxford.gov.uk/directory-record/2789/minor-variation-application-jericho-tavern-56-walton-street-oxford-ox2-6ae",
+        "note": "Both names identify 56 Walton Street; keep the recently verified building pin.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "penzance-the-acorn",
+      "name": "The Acorn",
+      "area": "Penzance",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [],
+      "ticketSearch": "The Acorn Penzance UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Acorn%20Penzance%20UK%20live%20music%20upcoming%20events",
+      "county": "Cornwall",
+      "nation": "England",
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "penzance-the-acorn-penzance",
+      "archiveEvidence": {
+        "url": "https://www.theacornpenzance.com/your-visit/how-to-find-us/",
+        "note": "The Acorn is the Parade Street theatre. The unlocated name-only lead does not represent a different room.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "luton-the-hat-factory",
+      "name": "The Hat Factory",
+      "area": "Luton",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [],
+      "ticketSearch": "The Hat Factory Luton UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Hat%20Factory%20Luton%20UK%20live%20music%20upcoming%20events",
+      "county": "Bedfordshire",
+      "nation": "England",
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "luton-hat-factory-arts-centre",
+      "archiveEvidence": {
+        "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
+        "note": "The operator uses both names for the arts centre; separate performance rooms are not merged by this decision.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "birmingham-the-victoria-birmingham",
+      "name": "The Victoria Birmingham",
+      "area": "Birmingham",
+      "county": "West Midlands",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/birmingham/the-victoria-birmingham",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "http://www.thevictoriabirmingham.co.uk/",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "The Victoria Birmingham Birmingham UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "B1 1BN",
+      "discoveryGenres": [
+        "alternative",
+        "dj",
+        "indie",
+        "pop",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 52.476077,
+        "lng": -1.900757,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "birmingham-the-victoria",
+      "archiveEvidence": {
+        "url": "https://www.thevictoriabirmingham.co.uk/contact/",
+        "note": "The two records share the venue profile for 48 John Bright Street.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "lincoln-the-drill-hall",
+      "name": "The Drill Hall",
+      "area": "Lincoln",
+      "county": "Lincolnshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/lincoln/drill-hall",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.lincolndrill.co.uk",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "The Drill Hall Lincoln UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "LN2 1EY",
+      "discoveryGenres": [
+        "comedy",
+        "folk",
+        "indie",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 53.229826,
+        "lng": -0.537234,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "lincoln-the-drill",
+      "archiveEvidence": {
+        "url": "https://www.lincs-chamber.co.uk/you-know-the-drill-lincoln-drill-hall-returns-as-the-drill/",
+        "note": "Lincoln Drill Hall was refurbished and reopened as The Drill at the same site.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "morecambe-the-platform-morecambe",
+      "name": "The Platform Morecambe",
+      "area": "Morecambe",
+      "county": "Lancashire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/blackpool/morecambe/platform",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.lancaster.gov.uk/sites/the-platform",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lancaster.gov.uk/sites/the-platform/hire-the-platform",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-12"
+        }
+      ],
+      "ticketSearch": "The Platform Morecambe Morecambe UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "LA4 4DB",
+      "discoveryGenres": [
+        "blues",
+        "classical",
+        "comedy",
+        "folk",
+        "indie",
+        "jazz",
+        "rock",
+        "world"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 54.071314,
+        "lng": -2.874916,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "morecambe-the-platform",
+      "archiveEvidence": {
+        "url": "https://www.lancaster.gov.uk/sites/the-platform/how-to-find-us",
+        "note": "Both names point to the former station venue on Marine Road Central.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "carlisle-old-fire-station-carlisle",
+      "name": "Old Fire Station Carlisle",
+      "area": "Carlisle",
+      "county": "Cumbria",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/carlisle/old-fire-station-carlisle",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.ofscarlisle.co.uk",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ofscarlisle.co.uk/ofs-tech-spec-june-2025.pdf#page=1",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Old Fire Station Carlisle Carlisle UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "CA3 8QP",
+      "discoveryGenres": [
+        "indie",
+        "rock",
+        "dj",
+        "comedy"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 54.897063,
+        "lng": -2.936501,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 420,
+      "capacitySource": "https://www.ofscarlisle.co.uk/ofs-tech-spec-june-2025.pdf#page=1",
+      "capacityNote": "Current Engine Room spec gives 420 standing and 220 seated, superseding the 2018 council layout. Stage 9 × 5 m; house PA.",
+      "capacityStatus": "confirmed-standing",
+      "tourEvidence": [
+        {
+          "artist": "Malcom (live support at Tim Burgess Indie Britpop Night)",
+          "eventDate": "2027-04-02",
+          "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://ofscarlisle.co.uk/event-tim-burgess.html",
+        "note": "Malcom (live support at Tim Burgess Indie Britpop Night) listed on 2027-04-02; dated original-band programme evidence, not a current booking guarantee.",
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "carlisle-old-fire-station",
+      "archiveEvidence": {
+        "url": "https://www.ofscarlisle.co.uk/contact.html",
+        "note": "Both records refer to Peter Street CA3 8QP; retain the confirmed standing figure and existing pin.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "inverness-eden-court-inverness",
+      "name": "Eden Court Inverness.",
+      "area": "Inverness",
+      "county": "Highland",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/inverness/eden-court-inverness",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.eden-court.co.uk/",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "Eden Court Inverness. Inverness UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "IV3 5SA",
+      "discoveryGenres": [
+        "folk",
+        "rock",
+        "pop",
+        "classical",
+        "comedy"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 57.472864,
+        "lng": -4.230915,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "inverness-eden-court",
+      "archiveEvidence": {
+        "url": "https://eden-court.co.uk/your-visit/getting-here",
+        "note": "The duplicate is a second site-level label for Bishop’s Road; the Empire Theatre evidence remains room-specific.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "dumfries-venue-dumfries",
+      "name": "Venue, Dumfries",
+      "area": "Dumfries",
+      "county": "Dumfries and Galloway",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/carlisle/dumfries/venue-dumfries",
+          "initialAccess": "reviewed",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.thevenuedumfries.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "Venue, Dumfries Dumfries UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "DG1 1BW",
+      "discoveryGenres": [
+        "rock",
+        "pop"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 55.07009,
+        "lng": -3.611879,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 350,
+      "capacitySource": "https://gigxchange.app/gigs/venues/carlisle/dumfries/venue-dumfries",
+      "capacityNote": "Unconfirmed standing estimate. Operator tech spec gives a 350-capacity concert hall at 6–7 Church Place but does not specify layout. Specialist directory identifies approximately 350 standing; record provisionally.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "tourEvidence": [
+        {
+          "artist": "Glass Bridges, echochamber and Glorious Failure",
+          "eventDate": "2027-02-26",
+          "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.thevenuedumfries.co.uk/events/glass-bridges/",
+        "note": "Glass Bridges, echochamber and Glorious Failure listed on 2027-02-26; dated original-band programme evidence, not a current booking guarantee.",
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "dumfries-the-venue",
+      "archiveEvidence": {
+        "url": "https://www.thevenuedumfries.co.uk/accessibility-information/",
+        "note": "Both names refer to 6–7 Church Place; preserve the provisional capacity and the original-band bill.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "belfast-voodoo",
+      "name": "Voodoo",
+      "area": "Belfast",
+      "county": "Antrim",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/belfast/voodoo",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "http://www.voodoobelfast.com/",
+          "initialAccess": "pending"
+        }
+      ],
+      "ticketSearch": "Voodoo Belfast UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "BT1 5EA",
+      "discoveryGenres": [
+        "rock",
+        "hip-hop",
+        "drum-and-bass",
+        "bluegrass",
+        "indie",
+        "punk"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 54.598787,
+        "lng": -5.931742,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 200,
+      "capacitySource": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/voodoo-belfast",
+      "capacityNote": "Venue’s Musicians’ Union Fair Play profile lists 200. Actual ticket allocation may be smaller. The operator confirms the music room is on the first floor, with a stepped load-in; confirm stage fit and layout before booking.",
+      "tradingStatus": "merged-duplicate",
+      "mergedInto": "belfast-voodoo-belfast",
+      "archiveEvidence": {
+        "url": "https://www.voodoobelfast.com/venue",
+        "note": "Both names refer to the Fountain Street venue; keep the technical page and existing pin.",
+        "checkedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "swindon-the-rolleston-arms",
+      "name": "The Rolleston Arms",
+      "area": "Swindon",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/swindon/the-rolleston-arms",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://level3swindon.com/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/rolleston-arms-swindon-138769",
+          "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Rolleston Arms Swindon UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "research-lead",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Rolleston%20Arms%20Swindon%20UK%20live%20music%20upcoming%20events",
+      "county": "Wiltshire",
+      "nation": "England",
+      "postcode": "SN1 5JU",
+      "discoveryGenres": [
+        "rock",
+        "metal",
+        "punk",
+        "blues",
+        "ska"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 51.55914,
+        "lng": -1.788238,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "closed-reopening-unconfirmed",
+      "closureEvidence": {
+        "url": "https://www.hellorayo.co.uk/hits-radio/swindon/news/group-wants-to-reopen-swindons-rolleston-arms",
+        "additionalUrl": "https://search.savills.com/com/en/property-detail/gb0457s390023",
+        "checkedOn": "2026-12-13",
+        "note": "The pub at 73 Commercial Road closed in June 2026 and is marketed for sale. Its reopening is unconfirmed. Level 3 is a separately identifiable stage in the same property, also reported closed. One legacy record contains a conflicting postcode."
+      }
+    },
+    {
+      "id": "swindon-rolleston",
+      "name": "Rolleston",
+      "area": "Swindon",
+      "county": "Wiltshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/swindon/rolleston",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "Rolleston Swindon UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "SN1 5NX",
+      "discoveryGenres": [
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 51.557007,
+        "lng": -1.781096,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "tradingStatus": "closed-reopening-unconfirmed",
+      "closureEvidence": {
+        "url": "https://www.hellorayo.co.uk/hits-radio/swindon/news/group-wants-to-reopen-swindons-rolleston-arms",
+        "additionalUrl": "https://search.savills.com/com/en/property-detail/gb0457s390023",
+        "checkedOn": "2026-12-13",
+        "note": "The pub at 73 Commercial Road closed in June 2026 and is marketed for sale. Its reopening is unconfirmed. Level 3 is a separately identifiable stage in the same property, also reported closed. One legacy record contains a conflicting postcode."
       }
     }
   ]
