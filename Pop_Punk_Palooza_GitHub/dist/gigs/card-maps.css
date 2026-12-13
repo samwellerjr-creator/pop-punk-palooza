@@ -22,3 +22,6 @@
   .gig-card.has-gig-map > .button {width:100%;}
   .ppp-card-map {width:min(100%,9.5rem);}
 }
+
+/* Author display rules must not override the native hidden state. */
+.gig-card.has-gig-map[hidden] {display:none;}

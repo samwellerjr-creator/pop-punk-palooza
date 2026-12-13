@@ -8,7 +8,7 @@
   const views = {
     'all-uk': [-8.5, 49.8, 2.1, 59.0],
     'south-coast': [-2.95, 50.42, .72, 51.15],
-    london: [-.57, 51.23, .32, 51.72],
+    london: [-.37, 51.38, .015, 51.637],
     'south-east': [-1.85, 50.73, 1.62, 52.16],
     'south-west': [-5.73, 49.90, -1.54, 52.10],
     east: [-.82, 51.44, 1.84, 53.04],
@@ -27,7 +27,7 @@
   const features = {
     'all-uk': [['Scotland', -5.05, 57.48], ['England', -1.5, 53.0], ['Wales', -4.2, 52.28], ['Ireland', -7.75, 53.22]],
     'south-coast': [['English Channel', -.85, 50.53], ['Isle of Wight', -1.31, 50.65]],
-    london: [['Greater London', -.14, 51.54]],
+    london: [['Wembley', -.276, 51.55], ['Camden', -.152, 51.56], ['Tottenham', -.076, 51.618], ['Central London', -.129, 51.506], ['Brixton', -.125, 51.448]],
     'south-east': [['English Channel', .85, 50.82]],
     'south-west': [['Bristol Channel', -4.0, 51.35]],
     east: [['North Sea', 1.78, 52.68]],
@@ -179,7 +179,7 @@
       svg.append(svgNode('path', {d, class:'gig-overview__land gig-overview__land--' + key}));
     }
 
-    const threshold = w < 530 ? 34 : 39;
+    const threshold = region === 'london' ? 29 : w < 530 ? 34 : 39;
     const clusters = [];
     for (const gig of state.events) {
       const [x,y] = project(gig.lon,gig.lat);
