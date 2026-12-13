@@ -1655,7 +1655,7 @@
       {
         "id": "P13",
         "title": "Integrate automated gig discovery",
-        "status": "in-progress; first 20-venue shadow test complete; test across a scheduled cycle before handover"
+        "status": "in-progress; 40 distinct venues tested in two shadow passes; scheduled validation and review queue still open"
       },
       {
         "id": "P14",
@@ -13376,6 +13376,208 @@
           "publicSouthCoastPins": 77
         },
         "notes": "Non-publishing test. Live guide snapshots remained unchanged."
+      },
+      {
+        "id": "discovery-77",
+        "date": "2026-12-13",
+        "area": "London, Oxford, Reading, Surrey, Hampshire and Milton Keynes",
+        "venuesReviewed": 20,
+        "capacitiesAdded": 0,
+        "originalBandListingsAdded": 0,
+        "sourceCounts": {
+          "attempted": 20,
+          "eventSpecific": 17,
+          "calendarRead": 1,
+          "indexedOnly": 1,
+          "partial": 1
+        },
+        "candidateCount": 3,
+        "pending": [
+          "Check each other Calling All Captains UK show against individual primary listings; do not copy support from one gig to every stop.",
+          "Review individual Resolution festival nights, ticket status and scope; do not treat date range as continuous.",
+          "Retry George Tavern event-level DICE and Bullingdon primary calendar; Mallory Knox availability needs official confirmation."
+        ],
+        "reviews": [
+          {
+            "venueId": "london-camden-assembly",
+            "url": "https://www.barflycamden.com/whats-on/marhsall-live-from-barfly-mallory-knox",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Mallory Knox is dated 17 Dec 2026. Tixr's Camden Assembly slug points to the same Barfly room. A mirror quotes a sold-out announcement; the direct ticket page did not expose inventory, so hold rather than advertising tickets.",
+            "decision": "availability-hold",
+            "fallbackUrl": "https://www.tixr.com/groups/camdenassembly/events/mallory-knox-217121"
+          },
+          {
+            "venueId": "london-the-underworld-camden",
+            "url": "https://www.theunderworldcamden.co.uk/event/necropolis-vol-iii-20th-mar-the-underworld-london-the-black-heart-london-tickets/",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Necropolis Vol. III on 20 Mar is death metal and explicitly spans Underworld and Black Heart. Do not treat the two venues as aliases or bring a non-target bill into the guide.",
+            "decision": "outside-scope"
+          },
+          {
+            "venueId": "london-new-cross-inn",
+            "url": "https://www.universe.com/events/calling-all-captains-tickets-B1J965",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "New Cross Live lists 7 Feb 2027, 18:00, Calling All Captains with Chief State and Spare Kid. Missing from both guide snapshots. Other UK stops are leads to verify individually; promoter billing varies by stop.",
+            "decision": "review-candidate",
+            "fallbackUrl": "https://pit.live/events/calling-all-captains"
+          },
+          {
+            "venueId": "london-signature-brew-haggerston",
+            "url": "https://www.eventbrite.co.uk/e/slackrr-1000th-show-london-tickets-2003008319804",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Slackrr's 1,000th show on 12 Feb is already listed. Shared brewery calendar also lists events at Blackhorse Road: preserve Haggerston as the room.",
+            "decision": "existing",
+            "fallbackUrl": "https://events.signaturebrew.co.uk/"
+          },
+          {
+            "venueId": "london-dingwalls",
+            "url": "https://dingwalls.com/gig/slowly-slowly/",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Slowly Slowly on 17 Mar is already listed. Official AXS differs from a syndicated aggregator on start/doors; keep the primary seller for any later time update.",
+            "decision": "existing",
+            "fallbackUrl": "https://www.axs.com/uk/events/1734563/slowly-slowly-tickets"
+          },
+          {
+            "venueId": "london-the-lexington",
+            "url": "https://www.thelexington.co.uk/event.php?id=4044",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Poppin’ Off on 9 Jan is a 90s club night using punk genre words, not a live punk bill. Separate live calendar remains a source for discovery.",
+            "decision": "exclude-club",
+            "fallbackUrl": "https://www.thelexington.co.uk/events.php?type=gigs"
+          },
+          {
+            "venueId": "london-the-windmill",
+            "url": "https://www.windmillbrixton.co.uk/events/2027-02-03-the-oozes-dandy-excretions-tour-the-windmill",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "The Oozes 3 Feb is a primary art-punk/queercore live listing. Adjacent to scope; keep for editorial review rather than classify as pop-punk.",
+            "decision": "editorial-hold"
+          },
+          {
+            "venueId": "london-paper-dress-vintage",
+            "url": "https://paperdressvintage.co.uk/?p=19205",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "KV!TKA + Dreamwire + Saint Julian 8 Jan is a band bill, distinct from the later DJ/club event at the same venue and date. Keep band and club entries separate; act fit needs review.",
+            "decision": "editorial-hold"
+          },
+          {
+            "venueId": "london-oslo",
+            "url": "https://www.oslohackney.com/events/the-xcerts/",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "The Xcerts on 3 Feb is an official live listing, currently missing from the guide; adjacent alternative-rock case, hold for editorial fit.",
+            "decision": "editorial-hold"
+          },
+          {
+            "venueId": "london-the-george-tavern",
+            "url": "https://thegeorgetavern.london/",
+            "checkedOn": "2026-12-13",
+            "status": "partial",
+            "note": "Venue What's On opens an embedded DICE feed. No dated qualifying event was verified from that embed in this test. Follow event-specific operator-linked tickets when visible.",
+            "decision": "retry"
+          },
+          {
+            "venueId": "london-the-100-club",
+            "url": "https://wegottickets.com/f/30119",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Venue-presented Resolution punk festival 7–17 Jan has eight separately ticketed dates, including three GBH nights. Keep distinct dates; do not infer every night from the date range.",
+            "decision": "review-candidate"
+          },
+          {
+            "venueId": "london-the-fighting-cocks",
+            "url": "https://the-fighting-cocks.co.uk/events/undercover-presents-dirtbox-disco-plus-fish-mittens-more-tba/",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Dirt Box Disco and guests 5 Jun is directly dated by the venue, not currently listed. Hold for adjacent punk scope review; do not add TBA support as a band name.",
+            "decision": "editorial-hold"
+          },
+          {
+            "venueId": "guildford-the-boileroom",
+            "url": "https://www.theboileroom.net/event-listings/celebration-of-the-strokes-sgjfe",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "The title says a pop-punk Taylor Swift celebration, not an original pop-punk band bill. The URL slug mentions The Strokes; classify using event content, not slug or genre keywords.",
+            "decision": "exclude-cover"
+          },
+          {
+            "venueId": "aldershot-west-end-centre",
+            "url": "https://www.westendcentre.co.uk/event/beaux-gris-gris-apocalypse-2",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Beaux Gris Gris & The Apocalypse on 30 Jan is a verified original roots/blues act, not a target gig for this guide.",
+            "decision": "outside-scope"
+          },
+          {
+            "venueId": "milton-keynes-mk11",
+            "url": "https://fixr.co/event/as-december-falls-tickets-107051540",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "As December Falls on 25 Feb is already listed. FIXR and Skiddle indicate the same gig, not separate dates.",
+            "decision": "existing",
+            "fallbackUrl": "https://www.skiddle.com/whats-on/Milton-Keynes/MK11-LIVE-MUSIC-VENUE/As-December-Falls/43228458/"
+          },
+          {
+            "venueId": "oxford-o2-academy-oxford",
+            "url": "https://www.academymusicgroup.com/o2academyoxford/events/fell-out-boy-the-black-charade-a-tribute-to-my-chemical-romance--tickets-ae1271580",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "The listing contains pop-punk band-name soundalikes, but describes a tribute bill. Do not auto-match artist names or classify it as originals.",
+            "decision": "exclude-cover"
+          },
+          {
+            "venueId": "oxford-jericho-tavern",
+            "url": "https://feverup.com/m/863775",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "Rats Eat Rats on 6 Mar is listed by an event seller. Jericho and Jericho Tavern resolve to the same canonical venue. Identity and bill matched; strict genre fit requires review.",
+            "decision": "editorial-hold"
+          },
+          {
+            "venueId": "oxford-the-bullingdon",
+            "url": "https://www.thebullingdon.co.uk/venue/",
+            "checkedOn": "2026-12-13",
+            "status": "indexed-only",
+            "note": "Venue index shows Death of Guitar Pop on 16 Apr, but the direct open did not expose the venue calendar in this test. Get the actual event ticket before advancing a ska-adjacent candidate.",
+            "decision": "retry"
+          },
+          {
+            "venueId": "reading-the-face-bar",
+            "url": "https://wegottickets.com/FutureTransmissions",
+            "checkedOn": "2026-12-13",
+            "status": "calendar-read",
+            "note": "Promoter inventory has dated FaceBar shows; the broader Reading result mix also includes tribute and club nights. No verified genre-fit candidate carried forward from this sample.",
+            "decision": "calendar-sampled"
+          },
+          {
+            "venueId": "reading-sub89",
+            "url": "https://www.fatsoma.com/e/hpovijmn/uk-subs",
+            "checkedOn": "2026-12-13",
+            "status": "event-read",
+            "note": "UK Subs Reading is advertised Thu 13 May 2027 at 19:00, while ticket metadata ends on 14 May. Store the local start date once and hold the oddly long duration from public copy.",
+            "decision": "review-candidate"
+          }
+        ],
+        "coverage": {
+          "total": 1366,
+          "withCapacity": 552,
+          "southCoast": 135,
+          "confirmedStanding": 82,
+          "provisionalStanding": 130,
+          "bookingSuitabilityReviewed": 60,
+          "mapped": 921,
+          "mappedShare": 0.6742313323572474,
+          "publicNationalPins": 920,
+          "publicSouthCoastPins": 77
+        },
+        "notes": "Second non-publishing source test. Three additional review candidates and useful alternate paths added; no schedule, guide cards or site configuration changed."
       }
     ],
     "previousQueue": {
@@ -13468,6 +13670,45 @@
           "guidesToCompare": [
             "national"
           ]
+        },
+        {
+          "venueId": "london-new-cross-inn",
+          "event": "Calling All Captains",
+          "date": "2027-02-07",
+          "classification": "pop-punk/post-hardcore; promoter lists Chief State and Spare Kid",
+          "source": "https://www.universe.com/events/calling-all-captains-tickets-B1J965",
+          "guidesToCompare": [
+            "national"
+          ],
+          "tourFollowUp": {
+            "note": "Verify each show on its own event-specific venue, promoter or ticket source. Billing and advertised lineups vary.",
+            "existingLeads": "https://www.ents24.com/uk/tour-dates/chief-state",
+            "otherDirectSources": [
+              "https://www.universe.com/events/calling-all-captains-x-chief-state-x-spare-kid-tickets-RTCJGZ",
+              "https://www.universe.com/events/calling-all-captains-x-chief-state-tickets-PQN50T"
+            ]
+          }
+        },
+        {
+          "venueId": "london-the-100-club",
+          "event": "Resolution 2027",
+          "date": "2027-01-07",
+          "lastDate": "2027-01-17",
+          "classification": "Punk festival; review eight individually ticketed nights",
+          "source": "https://wegottickets.com/f/30119",
+          "guidesToCompare": [
+            "national"
+          ]
+        },
+        {
+          "venueId": "reading-sub89",
+          "event": "UK Subs",
+          "date": "2027-05-13",
+          "classification": "Original punk; do not infer a second date from ticket platform end time",
+          "source": "https://www.fatsoma.com/e/hpovijmn/uk-subs",
+          "guidesToCompare": [
+            "national"
+          ]
         }
       ],
       "workflow": {
@@ -13488,7 +13729,51 @@
           "Candidates stay for editorial review where genre fit is uncertain."
         ]
       },
-      "notes": "No gig cards, schedules or publishing rules changed. The classifications are curated observations with deterministic regression checks, not proof of broad unattended coverage."
+      "notes": "No gig cards, schedules or publishing rules changed. The classifications are curated observations with deterministic regression checks, not proof of broad unattended coverage.",
+      "retest": {
+        "date": "2026-12-13",
+        "region": "London, Oxford, Reading, Surrey, Hampshire and Milton Keynes",
+        "baselineCommit": "98d436cd2c21dfa13ad5b1c43d899f3a847b26eb",
+        "counts": {
+          "attempted": 20,
+          "eventSpecific": 17,
+          "calendarRead": 1,
+          "indexedOnly": 1,
+          "partial": 1
+        },
+        "ruleChecks": [
+          {
+            "check": "Official existing cards recognised across three different venues",
+            "pass": true
+          },
+          {
+            "check": "Named alias does not create a second room",
+            "pass": true
+          },
+          {
+            "check": "Shared brewery calendars preserve distinct venue IDs",
+            "pass": true
+          },
+          {
+            "check": "Three candidates absent from the existing cards",
+            "pass": true
+          },
+          {
+            "check": "Live show format is not inferred from words or URLs",
+            "pass": true
+          },
+          {
+            "check": "Different access conditions do not produce a claimed empty calendar",
+            "pass": true
+          },
+          {
+            "check": "Ticket range does not turn UK Subs into a second day",
+            "pass": true
+          }
+        ],
+        "extraCandidates": 3,
+        "publishingChanged": false
+      }
     }
   }
 }
