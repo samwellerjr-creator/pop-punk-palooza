@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -25610,6 +25610,12 @@
           "kind": "venue",
           "url": "http://o2institutebirmingham.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2institutebirmingham/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "O2 Institute Birmingham Birmingham UK",
@@ -25630,6 +25636,12 @@
         "lng": -1.887445,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-programme",
+        "url": "https://www.academymusicgroup.com/o2institutebirmingham/events",
+        "note": "Use official room-specific event listings. Building-level hire figure not comparable to individual live-room standing capacity.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -25715,6 +25727,12 @@
           "url": "https://www.thevictoriabirmingham.co.uk/contact/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thevictoriabirmingham.co.uk/perform/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Victoria Birmingham UK",
@@ -25759,7 +25777,37 @@
           "note": "The two records share the venue profile for 48 John Bright Street.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "promoter-led-route",
+        "url": "https://www.thevictoriabirmingham.co.uk/perform/",
+        "note": "Operator says it does not book live shows in-house. Follow promoter recommendations; private hire is separate.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.thevictoriabirmingham.co.uk/perform/",
+          "kind": "promoter-referral",
+          "conditions": "Live bookings are handled through promoters. Private room hire is a separate route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thevictoriabirmingham.co.uk/perform/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "birmingham-the-night-owl",
@@ -25779,6 +25827,12 @@
           "kind": "venue",
           "url": "https://birmingham.thenightowl.club/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thenightowl.club/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Night Owl Birmingham UK",
@@ -25803,7 +25857,13 @@
       "capacity": 250,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://hirespace.com/Spaces/Birmingham/132823/The-Night-Owl/Main-Room/Events",
-      "capacityNote": "Unconfirmed standing estimate: Main-room hire listing specifies 250 standing and operator lists up to 250 guests; fit and show capacities vary."
+      "capacityNote": "Unconfirmed standing estimate: Main-room hire listing specifies 250 standing and operator lists up to 250 guests; fit and show capacities vary.",
+      "nationalBandResearch": {
+        "status": "hire-not-artist-submission",
+        "url": "https://thenightowl.club/venue-hire/",
+        "note": "Soul/retro-led venue advertises flexible events and live space; private event enquiries do not confirm an original pop-punk booking policy.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "coventry-the-empire",
@@ -25824,7 +25884,13 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Empire%20Coventry%20UK%20live%20music%20upcoming%20events",
       "county": "West Midlands",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "duplicate-candidate-hold",
+        "url": "https://www.hmvempire.com/venue-hire",
+        "note": "Existing record points to same operator hire page as hmv Empire. Legacy Empire identity requires street-address/history check before merging; don't treat as a second contemporary stage.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "wolverhampton-kk-s-steel-mill",
@@ -46366,6 +46432,12 @@
           "kind": "venue",
           "url": "http://www.cherryreds.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cherryreds.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Cherry Reds Birmingham UK",
@@ -46381,6 +46453,12 @@
         "lng": -1.901143,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-identity-programme-gap",
+        "url": "https://cherryreds.com/",
+        "note": "City-centre independent cafe and bar matched; event tickets appear via WeGotTickets. No ongoing original-band policy or gig room capacity found on operator page.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -46535,6 +46613,12 @@
           "kind": "venue",
           "url": "http://www.sandwell.gov.uk/libraries",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://fis.sandwell.gov.uk/familyinformationservice/directory-record/2290/great-barr-library",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Great Barr Library Birmingham UK",
@@ -46550,6 +46634,12 @@
         "lng": -1.933139,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "event-only-unverified",
+        "url": "https://fis.sandwell.gov.uk/familyinformationservice/directory-record/2290/great-barr-library",
+        "note": "Council identifies an operating library. Keep occasional event lead distinct from an established gig room; no current touring-stage or artist route evidenced.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -46666,6 +46756,12 @@
           "kind": "venue",
           "url": "https://www.joejoejims.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.joejoejims.co.uk/whats-on/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Joe Joe Jim's Bar Birmingham UK",
@@ -46685,6 +46781,12 @@
         "lng": -2.002743,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-mixed-programme",
+        "url": "https://www.joejoejims.co.uk/whats-on/",
+        "note": "Operator listings include 9 January 2027 live show with Loz Rabone. Mixed programme and live venue confirmed, original pop-punk intake not established.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -46735,6 +46837,12 @@
         "url": "https://www.ticketmaster.co.uk/event/1F006583EBAE88A1",
         "note": "Ticket seller confirms The Rare Occasions on 10 March 2027 at Mama Roux’s. A named touring original act confirms programming, not a pitch policy.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-multiroom-hire",
+        "url": "https://www.mamarouxs.co.uk/",
+        "note": "Operator publishes 800 combined three-room hire with AV, distinct from individual show capacity. Lower Trinity Street advertises a main-room live production spec; no exact standing figure inferred.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -46791,6 +46899,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/location/30925",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Rock N Roll Brewhouse Birmingham UK",
@@ -46808,6 +46922,12 @@
         "lng": -1.908908,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "ticketing-identity-address-check",
+        "url": "https://wegottickets.com/location/30925",
+        "note": "WeGotTickets venue page exists; CAMRA identifies a brewery tap. Independently reconcile old/new listed premises before taking a capacity or arrival address.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -46830,6 +46950,12 @@
           "kind": "venue",
           "url": "http://www.scruffymurphysrocks.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.scruffymurphysrocks.com/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Scruffy Murphy's Birmingham UK",
@@ -46849,6 +46975,12 @@
         "lng": -1.89244,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-heavy-programme",
+        "url": "https://www.scruffymurphysrocks.com/about",
+        "note": "Operator establishes rock/metal pub and live focus. Current public artist submission and room-specific technical specification not verified.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -47072,6 +47204,12 @@
           "url": "https://darkhorsemoseley.co.uk/bookings/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://darkhorsemoseley.co.uk/events/?category=all",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Dark Horse Birmingham UK",
@@ -47096,6 +47234,12 @@
         "url": "https://darkhorsemoseley.co.uk/bookings/",
         "note": "Operator's public bookings page is not an open artist call. No specific standing figure verified; keep existing blank rather than promote directory estimate.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-room-programme",
+        "url": "https://darkhorsemoseley.co.uk/events/?category=all",
+        "note": "Operator identifies gigs in the separate upstairs room; private-booking route states sound system and stage. No room standing figure or independent artist intake established.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -47136,6 +47280,12 @@
         "lng": -1.899421,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "retail-event-only-lead-site-unavailable",
+        "url": "https://www.thediskery.net/",
+        "note": "Operator site was inaccessible on this check. Venue record identifies a record shop, not evidence of regular original shows. Keep as an event-only lead pending a dated bill.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -47158,6 +47308,12 @@
           "kind": "venue",
           "url": "https://thejamhouse.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thejamhouse.com/wp-content/uploads/2024/05/The-Jam-House-Events-Pack-24.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Jam House Birmingham Birmingham UK",
@@ -47182,7 +47338,13 @@
       },
       "capacity": 605,
       "capacitySource": "https://thejamhouse.com/birmingham/frequently-asked-questions/",
-      "capacityNote": "Operator Birmingham FAQ states 605 standing, also used in venue events pack. An older/general hire presentation gives 550; confirm event layout, policy and allocation."
+      "capacityNote": "Operator Birmingham FAQ states 605 standing, also used in venue events pack. An older/general hire presentation gives 550; confirm event layout, policy and allocation.",
+      "nationalBandResearch": {
+        "status": "operator-configuration-check",
+        "url": "https://thejamhouse.com/wp-content/uploads/2024/05/The-Jam-House-Events-Pack-24.pdf",
+        "note": "Operator events pack is for corporate/mixed bookings; do not assume existing 605 total equals normal standing concert capacity. Programming typically soul, jazz and blues.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "birmingham-town-hall-birmingham",
@@ -47204,6 +47366,12 @@
           "kind": "venue",
           "url": "https://bmusic.co.uk/town-hall",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bmusic.co.uk/venue-hire/concerts-shows/technical-specifications-th",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Town Hall Birmingham Birmingham UK",
@@ -47227,7 +47395,13 @@
       },
       "capacity": 1200,
       "capacitySource": "https://bmusic.co.uk/venue-hire/concerts-shows",
-      "capacityNote": "Operator's combined standing/seated concert setup; fully seated 880. This figure is for Town Hall, not Symphony Hall."
+      "capacityNote": "Operator's combined standing/seated concert setup; fully seated 880. This figure is for Town Hall, not Symphony Hall.",
+      "nationalBandResearch": {
+        "status": "operator-production-pack",
+        "url": "https://bmusic.co.uk/venue-hire/concerts-shows/technical-specifications-th",
+        "note": "B:Music publishes dedicated Town Hall technical specification and contacts. Keep concert room details distinct from Symphony Hall and from seated-layout numbers.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "blackburn-king-george-s-hall",
@@ -50185,6 +50359,12 @@
           "kind": "venue",
           "url": "http://www.thegoldencrosscoventry.co.uk/#home",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegoldencrosscoventry.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Golden Cross Coventry UK",
@@ -50204,6 +50384,12 @@
         "lng": -1.508705,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-identity-programme-gap",
+        "url": "https://thegoldencrosscoventry.co.uk/",
+        "note": "Coventry pub identity verified, no current original-band booking policy or standing room cap established. Historic listings are not current artist intake.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -50431,6 +50617,12 @@
           "url": "https://www.kasbahnightclub.com/event/gatecrasher-immersive/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kasbahnightclub.com/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Kasbah Nightclub Coventry UK",
@@ -50450,6 +50642,12 @@
         "lng": -1.503188,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "general-contact-only",
+        "url": "https://www.kasbahnightclub.com/contact-us/",
+        "note": "Official club/live programme and venue contact verified. Specific opener eligibility and comparable standing room configurations remain unknown.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -50478,6 +50676,12 @@
           "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-tin-music-and-arts",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thetinmusicandarts.org.uk/about/frequently-asked-questions/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Tin Music & Arts Coventry UK",
@@ -50519,6 +50723,12 @@
         "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-tin-music-and-arts",
         "note": "Musicians’ Union lists it as a Fair Play venue. Affiliation alone does not prove open submissions or an operator-confirmed standing figure.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-promoter-hire",
+        "url": "https://thetinmusicandarts.org.uk/about/frequently-asked-questions/",
+        "note": "New detail beyond Fair Play affiliation: operator invites promoters/hirers through info@thetinmusicandarts.org.uk. Not proof of an open direct artist pitch or 150 standing.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -50541,6 +50751,12 @@
           "kind": "venue",
           "url": "https://www.warwickartscentre.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Warwick Arts Centre, Coventry Coventry UK",
@@ -50565,7 +50781,14 @@
       },
       "capacity": 800,
       "capacitySource": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
-      "capacityNote": "Butterworth Hall standing configuration; 1,340 seated plus separately noted choir stalls. Site-wide record uses the named main concert hall, not Theatre or studios."
+      "capacityNote": "Butterworth Hall operator: 800 standing, up to 1,340 overall configurations; Studio and Helen Martin Studio have distinct layouts. Hire, not artist intake.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
+        "note": "Butterworth Hall operator: 800 standing, up to 1,340 overall configurations; Studio and Helen Martin Studio have distinct layouts. Hire, not artist intake.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "derby-darley-park",
@@ -75125,6 +75348,12 @@
           "kind": "venue",
           "url": "https://www.divewolves.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.divewolves.co.uk/events/rbe-showcase",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Dive Bar Wolverhampton Wolverhampton UK",
@@ -75142,6 +75371,12 @@
         "lng": -2.128534,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "dated-original-programme",
+        "url": "https://www.divewolves.co.uk/events/rbe-showcase",
+        "note": "R.B. Entertainment’s 11 September 2026 artist showcase was listed by the venue. Venue hire is separate; do not infer open pop-punk pitches.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -75203,6 +75438,12 @@
           "kind": "venue",
           "url": "https://www.twelve12.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.twelve12.co.uk/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "TWELVE Wolverhampton UK",
@@ -75219,6 +75460,12 @@
         "lng": -2.124835,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-programme",
+        "url": "https://www.twelve12.co.uk/events",
+        "note": "Broad Street venue has an official live music listings filter; no items surfaced on this check. Not proof of no shows, and no official standard artist route.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -75241,6 +75488,12 @@
           "kind": "venue",
           "url": "https://www.thehallswolverhampton.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thehallswolverhampton.co.uk/civic-hall/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "University of Wolverhampton at The Civic Hall Wolverhampton UK",
@@ -75259,7 +75512,14 @@
       },
       "capacity": 3408,
       "capacitySource": "https://www.thehallswolverhampton.co.uk/civic-hall/",
-      "capacityNote": "Current operator standing configuration at Civic Hall (2,346 seated). Wulfrun Hall is separate; its 1,316 cap does not apply."
+      "capacityNote": "Civic lists 3,408 standing configuration including tiers; Wulfrun separate 1,316. Do not present 3,408 as a fully standing floor.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.thehallswolverhampton.co.uk/civic-hall/",
+        "note": "Civic lists 3,408 standing configuration including tiers; Wulfrun separate 1,316. Do not present 3,408 as a fully standing floor.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "worcester-the-oil-basin-brewhouse",
@@ -81634,6 +81894,12 @@
           "url": "https://www.bigwolfband.com/electronic-press-kit-epk",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://chasmannmotorcycles.co.uk/upstairs-at/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Chas Mann's Birmingham UK",
@@ -81644,7 +81910,13 @@
         "note": "Big Wolf Band original blues-rock bill 5 December 2026; artist EPK corroborates original repertoire.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Big Wolf Band original blues-rock bill 5 December 2026; artist EPK corroborates original repertoire."
+      "notes": "Big Wolf Band original blues-rock bill 5 December 2026; artist EPK corroborates original repertoire.",
+      "nationalBandResearch": {
+        "status": "operator-identity-and-dated-artist-lead",
+        "url": "https://chasmannmotorcycles.co.uk/upstairs-at/",
+        "note": "Official site identifies Kings Norton upstairs café and venue. Public Big Wolf Band EPK provides original blues-rock programming lead, not an open pop-punk slot.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "birmingham-the-billesley-rock-club",
@@ -81687,6 +81959,12 @@
         "url": "https://www.brumbluesgigs.co.uk/whatson/",
         "previousPostcode": "B13 0AB",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "relocated-legacy-address-hold",
+        "url": "https://moseleyrugby.co.uk/rock-club-date-for-your-diary/",
+        "note": "Club's own homepage confirms old Billesley Pub closed. Existing rugby club address is already present; host corroborates events at Moseley Rugby Club. Keep successor public show route distinct; no legacy room capacity.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -82535,6 +82813,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.towerofsong.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Tower of Song Birmingham UK",
@@ -82562,7 +82846,13 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-listings",
+        "url": "https://www.towerofsong.co.uk/",
+        "note": "Operator describes live music venue and recording studio, with calendar. No reliable standing config and no confirmed pop-punk submission route.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "bristol-lantern-hall-at-bristol-beacon",
