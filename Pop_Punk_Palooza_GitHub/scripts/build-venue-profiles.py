@@ -312,6 +312,8 @@ def build_page(key, info):
         caveat = f'<p class="meta">{esc(info["review"])} · originals unconfirmed</p>'
     if info.get('national') and info['genres']:
         details = details.replace('Genres</dt>', 'Genres<br><small>Directory tags · unverified</small></dt>')
+    if info.get('logo') == 'logo.png':
+        hero += '<img src="logo.png" alt="The Underground" width="1013" height="474" style="display:block;width:min(68%,320px);height:auto;margin:1rem auto">'
     content = f'''{hero}
 <div class="row address"><address>{esc(info['address'])}</address>{link('https://www.google.com/maps/dir/?'+query,'Directions ↗')}</div>
 <nav aria-label="On this page"><a href="#music">The music</a><a href="#play">Play here</a><a href="#gigs">Gigs</a></nav>
