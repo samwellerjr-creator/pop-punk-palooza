@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -34125,6 +34125,12 @@
           "url": "https://quarrysound.co.uk/about-us/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cultureliverpool.co.uk/news/quarry-announces-opening-weekend-parties-at-new-hardman-street/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "QUARRY Liverpool UK",
@@ -34210,6 +34216,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.jacarandarecords.com/thejacclub",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Jacaranda Liverpool UK",
@@ -34287,6 +34299,12 @@
           "url": "https://www.arts-club-liverpool.com/hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://s3-eu-west-1.amazonaws.com/fatsoma-wp-public-3/uploads/sites/1664/2025/09/ARTSCLUB_DECK_v3_AUG25.pdf#page=2",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Arts Club Liverpool UK",
@@ -34406,6 +34424,12 @@
           "url": "https://www.skiddle.com/whats-on/Liverpool/District/The-Balla---Liverpool/43350992/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://purchase.seetickets.com/search/16?c=3&lang=en-US",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "District Liverpool UK",
@@ -34486,6 +34510,12 @@
           "url": "https://www.invisiblewindfactory.com/stockroom/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.invisiblewindfactory.com/hires/stockroom/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Kazimier Stockroom Liverpool UK",
@@ -34530,6 +34560,12 @@
           "url": "https://crescat.io/venues/heebie-jeebies-ebgbs",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://heebiejeebiesliverpool.com/tunnel/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "EBGBS Liverpool UK",
@@ -34543,6 +34579,30 @@
         "url": "https://crescat.io/venues/heebie-jeebies-ebgbs",
         "note": "Venue production directory groups Heebie Jeebies, EBGBS and Tunnel. Treat as venue/room aliases to resolve, not proof of a separate current booking route or standing limit.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://heebiejeebiesliverpool.com/tunnel/",
+          "kind": "private-hire",
+          "conditions": "Tunnel is the former EBGBS basement. Use the venue’s gig-hire form for a self-promoted date, not a pitch for an existing bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://heebiejeebiesliverpool.com/tunnel/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -34768,6 +34828,12 @@
           "url": "https://futureyard.org/about",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://futureyard.org/contact",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Future Yard Birkenhead UK",
@@ -34827,6 +34893,30 @@
         "url": "https://futureyard.org/about",
         "note": "Operator names its 280-capacity Birkenhead venue and describes local artist development alongside touring programmes. 280 is not expressly a standing figure on this page; keep separate from FY2.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://futureyard.org/contact",
+          "kind": "artist-enquiry",
+          "conditions": "Use the venue’s artist form and booking inbox, not its separate venue hire inbox."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://futureyard.org/contact",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -60020,6 +60110,12 @@
           "url": "https://ra.co/events/2565984",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.liverpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/3105/111185?Licence=False",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "24 Kitchen Street Liverpool UK",
@@ -60077,6 +60173,12 @@
           "url": "https://wonkunit.com/wonk-gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.archiveliverpool.com/livemusic",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Archive Liverpool Liverpool UK",
@@ -60154,6 +60256,12 @@
           "url": "https://www.skiddle.com/whats-on/Liverpool/Liverpool-Arts-Bar-Baltic/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liverpoolartsbar.com/contact-liverpool-arts-bar/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Arts Bar Baltic Liverpool UK",
@@ -60202,6 +60310,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/events/2565599",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Blackstone Street Warehouse, Liverpool Liverpool UK",
@@ -60318,8 +60432,8 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 1200,
-      "capacitySource": "https://campandfurnace.com/",
-      "capacityNote": "Operator advertises two 1,200-capacity rooms; this is the stated per-room figure, not the combined building capacity or a guaranteed gig allocation.",
+      "capacitySource": "https://campandfurnace.com/event-space-hire-liverpool/",
+      "capacityNote": "Operator lists Camp and Furnace at 1,200 standing each and lobby at 180 standing, subject to layout. Furnace is listed for live acts. Both main rooms have vehicle loading via 3 m shutters. Do not use 2,400 combined as room capacity.",
       "nationalBandResearch": {
         "status": "operator-hire",
         "url": "https://campandfurnace.com/event-space-hire-liverpool/",
@@ -60349,6 +60463,13 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "capacityStatus": "operator-confirmed-standing",
+      "capacityReview": {
+        "url": "https://campandfurnace.com/event-space-hire-liverpool/",
+        "status": "operator-confirmed-standing",
+        "note": "Operator lists Camp and Furnace at 1,200 standing each and lobby at 180 standing, subject to layout. Furnace is listed for live acts. Both main rooms have vehicle loading via 3 m shutters. Do not use 2,400 combined as room capacity.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -60377,6 +60498,12 @@
           "url": "https://liveathangar34.co.uk/about",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://liveathangar34.co.uk/shows/keywest-6352099820521166337",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Hangar 34 Liverpool UK",
@@ -60510,6 +60637,12 @@
           "url": "https://www.invisiblewindfactory.com/hires/invisible-wind-factory/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.invisiblewindfactory.com/substation/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Invisible Wind Factory Liverpool UK",
@@ -60601,6 +60734,12 @@
           "url": "https://www.jacarandarecords.com/news/liverpools-iconic-jacaranda-announces-new-record-store-and-400-capacity-performance-space-in-the-baltic-triangle",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.jacarandarecords.com/accessibility/jacaranda-baltic",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Jacaranda Baltic Liverpool UK",
@@ -60680,6 +60819,12 @@
           "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liverpoololympia.co.uk/wp-content/uploads/2023/01/Liverpool-Eventim-Olympia-Venue-Information-Technical-Specifications.-Jan22.pdf#page=2",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Liverpool Olympia Liverpool UK",
@@ -60712,9 +60857,16 @@
         "note": "Viagra Boys listed at Liverpool Olympia (2026-08-28).",
         "checkedOn": "2026-12-08"
       },
-      "capacity": 1917,
-      "capacitySource": "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/Liverpool-Olympia-Venue-Info-and-Tech-Specs-May-2025.pdf#page=2",
-      "capacityNote": "Venue tech pack gives 1,917 mixed standing and seating plus a separate 30 standing guests. Stalls standing alone is 1,200. Operator hire page states over 1,900 mixed."
+      "capacity": 1200,
+      "capacitySource": "https://www.liverpoololympia.co.uk/wp-content/uploads/2023/01/Liverpool-Eventim-Olympia-Venue-Information-Technical-Specifications.-Jan22.pdf#page=2",
+      "capacityNote": "Operator-linked technical pack specifies 1,200 standing stalls plus 30 separately held guest places; 1,917 is a mixed standing/seated layout. Keep 1,200 as comparable standing allocation.",
+      "capacityStatus": "operator-confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.liverpoololympia.co.uk/wp-content/uploads/2023/01/Liverpool-Eventim-Olympia-Venue-Information-Technical-Specifications.-Jan22.pdf#page=2",
+        "status": "operator-confirmed-standing",
+        "note": "Operator-linked technical pack specifies 1,200 standing stalls plus 30 separately held guest places; 1,917 is a mixed standing/seated layout. Keep 1,200 as comparable standing allocation.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "liverpool-meraki",
@@ -61142,6 +61294,12 @@
           "kind": "venue",
           "url": "https://www.thebombedoutchurch.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slboc.com/venue-hire",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Bombed Out Church Liverpool UK",
@@ -61182,6 +61340,12 @@
           "kind": "venue",
           "url": "https://www.epsteintheatre.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.epsteintheatre.com/about-us/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Epstein Theatre Liverpool UK",
@@ -73204,6 +73368,12 @@
           "kind": "venue",
           "url": "https://www.warehouseartscentre.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.warehouseartscentre.com/performer-aplication",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Warehouse Arts Centre Southport UK",
@@ -73223,6 +73393,30 @@
         "lng": -3.008963,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "both",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.warehouseartscentre.com/performer-aplication",
+          "kind": "artist-application",
+          "conditions": "Coopers accepts bands and original acts for review; the application is not an offer of a slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.warehouseartscentre.com/performer-aplication",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -84568,6 +84762,12 @@
           "url": "https://www.skiddle.com/whats-on/Liverpool/The-Hold-The-Shipping-Forecast/Big-Condo-Records-Presents-Fresh-Frequency/43180667/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.designmynight.com/liverpool/bars/ropewalks/the-shipping-forecast",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Hold The Shipping Forecast Liverpool UK",
@@ -84773,6 +84973,12 @@
           "url": "https://moshradar.com/gigs/liverpool/genre/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academyliverpool/accessibility",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "O2 Academy 2 Liverpool Liverpool UK",
@@ -87391,6 +87597,12 @@
           "url": "https://www.liverpoolartsbar.com/hope-street/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liverpoolartsbar.com/event-hire/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Arts Bar Hope Street Liverpool UK",
