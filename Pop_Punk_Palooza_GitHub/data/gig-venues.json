@@ -13416,6 +13416,12 @@
           "url": "https://thevicswindon.com/events/chasing-dolls",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thevicswindon.com/venue",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Victoria Swindon UK",
@@ -13482,7 +13488,37 @@
       "capacity": 200,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/swindon/the-victoria-swindon",
-      "capacityNote": "Unconfirmed standing estimate. Specialist directory lists 200 standing; current operator page calls capacity flexible, so mark estimate. Operator confirms the January Chasing Dolls bill."
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory lists 200 standing; current operator page calls capacity flexible, so mark estimate. Operator confirms the January Chasing Dolls bill.",
+      "nationalBandResearch": {
+        "url": "https://thevicswindon.com/venue",
+        "status": "operator-venue-hire",
+        "note": "Operator publishes stage PA and lighting specifications and hire terms. No exact standing figure supplied here; retain 200 as provisional.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://thevicswindon.com/venue",
+          "conditions": "Operator publishes stage PA and lighting specifications and hire terms. No exact standing figure supplied here; retain 200 as provisional."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thevicswindon.com/venue",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "swindon-the-beehive",
@@ -13536,10 +13572,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.swindonshuffle.org.uk/copy-of-partners",
-        "status": "festival-programming",
-        "note": "Swindon Shuffle identifies the Beehive as a venue partner. Festival programming does not establish a year-round application or a standing capacity.",
-        "checkedOn": "2026-12-13"
+        "url": "https://bee-hive.co.uk/",
+        "status": "operator-programme",
+        "note": "Operator confirms the Prospect Hill pub and live music; no standing limit or general full-band application established.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -13560,6 +13596,12 @@
           "url": "https://www.swindonshuffle.org.uk/copy-of-partners",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://soplive.uk/our-venues/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Castle Swindon UK",
@@ -13569,10 +13611,10 @@
       "county": "Wiltshire",
       "nation": "England",
       "nationalBandResearch": {
-        "url": "https://www.swindonshuffle.org.uk/copy-of-partners",
-        "status": "festival-programming",
-        "note": "Swindon Shuffle's Castle venue partner is the Prospect Place pub, not The Victoria. No public unsolicited band route or standing figure verified.",
-        "checkedOn": "2026-12-13"
+        "url": "https://soplive.uk/our-venues/",
+        "status": "promoter-programme",
+        "note": "SoP Live’s venue page documents its local programme at The Castle; the booking route is promoter-specific, not the pub’s policy.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -13609,7 +13651,13 @@
       "capacity": 100,
       "capacitySource": "https://thepumptrowbridge.co.uk/venue-advance/",
       "capacityNote": "Operator technical sheet confirms 100 standing or 70 seated. Published stage is 3 m by 2 m; this does not settle seven-piece fit.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://thepumptrowbridge.co.uk/venue-advance/",
+        "status": "operator-technical-advance",
+        "note": "Published typical Friday and Saturday shows with occasional Sunday matinees; terms vary by event. The advance is for show planning, not a public offer of a slot.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "trowbridge-the-civic",
@@ -13623,6 +13671,12 @@
           "url": "https://thecivictrowbridge.co.uk/rooms-post/lansdown-hall-conference-room-hire-trowbridge/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecivictrowbridge.co.uk/whats-on-trowbridge/promotors-event-venue/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Civic Trowbridge UK",
@@ -13633,7 +13687,37 @@
       "nation": "England",
       "capacity": 900,
       "capacitySource": "https://thecivictrowbridge.co.uk/whats-on-trowbridge/promotors-event-venue/",
-      "capacityNote": "Operator’s published standing-only gig layout; other event layouts differ."
+      "capacityNote": "Operator’s published standing-only gig layout; other event layouts differ.",
+      "nationalBandResearch": {
+        "url": "https://thecivictrowbridge.co.uk/whats-on-trowbridge/promotors-event-venue/",
+        "status": "operator-promoter-hire",
+        "note": "Civic invites show promoters to discuss hosting their events; not a direct artist intake. Existing capacity not reclassified without layout evidence.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "promoter-event-enquiry",
+          "url": "https://thecivictrowbridge.co.uk/whats-on-trowbridge/promotors-event-venue/",
+          "conditions": "Civic invites show promoters to discuss hosting their events; not a direct artist intake. Existing capacity not reclassified without layout evidence."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thecivictrowbridge.co.uk/whats-on-trowbridge/promotors-event-venue/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "chippenham-the-constitutional-club",
@@ -13654,7 +13738,13 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Constitutional%20Club%20Chippenham%20UK%20live%20music%20upcoming%20events",
       "county": "Wiltshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.consticlub.co.uk/",
+        "status": "operator-identity",
+        "note": "Club site confirms venue identity and events; no verified touring originals intake or standing capacity.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "chippenham-the-neeld",
@@ -13678,8 +13768,44 @@
       "nation": "England",
       "capacity": 250,
       "capacitySource": "https://neeld.co.uk/venue-hire/",
-      "capacityNote": "Operator confirms up to 250 standing in the performance venue, distinct from 217 with retractable seating.",
-      "capacityStatus": "confirmed-standing"
+      "capacityNote": "Neeld Hall advertises 250 standing for hire, separate from seated configurations and other rooms.",
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://neeld.co.uk/venue-hire/",
+        "status": "operator-standing",
+        "note": "Neeld Hall advertises 250 standing for hire, separate from seated configurations and other rooms.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityReview": {
+        "url": "https://neeld.co.uk/venue-hire/",
+        "status": "confirmed-standing",
+        "note": "Neeld Hall advertises 250 standing for hire, separate from seated configurations and other rooms.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://neeld.co.uk/venue-hire/",
+          "conditions": "Neeld Hall advertises 250 standing for hire, separate from seated configurations and other rooms."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://neeld.co.uk/venue-hire/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "devizes-long-street-blues-club",
@@ -13693,6 +13819,12 @@
           "url": "https://www.longstreetbluesclub.co.uk/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.longstreetbluesclub.co.uk/about.html",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Long Street Blues Club Devizes UK",
@@ -13700,7 +13832,13 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Long%20Street%20Blues%20Club%20Devizes%20UK%20live%20music%20upcoming%20events",
       "county": "Wiltshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.longstreetbluesclub.co.uk/about.html",
+        "status": "organiser-programming",
+        "note": "Club is a blues programme; listings are series evidence, not general pop-punk recruitment or a fixed room capacity.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "devizes-the-cellar-bar-at-the-bear",
@@ -18315,7 +18453,13 @@
       "capacity": 200,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/cheltenham/frog-and-fiddle",
-      "capacityNote": "Unconfirmed standing estimate. Specialist directory estimates 200 standing for the Barn. Operator gives up to 120 standing for a private-hire space without naming the Barn; do not treat the values as interchangeable."
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory estimates 200 standing for the Barn. Operator gives up to 120 standing for a private-hire space without naming the Barn; do not treat the values as interchangeable.",
+      "nationalBandResearch": {
+        "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/",
+        "status": "operator-programme",
+        "note": "Operator identifies live music venue and dedicated Barn. Existing approximate 200 stays provisional; no open artist intake verified from this page.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "cheltenham-the-2-pigs",
@@ -18336,7 +18480,13 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%202%20Pigs%20Cheltenham%20UK%20live%20music%20upcoming%20events",
       "county": "Gloucestershire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.2pigs.co.uk/",
+        "status": "operator-programme",
+        "note": "Alternative club calendars and contact route verified; generic contact is not a stated open artist application.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "cheltenham-the-bottle-of-sauce",
@@ -18357,7 +18507,13 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Bottle%20of%20Sauce%20Cheltenham%20UK%20live%20music%20upcoming%20events",
       "county": "Gloucestershire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://dodopubs.com/pages/the-bottle-of-sauce",
+        "status": "operator-identity",
+        "note": "Operator identifies Cheltenham pub; no verified standing capacity for a gig room or open originals intake.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "gloucester-gloucester-guildhall",
@@ -18466,13 +18622,60 @@
       "area": "Stroud",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Subscription Rooms Stroud UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Subscription%20Rooms%20Stroud%20UK%20live%20music%20upcoming%20events",
       "county": "Gloucestershire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+        "status": "operator-standing",
+        "note": "Stroud ballroom publishes 500 standing and 390 seated. Possible duplicate labelled Newbury retained for exact identity/link audit.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacity": 500,
+      "capacitySource": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+      "capacityNote": "Stroud ballroom publishes 500 standing and 390 seated. Possible duplicate labelled Newbury retained for exact identity/link audit.",
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+        "status": "confirmed-standing",
+        "note": "Stroud ballroom publishes 500 standing and 390 seated. Possible duplicate labelled Newbury retained for exact identity/link audit.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+          "conditions": "Stroud ballroom publishes 500 standing and 390 seated. Possible duplicate labelled Newbury retained for exact identity/link audit."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thesubrooms.co.uk/hire-us/room-hire/ballroom/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "stroud-the-goods-shed",
@@ -18486,6 +18689,12 @@
           "url": "https://www.sva.org.uk/visit",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sva.org.uk/faq",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Goods Shed Stroud UK",
@@ -18493,7 +18702,13 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Goods%20Shed%20Stroud%20UK%20live%20music%20upcoming%20events",
       "county": "Gloucestershire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.sva.org.uk/faq",
+        "status": "operator-collaboration",
+        "note": "SVA rarely considers private hire and primarily runs or collaborates on public art and music. Not an open artist route.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "banbury-also-known-as",
@@ -25263,6 +25478,12 @@
           "kind": "venue",
           "url": "https://marrsbar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.worcestermusicfestival.co.uk/venues/the-marrs-bar/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Marrs Bar Worcester UK",
@@ -25284,6 +25505,12 @@
         "lng": -2.220615,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.worcestermusicfestival.co.uk/venues/the-marrs-bar/",
+        "status": "promoter-original-band-evidence",
+        "note": "Festival booker provides venue-specific emerging originals evidence. No continuous open intake or official standing figure found here.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -25292,13 +25519,26 @@
       "area": "Worcester",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.worcestermusicfestival.co.uk/venues/the-firefly/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Firefly Worcester UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Firefly%20Worcester%20UK%20live%20music%20upcoming%20events",
       "county": "Worcestershire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.worcestermusicfestival.co.uk/venues/the-firefly/",
+        "status": "promoter-original-band-evidence",
+        "note": "Festival programme documents its own acts at this address. Not evidence of a general artist intake or current recurring gig policy.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "hereford-the-venue",
@@ -25366,6 +25606,12 @@
         "url": "https://www.thejam-factory.com/event-details/high-dive-apparel-xmas-bash-snake-eyes-guillotine-buds-live-the-jam-factory",
         "note": "Venue archive of original punk-adjacent local Christmas show; not an upcoming card.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thejam-factory.com/event-details/high-dive-apparel-xmas-bash-snake-eyes-guillotine-buds-live-the-jam-factory",
+        "status": "operator-original-band-evidence",
+        "note": "Venue’s own bill credits High Dive Apparel and shows snake eyes, Guillotine and Buds. A strong comparable UK alt-punk bill, not an open slot or capacity verification.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -48158,6 +48404,12 @@
           "url": "https://cheltenhamtrust.org.uk/weddings/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cheltenhamtownhall.org.uk/faqs/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cheltenham Town Hall Cheltenham UK",
@@ -48175,6 +48427,36 @@
         "lng": -2.077784,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://cheltenhamtownhall.org.uk/faqs/",
+        "status": "operator-venue-hire",
+        "note": "Operator provides commercial hire enquiry and ground-floor access details; no exact standing number derived here.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://cheltenhamtownhall.org.uk/faqs/",
+          "conditions": "Operator provides commercial hire enquiry and ground-floor access details; no exact standing number derived here."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://cheltenhamtownhall.org.uk/faqs/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -48197,6 +48479,12 @@
           "kind": "venue",
           "url": "https://www.smokeyjoescheltenham.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.smokeyjoescheltenham.co.uk/jazz",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Smokey Joe's Cheltenham UK",
@@ -48219,7 +48507,37 @@
       "capacity": 50,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/cheltenham/smokey-joes",
-      "capacityNote": "Unconfirmed standing estimate. Specialist directory puts the live music venue at around 50 standing. Operator confirms it hosts events but doesn’t specify a standing limit."
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory puts the live music venue at around 50 standing. Operator confirms it hosts events but doesn’t specify a standing limit.",
+      "nationalBandResearch": {
+        "url": "https://www.smokeyjoescheltenham.co.uk/jazz",
+        "status": "operator-programme",
+        "note": "Operator documents jazz, comedy and private hire. No stronger standing limit or open pop-punk intake established.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.smokeyjoescheltenham.co.uk/jazz",
+          "conditions": "Operator documents jazz, comedy and private hire. No stronger standing limit or open pop-punk intake established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.smokeyjoescheltenham.co.uk/jazz",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "chesterfield-the-winding-wheel",
@@ -53493,6 +53811,12 @@
           "kind": "venue",
           "url": "https://www.caferene.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.caferene.co.uk/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cafe René Gloucester UK",
@@ -53511,6 +53835,12 @@
         "lng": -2.246894,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.caferene.co.uk/",
+        "status": "operator-programme",
+        "note": "Venue advertises live music; no room-specific standing figure or dedicated artist submission found on the operator page.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -55339,6 +55669,12 @@
         "url": "https://www.rrevival.co.uk/",
         "note": "Promoter lists a full-band original repertoire/career-spanning show.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thechurchvenue.com/about",
+        "status": "operator-identity",
+        "note": "Operator restaurant/bar and venue page corroborates site identity, not an original-band slot or standing capacity.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -71247,6 +71583,12 @@
           "url": "https://www.theprincealbertstroud.co.uk/whats-on/track-dogs",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Prince Albert Inn Stroud UK",
@@ -71294,7 +71636,37 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
+        "status": "direct-artist-application",
+        "note": "Artist form or email asks for music and useful live clips. Ticketed shows are normally Sunday/Monday, Saturday is free with a collection and locals preferred; covers and tributes rarely booked.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "mixed",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
+          "conditions": "Artist form or email asks for music and useful live clips. Ticketed shows are normally Sunday/Monday, Saturday is free with a collection and locals preferred; covers and tributes rarely booked."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "stroud-the-subscription-rooms-newbury",
@@ -71963,6 +72335,12 @@
           "kind": "venue",
           "url": "https://www.rosestheatre.org",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rosestheatre.org/venue-hire",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Roses Theatre Tewkesbury UK",
@@ -71985,7 +72363,43 @@
       },
       "capacity": 367,
       "capacitySource": "https://www.rosestheatre.org/venue-hire/technical-information",
-      "capacityNote": "Operator technical information: 367-seat auditorium and a 90 m² raised stage. No standing figure inferred."
+      "capacityNote": "367 theatre seats; not a standing capacity.",
+      "nationalBandResearch": {
+        "url": "https://www.rosestheatre.org/venue-hire",
+        "status": "operator-seated-capacity",
+        "note": "Main auditorium figure of 367 refers to seats, not standing. Separate studio and upstairs bar figures not interchangeable.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityReview": {
+        "url": "https://www.rosestheatre.org/venue-hire",
+        "status": "operator-seated-not-standing",
+        "note": "Main auditorium figure of 367 refers to seats, not standing. Separate studio and upstairs bar figures not interchangeable.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.rosestheatre.org/venue-hire",
+          "conditions": "Main auditorium figure of 367 refers to seats, not standing. Separate studio and upstairs bar figures not interchangeable."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.rosestheatre.org/venue-hire",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "torquay-babbacombe-theatre",
@@ -84179,6 +84593,12 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://drummondsworcester.co.uk/events/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Drummonds Worcester UK",
@@ -84192,7 +84612,13 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://drummondsworcester.co.uk/events/",
+        "status": "operator-programme",
+        "note": "Operator event calendar establishes venue programme, not unsolicited original-band intake or standing capacity.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "margate-faith-in-strangers",
