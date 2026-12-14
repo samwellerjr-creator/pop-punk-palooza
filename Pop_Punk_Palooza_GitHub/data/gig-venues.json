@@ -7471,7 +7471,7 @@
         {
           "kind": "evidence",
           "url": "https://ocmevents.org/venue/o2-academy-oxford/",
-          "checkedOn": "2026-12-12",
+          "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
         },
         {
@@ -7552,6 +7552,12 @@
           "url": "https://wegottickets.com/f/29144",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebullingdon.co.uk/calendar/promoter/The%20Bullingdon%20-%20Venue%20and%20Technical%20Specification.pdf#page=1",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bullingdon Oxford",
@@ -7590,7 +7596,7 @@
       "verificationStatus": "original-band-event-evidence",
       "capacity": 310,
       "capacitySource": "https://www.thebullingdon.co.uk/calendar/promoter/The%20Bullingdon%20-%20Venue%20and%20Technical%20Specification.pdf#page=1",
-      "capacityNote": "Standing gig layout, not the 350 full-stage club night or 420 DJ layout. Published stage 6 × 3.65 m and 32-channel multicore; check usable depth and monitor/backline plan for a seven-piece.",
+      "capacityNote": "Official production pack: 310 standing for gigs, 350 club with full stage, 420 DJ setup only. Stage 6 × 3.65 m, 2.5 m headroom; Midas M32; front loading bay and flat 20 m push before stage lift.",
       "tourEvidence": [
         {
           "artist": "The Nightingales",
@@ -7600,7 +7606,7 @@
           "checkedOn": "2026-12-12"
         }
       ],
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "oxford-jericho-tavern",
@@ -7637,6 +7643,12 @@
           "url": "https://www.oxford.gov.uk/directory-record/2789/minor-variation-application-jericho-tavern-56-walton-street-oxford-ox2-6ae",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/jericho-tavern",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Jericho Tavern Oxford",
@@ -7684,7 +7696,32 @@
           "note": "Both names identify 56 Walton Street; keep the recently verified building pin.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Venue band and promoter enquiries",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/jericho-tavern",
+          "conditions": "Venue-supplied Fair Play profile invites acts and promoters; 150 for upstairs gig room, no separate standing layout stated. Pub refurbishment creates a reason to recheck old specs."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/jericho-tavern",
+              "checkedOn": "2026-12-14"
+            }
+          ]
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "oxford-the-library",
@@ -7870,7 +7907,7 @@
         {
           "kind": "venue",
           "url": "https://www.hirethefacebar.com/red-room/",
-          "checkedOn": "2026-12-12",
+          "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
         },
         {
@@ -7936,7 +7973,23 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacityNote": "Operator lists Red Room 300 and Blue Room 120 but does not specify standing gig layouts. No combined figure assigned."
+      "capacityNote": "Operator lists Red Room 300 and Blue Room 120 but does not specify standing gig layouts. No combined figure assigned.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Face Bar Red Room hire",
+          "url": "https://www.hirethefacebar.com/red-room/",
+          "conditions": "Operator has named Red and Blue rooms; Red hire page verified. Third-party 250/150 maxima are not standing-only figures and are not entered as such."
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "reading-sub89",
@@ -7953,15 +8006,22 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/reading/sub89",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-14"
         },
         {
           "kind": "promoter",
           "url": "https://www.fatsoma.com/e/hpovijmn/uk-subs",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sub89.com/contact",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Sub89 Reading",
@@ -7984,8 +8044,9 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 600,
-      "capacitySource": "https://www.oh.themjrgroup.com/venues/",
-      "capacityNote": "Operator group publishes 600 for SUB89; standing concert layout and stage dimensions not specified. Venue also programmes club nights."
+      "capacitySource": "https://gigxchange.app/gigs/venues/reading/sub89",
+      "capacityNote": "Unconfirmed standing estimate. Operator confirms live music and lists public enquiry contact. Existing approximately 600 standing has third-party specialist support but no operator layout; mark as provisional.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "aldershot-west-end-centre",
@@ -11941,6 +12002,18 @@
           "url": "https://www.mk11kilnfarm.com/venue-info",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.mk11kilnfarm.com/promoters-venue-hire",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/milton-keynes/mk11",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "MK11 Kiln Farm Milton Keynes",
@@ -11961,9 +12034,9 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence",
-      "capacity": 350,
-      "capacitySource": "https://www.mk11kilnfarm.com/promoters-venue-hire",
-      "capacityNote": "Operator’s promoter hire page lists 350 for the live venue; production and room setup require confirmation.",
+      "capacity": 300,
+      "capacitySource": "https://gigxchange.app/gigs/venues/milton-keynes/mk11",
+      "capacityNote": "Unconfirmed standing estimate. Official promoter hire and production pack route. Third-party standing estimate is 300; legacy 350 lacks comparable standing layout. No unsolicited support policy inferred from the hire page.",
       "address": "Keller Close, Kiln Farm, Milton Keynes",
       "postcode": "MK11 3LH",
       "addressSource": "https://www.mk11kilnfarm.com/venue-info",
@@ -11976,6 +12049,23 @@
         "sourceUrl": "https://api.postcodes.io/postcodes/MK11%203LH",
         "checkedOn": "2026-12-13",
         "approximate": true
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "MK11 promoter hire",
+          "url": "https://www.mk11kilnfarm.com/promoters-venue-hire",
+          "conditions": "Official promoter hire and production pack route. Third-party standing estimate is 300; legacy 350 lacks comparable standing layout. No unsolicited support policy inferred from the hire page."
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -14093,6 +14183,12 @@
           "url": "https://www.risingsunartscentre.org/events/sound-checktv-5-baby-maker-and-salvador-scott",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://risingsunartscentre.org/contact",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Rising Sun Arts Centre Reading UK",
@@ -14132,7 +14228,32 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Gig and event programming enquiries",
+          "url": "https://risingsunartscentre.org/contact",
+          "conditions": "Venue has a distinct gig/exhibition/event programming contact separate from workshop room hire. Not an automatic band placement; official standing limit not verified."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://risingsunartscentre.org/contact",
+              "checkedOn": "2026-12-14"
+            }
+          ]
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "reading-south-street-arts-centre",
@@ -14152,6 +14273,24 @@
           "kind": "venue",
           "url": "https://whatsonreading.com/venues/south-street",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "booking",
+          "url": "https://whatsonreading.com/venues/south-street/venue-hire",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonreading.com/venues/south-street/venue-hire/technical-information",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://media.reading.gov.uk/news/a-new-future-for-south-street-theatre",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "South Street Arts Centre Reading UK",
@@ -14169,9 +14308,26 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 140,
-      "capacitySource": "https://whatsonreading.com/venues/south-street/venue-hire/technical-information",
-      "capacityNote": "Existing Main Theatre: 140 seats with 9.15 × 4 m performance area, or 110 raked seats with a deeper 9.15 × 6 m layout. Excludes the proposed Hexagon studio; band staging and booking not confirmed."
+      "capacity": 210,
+      "capacitySource": "https://whatsonreading.com/venues/south-street/venue-hire",
+      "capacityNote": "Existing South Street Main Theatre: 210 standing, 140 seated with a 4 m stage, 110 seated with a 6 m stage; separate technical spec. Council proposes programme move to Hexagon Studio; its planned 300 standing is not South Street’s capacity and transfer is not yet assumed.",
+      "capacityStatus": "operator-confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "South Street performance hire",
+          "url": "https://whatsonreading.com/venues/south-street/venue-hire",
+          "conditions": "Existing South Street Main Theatre: 210 standing, 140 seated with a 4 m stage, 110 seated with a 6 m stage; separate technical spec. Council proposes programme move to Hexagon Studio; its planned 300 standing is not South Street’s capacity and transfer is not yet assumed."
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "maidenhead-norden-farm-centre-for-the-arts",
@@ -14191,6 +14347,18 @@
           "kind": "venue",
           "url": "https://norden.farm/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norden.farm/pages/courtyard-theatre",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norden.farm/pages/technical",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Norden Farm Centre for the Arts Maidenhead UK",
@@ -14214,9 +14382,10 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 238,
-      "capacitySource": "https://norden.farm/pages/courtyard-theatre",
-      "capacityNote": "Operator's dedicated Courtyard Theatre hire page lists up to 238 seated; other flexible configurations and the Studio Theatre are separate."
+      "capacity": null,
+      "capacitySource": null,
+      "capacityNote": "238 is explicitly maximum seats in the Courtyard Theatre on this operator page. Studio is separate. Technical documents and artistic hire exist but no current comparable main-room standing figure was established.",
+      "capacityStatus": "unknown"
     },
     {
       "id": "newbury-arlington-arts-centre",
@@ -14224,7 +14393,20 @@
       "area": "Newbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "booking",
+          "url": "https://arlington-arts.com/booking-information/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://arlington-arts.com/venue-hire/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Arlington Arts Centre Newbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -14232,8 +14414,25 @@
       "county": "Berkshire",
       "nation": "England",
       "capacity": 380,
-      "capacitySource": "https://arlington-arts.com/theatre-hire-event-information/",
-      "capacityNote": "Operator hire form lists 130 seated plus 250 standing for the mixed auditorium layout; 230 seated normally or 250 with Row AA. Do not interpret 380 as all standing."
+      "capacitySource": "https://arlington-arts.com/booking-information/",
+      "capacityNote": "Operator confirms 380 standing with seats removed, and 250 seated. Private/performance hire is distinct from artist selection.",
+      "capacityStatus": "operator-confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Arlington Arts performance hire",
+          "url": "https://arlington-arts.com/venue-hire/",
+          "conditions": "Operator confirms 380 standing with seats removed, and 250 seated. Private/performance hire is distinct from artist selection."
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "bracknell-south-hill-park-arts-centre",
@@ -14253,6 +14452,12 @@
           "kind": "venue",
           "url": "https://www.southhillpark.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.southhillpark.org.uk/hire-us/community-hire/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "South Hill Park Arts Centre Bracknell UK",
@@ -14275,7 +14480,23 @@
       },
       "capacity": 325,
       "capacitySource": "https://www.southhillpark.org.uk/hire-us/community-hire/",
-      "capacityNote": "325 seats in the Wilde Theatre. The Cellar Bar is a separate live-band space with an in-house PA; operator quotes 100 for private functions and 120 for community hires. Confirm layout before quoting that room."
+      "capacityNote": "325 seats in the Wilde Theatre. The Cellar Bar is a separate live-band space with an in-house PA; operator quotes 100 for private functions and 120 for community hires. Confirm layout before quoting that room.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "South Hill Park performance spaces",
+          "url": "https://www.southhillpark.org.uk/hire-us/community-hire/",
+          "conditions": "Named performance-area hire includes Studio Theatre and McAllister’s; do not apply their capacities to the Wilde Theatre or treat 325 as verified standing."
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "guildford-the-holroyd-arms",
@@ -18785,7 +19006,14 @@
       "area": "Banbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.akabanbury.com/gigs",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Also Known As Banbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -18799,7 +19027,20 @@
       "area": "Banbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.themillartscentre.co.uk/wp-content/uploads/2022/02/The-Mill-Arts-Centre-Technical-Specification-2022.pdf#page=5",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://modgov.cherwell.gov.uk/documents/s34986/Appendix%201.pdf#page=5",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Mill Arts Centre Banbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -18813,7 +19054,14 @@
       "area": "Witney",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.fatlils.co.uk/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Fat Lil's Witney UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -18856,6 +19104,12 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-craufurd-arms",
+          "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
         }
       ],
@@ -18911,7 +19165,32 @@
       ],
       "capacity": 300,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary."
+      "capacityNote": "MU directory published capacity; room configuration may vary.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Craufurd Arms artist submissions",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-craufurd-arms",
+          "conditions": "Venue-supplied Fair Play profile requests music examples, bio and socials through Jason Hall/Underpass. Do not infer guaranteed slots or a standing configuration from the application route."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-craufurd-arms",
+              "checkedOn": "2026-12-14"
+            }
+          ]
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "milton-keynes-the-stables",
@@ -18931,6 +19210,18 @@
           "kind": "venue",
           "url": "https://stables.org",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stables.org/about-us",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stables.org/about-us/technical-specification",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Stables Milton Keynes UK",
@@ -18954,9 +19245,10 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 398,
-      "capacitySource": "https://stables.org/about-us",
-      "capacityNote": "Jim Marshall Auditorium: 398 seats or 438 with 40 standing where used. Separate Stage 2: 80 seated plus up to 10 standing, or 120 all standing."
+      "capacity": null,
+      "capacitySource": null,
+      "capacityNote": "Jim Marshall Auditorium: 398 seated plus 40 standing, not 438 standing. Stage 2 is separate and has separate layouts in operator technical specifications; do not apply those to this main-room row.",
+      "capacityStatus": "unknown"
     },
     {
       "id": "high-wycombe-the-phoenix-bar",
@@ -19013,16 +19305,24 @@
       "area": "High Wycombe",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.thevenuebucks.co.uk/new-page",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "Bucks Students' Union High Wycombe UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Bucks%20Students'%20Union%20High%20Wycombe%20UK%20live%20music%20upcoming%20events",
       "county": "Buckinghamshire",
       "nation": "England",
-      "capacity": 500,
-      "capacitySource": "https://www.thevenuebucks.co.uk/new-page",
-      "capacityNote": "The larger live-music room only. Combined venue and Lounge headline totals are not the main-room gig capacity."
+      "capacity": null,
+      "capacitySource": null,
+      "capacityNote": "500 is the named The Venue room, not the combined campus offer of 1,000 with the Lounge. D&B Y-series house PA is listed. Source does not explicitly give a standing-only limit.",
+      "capacityStatus": "unknown"
     },
     {
       "id": "aylesbury-the-petri-dish",
@@ -19030,7 +19330,14 @@
       "area": "Aylesbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://songkick.com/venues/4436797-petri-dish",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Petri Dish Aylesbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -19070,6 +19377,12 @@
           "kind": "venue",
           "url": "https://queensparkarts.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "booking",
+          "url": "https://queensparkarts.com/hire/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Queens Park Arts Centre Aylesbury UK",
@@ -19094,7 +19407,23 @@
       },
       "capacity": 100,
       "capacitySource": "https://queensparkarts.com/hire/",
-      "capacityNote": "Limelight Theatre’s standing layout, or 120 seated. Venue states PA, lights and technician provided; stage footprint not verified."
+      "capacityNote": "Limelight Theatre’s standing layout, or 120 seated. Venue states PA, lights and technician provided; stage footprint not verified.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Limelight Theatre hire",
+          "url": "https://queensparkarts.com/hire/",
+          "conditions": "Operator lists a dedicated Limelight Theatre hire route for live performance. Do not infer an unsolicited support policy or record theatre seating as standing."
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "london-the-dublin-castle",
@@ -43694,6 +44023,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.otherspacearts.com/artistenquiries",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Other Space Arts Windsor UK",
@@ -43711,6 +44046,31 @@
         "lng": -0.616376,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Other Space Arts artist enquiries",
+          "url": "https://www.otherspacearts.com/artistenquiries",
+          "conditions": "Independent Windsor CIC explicitly invites musicians and other artists through its artist enquiry page. Original music is supported; separate upstairs hire, no stand-alone standing figure verified."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.otherspacearts.com/artistenquiries",
+              "checkedOn": "2026-12-14"
+            }
+          ]
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -76641,19 +77001,70 @@
           "url": "https://www.thenorthcourt.com/whats-on",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.thenorthcourt.com/perform-at-the-northcourt-live",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.paulrobinspromotions.com/contact",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.paulrobinspromotions.com/post/mobility-assistance",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Northcourt LIVE Abingdon UK",
       "verificationStatus": "original-band-research-lead",
       "originalMusicEvidence": {
-        "url": "https://www.thenorthcourt.com/whats-on",
-        "note": "Official 200-capacity rock concert venue, also hosts tributes; original-band bills require follow-up.",
-        "checkedOn": "2026-12-08"
+        "url": "https://www.thenorthcourt.com/perform-at-the-northcourt-live",
+        "note": "Promoter's LIVE and LOCAL programme lists a June 2026 original band album launch and an October 2026 original local support example.",
+        "checkedOn": "2026-12-14"
       },
       "notes": "Official 200-capacity rock concert venue, also hosts tributes; original-band bills require follow-up.",
       "capacity": 200,
       "capacitySource": "https://www.thenorthcourt.com/whats-on",
-      "capacityNote": "Venue-published capacity."
+      "capacityNote": "Venue-published capacity.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "both",
+        "preferredGenresOrTypes": [
+          "rock"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "promoter-application",
+          "label": "Paul Robins Promotions artist enquiries",
+          "url": "https://www.paulrobinspromotions.com/contact",
+          "conditions": "Named promoter Paul Robins accepts original and developing artists, local and touring acts and tributes for his shows. LIVE and LOCAL offers selected support/headline appearances; application asks for music, live footage and availability. Venue is mainly standing, 200 total, not necessarily a 200 standing ticket allocation."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-14",
+          "sources": [
+            {
+              "url": "https://www.thenorthcourt.com/perform-at-the-northcourt-live",
+              "checkedOn": "2026-12-14"
+            },
+            {
+              "url": "https://www.paulrobinspromotions.com/contact",
+              "checkedOn": "2026-12-14"
+            },
+            {
+              "url": "https://www.paulrobinspromotions.com/post/mobility-assistance",
+              "checkedOn": "2026-12-14"
+            }
+          ]
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "seaford-seaford-little-theatre",
@@ -79560,6 +79971,18 @@
           "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/sports-and-activities/out-and-about/cornerstone-arts-centre/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "booking",
+          "url": "https://cornerstone-arts.org/room-hires/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cornerstone-arts.org/sites/default/files/downloads/Cornerstone%20Tech%20Specs%202015%20V1.pdf#page=1",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cornerstone Arts Centre Didcot UK",
@@ -79568,6 +79991,22 @@
         "url": "https://www.southoxon.gov.uk/south-oxfordshire-district-council/sports-and-activities/out-and-about/cornerstone-arts-centre/",
         "note": "Council describes national and emerging performers.",
         "checkedOn": "2026-12-08"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Cornerstone performance hire",
+          "url": "https://cornerstone-arts.org/room-hires/",
+          "conditions": "Current operator page says 208 standard seats or 225 with extra row. Old tech spec described up to 250 with seats retracted, newer hire material differs for seated layouts and does not validate a current 250 standing allocation. Keep standing unknown."
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -81652,7 +82091,7 @@
         {
           "kind": "evidence",
           "url": "https://ocmevents.org/venue/o2-academy-oxford/",
-          "checkedOn": "2026-12-12",
+          "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
         }
       ],
@@ -85039,6 +85478,18 @@
           "url": "https://www.miltonkeynes.co.uk/news/people/milton-keynes-based-band-holding-intimate-show-at-marshall-studios-to-celebrate-release-of-new-single-5508587",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.marshall.com/gb/en/marshall-records/recording-studio",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://solotech.com/en-uk/marshall-studios-live-experience/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Marshall Studios Milton Keynes UK",
@@ -85058,9 +85509,10 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence",
-      "capacity": 250,
-      "capacitySource": "https://solotech.com/en-uk/work/marshall-studios-milton-keynes/",
-      "capacityNote": "Live room figure from the production installer’s project case study; installed PA reported. Showcase and studio hire space; current hire terms and regular gig programme not verified."
+      "capacity": null,
+      "capacitySource": null,
+      "capacityNote": "Marshall gives 250-person Live Room for recordings/showcases and related uses; not an explicitly standing public gig figure. Installer confirms L-Acoustics house system. Do not infer open support booking.",
+      "capacityStatus": "unknown"
     },
     {
       "id": "manchester-club-academy",
