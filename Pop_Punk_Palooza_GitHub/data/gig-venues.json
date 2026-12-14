@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -17609,6 +17609,12 @@
           "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://the-tunnels-frome.co.uk/events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Tunnels Frome UK",
@@ -17630,6 +17636,12 @@
         "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
         "note": "Millie Manders and The Shutup listed at this venue (2026-11-05); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-programme",
+        "url": "https://the-tunnels-frome.co.uk/events/",
+        "note": "Active programme at the former 23 Bath Street premises; retain current operator identity and don't inherit previous operator's capacity or rules.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -17656,6 +17668,12 @@
           "url": "https://wonkunit.com/wonk-gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thekingarthurglastonbury.com/gig-enquiries",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The King Arthur Glastonbury UK",
@@ -17690,7 +17708,18 @@
       },
       "capacity": 130,
       "capacitySource": "https://www.thekingarthurglastonbury.com/venue-hire",
-      "capacityNote": "Operator lists 130 for the hire hall. A festival listing gives a different figure; verify the show layout."
+      "capacityNote": "Operator lists 130 for the hire hall. A festival listing gives a different figure; verify the show layout.",
+      "nationalBandResearch": {
+        "status": "operator-band-enquiry",
+        "url": "https://www.thekingarthurglastonbury.com/gig-enquiries",
+        "note": "Operator invites acts from solo artists to nine-piece bands through a dedicated gig enquiries page. Specific standing layout and genre preferences still unconfirmed.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingResearch": {
+        "url": "https://www.thekingarthurglastonbury.com/gig-enquiries",
+        "checkedOn": "2026-12-14",
+        "note": "Operator invites acts from solo artists to nine-piece bands through a dedicated gig enquiries page. Specific standing layout and genre preferences still unconfirmed."
+      }
     },
     {
       "id": "glastonbury-assembly-rooms",
@@ -17698,13 +17727,26 @@
       "area": "Glastonbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.assemblyrooms.org.uk/about-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        }
+      ],
       "ticketSearch": "Assembly Rooms Glastonbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Assembly%20Rooms%20Glastonbury%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-arts-hire",
+        "url": "https://www.assemblyrooms.org.uk/about-us/",
+        "note": "Historic Glastonbury arts and live-music room. Do not apply 200 standing from the similarly named Frome Assembly Rooms or infer open band submissions.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "yeovil-the-94-club",
@@ -17712,13 +17754,26 @@
       "area": "Yeovil",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.the94club.co.uk/calendar",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        }
+      ],
       "ticketSearch": "The 94 Club Yeovil UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%2094%20Club%20Yeovil%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-community-hire",
+        "url": "https://www.the94club.co.uk/calendar",
+        "note": "Calendar and evening room hire verified, no current original-band programme/room standing evidence.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "yeovil-westlands",
@@ -17726,13 +17781,30 @@
       "area": "Yeovil",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://westlandsyeovil.co.uk/conferencing-and-events/ballroom/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        }
+      ],
       "ticketSearch": "Westlands Yeovil UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Westlands%20Yeovil%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://westlandsyeovil.co.uk/conferencing-and-events/ballroom/",
+        "note": "Ballroom up to 1,000 standing, 850 theatre style, 350 cabaret. Westlands Entertainment Venue may be a duplicate; no second identical room or combined attendance assumed.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacity": 1000,
+      "capacityStatus": "operator-confirmed-standing",
+      "capacitySource": "https://westlandsyeovil.co.uk/conferencing-and-events/ballroom/",
+      "capacityNote": "Ballroom up to 1,000 standing, 850 theatre style, 350 cabaret. Westlands Entertainment Venue may be a duplicate; no second identical room or combined attendance assumed."
     },
     {
       "id": "weston-super-mare-the-electric-banana",
@@ -17740,13 +17812,26 @@
       "area": "Weston-super-Mare",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://ticket247.co.uk/Venue/22612",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        }
+      ],
       "ticketSearch": "The Electric Banana Weston-super-Mare UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Electric%20Banana%20Weston-super-Mare%20UK%20live%20music%20upcoming%20events",
       "county": "Somerset",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "ticketing-identity-only",
+        "url": "https://ticket247.co.uk/Venue/22612",
+        "note": "Direct ticketing corroborates venue identity; no current operator standing allocation or booking route verified.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "weston-super-mare-the-brit-bar",
@@ -17772,6 +17857,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebritbar.co.uk/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Brit Bar Weston-super-Mare UK",
@@ -17802,6 +17893,12 @@
         "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
         "note": "Slackrr listed in tour history at this venue (2026-09-12); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-live-programme",
+        "url": "https://www.thebritbar.co.uk/about",
+        "note": "Operator describes regular live music at former Britannia Inn; current original pop-punk submission route and standing capacity not verified.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -17822,6 +17919,12 @@
           "kind": "venue",
           "url": "http://www.creativeinnovationcentre.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.creativeinnovationcentre.co.uk/sound-equipment-at-ciccic-loading-parking/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Creative Innovation Centre Taunton UK",
@@ -17847,7 +17950,13 @@
       },
       "capacity": 100,
       "capacitySource": "https://www.creativeinnovationcentre.co.uk/sound-equipment-at-ciccic-loading-parking/",
-      "capacityNote": "Performance venue: operator gives 100 and lists its PA and mixing desk. There is no dedicated house engineer; check required staffing."
+      "capacityNote": "Performance venue: operator gives 100 and lists its PA and mixing desk. There is no dedicated house engineer; check required staffing.",
+      "nationalBandResearch": {
+        "status": "operator-production-information",
+        "url": "https://www.creativeinnovationcentre.co.uk/sound-equipment-at-ciccic-loading-parking/",
+        "note": "Operator lists sound equipment and load-in for the arts room; hire is distinct from unsolicited support. Existing 100 not confirmed as standing-only.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "taunton-the-brewhouse",
@@ -17855,7 +17964,14 @@
       "area": "Taunton",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.somerset-chamber.co.uk/news/member-news/taunton-theatre-association-ltd-announces-closure-of-taunton-brewhouse/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        }
+      ],
       "ticketSearch": "The Brewhouse Taunton UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -17864,7 +17980,13 @@
       "nation": "England",
       "capacity": 350,
       "capacitySource": "https://www.tauntonbrewhouse.co.uk/wp-content/uploads/2026/03/Taunton-Brewhouse-Summer-Brochure-2026.pdf#page=36",
-      "capacityNote": "Operator’s 2026 hire brochure: 350-seat main auditorium. Standing layout not verified."
+      "capacityNote": "Operator’s 2026 hire brochure: 350-seat main auditorium. Standing layout not verified.",
+      "nationalBandResearch": {
+        "status": "operating-closure-successor-unconfirmed",
+        "url": "https://www.somerset-chamber.co.uk/news/member-news/taunton-theatre-association-ltd-announces-closure-of-taunton-brewhouse/",
+        "note": "Operating association announced closure; council material corroborates. Keep separate hold pending verified reopening or successor, not permanent retirement or bookable lead.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "bristol-the-gryphon",
@@ -45370,6 +45492,12 @@
           "kind": "venue",
           "url": "https://betterboxoffice.co.uk/bath-pavilion",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bathpavilion.org/hire-bath-pavilion",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Bath Pavilion Bath UK",
@@ -45391,7 +45519,14 @@
       },
       "capacity": 1400,
       "capacitySource": "https://www.bathpavilion.org/hire-bath-pavilion",
-      "capacityNote": "Venue’s standing music-concert configuration; seated and ceremony layouts differ."
+      "capacityNote": "Standing music concert maximum 1,400. Separate theatre, dinner and exhibition layouts; promoter hire does not confirm artist submissions.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.bathpavilion.org/hire-bath-pavilion",
+        "note": "Standing music concert maximum 1,400. Separate theatre, dinner and exhibition layouts; promoter hire does not confirm artist submissions.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "bath-widcombe-social-club",
@@ -47785,6 +47920,17 @@
           "kind": "venue",
           "url": "https://www.cafekino.coop/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cafekino.coop/basement-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://static1.squarespace.com/static/567fdb4269492e5c0a2733b6/t/569bdb0a5dc6dec5870eef99/1453054735265/Event_Guidelines_0116.pdf#page=1",
+          "initialAccess": "historical-source"
         }
       ],
       "ticketSearch": "Cafe Kino Bristol UK",
@@ -47802,8 +47948,15 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 65,
-      "capacitySource": "https://static1.squarespace.com/static/567fdb4269492e5c0a2733b6/t/569bdb0a5dc6dec5870eef99/1453054735265/Event_Guidelines_0116.pdf#page=1",
-      "capacityNote": "Basement hire guidelines list 65 standing including performers; confirm current audience allocation before ticketing."
+      "capacitySource": "https://www.cafekino.coop/basement-hire",
+      "capacityNote": "Basement 65 standing/30 seated; check net audience once room holds and performers are counted. Venue publishes a hire and equipment route, not a guarantee of a curated slot.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.cafekino.coop/basement-hire",
+        "note": "Basement 65 standing/30 seated; check net audience once room holds and performers are counted. Venue publishes a hire and equipment route, not a guarantee of a curated slot.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "bristol-cat-wheel",
@@ -48649,6 +48802,12 @@
           "kind": "venue",
           "url": "http://thejukeboxbars.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thejukeboxbars.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Jukebox Bristol UK",
@@ -48664,6 +48823,12 @@
         "lng": -2.601931,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-identity-programme-gap",
+        "url": "https://thejukeboxbars.com/",
+        "note": "Operator presents late cocktail venue; separate from similarly named party offerings. No confirmed original-band intake.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -48686,6 +48851,12 @@
           "kind": "venue",
           "url": "https://stablepizza.com/bristol/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stablepizza.com/bristol/events-bristol/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Stable Bristol UK",
@@ -48703,6 +48874,12 @@
         "lng": -2.598092,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-occasional-events",
+        "url": "https://stablepizza.com/bristol/events-bristol/",
+        "note": "Bristol Harbourside food venue and occasional events; no established artist pitch or standing live room.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -48754,6 +48931,17 @@
           "url": "https://www.outertownfest.com/outertownvenues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.trinitybristol.org.uk/booking/spaces",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.trinitybristol.org.uk/booking/spaces/main-hall",
+          "initialAccess": "historical-source"
         }
       ],
       "ticketSearch": "Trinity Arts Centre Bristol UK",
@@ -48798,8 +48986,8 @@
         }
       ],
       "capacity": 600,
-      "capacitySource": "https://www.trinitybristol.org.uk/booking/spaces/main-hall",
-      "capacityNote": "Main Hall: 600 standing or 200 seated. Published stage 7.3 m wide × 6.2 m deep; house sound and lighting.",
+      "capacitySource": "https://www.trinitybristol.org.uk/booking/spaces",
+      "capacityNote": "Main Hall 600 standing/200 seated; Fyfe Hall 300 standing, with seated capacity dependent on layout. Production pack is separate from artist booking.",
       "originalMusicEvidence": {
         "url": "https://go.crosstownconcerts.com/",
         "note": "Mother Vulture listed at Trinity Centre (2026-12-18).",
@@ -48814,7 +49002,14 @@
           "eventDate": "2026-12-18",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.trinitybristol.org.uk/booking/spaces",
+        "note": "Main Hall 600 standing/200 seated; Fyfe Hall 300 standing, with seated capacity dependent on layout. Production pack is separate from artist booking.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "bristol-zed-alley",
@@ -48857,7 +49052,13 @@
       },
       "capacity": 80,
       "capacitySource": "https://www.zedalleybristol.com/",
-      "capacityNote": "Operator's published capacity for the underground performance space."
+      "capacityNote": "Operator's published capacity for the underground performance space.",
+      "nationalBandResearch": {
+        "status": "operator-original-music-programme",
+        "url": "https://www.zedalleybristol.com/",
+        "note": "Operator names PUNKA and Wig In A Box collaborations. 80 is persons total; normal concert standing allocation and open artist intake unconfirmed.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "bromsgrove-stoke-prior-sports-and-country-club",
@@ -50279,6 +50480,12 @@
           "kind": "venue",
           "url": "https://www.theriffcorner.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theriffcorner.co.uk/events-1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Riff Corner Clevedon UK",
@@ -50297,6 +50504,12 @@
         "lng": -2.853349,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-programme",
+        "url": "https://www.theriffcorner.co.uk/events-1",
+        "note": "Clevedon operator lists live music/events at 17 Old Church Road; distinguish student showcases from regular original pop-punk booking, standing still unknown.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -55579,6 +55792,12 @@
           "kind": "venue",
           "url": "https://www.redbrickbuilding.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.redbrickbuilding.co.uk/hirespaces/event-space/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Red Brick Building Glastonbury UK",
@@ -55600,7 +55819,14 @@
       },
       "capacity": 350,
       "capacitySource": "https://www.redbrickbuilding.co.uk/hirespaces/event-space/",
-      "capacityNote": "Event Space: 350 standing-only, 80–100 theatre-style. Smaller hire rooms are separate."
+      "capacityNote": "Event Space 350 standing-only. Stage, PA and lighting included as described; smaller rooms and mixed setups are separate.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.redbrickbuilding.co.uk/hirespaces/event-space/",
+        "note": "Event Space 350 standing-only. Stage, PA and lighting included as described; smaller rooms and mixed setups are separate.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "glenrothes-the-ciswo-glenrothes",
@@ -74422,6 +74648,12 @@
           "kind": "venue",
           "url": "https://www.thealehousetaunton.pub/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thealehousetaunton.pub/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Ale House Taunton UK",
@@ -74439,6 +74671,12 @@
         "lng": -3.103233,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-weekend-live-music",
+        "url": "https://thealehousetaunton.pub/",
+        "note": "Friday/Saturday live acts advertised. No reliable original pop-punk booking criteria or standing capacity.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -74461,6 +74699,12 @@
           "kind": "venue",
           "url": "https://www.somerset.gov.uk/locations/vivary-park-taunton/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lcclive.co.uk/faqs/live-in-somerset",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Vivary Park Taunton UK",
@@ -74480,6 +74724,12 @@
         "lng": -3.102921,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "event-specific-outdoor-site",
+        "url": "https://www.lcclive.co.uk/faqs/live-in-somerset",
+        "note": "Organiser identifies event site; capacity and layouts vary by licence and show. Not a permanent indoor band venue.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -82874,6 +83124,17 @@
           "url": "https://evenitto.com/gb/en/organizers/gravy-train",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bristolbeacon.org/venue-specification/",
+          "initialAccess": "historical-source"
         }
       ],
       "ticketSearch": "Lantern Hall at Bristol Beacon Bristol UK",
@@ -82902,9 +83163,16 @@
         "note": "Los Bitchos listed at Lantern Hall at Bristol Beacon (2027-02-04).",
         "checkedOn": "2026-12-08"
       },
-      "capacity": 500,
-      "capacitySource": "https://bristolbeacon.org/venue-specification/",
-      "capacityNote": "Lantern Hall performance spec: 500 standing or 296 seated. Stage 8 m wide × 5 m deep, with house PA and lighting."
+      "capacity": 450,
+      "capacitySource": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
+      "capacityNote": "Operator standard hire lists 450 standing, 270 seated, 150 cabaret. Earlier 500 production context is not the standard hire allocation. Do not apply the main Beacon Hall figure.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
+        "note": "Operator standard hire lists 450 standing, 270 seated, 150 cabaret. Earlier 500 production context is not the standard hire allocation. Do not apply the main Beacon Hall figure.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "manchester-yes-pink-room",
@@ -85278,7 +85546,13 @@
       },
       "capacity": 175,
       "capacitySource": "https://www.monochromebristol.co.uk/page/venues-access",
-      "capacityNote": "Monochrome’s festival configuration at Days Road, Bristol. Not a general licensed limit or the London Moor Beer Vaults."
+      "capacityNote": "Monochrome’s festival configuration at Days Road, Bristol. Not a general licensed limit or the London Moor Beer Vaults.",
+      "nationalBandResearch": {
+        "status": "organiser-original-punk-bill",
+        "url": "https://www.headfirstbristol.co.uk/whats-on/moor-beer-co/sat-21-nov-burnt-tapes-wes-hoffman-and-friends-support-161442",
+        "note": "Dated original punk bill at Bristol taproom. Keep separate from London Beer Vaults; 175 festival layout is not a verified universal standing figure.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "manchester-retro-bar",
@@ -88436,7 +88710,13 @@
       ],
       "ticketSearch": "To The Moon Bristol UK",
       "verificationStatus": "research-lead",
-      "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification."
+      "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification.",
+      "nationalBandResearch": {
+        "status": "organiser-festival-room",
+        "url": "https://www.outertownfest.com/venues",
+        "note": "Organiser identifies Old Market bar in festival context. No standing configuration or regular independent booking route verified.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "bristol-wiper-and-true-old-market-taproom",
@@ -88458,6 +88738,12 @@
           "kind": "evidence",
           "url": "https://www.outertownfest.com/venues",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wiperandtrue.com/pages/private-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Wiper and True Old Market Taproom Bristol UK",
@@ -88465,7 +88751,13 @@
       "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification.",
       "capacity": 290,
       "capacitySource": "https://wiperandtrue.com/pages/private-hire",
-      "capacityNote": "Old Market Taproom indoor mixed seated/standing hire layout only. Outdoor space and specific gig layouts differ."
+      "capacityNote": "Old Market Taproom indoor mixed seated/standing hire layout only. Outdoor space and specific gig layouts differ.",
+      "nationalBandResearch": {
+        "status": "operator-hire-only",
+        "url": "https://wiperandtrue.com/pages/private-hire",
+        "note": "Old Market taproom is not Barrel Store. Private hire does not establish regular original-band submissions; mixed party figures not standing-only music capacity.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "torquay-the-attic",
