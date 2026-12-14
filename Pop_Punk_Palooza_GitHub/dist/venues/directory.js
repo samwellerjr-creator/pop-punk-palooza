@@ -62,7 +62,7 @@
     more.hidden=!origin||!left;more.disabled=routing;
     more.textContent=routing?'Calculating…':'Calculate '+Math.min(batchSize,left)+' more';
     routeCount.textContent=!origin?'':!candidates.length?'No mapped venues in these results.':
-      ready+' of '+candidates.length+' mapped matches have driving distances'+(ready?' (shortest drive first)':'')+'.';
+      ready+' of '+candidates.length+' mapped matches have driving distances'+(ready?' (calculated routes sorted shortest first)':'')+'.';
   }
   async function matrix(points,from,to,signal){
     const delay=Math.max(0,1100-(Date.now()-lastRequest));
@@ -194,13 +194,13 @@
     controller?.abort(); controller=null; routing=false; origin=null; distances.clear(); postcode.value=''; clear.hidden=true;
     distanceStatus.textContent='Distance sorting cleared.';refreshDistances();filterProfiles();
   }
-  const coordinates=fetch('/gigs/',{credentials:'same-origin'}).then(async response=>{
+  const coordinates=fetch('/venues/locations.json',{credentials:'same-origin'}).then(async response=>{
     if(!response.ok)throw Error('Venue locations unavailable');
-    const doc=new DOMParser().parseFromString(await response.text(),'text/html');
-    const data=JSON.parse(doc.querySelector('#venue-map-data')?.textContent||'[]');
+    const data=await response.json();
+    if(!Array.isArray(data))throw Error('Invalid venue locations');
     for(const x of data) {
       const path=sameSitePath(x.profile);
-      if(path&&Number.isFinite(x.lat)&&Number.isFinite(x.lng)&&Math.abs(x.lat)<=90&&Math.abs(x.lng)<=180) pinsByPath.set(path,x);
+      if(rowByPath.has(path)&&Number.isFinite(x.lat)&&Number.isFinite(x.lng)&&Math.abs(x.lat)<=90&&Math.abs(x.lng)<=180) pinsByPath.set(path,x);
     }
     return pinsByPath.size>0;
   }).catch(()=>false);
@@ -246,8 +246,24 @@
       : 'Enter road miles to see one-way and return costs.';
   }
   milesInput.addEventListener('input',tripCost);
-  form.addEventListener('input',filterProfiles);
+  let filterTimer;
+  function changeFilters() {
+    filterProfiles();
+    clearTimeout(filterTimer);
+    if(origin)filterTimer=setTimeout(()=>{
+      if(!origin)return;
+      if(routing){ controller?.abort();controller=null;routing=false; }
+      if(mapped().some(row=>!distances.has(row)))calculateRoutes();
+      else {
+        updateRouteCount();
+        if(!mapped().length)distanceStatus.textContent='No mapped venues match these filters.';
+        else if(mapped().some(row=>distances.get(row)))distanceStatus.textContent='Showing driving distances for the current filters.';
+        else distanceStatus.textContent='No driving route found for the mapped matches.';
+      }
+    },550);
+  }
+  form.addEventListener('input',changeFilters);
   form.addEventListener('submit',event=>event.preventDefault());
-  form.addEventListener('reset',()=>requestAnimationFrame(filterProfiles));
+  form.addEventListener('reset',()=>requestAnimationFrame(changeFilters));
   form.hidden=false;distanceForm.hidden=false;filterProfiles();tripCost();
 })();

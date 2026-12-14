@@ -1,5 +1,6 @@
 """Run after editing venue profiles or the venue database. Requires Python 3.10+."""
 import json
+import math
 import re
 from datetime import date
 from html import escape as esc, unescape
@@ -126,7 +127,7 @@ def save(path, title, description, content, script, lead=False):
     target.parent.mkdir(parents=True, exist_ok=True)
     back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
     directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=2">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
-    directory_version = '?v=road-2' if script == 'directory' else ''
+    directory_version = '?v=road-3' if script == 'directory' else ''
     script_tag = f'<script defer src="/venues/{script}.js{directory_version}"></script>' if script else ''
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
@@ -250,7 +251,7 @@ def build_page(key, info):
                    + f'<p>{sources}</p><p><a href="/venues/">Find other venues →</a></p>')
         save(paths[key], name + ' (closed)', info['overview'], content, '', True)
         return 'Unknown', []
-    capacity = info['layout'].format(n=f"{venue.get('capacity',0):,}")
+    capacity = info['layout'].format(n=f"{venue.get('capacity') or 0:,}")
     originals = 'Yes' if evidence(venue)=='Yes' or key in ('southampton-the-hobbit', 'basingstoke-the-forge') else 'Unknown'
     originals = info.get('originals',originals)
     facts = [('Original bands', originals), ('Covers bands', info.get('covers', 'Unknown')),
@@ -332,13 +333,28 @@ def build_page(key, info):
 
 def build_index():
     rows = []
+    pins = []
     genres = sorted({g for info in profiles.values() for g in info['genres']})
     for key, info in sorted(profiles.items(), key=lambda item: (item[1]['city'], venues[item[0]]['name'])):
         originals, promoters = build_page(key, info)
         if info.get('closed'):
             continue
         v = venues[key]
-        n = v.get('capacity',0)
+        n = v.get('capacity') or 0
+        loc = v.get('location') or {}
+        lat, lng = loc.get('lat'), loc.get('lng')
+        if (type(lat) in (int, float) and type(lng) in (int, float)
+                and math.isfinite(lat) and math.isfinite(lng)
+                and 49 <= lat <= 61.5 and -9 <= lng <= 2.5):
+            pins.append(dict(profile=paths[key], name=v['name'], area=info['city'],
+                             lat=round(lat, 6), lng=round(lng, 6), capacity=n,
+                             capacityStatus=v.get('capacityStatus', ''),
+                             capacityNote=v.get('capacityNote', ''),
+                             capacitySource=v.get('capacitySource', ''),
+                             approximate=bool(loc.get('approximate') or
+                                              'postcode' in str(loc.get('source', '')).lower()),
+                             directions='https://www.google.com/maps/dir/?' + urlencode({
+                                 'api': 1, 'destination': f'{lat:.6f},{lng:.6f}', 'travelmode': 'driving'})))
         size = 'Unknown' if info.get('uncertain') else next(label for maximum, label in [(100,'Up to 100'),(200,'101–200'),(500,'201–500'),(100000,'501+')] if n <= maximum)
         policy = ['Originals'] if originals == 'Yes' or info.get('songwriters') else []
         if info.get('covers') == 'Tribute acts confirmed':
@@ -364,6 +380,10 @@ def build_index():
             subtitle += ' · Directory tags'
         rows.append(f'''<a class="result" href="{paths[key]}" data-nation="{esc(v['nation'])}" data-search="{esc(search)}" data-genre="{esc('|'.join(info['genres']))}" data-size="{size}" data-policy="{'|'.join(policy)}">
 <div><strong>{esc(v['name'])}</strong><span>{esc(subtitle)}</span><span>{esc(info['layout'].format(n=f'{n:,}'))}</span></div><b aria-hidden="true">↗</b></a>''')
+    # The venue directory owns its pins; the gig calendar can change independently.
+    (DIST / 'venues').mkdir(parents=True, exist_ok=True)
+    (DIST / 'venues/locations.json').write_text(
+        json.dumps(pins, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
     def select(name, label, values):
         options = ''.join(f'<option>{esc(value)}</option>' for value in values)
         return f'<label>{label}<select name="{name}"><option value="">All</option>{options}</select></label>'
@@ -383,7 +403,7 @@ def build_index():
     <button class="directory-primary" type="submit">Calculate driving distances</button>
     <button id="clear-venue-distance" type="button" hidden>Clear postcode</button>
   </form>
-  <p id="venue-postcode-help">Road routes are calculated in groups of 20 for the current filters. The closest venues by location are checked first. Calculated results are sorted by one-way road miles. Fuel estimates are 40p a mile, excluding parking, tolls and ferry fares.</p>
+  <p id="venue-postcode-help">The first 20 driving routes are calculated for your filters, starting with nearby venues. Results with a route are sorted by one-way road miles. Use Calculate more to add routes. Return-trip costs use 40p per road mile, excluding parking, tolls and ferry fares.</p>
   <p>On submit, <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> looks up the postcode. Your browser sends the resulting coordinates to the <a href="https://routing.openstreetmap.de/about.html" target="_blank" rel="noopener noreferrer">FOSSGIS driving service (OSRM)</a>, which logs route requests. PPP doesn’t save your postcode. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap">Fix the map</a>.</p>
   <p id="venue-distance-status" role="status"></p>
   <details id="venue-fuel" class="directory-fuel">
