@@ -41047,6 +41047,12 @@
           "url": "https://www.voodoobelfast.com/venue",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.voodoobelfast.com/bookings",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Voodoo Belfast Belfast UK",
@@ -41116,7 +41122,37 @@
           "note": "Both names refer to the Fountain Street venue; keep the technical page and existing pin.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.voodoobelfast.com/bookings",
+        "status": "operator-show-enquiry",
+        "note": "Official form invites enquiries to put on shows or hire the venue. The separate Fair Play 200 figure is not expressly standing; no open support offer confirmed.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "show-enquiry",
+          "url": "https://www.voodoobelfast.com/bookings",
+          "conditions": "Official form invites enquiries to put on shows or hire the venue. The separate Fair Play 200 figure is not expressly standing; no open support offer confirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.voodoobelfast.com/bookings",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-oh-yeah-music-centre",
@@ -41147,15 +41183,21 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ohyeahbelfast.com/mainvenue/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Oh Yeah Music Centre Belfast UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Oh%20Yeah%20Music%20Centre%20Belfast%20UK%20live%20music%20upcoming%20events",
-      "capacity": 300,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacity": 290,
+      "capacitySource": "https://www.ohyeahbelfast.com/mainvenue/",
+      "capacityNote": "Operator gives 290 standing for the main space. Use this layout-specific limit rather than the older 300 figure; hire is separate from a slot on a bill.",
       "county": "Antrim",
       "nation": "Northern Ireland",
       "postcode": "BT1 2LG",
@@ -41186,7 +41228,52 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.ohyeahbelfast.com/mainvenue/",
+        "status": "operator-standing",
+        "note": "Operator gives 290 standing for the main space. Use this layout-specific limit rather than the older 300 figure; hire is separate from a slot on a bill.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 300,
+          "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+          "supersededOn": "2026-12-14"
+        }
+      ],
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.ohyeahbelfast.com/mainvenue/",
+        "status": "confirmed-standing",
+        "note": "Operator gives 290 standing for the main space. Use this layout-specific limit rather than the older 300 figure; hire is separate from a slot on a bill.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.ohyeahbelfast.com/mainvenue/",
+          "conditions": "Operator gives 290 standing for the main space. Use this layout-specific limit rather than the older 300 figure; hire is separate from a slot on a bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ohyeahbelfast.com/mainvenue/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-the-black-box",
@@ -41223,6 +41310,12 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blackboxbelfast.com/venue-hire/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Black Box Belfast UK",
@@ -41230,8 +41323,8 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Black%20Box%20Belfast%20UK%20live%20music%20upcoming%20events",
       "capacity": 240,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.blackboxbelfast.com/venue-hire/",
+      "capacityNote": "Operator confirms 240 standing for the main live room, distinct from the Green Room and seated layouts. Use the published hire route for self-promoted shows.",
       "county": "Antrim",
       "nation": "Northern Ireland",
       "postcode": "BT1 2LA",
@@ -41279,7 +41372,52 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.blackboxbelfast.com/venue-hire/",
+        "status": "operator-standing",
+        "note": "Operator confirms 240 standing for the main live room, distinct from the Green Room and seated layouts. Use the published hire route for self-promoted shows.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 240,
+          "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+          "supersededOn": "2026-12-14"
+        }
+      ],
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.blackboxbelfast.com/venue-hire/",
+        "status": "confirmed-standing",
+        "note": "Operator confirms 240 standing for the main live room, distinct from the Green Room and seated layouts. Use the published hire route for self-promoted shows.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.blackboxbelfast.com/venue-hire/",
+          "conditions": "Operator confirms 240 standing for the main live room, distinct from the Green Room and seated layouts. Use the published hire route for self-promoted shows."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.blackboxbelfast.com/venue-hire/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-the-deer-s-head-music-hall",
@@ -41292,6 +41430,12 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-deer-s-head-music-hall",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Deer's Head Music Hall Belfast UK",
@@ -41309,7 +41453,37 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-deer-s-head-music-hall",
+        "status": "conditional-headline-enquiry",
+        "note": "Venue's Fair Play profile invites bands to propose their own headline shows and describes work with promoters. Upstairs has no lift. Do not treat this as open support placement or 200 as explicitly standing.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "headline-show-enquiry",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-deer-s-head-music-hall",
+          "conditions": "Venue's Fair Play profile invites bands to propose their own headline shows and describes work with promoters. Upstairs has no lift. Do not treat this as open support placement or 200 as explicitly standing."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-deer-s-head-music-hall",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-the-pavilion-bar",
@@ -41340,6 +41514,12 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://pavilionbelfast.com/venue/the-pavilion/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Pavilion Bar Belfast UK",
@@ -41384,7 +41564,13 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://pavilionbelfast.com/venue/the-pavilion/",
+        "status": "operator-site-identity",
+        "note": "Operator programme distinguishes the wider Pavilion pub from Big House events. Existing 160 is not confirmed here as the standing figure for a specific live room.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-ulster-sports-club",
@@ -41415,6 +41601,12 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ulstersportsclub.com/pages/booking",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Ulster Sports Club Belfast UK",
@@ -41462,7 +41654,37 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.ulstersportsclub.com/pages/booking",
+        "status": "operator-room-identity",
+        "note": "Operator lists multiple bookable spaces, including Committee Room. Do not treat the older 595 multi-space reference as the standing cap for the room hosting a specific gig.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.ulstersportsclub.com/pages/booking",
+          "conditions": "Operator lists multiple bookable spaces, including Committee Room. Do not treat the older 595 multi-space reference as the standing cap for the room hosting a specific gig."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ulstersportsclub.com/pages/booking",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-mandela-hall",
@@ -41505,6 +41727,12 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mandelahall.com/levels",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Mandela Hall Belfast UK",
@@ -41565,7 +41793,37 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.mandelahall.com/levels",
+        "status": "conditional-local-showcase",
+        "note": "LEVELS provides a dedicated expression of interest for local and unsigned artists. Scope is the showcase series, not all venue bookings or touring-band eligibility.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "local-showcase-application",
+          "url": "https://www.mandelahall.com/levels",
+          "conditions": "LEVELS provides a dedicated expression of interest for local and unsigned artists. Scope is the showcase series, not all venue bookings or touring-band eligibility."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.mandelahall.com/levels",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-the-limelight",
@@ -41644,6 +41902,12 @@
           "kind": "venue",
           "url": "https://www.thebelfastempire.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebelfastempire.com/booklets/Empire-Tech-Spec.pdf#page=3",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Empire Music Hall Belfast UK",
@@ -41665,7 +41929,13 @@
       "sourceVerification": "unverified",
       "capacity": 500,
       "capacitySource": "https://www.thebelfastempire.com/booklets/Empire-Tech-Spec.pdf",
-      "capacityNote": "Venue technical specification lists maximum 500, recommended 480 plus guests, and full cabaret 300. Stage 5.70 m front width, 5.30 m rear width and 5.40 m deep at centre. Confirm current show allocation and stage layout separately."
+      "capacityNote": "Venue technical specification lists maximum 500, recommended 480 plus guests, and full cabaret 300. Stage 5.70 m front width, 5.30 m rear width and 5.40 m deep at centre. Confirm current show allocation and stage layout separately.",
+      "nationalBandResearch": {
+        "url": "https://www.thebelfastempire.com/booklets/Empire-Tech-Spec.pdf#page=3",
+        "status": "operator-capacity-context",
+        "note": "Tech pack gives 500 maximum, 480 plus guests as recommended and 300 full cabaret. None is described as a pure standing ticket allocation. Preserve the known configurations separately.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-the-sunflower-public-house",
@@ -41684,6 +41954,12 @@
           "url": "https://musicconnections.com/gig-promoters/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sunflowerbelfast.com/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Sunflower Public House Belfast UK",
@@ -41709,6 +41985,12 @@
         "url": "https://musicconnections.com/gig-promoters/",
         "note": "Independent shows.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://sunflowerbelfast.com/",
+        "status": "operator-programme",
+        "note": "Operator distinguishes the bar’s regular live music from events in the upstairs venue. The calendar is a discovery source, not proof of an open band route or room standing limit.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -41752,6 +42034,12 @@
           "url": "https://courthousebangor.com/event/protex-2/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://courthousebangor.com/venue-info/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Court House Bangor (Northern Ireland) UK",
@@ -41792,6 +42080,12 @@
         "url": "https://courthousebangor.com/event/protex-2/",
         "note": "Operator lists original Belfast punk band in the Drawing Room; mixed seating and standing.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://courthousebangor.com/venue-info/",
+        "status": "operator-layout-context",
+        "note": "Operator explains seated, standing and mixed shows. The existing 200 is not reclassified as standing because the venue information does not tie it to one layout.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -41835,6 +42129,12 @@
           "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/north-coast-noise%3A-live-in-derry/1035271",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://shortcut.nervecentre.org/about",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Nerve Centre Derry UK",
@@ -41876,6 +42176,12 @@
         "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/north-coast-noise%3A-live-in-derry/1035271",
         "note": "Council explicitly describes a standing showcase of new original music; past event.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://shortcut.nervecentre.org/about",
+        "status": "operator-address-context",
+        "note": "Operator project site corroborates the Magazine Street address. Its education programme does not confirm current live booking intake or strengthen the standing estimate.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -41933,6 +42239,36 @@
         "url": "https://www.newgatearts.com/events/cherym-one-last-show",
         "note": "Historical original pop-punk homecoming, listed as all standing.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.newgatearts.com/facilities",
+        "status": "operator-room-hire",
+        "note": "Official facilities page identifies the Black Box Theatre as the hireable performance room. Distinguish from the other spaces and from an offer to book an artist.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.newgatearts.com/facilities",
+          "conditions": "Official facilities page identifies the Black Box Theatre as the hireable performance room. Distinguish from the other spaces and from an offer to book an artist."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.newgatearts.com/facilities",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -41952,6 +42288,12 @@
           "kind": "evidence",
           "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/flyte/1114201",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.com/o/45867237793",
+          "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
         }
       ],
@@ -41978,6 +42320,12 @@
         "url": "https://www.derrystrabane.com/what-s-on/events-%28sv%29/flyte/1114201",
         "note": "Council lists original indie-folk tour stop at Sandino’s.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.eventbrite.com/o/45867237793",
+        "status": "promoter-original-band-evidence",
+        "note": "Mutiny PR's own Eventbrite profile documents the November 2026 ARCHIVES bill at Sandino’s. Historical promoter and room programming evidence, not proof of current open band enquiries.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -43658,6 +44006,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.customhousesquare.com/information.php",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Custom House Square Belfast Belfast UK",
@@ -43674,6 +44028,12 @@
         "lng": -5.923669,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.customhousesquare.com/information.php",
+        "status": "organiser-site-identity",
+        "note": "Festival organiser confirms the outdoor Custom House Square site and event information. Do not infer a fixed indoor room capacity or ongoing artist submissions.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -43731,7 +44091,13 @@
       "capacity": 50,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/belfast/the-american-bar",
-      "capacityNote": "Unconfirmed standing estimate for the upstairs music room. The Musicians’ Union and a former manager’s UK Live Music Census interview support a 50-person room; neither specifies a current standing layout. Not the whole pub."
+      "capacityNote": "Unconfirmed standing estimate for the upstairs music room. The Musicians’ Union and a former manager’s UK Live Music Census interview support a 50-person room; neither specifies a current standing layout. Not the whole pub.",
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-american-bar",
+        "status": "venue-stated-programming",
+        "note": "Fair Play profile describes the upstairs room as predominantly folk, rock, traditional music, blues and jazz; access is by stairs. Programming and limited space do not confirm a pop-punk band route.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "belfast-the-deers-head",
@@ -43798,6 +44164,12 @@
           "kind": "venue",
           "url": "https://dukeofyorkbelfast.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dukeofyorkbelfast.com/venues/duke-of-york/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Duke of York Belfast UK",
@@ -43816,6 +44188,12 @@
         "lng": -5.9274,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://dukeofyorkbelfast.com/venues/duke-of-york/",
+        "status": "operator-identity",
+        "note": "Operator distinguishes the Commercial Court pub from sister venues, including Harp Bar. Do not borrow the Harp Bar programme or conclude a pop-punk intake from pub music.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -43850,6 +44228,12 @@
           "url": "https://www.ticketmaster.ie/super-furry-animals-05-06-2027/event/380065788E060E65",
           "checkedOn": "2026-12-11",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.shine.net/live-gigs",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Telegraph Building Belfast UK",
@@ -43872,6 +44256,12 @@
         "url": "https://www.ticketmaster.ie/super-furry-animals-05-06-2027/event/380065788E060E65",
         "note": "Super Furry Animals listed at The Telegraph Building on 5 June 2027.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.shine.net/live-gigs",
+        "status": "promoter-calendar",
+        "note": "Shine's live listings include bills at The Telegraph Building. Use individual show links for discovery rather than treating the entire Shine roster as venue-specific or inferring open applications.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -43900,6 +44290,12 @@
           "url": "https://moshradar.com/gigs/belfast/genre/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.qub.ac.uk/sites/my-queens/one-elmwood/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Union Bar Belfast Belfast UK",
@@ -43933,6 +44329,12 @@
         "url": "https://moshradar.com/gigs/belfast/genre/punk/",
         "note": "Mucker EP launch listed at The Union Bar Belfast (2027-02-20).",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.qub.ac.uk/sites/my-queens/one-elmwood/",
+        "status": "operator-site-identity",
+        "note": "Queen's locates Union Bar and Mandela Hall as separate spaces at One Elmwood. Do not reuse Mandela Hall’s capacity or showcase terms for the Union Bar.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -43967,6 +44369,12 @@
           "url": "https://www.ulsterhall.co.uk/what-s-on/florence-road/",
           "checkedOn": "2026-12-11",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ulsterhall.co.uk/visit/house-guidelines/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Ulster Hall Belfast Belfast UK",
@@ -43988,6 +44396,12 @@
         "url": "https://www.ulsterhall.co.uk/what-s-on/florence-road/",
         "note": "Operator lists original indie-rock band Florence Road on 14 December 2026; standing area offered, no figure supplied.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.ulsterhall.co.uk/visit/house-guidelines/",
+        "status": "operator-layout-context",
+        "note": "Hall's operator documents standing areas for relevant shows. Different reported figures need configuration-specific operator confirmation before adding a capacity.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -64121,6 +64535,12 @@
           "url": "https://www.bellinisnewry.com/contact-us/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bellinisnewry.com/events/",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Bellini's Newry UK",
@@ -64143,7 +64563,13 @@
       "capacity": 500,
       "capacitySource": "https://gigxchange.app/gigs/venues/newry/bellinis",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate. Specialist estimates 500 standing; operator confirms the active address but no room-specific number was found. Do not assume it applies to the cafe/bar layout."
+      "capacityNote": "Unconfirmed standing estimate. Specialist estimates 500 standing; operator confirms the active address but no room-specific number was found. Do not assume it applies to the cafe/bar layout.",
+      "nationalBandResearch": {
+        "url": "https://www.bellinisnewry.com/events/",
+        "status": "operator-programme",
+        "note": "Current programme emphasises entertainment and tribute bills. This does not independently establish a policy of booking original pop-punk bands or a stronger standing figure.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "newton-abbot-forde-hall-social-club",
@@ -80788,6 +81214,12 @@
           "url": "https://www.ticketmaster.ie/south-arcade-belfast-07-02-2027/event/380064C3B330266A",
           "checkedOn": "2026-12-11",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.limelightbelfast.com/venues",
+          "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Limelight 1 Belfast UK",
@@ -80818,7 +81250,13 @@
           "note": "South Arcade posted for Limelight 1 on 7 February 2027; do not attribute this bill to Limelight 2.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.limelightbelfast.com/venues",
+        "status": "operator-room-identity",
+        "note": "Operator identifies Limelight 1 as one room in the complex. Do not map the whole building or Limelight 2 onto it, or upgrade the provisional 750 without a layout-specific operator figure.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "newry-nan-rice-s",
