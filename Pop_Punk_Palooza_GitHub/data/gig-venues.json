@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -36334,6 +36334,12 @@
           "url": "https://oldcinemalaunderette.uk/venue",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldcinemalaunderette.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Old Cinema Launderette Durham UK",
@@ -36379,6 +36385,12 @@
           "url": "https://theforumonline.co.uk/facilities",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theforumonline.co.uk/facilities/live-performance-hall",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Forum Music Centre Darlington UK",
@@ -36472,6 +36484,12 @@
           "url": "https://georgiantheatre.co.uk/promoters/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://georgiantheatre.co.uk/about-the-venue/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Georgian Theatre Stockton-on-Tees UK",
@@ -36565,6 +36583,12 @@
           "url": "https://www.kustockton.co.uk/events/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kustockton.co.uk/accessibility/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "KU Stockton-on-Tees UK",
@@ -36624,6 +36648,12 @@
           "url": "https://www.thestudiohartlepool.co.uk/about",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thestudiohartlepool.co.uk/venue-hire",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Studio Hartlepool UK",
@@ -36647,7 +36677,31 @@
       "capacity": 200,
       "capacitySource": "https://www.thestudiohartlepool.co.uk/about",
       "capacityNote": "Operator confirms 200 standing for its performance venue, separate from rehearsal and recording rooms.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.thestudiohartlepool.co.uk/venue-hire",
+          "kind": "private-hire",
+          "conditions": "Operator invites independent artist-promoters to discuss flat-rate or split terms for their own event; not placement onto an existing bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thestudiohartlepool.co.uk/venue-hire",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "newcastle-upon-tyne-little-buildings",
@@ -36815,6 +36869,12 @@
           "url": "https://www.thegrovenewcastle.co.uk/private-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegrovenewcastle.co.uk/wp-content/uploads/2025/10/grove-rate-card-2025-textured.pdf#page=1",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Grove Newcastle upon Tyne UK",
@@ -37062,6 +37122,12 @@
           "url": "https://www.convictionrecs.com/product/restrainingorder",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thelubberfiend.co.uk/venue",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Lubber Fiend Newcastle upon Tyne UK",
@@ -37088,6 +37154,30 @@
         "url": "https://www.convictionrecs.com/product/restrainingorder",
         "note": "Conviction Records’ ticket page documents Restraining Order with supports at the room on 1 Dec 2026. Evidence of hardcore programming, not a universal artist-submission route.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.thelubberfiend.co.uk/venue",
+          "kind": "booking-enquiry",
+          "conditions": "Use the dedicated venue booking contact; unsolicited artist policy not stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thelubberfiend.co.uk/venue",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -37159,6 +37249,12 @@
           "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thinktankncl.co.uk/hire-us/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Think Tank Underground Newcastle upon Tyne UK",
@@ -37207,6 +37303,12 @@
           "url": "https://www.nxnewcastle.com/faqs/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/nx-newcastle",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "NX Newcastle Newcastle upon Tyne UK",
@@ -37348,6 +37450,12 @@
           "url": "https://www.independentsunderland.com/events/live-gigs/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.independentsunderland.com/about/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Independent Sunderland UK",
@@ -37498,6 +37606,12 @@
           "url": "https://www.thefirestation.org.uk/concert-and-cultural-hire-ntvf",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thefirestation.org.uk/cms_files/File/Senior%20Technician%20%26%20Venue%20Technician%20Recruitment%20Pack%20October%202025.pdf#page=2",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Fire Station Sunderland UK",
@@ -52239,6 +52353,12 @@
           "url": "https://galadurham.co.uk/wp-content/uploads/2019/10/TechnicalSpec.pdf#page=2",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://galadurham.co.uk/contactus/hire-gala-durham/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Gala Durham Durham UK",
@@ -54573,6 +54693,12 @@
           "kind": "venue",
           "url": "https://theglasshouseicm.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theglasshouseicm.org/about-us/welcome/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Glasshouse International Centre for Music Gateshead UK",
@@ -73791,6 +73917,12 @@
           "url": "https://www.stocktonglobe.co.uk/about",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.atgentertainment.com/aka_venues/stockton-globe/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Stockton Globe Stockton-on-Tees UK",
@@ -75509,6 +75641,12 @@
           "kind": "venue",
           "url": "https://www.playhousewhitleybay.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.playhousewhitleybay.co.uk/venue-information/faqs/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Playhouse Whitley Bay Whitley Bay UK",
@@ -82218,6 +82356,12 @@
           "url": "https://thewitham.org.uk/event/about-the-humans-album-launch-event/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thewitham.org.uk/room/music-hall/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Witham Barnard Castle UK",
@@ -83933,6 +84077,12 @@
           "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.countrymusic.co.uk/locations/anarchy-brew-co-newcastle/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Anarchy Brew Co Newcastle upon Tyne UK",
@@ -83952,6 +84102,16 @@
         "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
         "note": "The Skints listed at Anarchy Brew Co (2027-02-14).",
         "checkedOn": "2026-12-08"
+      },
+      "capacity": 500,
+      "capacitySource": "https://www.countrymusic.co.uk/locations/anarchy-brew-co-newcastle/",
+      "capacityNote": "Unconfirmed standing estimate: 500 for the main event venue, with 250 seated listed separately. The operator's promoter brochure gives 500 total but doesn't label the layout; the separate taproom description should not be substituted.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityReview": {
+        "url": "https://www.countrymusic.co.uk/locations/anarchy-brew-co-newcastle/",
+        "checkedOn": "2026-12-14",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Unconfirmed standing estimate: 500 for the main event venue, with 250 seated listed separately. The operator's promoter brochure gives 500 total but doesn't label the layout; the separate taproom description should not be substituted."
       }
     },
     {
@@ -84049,6 +84209,12 @@
           "url": "https://gigspot.co.uk/tyne-wear/newcastle/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2cityhallnewcastle/faqs",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "O2 City Hall Newcastle Newcastle upon Tyne UK",
@@ -84181,6 +84347,12 @@
           "url": "https://evenitto.com/gb/en/organizers/wandering-oak",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecommonroom.org.uk/venue-hire/cultural-events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Common Room Of The Great North Newcastle upon Tyne UK",
@@ -84217,6 +84389,12 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Gosforth Civic Theatre Newcastle upon Tyne UK",
@@ -84243,7 +84421,38 @@
       ],
       "capacity": 325,
       "capacitySource": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
-      "capacityNote": "Production hire lists 325 standing including comps; visitor FAQ describes up to 300 standing publicly. Confirm configuration for a specific show."
+      "capacityNote": "Theatre hire specifies 325 standing including comps; public visitor material quotes up to 300. Operator welcomes hire and considers co-promotions or buying the right show; availability and actual sellable count vary.",
+      "capacityStatus": "operator-confirmed-standing",
+      "capacityReview": {
+        "url": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
+        "checkedOn": "2026-12-14",
+        "status": "operator-confirmed-standing",
+        "note": "Theatre hire specifies 325 standing including comps; public visitor material quotes up to 300. Operator welcomes hire and considers co-promotions or buying the right show; availability and actual sellable count vary."
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
+          "kind": "booking-enquiry",
+          "conditions": "Venue encourages hire, with selected co-promotions or purchased shows considered. This does not guarantee acceptance."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "newcastle-upon-tyne-star-and-shadow-cinema",
@@ -85313,6 +85522,12 @@
           "url": "https://www.eventim.co.uk/artist/the-bar-stool-preachers/?affiliate=TLR",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.venuescanner.com/gb/venues/newcastle/book/digital/main-room",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Digital Newcastle upon Tyne UK",
@@ -85345,6 +85560,16 @@
         "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
         "note": "Slackrr listed in tour history at this venue (2026-07-16); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "capacity": 1200,
+      "capacitySource": "https://www.venuescanner.com/gb/venues/newcastle/book/digital/main-room",
+      "capacityNote": "Unconfirmed standing estimate: hire listing quotes 1,200 for the main room. The separately quoted 2,100 is spread across four rooms. Confirm current saleable allocation and access with the operator.",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityReview": {
+        "url": "https://www.venuescanner.com/gb/venues/newcastle/book/digital/main-room",
+        "checkedOn": "2026-12-14",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Unconfirmed standing estimate: hire listing quotes 1,200 for the main room. The separately quoted 2,100 is spread across four rooms. Confirm current saleable allocation and access with the operator."
       }
     },
     {
@@ -85934,6 +86159,12 @@
           "url": "https://www.ganon.co.uk/wp-content/uploads/2026/01/gan-on-final-version.pdf#page=24",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.independentsunderland.com/event/waves/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Ship Isis Sunderland UK",
@@ -87447,6 +87678,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/white-room-events/the-bluetones-acoustic-at-the-white-room-music-cafe-ivw27/e-olqmjk",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "White Room Music Cafe Stanley UK",
@@ -88347,6 +88584,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/salt-market-social",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Salt Market Social North Tyneside UK",
@@ -88358,7 +88601,34 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "indie",
+          "punk",
+          "electronic",
+          "soul"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/salt-market-social",
+          "kind": "artist-enquiry",
+          "conditions": "Supply music and live videos. Local and touring support can be considered; for local headlines they look for an audience of 100 or more."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/salt-market-social",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        },
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "shipley-the-live-room",
