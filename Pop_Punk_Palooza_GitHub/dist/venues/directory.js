@@ -21,6 +21,7 @@
   const rowPosition = new Map(rows.map((row,i)=>[row,i]));
   const pinsByPath = new Map(), distances = new Map(), markers = new Map();
   const more=document.querySelector('#venue-more-routes'), routeCount=document.querySelector('#venue-route-count');
+  const resultsTitle=document.querySelector('#venue-results-title'), sortedJump=document.querySelector('#venue-sorted-jump');
   let visibleRows=new Set(), lastRequest=0, routing=false;
   const pathFor=row=>new URL(row.href).pathname;
   const batchSize=20;
@@ -61,6 +62,8 @@
     const ready=candidates.filter(row=>distances.get(row)).length;
     more.hidden=!origin||!left;more.disabled=routing;
     more.textContent=routing?'Calculating…':'Calculate '+Math.min(batchSize,left)+' more';
+    if(resultsTitle)resultsTitle.textContent=ready?'Nearest venues by road':'Venue results';
+    if(sortedJump)sortedJump.hidden=!ready;
     routeCount.textContent=!origin?'':!candidates.length?'No mapped venues in these results.':
       ready+' of '+candidates.length+' mapped matches have driving distances'+(ready?' (calculated routes sorted shortest first)':'')+'.';
   }
@@ -79,7 +82,7 @@
     if(data.code!=='Ok'||!Array.isArray(data.distances))throw Error('Missing road distances');
     return data.distances;
   }
-  async function calculateRoutes(){
+  async function calculateRoutes(reveal=false){
     if(!origin||routing)return;
     // Geographic proximity only queues candidates; all displayed distances and sorting use road results.
     const batch=mapped().filter(row=>!distances.has(row))
@@ -99,11 +102,17 @@
         distances.set(row,Number.isFinite(a)&&Number.isFinite(b)&&a>=0&&b>=0?{out:a/1609.344,back:b/1609.344}:null);
       });
       refreshDistances();
-      distanceStatus.textContent=batch.some(x=>distances.get(x.row))
-        ?'Driving routes added. Fuel estimates use 40p per road mile.'
-        :'No driving route found for this batch.';
+      const ready=mapped().filter(row=>distances.get(row)).length;
+      distanceStatus.textContent=ready
+        ? ready+' routes ready. Shortest drives are at the top.'
+        :'No driving route found for this batch. Try a nearby postcode or different filters.';
+      updateRouteCount();
+      if(reveal&&ready&&resultsTitle) {
+        resultsTitle.focus({preventScroll:true});
+        resultsTitle.scrollIntoView({block:'start'});
+      }
     } catch {
-      if(controller===active)distanceStatus.textContent='The road routing service didn’t respond. Try Calculate more again.';
+      if(controller===active)distanceStatus.textContent='The road routing service didn’t respond. Try Find nearest venues again.';
     } finally {
       clearTimeout(timeout);
       if(controller===active){controller=null;routing=false;updateRouteCount();}
@@ -232,12 +241,12 @@
       origin={lat:result.latitude,lng:result.longitude};
       refreshDistances();filterProfiles();
       clearTimeout(timeout);controller=null;
-      await calculateRoutes();
+      await calculateRoutes(true);
     } catch {
       if(controller===active)distanceStatus.textContent='Postcode lookup is temporarily unavailable. You can still use the venue filters and mileage calculator.';
     } finally {clearTimeout(timeout);if(controller===active)controller=null;}
   });
-  more.addEventListener('click',calculateRoutes);
+  more.addEventListener('click',()=>calculateRoutes(false));
   clear.addEventListener('click',clearDistance);
   function tripCost() {
     const miles=milesInput.valueAsNumber;

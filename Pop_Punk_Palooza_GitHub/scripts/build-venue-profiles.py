@@ -127,7 +127,7 @@ def save(path, title, description, content, script, lead=False):
     target.parent.mkdir(parents=True, exist_ok=True)
     back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
     directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=2">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
-    directory_version = '?v=road-3' if script == 'directory' else ''
+    directory_version = '?v=road-4' if script == 'directory' else ''
     script_tag = f'<script defer src="/venues/{script}.js{directory_version}"></script>' if script else ''
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
@@ -400,12 +400,13 @@ def build_index():
   <h2 id="directory-distance-title">Find venues near you</h2>
   <form id="venue-distance-form" class="directory-inline" hidden>
     <label for="venue-postcode">UK postcode<input id="venue-postcode" type="text" maxlength="10" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="e.g. SO14 7LP" aria-describedby="venue-postcode-help"></label>
-    <button class="directory-primary" type="submit">Calculate driving distances</button>
+    <button class="directory-primary" type="submit">Find nearest venues</button>
     <button id="clear-venue-distance" type="button" hidden>Clear postcode</button>
   </form>
   <p id="venue-postcode-help">The first 20 driving routes are calculated for your filters, starting with nearby venues. Results with a route are sorted by one-way road miles. Use Calculate more to add routes. Return-trip costs use 40p per road mile, excluding parking, tolls and ferry fares.</p>
   <p>On submit, <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> looks up the postcode. Your browser sends the resulting coordinates to the <a href="https://routing.openstreetmap.de/about.html" target="_blank" rel="noopener noreferrer">FOSSGIS driving service (OSRM)</a>, which logs route requests. PPP doesn’t save your postcode. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap">Fix the map</a>.</p>
   <p id="venue-distance-status" role="status"></p>
+  <p id="venue-sorted-jump" hidden><a href="#venue-results-title">See nearest venues ↓</a></p>
   <details id="venue-fuel" class="directory-fuel">
     <summary>Fuel cost calculator · 40p a mile</summary>
     <p>Enter one-way <strong>road miles</strong> from your route planner. This manual calculator assumes the same mileage both ways. This is a mileage estimate at 40p per mile, not a fuel receipt or a tax claim. Parking and tolls aren’t included.</p>
@@ -425,6 +426,7 @@ def build_index():
 {select('policy','Show me',['South Coast','Originals','Named promoter','Tributes','House PA','Research leads'])}
 <div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
 </form>
+<h2 id="venue-results-title" tabindex="-1">Venue results</h2>
 <div class="directory-route-controls">
   <p id="venue-route-count" aria-live="polite"></p>
   <button id="venue-more-routes" type="button" hidden>Calculate more driving routes</button>
