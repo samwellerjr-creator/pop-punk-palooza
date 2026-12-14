@@ -1,5 +1,5 @@
 {
-  "version": 62,
+  "version": 63,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -34418,6 +34418,12 @@
           "url": "https://theferret.live/listings/thursday-live-the-sprats",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "booking",
+          "url": "https://theferret.live/contact",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Ferret Preston UK",
@@ -34466,6 +34472,37 @@
         "url": "https://theferret.live/listings/thursday-live-the-sprats",
         "note": "Dated original-band listing: LEON (2026-12-03).",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "url": "https://theferret.live/contact",
+        "status": "operator-band-application",
+        "note": "Venue explicitly invites bands to apply through its form and says it may pass submissions to the appropriate promoter. No response or booking guaranteed.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "checkedOn": "2026-12-14",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Apply to play at The Ferret",
+          "url": "https://theferret.live/contact",
+          "conditions": "Venue explicitly invites bands to apply through its form and says it may pass submissions to the appropriate promoter. No response or booking guaranteed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theferret.live/contact",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        }
       }
     },
     {
@@ -34486,6 +34523,12 @@
           "url": "https://www.skiddle.com/whats-on/Preston/The-Continental/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "booking",
+          "url": "https://newcontinental.net/hire/artshire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Continental Preston UK",
@@ -34506,7 +34549,38 @@
       "capacity": 200,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://www.skiddle.com/whats-on/Preston/The-Continental/",
-      "capacityNote": "Unconfirmed standing estimate. Seller identifies 200 standing in the dedicated events space, corroborated by the live venue directory. Operator confirms standing shows but does not publish a number."
+      "capacityNote": "Unconfirmed standing estimate. Seller identifies 200 standing in the dedicated events space, corroborated by the live venue directory. Operator confirms standing shows but does not publish a number.",
+      "nationalBandResearch": {
+        "url": "https://newcontinental.net/hire/artshire",
+        "status": "operator-promoter-hire",
+        "note": "Venue invites local artists and music promoters to propose low-cost Arts Space hire, considered individually. This is not a support offer or confirmed standing capacity.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-14",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "label": "Arts Space hire",
+          "url": "https://newcontinental.net/hire/artshire",
+          "conditions": "Venue invites local artists and music promoters to propose low-cost Arts Space hire, considered individually. This is not a support offer or confirmed standing capacity."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://newcontinental.net/hire/artshire",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        }
+      }
     },
     {
       "id": "blackpool-the-waterloo-music-bar",
@@ -34583,7 +34657,13 @@
       "capacity": 300,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://www.waterloomusicbar.com/infomation-for-bands-artists",
-      "capacityNote": "Unconfirmed standing estimate. Technical pack gives 300 total for standing-led live configuration with rear seating available. Specialist directory puts standing at around 300; exact standalone standing allocation is unconfirmed."
+      "capacityNote": "Unconfirmed standing estimate. Technical pack gives 300 total for standing-led live configuration with rear seating available. Specialist directory puts standing at around 300; exact standalone standing allocation is unconfirmed.",
+      "nationalBandResearch": {
+        "url": "https://www.waterloomusicbar.com/infomation-for-bands-artists",
+        "status": "operator-technical-pack",
+        "note": "Operator gives 300 total with standing at the stage and accessible viewing seats at the rear, not a separately quantified standing limit. Stage 7 × 4 m; loading doors beside stage.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "blackpool-bootleg-social",
@@ -34639,6 +34719,12 @@
           "url": "https://bootlegsocial.co.uk/events/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "booking",
+          "url": "https://bootlegsocial.co.uk/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Bootleg Social Blackpool UK",
@@ -34709,7 +34795,38 @@
       "capacity": 330,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://bootlegsocial.co.uk/wp-content/uploads/2025/05/Bootleg-Venue-Pack-2024.pdf#page=3",
-      "capacityNote": "Unconfirmed standing estimate. Operator lists audience capacity 330 including guests; specialist directory identifies that as standing, not separately confirmed by the operator."
+      "capacityNote": "Unconfirmed standing estimate. Operator lists audience capacity 330 including guests; specialist directory identifies that as standing, not separately confirmed by the operator.",
+      "nationalBandResearch": {
+        "url": "https://bootlegsocial.co.uk/contact/",
+        "status": "operator-promoter-hire",
+        "note": "Venue accepts hire enquiries for public external promotions through its booking form. Tech specifications give total capacity 330, not an explicitly standing-only figure.",
+        "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-14",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "label": "Public external promotions enquiry",
+          "url": "https://bootlegsocial.co.uk/contact/",
+          "conditions": "Venue accepts hire enquiries for public external promotions through its booking form. Tech specifications give total capacity 330, not an explicitly standing-only figure."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bootlegsocial.co.uk/contact/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        }
+      }
     },
     {
       "id": "lancaster-kanteena",
@@ -34735,6 +34852,12 @@
           "url": "https://www.thisiskanteena.co.uk/about/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Kanteena Lancaster UK",
@@ -34751,6 +34874,12 @@
         "lng": -2.795852,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/",
+        "status": "operator-announced-future-closure",
+        "note": "Venue-hosted promoter listing states Kanteena will close after its New Year's Eve 2026 events. Still trading now; do not transfer capacity or booking evidence to the proposed replacement.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -34797,6 +34926,12 @@
           "url": "https://www.lancaster.gov.uk/sites/the-platform/how-to-find-us",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.lancaster.gov.uk/sites/the-platform/hire-the-platform",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Platform Morecambe UK",
@@ -34835,7 +34970,42 @@
           "note": "Both names point to the former station venue on Marine Road Central.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.lancaster.gov.uk/sites/the-platform/hire-the-platform",
+        "status": "operator-standing",
+        "note": "Council venue hire lists 750 standing, 350 theatre seated and 200 cabaret. Hire is not a support booking.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacity": 750,
+      "capacitySource": "https://www.lancaster.gov.uk/sites/the-platform/hire-the-platform",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Council venue hire lists 750 standing, 350 theatre seated and 200 cabaret. Hire is not a support booking.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-14",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "label": "Hire The Platform",
+          "url": "https://www.lancaster.gov.uk/sites/the-platform/hire-the-platform",
+          "conditions": "Council venue hire lists 750 standing, 350 theatre seated and 200 cabaret. Hire is not a support booking."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.lancaster.gov.uk/sites/the-platform/hire-the-platform",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        }
+      }
     },
     {
       "id": "blackburn-the-bureau-centre-for-the-arts",
@@ -34861,6 +35031,12 @@
           "url": "https://blackburngigs.co.uk/about/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bureaublackburn.co.uk/room-bookings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Bureau Centre for the Arts Blackburn UK",
@@ -34877,6 +35053,12 @@
         "lng": -2.48403,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://bureaublackburn.co.uk/room-bookings/",
+        "status": "operator-room-hire",
+        "note": "Arts centre provides room booking information; no independently confirmed room-specific standing limit for a band show or open original-band intake.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -34891,6 +35073,12 @@
           "url": "https://www.stmaryslive.com/events-shows",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stmaryslive.com/contact",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "St Mary's Chambers Rawtenstall UK",
@@ -34902,7 +35090,13 @@
       "capacity": 300,
       "capacitySource": "https://www.stmaryslive.com/events-shows",
       "capacityNote": "Operator explicitly confirms 300 standing versus 150 theatre and other mixed layouts.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://www.stmaryslive.com/contact",
+        "status": "operator-general-contact",
+        "note": "Venue publishes a contact page; general contact does not establish open support intake. Existing standing source retained.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "clitheroe-the-grand-venue",
@@ -34921,6 +35115,12 @@
           "url": "https://licensing.ribblevalley.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/108/Detail?LIC_ID=462",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegrandvenue.co.uk/venue/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Grand Venue Clitheroe UK",
@@ -34938,7 +35138,13 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.thegrandvenue.co.uk/venue/",
+        "status": "operator-production-context",
+        "note": "Official venue profile describes its live performance space and production provision. No standing-only figure taken from this page or open pop-punk booking inferred.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "carlisle-the-brickyard",
@@ -34982,6 +35188,12 @@
           "url": "https://www.thebrickyardonline.com/event/uk-subs-final-ever-shows/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebrickyardonline.com/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Brickyard Carlisle UK",
@@ -35037,7 +35249,13 @@
       "capacity": 350,
       "capacitySource": "https://www.thebrickyardonline.com/tech-specs/",
       "capacityNote": "Current tech spec gives 350 and the operator’s entry policy explicitly says standing; older history copy gives 320. Stage 20 ft wide × 10 ft deep.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://www.thebrickyardonline.com/contact/",
+        "status": "operator-contact",
+        "note": "Venue has a public contact page; this check did not establish an open support application distinct from existing promoter and touring evidence. Existing technical capacity retained.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "carlisle-the-source",
@@ -35092,7 +35310,13 @@
       "capacity": 180,
       "capacitySource": "https://gigxchange.app/gigs/venues/carlisle/the-source",
       "capacityNote": "Unconfirmed standing estimate. GigXchange estimates about 180 standing for Atlas Works; operator confirms the venue but does not publish a matching standing figure.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "url": "https://thesourcecollective.wixsite.com/website",
+        "status": "operator-programme-context",
+        "note": "Operator identifies its independent Carlisle arts and live-music venue. No room-specific standing certification or published genre-specific band intake verified.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "carlisle-old-fire-station",
@@ -35136,6 +35360,12 @@
           "url": "https://www.ofscarlisle.co.uk/contact.html",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ofscarlisle.co.uk/hire.html",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Old Fire Station Carlisle UK",
@@ -35196,7 +35426,13 @@
           "note": "Both records refer to Peter Street CA3 8QP; retain the confirmed standing figure and existing pin.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.ofscarlisle.co.uk/hire.html",
+        "status": "operator-standing-reconfirmed",
+        "note": "Venue hire lists 420 standing and offers event hire. Hire is not a band booking offer.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "barrow-in-furness-the-forum",
@@ -35210,6 +35446,12 @@
           "url": "https://www.westmorlandandfurness.gov.uk/westmorland-and-furness-council-news/2026/hoardings-go-around-forum-and-market-buildings",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theforumbarrow.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "The Forum Barrow-in-Furness UK",
@@ -35218,7 +35460,13 @@
       "discoveryUrl": "https://www.google.com/search?q=The%20Forum%20Barrow-in-Furness%20UK%20live%20music%20upcoming%20events",
       "county": "Cumbria",
       "nation": "England",
-      "availabilityNote": "The old building is not hosting shows; council announced strip-out and demolition subject to planning consent. Forum on Tour uses other locations; do not treat old room as bookable or transfer old capacity."
+      "availabilityNote": "The old building is not hosting shows; council announced strip-out and demolition subject to planning consent. Forum on Tour uses other locations; do not treat old room as bookable or transfer old capacity.",
+      "nationalBandResearch": {
+        "url": "https://theforumbarrow.co.uk/",
+        "status": "operator-displaced-programme",
+        "note": "Venue now promotes The Forum on Tour. Check the host room for each advertised event rather than routing attendees to the original building or transferring capacities.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "workington-the-carnegie-theatre",
@@ -35240,9 +35488,49 @@
       "discoveryUrl": "https://www.google.com/search?q=The%20Carnegie%20Theatre%20Workington%20UK%20live%20music%20upcoming%20events",
       "county": "Cumbria",
       "nation": "England",
-      "capacity": 306,
+      "capacity": 354,
       "capacitySource": "https://carnegietheatre.co.uk/home/hire-us/the-theatre/",
-      "capacityNote": "Operator lists 306 seats in the main proscenium theatre. This is theatre seating, not a standing or bar-room capacity."
+      "capacityNote": "Operator publishes 354 standing with removable stalls seating subject to event requirements, separately from 306 seated. It provides a technical download; actual layout needs advancing.",
+      "nationalBandResearch": {
+        "url": "https://carnegietheatre.co.uk/home/hire-us/the-theatre/",
+        "status": "operator-standing",
+        "note": "Operator publishes 354 standing with removable stalls seating subject to event requirements, separately from 306 seated. It provides a technical download; actual layout needs advancing.",
+        "checkedOn": "2026-12-14"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 306,
+          "source": "https://carnegietheatre.co.uk/home/hire-us/the-theatre/",
+          "note": "Operator lists 306 seats in the main proscenium theatre. This is theatre seating, not a standing or bar-room capacity.",
+          "status": "not-standing-verified"
+        }
+      ],
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-14",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "label": "Theatre hire",
+          "url": "https://carnegietheatre.co.uk/home/hire-us/the-theatre/",
+          "conditions": "Operator publishes 354 standing with removable stalls seating subject to event requirements, separately from 306 seated. It provides a technical download; actual layout needs advancing."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://carnegietheatre.co.uk/home/hire-us/the-theatre/",
+              "checkedOn": "2026-12-14"
+            }
+          ],
+          "checkedOn": "2026-12-14"
+        }
+      }
     },
     {
       "id": "durham-the-old-cinema-launderette",
@@ -46435,6 +46723,12 @@
         "lng": -2.486036,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://bwdvenues.com/about/hire-us/king-georges-hall-concert-hall/",
+        "status": "operator-mixed-layout",
+        "note": "Concert Hall advertises 2,235 for standing floor plus seated balcony. Mixed allocation, not an all-standing figure; other rooms are separate.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -46480,6 +46774,12 @@
         "lng": -3.048148,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://licensingservice.blackpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1398/Detail?LIC_ID=6239",
+        "status": "authority-premises-identity",
+        "note": "Council licence identifies the Blackpool premises and permitted entertainment. A licence is not proof of a current original-band programme or standing allocation.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -48742,6 +49042,12 @@
         "lng": -2.933672,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.cumberland.gov.uk/news/2026/stage-set-sands-centre-events-restarting",
+        "status": "authority-programme-return",
+        "note": "Council records the return of auditorium events after work. No current standalone standing allocation or unsolicited pop-punk intake established.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -49221,6 +49527,12 @@
         "lng": -2.631712,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://foxtails.co.uk/",
+        "status": "operator-programme",
+        "note": "Venue identifies itself as a bar and music club. Neither an originals booking policy nor the room standing limit was established.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -56385,7 +56697,13 @@
       "capacity": 420,
       "capacitySource": "https://www.breweryarts.co.uk/visit/our-venue/",
       "capacityNote": "Operator explicitly states 420 for Malt Room standing gigs, distinct from its other hire configurations and the seated theatre.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://www.breweryarts.co.uk/visit/our-venue/",
+        "status": "operator-named-room-standing-reconfirmed",
+        "note": "Operator lists the Malt Room at 420 for standing gigs; separate hire page advertises capacity 300 without making it equivalent to the 420 production layout. Confirm configuration when advancing.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "kidderminster-the-church-venue-kidderminster",
@@ -56649,6 +56967,12 @@
           "url": "https://gregson.co.uk/the-hall/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gregson.co.uk/spaces/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Gregson Arts & Community Centre Lancaster UK",
@@ -56671,7 +56995,13 @@
       "capacity": 150,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://gregson.co.uk/the-hall/",
-      "capacityNote": "Operator confirms the main Hall at 150 standing. The separate Olive Bar is 90 standing. The older Gregson Centre record is an alias."
+      "capacityNote": "Operator confirms the main Hall at 150 standing. The separate Olive Bar is 90 standing. The older Gregson Centre record is an alias.",
+      "nationalBandResearch": {
+        "url": "https://gregson.co.uk/spaces/",
+        "status": "operator-room-hire",
+        "note": "Operator has separate room listings. Main Hall standing capacity 150 remains distinct from Olive Bar; older Gregson Centre alias not counted twice.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "launceston-firebrand-brewing-co",
@@ -68026,6 +68356,12 @@
           "url": "https://penrithplayers.co.uk/faq/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://penrithplayers.co.uk/borderlands-funding-project/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Penrith Playhouse Penrith UK",
@@ -68044,6 +68380,12 @@
         "lng": -2.756053,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://penrithplayers.co.uk/borderlands-funding-project/",
+        "status": "operator-venue-upgrade",
+        "note": "Penrith Players documents a funded production upgrade. The theatre programme and upgrade do not establish a standing layout or an open band-booking route.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -68595,6 +68937,12 @@
         "lng": -2.703399,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.chewsyard.info/",
+        "status": "operator-event-space",
+        "note": "Operator identifies Preston food hall, garden and events space. Site-wide usage is not a room-specific gig capacity or a standing booking policy.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -83102,6 +83450,12 @@
         "url": "https://www.punx.co.uk/gigs/locations/preston/",
         "note": "Thaumblast / Call of Fenrir / ThunarWulf listed at Underground ALT (2026-11-28).",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.undergroundalt.co.uk/about/",
+        "status": "operator-stated-programme",
+        "note": "Operator explicitly foregrounds punk, hardcore, emo and other alternative music, alongside club sessions. No standing limit or submission policy verified on About.",
+        "checkedOn": "2026-12-14"
       }
     },
     {
@@ -85282,6 +85636,12 @@
           "url": "https://www.fonfestival.org/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.co.uk/e/music-lab-concert-and-fon-christmas-party-2026-tickets-2004717284363?aff=ebdssbdestsearch",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
         }
       ],
       "ticketSearch": "Full of Noises Barrow-in-Furness UK",
@@ -85295,7 +85655,13 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.eventbrite.co.uk/e/music-lab-concert-and-fon-christmas-party-2026-tickets-2004717284363?aff=ebdssbdestsearch",
+        "status": "organiser-dated-live-music",
+        "note": "Organiser's 13 December Music Lab concert is confirmed as an experimental/community live-music example, not a mainstream pop-punk route or an upcoming event.",
+        "checkedOn": "2026-12-14"
+      }
     },
     {
       "id": "nantwich-granary-arts-cafe",
