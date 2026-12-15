@@ -32299,6 +32299,12 @@
           "url": "https://www.themiddlesbroughempire.co.uk/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.themiddlesbroughempire.co.uk/faq/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Empire Middlesbrough UK",
@@ -32306,7 +32312,13 @@
       "notes": "Previous operation ended in November 2026. The former operator advises that later shows will move; relaunch and booking status are not verified.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Empire%20Middlesbrough%20UK%20live%20music%20upcoming%20events",
       "county": "North Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-stands-no-numeric-layout",
+        "url": "https://www.themiddlesbroughempire.co.uk/faq/",
+        "note": "Operator FAQ identifies live shows as standing with limited seating. Published hire material describes multiple floors, and available total figures are not reliable as a specific live-room standing allocation.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "middlesbrough-cafe-etch",
@@ -32321,6 +32333,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.agoraevents.co.uk/events/middlesbrough/middlesbrough-uk-k57c8gg8g9tbgz1hbw3ajn96m98gsp7e",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Cafe Etch Middlesbrough UK",
@@ -32347,7 +32365,13 @@
       "capacity": 50,
       "capacitySource": "https://gigxchange.app/gigs/venues/middlesbrough/cafe-etch",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates around 50 standing for the cafe gig room. A seller's roughly 100 is layout-unspecified. Operator confirms the same 5 Gilkes Street venue."
+      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates around 50 standing for the cafe gig room. A seller's roughly 100 is layout-unspecified. Operator confirms the same 5 Gilkes Street venue.",
+      "nationalBandResearch": {
+        "status": "dated-artist-listing",
+        "url": "https://www.agoraevents.co.uk/events/middlesbrough/middlesbrough-uk-k57c8gg8g9tbgz1hbw3ajn96m98gsp7e",
+        "note": "Artist event page verifies the 1 December touring show at Cafe Etch; this is evidence of past original programming, not an open booking policy or operator capacity.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hull-the-new-adelphi-club",
@@ -36725,6 +36749,12 @@
           "url": "https://www.littlebuildingslive.com/faq",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.littlebuildingslive.com/hire",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Little Buildings Newcastle upon Tyne UK",
@@ -36826,6 +36856,30 @@
         "url": "https://trilliansnewcastle.co.uk/gig-guide/",
         "note": "Current operator gig calendar is a discovery source. No documented unsolicited-band policy or separately confirmed room standing limit on this page.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://trilliansnewcastle.co.uk/gig-guide/",
+          "kind": "local-support",
+          "conditions": "Local bands may apply for bills flagged +LOCAL; use the published gig email or Facebook."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://trilliansnewcastle.co.uk/gig-guide/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -37204,6 +37258,12 @@
           "url": "https://www.thecumberlandarms.co.uk/contact/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecumberlandarms.co.uk/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Cumberland Arms Newcastle upon Tyne UK",
@@ -37375,6 +37435,12 @@
           "url": "https://downcaststudios.setmore.com/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/downcast",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Downcast Studios Gateshead UK",
@@ -37574,6 +37640,30 @@
         "url": "https://bunkeruk.com/gigs/",
         "note": "The Bunker CIC sells tickets for its own Sunderland room and events held at other venues. Resolve the address for each event; generic enquiries are not a guarantee of an artist slot.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://bunkeruk.com/blog/the-bunker-gigs/",
+          "kind": "artist-email",
+          "conditions": "The Bunker invites a short band bio and social links for its own gigs."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bunkeruk.com/blog/the-bunker-gigs/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -56977,6 +57067,12 @@
           "kind": "venue",
           "url": "https://www.queenshall.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.queenshall.co.uk/hire/main-theatre",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Queen's Hall Hexham Hexham UK",
@@ -56996,6 +57092,12 @@
         "lng": -2.102703,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-theatre-layout-only",
+        "url": "https://www.queenshall.co.uk/hire/main-theatre",
+        "note": "The operator gives a 350 maximum for the main theatre and offers performance hire. Council documents describe a 350-seat auditorium, not a standing configuration. Do not substitute a 400 claimed standing figure from a directory.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -57018,6 +57120,12 @@
           "kind": "venue",
           "url": "https://www.forumhexham.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://forumhexham.com/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Forum Cinema Hexham UK",
@@ -57037,6 +57145,12 @@
         "lng": -2.100989,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "screening-not-live-band-proof",
+        "url": "https://forumhexham.com/",
+        "note": "Operator's programme labels many so-called live events as screenings. Its small cafe/bar is separate; its events do not establish full-band standing capacity or a booking route for original bands.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -67081,13 +67195,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 200,
-      "capacitySource": "https://starandshadow.org.uk/about/",
-      "capacityNote": "Operator figure for the gig room; separate cinema seats 80. Possible duplicate cinema listing deferred.",
+      "capacitySource": "https://starandshadow.org.uk/hire-and-enquire/faqs/",
+      "capacityNote": "Operator FAQ gives 200 standing in the live room; the separate cinema seats 80. The separate cinema record remains held for alias reconciliation.",
       "nationalBandResearch": {
-        "status": "conditional-space-use",
+        "status": "operator-standing-and-volunteer-route",
         "url": "https://starandshadow.org.uk/hire-and-enquire/faqs/",
-        "note": "Volunteer-run cinema and community venue publishes a hire/enquiry FAQ. Do not treat a volunteer proposal as an open artist slot. Reconcile the separate Star and Shadow Cinema entry before moving pins.",
-        "checkedOn": "2026-12-13"
+        "note": "Operator explicitly gives 200 standing for the live venue, distinct from the 80-seat cinema. Volunteer proposals and event hire are separate routes; a sound technician may need to be arranged separately.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -67112,7 +67226,8 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
-      }
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "newcastle-upon-tyne-the-rebel-yell",
@@ -67134,6 +67249,12 @@
           "kind": "venue",
           "url": "https://www.therebelyellnewcastle.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.therebelyellnewcastle.co.uk/live-music-events",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Rebel Yell Newcastle upon Tyne UK",
@@ -67150,6 +67271,36 @@
         "lng": -1.614872,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-artist-application",
+        "url": "https://www.therebelyellnewcastle.co.uk/live-music-events",
+        "note": "The venue invites bands and musicians to apply using its live music page. It describes rock and roll programming including local talent; it does not publish a standing figure or guarantee original pop-punk slots.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "rock and roll"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.therebelyellnewcastle.co.uk/live-music-events",
+          "kind": "artist-form",
+          "conditions": "The live music page has a dedicated form for bands and artists who want to perform."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.therebelyellnewcastle.co.uk/live-music-events",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -81054,6 +81205,12 @@
           "url": "https://stayhappening.com/e/tidal-waves-pop-punk-at-the-blind-tiger-blyth-E2IT02RL8CU",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bonerazor.com/gigs",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Blind Tiger Blyth UK",
@@ -81062,6 +81219,12 @@
         "url": "https://stayhappening.com/e/tidal-waves-pop-punk-at-the-blind-tiger-blyth-E2IT02RL8CU",
         "note": "Pop-punk event listed 5 December 2026; whether original or covers not established.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "artist-date-historical",
+        "url": "https://www.bonerazor.com/gigs",
+        "note": "Bone Razor's artist site records the 29 November 2026 battle-of-the-bands appearance in Blyth, NE24 1BU. This is a dated band lead, not proof of an originals-only regular programme or a link to similarly named Lancashire venues.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -82055,6 +82218,12 @@
           "url": "https://www.zeroxbar.com/about",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.zeroxbar.com/theshootinggallery",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Zerox Newcastle upon Tyne UK",
@@ -84134,6 +84303,12 @@
           "url": "https://theglobenewcastle.bar/hire-the-globe/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-globe",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Globe Newcastle Newcastle upon Tyne UK",
@@ -84516,6 +84691,12 @@
           "url": "https://poprecs.co.uk/faq/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://poprecs.co.uk/tech/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Pop Recs Sunderland UK",
@@ -84532,9 +84713,9 @@
         }
       ],
       "capacity": 250,
-      "capacitySource": "https://gigxchange.app/gigs/venues/sunderland/pop-recs-ltd",
-      "capacityNote": "Unconfirmed standing estimate. Operator publishes 250 for its performance room; specialist source identifies 250 as approximate standing. Dated garage-rock originals listing verified.",
-      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://poprecs.co.uk/tech/",
+      "capacityNote": "Operator tech spec gives 250 standing for the live room.",
+      "capacityStatus": "confirmed-standing",
       "tourEvidence": [
         {
           "artist": "Mock Tudors",
@@ -84550,10 +84731,10 @@
         "checkedOn": "2026-12-12"
       },
       "nationalBandResearch": {
-        "status": "conditional-artist-enquiry",
-        "url": "https://poprecs.co.uk/faq/",
-        "note": "Explicitly welcomes local and touring submissions; generally artists manage hire and costs, tickets and promotion and should be able to sell 100 tickets. 100 is an expectation, not the venue capacity.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-confirmed-standing",
+        "url": "https://poprecs.co.uk/tech/",
+        "note": "Operator tech pack explicitly states 250 standing and flat rear load-in to stage. Standing confirmation supersedes provisional figure; its separate artist enquiry conditions are unchanged.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "both",
@@ -86113,6 +86294,12 @@
           "url": "https://gigxchange.app/gigs/venues/sunderland/the-saltgrass",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mysunderland.co.uk/the-saltgrass",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Saltgrass Sunderland UK",
@@ -86131,6 +86318,12 @@
         "url": "https://www.splitbox.uk/",
         "note": "Splitbox listed in tour history at this venue (2026-09-05); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "general-live-music-only",
+        "url": "https://mysunderland.co.uk/the-saltgrass",
+        "note": "Local official destination listing identifies live music and buskers at the Hanover Place pub. Does not establish regular original-band bills, an artist application route or a capacity.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -87684,6 +87877,12 @@
           "url": "https://www.ticketsource.com/white-room-events/the-bluetones-acoustic-at-the-white-room-music-cafe-ivw27/e-olqmjk",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/white-room-events",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "White Room Music Cafe Stanley UK",
@@ -87697,7 +87896,13 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "promoter-programme-not-capacity",
+        "url": "https://www.ticketsource.com/white-room-events",
+        "note": "Promoter's own ticket stream lists Tom Bright with Matt Fairley as an Independent Venue Week show. Retain acoustic programming evidence; no reliable standing allocation or full-band PA fit established.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "north-shields-three-tanners-bank",
@@ -89822,9 +90027,83 @@
       "discoveryGenres": [
         "experimental"
       ]
+    },
+    {
+      "id": "newcastle-upon-tyne-boiler-shop",
+      "name": "Boiler Shop",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "type": "unclassified",
+      "guide": "national",
+      "address": "20 South Street",
+      "postcode": "NE1 3PE",
+      "location": {
+        "lat": 54.96715,
+        "lng": -1.61529,
+        "source": "OpenStreetMap building footprint (representative point)",
+        "sourceUrl": "https://www.openstreetmap.org/way/135413568"
+      },
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://www.boilershop.net/live",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.boilershop.net/find-us",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-15"
+        }
+      ],
+      "ticketSearch": "Boiler Shop Newcastle upon Tyne UK",
+      "discoveryUrl": "https://www.boilershop.net/live",
+      "capacity": 1000,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.boilershop.net/live",
+      "capacityNote": "Operator states 1,000 standing for live events.",
+      "verificationStatus": "operator-original-music-programme",
+      "sourceVerification": "verified",
+      "originalMusicEvidence": {
+        "url": "https://www.boilershop.net/live",
+        "note": "Operator documents in-house live programming with original acts including IDLES and Fontaines D.C.; programme history, not a scheduled date.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.boilershop.net/live",
+          "kind": "event-enquiry",
+          "conditions": "The live events form asks organisers for proposed event dates; this is not an open support slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.boilershop.net/live",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      },
+      "nationalBandResearch": {
+        "status": "new-operator-verified-room",
+        "url": "https://www.boilershop.net/live",
+        "note": "Operator confirms 1,000 standing, in-house sound and light, original acts and a proposed-event form for organisers. Added only after checking active and archived records for name, historical name and postcode.",
+        "checkedOn": "2026-12-15"
+      }
     }
   ],
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "coverage": [
     {
       "nation": "England",
