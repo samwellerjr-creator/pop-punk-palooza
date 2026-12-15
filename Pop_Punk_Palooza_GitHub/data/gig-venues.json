@@ -1,5 +1,5 @@
 {
-  "version": 68,
+  "version": 69,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -25046,60 +25046,6 @@
       "nation": "England"
     },
     {
-      "id": "cambridge-the-six-six-bar",
-      "name": "The Six Six Bar",
-      "area": "Cambridge",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://www.thesixsixbars.com/venue-hire",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-13"
-        }
-      ],
-      "ticketSearch": "The Six Six Bar Cambridge UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Six%20Six%20Bar%20Cambridge%20UK%20live%20music%20upcoming%20events",
-      "county": "Cambridgeshire",
-      "nation": "England",
-      "capacity": 160,
-      "capacitySource": "https://www.thesixsixbars.com/venue-hire",
-      "capacityNote": "Operator's hire and production specification; separate FAQ advertises 180 without a layout, so confirm per show.",
-      "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://www.thesixsixbars.com/venue-hire",
-        "note": "Operator publishes 160 as venue capacity and an event enquiry. The number is not labelled standing in the source accessed; a hire pitch is not the same as a support slot.",
-        "checkedOn": "2026-12-13"
-      },
-      "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
-        "preferredGenresOrTypes": [
-          "unknown"
-        ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": {
-          "url": "https://www.thesixsixbars.com/venue-hire",
-          "kind": "private-hire",
-          "conditions": "Operator publishes 160 as venue capacity and an event enquiry. The number is not labelled standing in the source accessed; a hire pitch is not the same as a support slot."
-        },
-        "statedPolicy": {
-          "sources": [
-            {
-              "url": "https://www.thesixsixbars.com/venue-hire",
-              "checkedOn": "2026-12-13"
-            }
-          ],
-          "checkedOn": "2026-12-13"
-        },
-        "checkedOn": "2026-12-13"
-      }
-    },
-    {
       "id": "cambridge-the-portland-arms",
       "name": "The Portland Arms",
       "area": "Cambridge",
@@ -25229,6 +25175,12 @@
           "url": "https://musiclivecambridge.com/venues/the-blue-moon",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cambridge.pub/blue-moon/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Blue Moon Cambridge UK",
@@ -25277,48 +25229,6 @@
       }
     },
     {
-      "id": "cambridge-cambridge-junction",
-      "name": "Cambridge Junction",
-      "area": "Cambridge",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-08"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-13"
-        }
-      ],
-      "ticketSearch": "Cambridge Junction Cambridge UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=Cambridge%20Junction%20Cambridge%20UK%20live%20music%20upcoming%20events",
-      "county": "Cambridgeshire",
-      "nation": "England",
-      "networkEvidence": [
-        {
-          "network": "Independent Venue Week",
-          "edition": 2025,
-          "status": "announced-participant",
-          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "nationalBandResearch": {
-        "status": "operator-rooms",
-        "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
-        "note": "Operator documentation distinguishes venue spaces. Potential alias of The Junction should be reconciled before changing pins or assigning J1 figures to the entire site.",
-        "checkedOn": "2026-12-13"
-      }
-    },
-    {
       "id": "peterborough-the-met-lounge",
       "name": "The Met Lounge",
       "area": "Peterborough",
@@ -25348,6 +25258,12 @@
           "url": "https://www.discoverpeterborough.co.uk/entertainment-and-nightlife/met-lounge/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Peterborough/The-Met-Lounge/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Met Lounge Peterborough UK",
@@ -25384,14 +25300,15 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 200,
-      "capacitySource": "https://www.discoverpeterborough.co.uk/entertainment-and-nightlife/met-lounge/",
-      "capacityNote": "Local destination body's published live-room figure for 59 Bridge Street; operator ticket limit not separately confirmed.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/peterborough/the-met-lounge",
+      "capacityNote": "Unconfirmed standing estimate. Specialist listing gives about 200 standing. Ticket seller and city venue profile quote 200 without a layout.",
       "nationalBandResearch": {
         "status": "room-identity",
         "url": "https://www.discoverpeterborough.co.uk/entertainment-and-nightlife/met-lounge/",
         "note": "Local visitor body identifies the city-centre live music room and club nights. No room-specific standing certification or currently open band intake from this source.",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "peterborough-the-ostrich-inn",
@@ -25411,6 +25328,12 @@
           "kind": "venue",
           "url": "https://www.ostrichinnpeterborough.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.discoverpeterborough.co.uk/eat-and-drink/the-ostrich-inn/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Ostrich Inn Peterborough UK",
@@ -29302,15 +29225,21 @@
           "url": "https://www.lincolndrill.co.uk/venue-information",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lincolndrill.co.uk/venue-hire",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Drill Lincoln UK",
       "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Drill%20Lincoln%20UK%20live%20music%20upcoming%20events",
-      "capacity": 500,
-      "capacitySource": "https://venues.gigantic.com/",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacity": 400,
+      "capacitySource": "https://www.lincolnshire.gov.uk/directory-record/80694/the-drill-lincoln",
+      "capacityNote": "Council lists 400 standing for the auditorium configuration and 200 seated. The operator confirms final layout and production holds for each event.",
       "county": "Lincolnshire",
       "nation": "England",
       "promoterEvidence": [
@@ -29381,6 +29310,32 @@
         "status": "operator-layout-context",
         "note": "Event configuration and access vary. Council separately lists auditorium seating of up to 360 for ceremonies; not a standing figure or substitute for existing concert data.",
         "checkedOn": "2026-12-14"
+      },
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.lincolndrill.co.uk/venue-information",
+          "kind": "artist-enquiry",
+          "conditions": "The venue explicitly welcomes band and support enquiries with music and social links."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.lincolndrill.co.uk/venue-information",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "bookingModelBasis": "The venue explicitly welcomes band and support enquiries with music and social links.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -29406,6 +29361,18 @@
           "kind": "evidence",
           "url": "https://www.southsidelincs.com/events-the-empty-page",
           "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.southsidelincs.com/hire",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/southsidelincs",
+          "checkedOn": "2026-12-15",
           "initialAccess": "reviewed"
         }
       ],
@@ -29514,6 +29481,12 @@
           "url": "https://engineshed.co.uk/venue-hire",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://assets-cdn.sums.su/LN/website-assets-engine-shed/EngineShed-New-Assets/venue-hire/Engine-Shed-Brochure.pdf#page=2",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Engine Shed Lincoln UK",
@@ -29619,6 +29592,12 @@
           "url": "https://thejollybrewer.co.uk/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://boxoffice.thejollybrewer.co.uk/events/jollybrewertickets/2541675",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Jolly Brewer Lincoln UK",
@@ -29659,7 +29638,14 @@
       "area": "Boston",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.rollerdiscoboston.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Gliderdrome Boston UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -29690,6 +29676,12 @@
           "kind": "evidence",
           "url": "https://docksacademy.com/promoters/",
           "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://docksacademy.com/venue-faqs/",
+          "checkedOn": "2026-12-15",
           "initialAccess": "reviewed"
         }
       ],
@@ -50669,6 +50661,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/arts-club-cambridge",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.artsclubcambridge.com/contact",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Arts Club Cambridge Cambridge UK",
@@ -50701,7 +50705,32 @@
       ],
       "capacity": 150,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary."
+      "capacityNote": "MU directory published capacity; room configuration may vary.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/arts-club-cambridge",
+          "kind": "artist-enquiry",
+          "conditions": "Venue sets out direct proposal route and arranges local support. Jazz-adjacent nights are one strand, not an exclusive requirement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/arts-club-cambridge",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "bookingModelBasis": "Venue sets out direct proposal route and arranges local support. Jazz-adjacent nights are one strand, not an exclusive requirement.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "cambridge-the-junction",
@@ -50735,6 +50764,24 @@
           "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.junction.co.uk/wp-content/uploads/2024/04/Cambridge-Junction-Accessibility-Information.pdf#page=2",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.junction.co.uk/wp-content/uploads/2024/05/Corporate-Opportunities-at-Cambridge-Junction.pdf#page=4",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "directory",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-08"
         }
       ],
       "ticketSearch": "The Junction Cambridge UK",
@@ -50761,8 +50808,33 @@
       ],
       "capacity": 850,
       "capacitySource": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
-      "capacityNote": "Operator publishes 850 standing for J1 concerts. The 1,150 figure is for club layouts; J2 is a separate room.",
-      "capacityStatus": "confirmed-standing"
+      "capacityNote": "J1: 850 standing for gigs, 1,150 club layout. J2: 350 standing, 220 seated. J3 is a separate multipurpose room. Preserve existing J1 pin and avoid assigning its capacity across the complex.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.junction.co.uk/wp-content/uploads/2024/05/Corporate-Opportunities-at-Cambridge-Junction.pdf#page=4",
+          "kind": "promoter-event-enquiry",
+          "conditions": "Operator gives a commercial hire route. Check J1 vs J2 and promoter; not evidence of unsolicited support policy."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.junction.co.uk/wp-content/uploads/2024/05/Corporate-Opportunities-at-Cambridge-Junction.pdf#page=4",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "bookingModelBasis": "Operator gives a commercial hire route. Check J1 vs J2 and promoter; not evidence of unsolicited support policy.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "cannock-the-station-cannock",
@@ -57802,6 +57874,24 @@
           "url": "https://grimsbyauditorium.org.uk/about-grimsby-auditorium/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://grimsbyauditorium.org.uk/venue-hire/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://grimsbyauditorium.org.uk/venue-hire/technical-specifications/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/venue/442592?tt_scene=anchor_view",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Grimsby Auditorium Grimsby UK",
@@ -57827,7 +57917,7 @@
       },
       "capacity": 2053,
       "capacitySource": "https://grimsbyauditorium.org.uk/about-grimsby-auditorium/",
-      "capacityNote": "Venue confirms 2,053 in standing concert configuration and 1,215 seated.",
+      "capacityNote": "Operator specifies 2,053 standing and 1,215 seated; authorised ticket seller quotes 2,000 all-standing. Confirm event configuration and saleable allocation with the operator.",
       "capacityStatus": "confirmed-standing",
       "capacityReview": {
         "url": "https://grimsbyauditorium.org.uk/about-grimsby-auditorium/",
@@ -61821,6 +61911,12 @@
           "url": "https://hallmatch.co.uk/venues/the-blue-room-ln1",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theblueroomlincoln.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Blue Room Lincoln Lincoln UK",
@@ -61843,7 +61939,7 @@
       "capacity": 150,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://hallmatch.co.uk/venues/the-blue-room-ln1",
-      "capacityNote": "Unconfirmed standing estimate. Venue-hire directory gives 150 standing for the Blue Room in The Lawn complex, not 130 banquet. Operator confirms room and programme, without verifying the maximum."
+      "capacityNote": "Unconfirmed standing estimate. Venue-hire directory gives 150; specialist listings give about 100. Operator confirms The Lawn room but neither number as standing or saleable."
     },
     {
       "id": "lincoln-the-komodo",
@@ -61865,6 +61961,18 @@
           "kind": "venue",
           "url": "https://www.thekomodo.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Lincoln/The-Komodo/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/komodo",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Komodo Lincoln UK",
@@ -61905,6 +62013,12 @@
           "kind": "venue",
           "url": "https://www.thetowerlincoln.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitlincoln.com/listing/towers-bar/95838101/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tower Lincoln UK",
@@ -71820,6 +71934,24 @@
           "kind": "venue",
           "url": "https://newtheatre-peterborough.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://newtheatre-peterborough.com/venue-hire/main-auditorium/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://newtheatre-peterborough.com/visiting-companies/technical-specifications/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://newtheatre-peterborough.com/venue-hire/enquire-now/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "New Theatre Peterborough Peterborough UK",
@@ -71838,6 +71970,31 @@
         "lng": -0.240721,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://newtheatre-peterborough.com/venue-hire/enquire-now/",
+          "kind": "promoter-event-enquiry",
+          "conditions": "Landmark Theatres offers technical support and a commercial venue enquiry for visiting productions."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://newtheatre-peterborough.com/venue-hire/enquire-now/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "bookingModelBasis": "Landmark Theatres offers technical support and a commercial venue enquiry for visiting productions.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -71860,6 +72017,18 @@
           "kind": "venue",
           "url": "https://www.cresset.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cresset.co.uk/venue-hire/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cresset.co.uk/plan-an-event/our-rooms/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Cresset Peterborough UK",
@@ -71879,6 +72048,31 @@
         "lng": -0.283926,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.cresset.co.uk/venue-hire/",
+          "kind": "promoter-event-enquiry",
+          "conditions": "Promoters and producers contact the venue programming team for production hire. Not a direct support-slot application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.cresset.co.uk/venue-hire/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "bookingModelBasis": "Promoters and producers contact the venue programming team for production hire. Not a direct support-slot application.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -75727,6 +75921,12 @@
           "kind": "evidence",
           "url": "https://mamaliz.co.uk/whats-on/",
           "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mamaliz.co.uk/contact-us/",
+          "checkedOn": "2026-12-15",
           "initialAccess": "reviewed"
         }
       ],
@@ -83183,6 +83383,18 @@
           "url": "https://discover-rutland.co.uk/event/the-amber-squad-live-at-the-victoria-hall-oakham/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.victoriahall.info/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rutland.gov.uk/rutland-information-service/directory/fihtoehzuq8",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Victoria Hall Oakham UK",
@@ -83551,6 +83763,18 @@
           "url": "https://moshradar.com/city/hull/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thehiveskegness.co.uk/bars-and-clubs",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Skegness/The-Hive-Skegness/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Hive Skegness UK",
@@ -83963,6 +84187,18 @@
           "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://yardbirdsrocks.co.uk/gig-guide/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://yardbirdsrocks.co.uk/contact-us/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Yardbirds Rock Club Grimsby UK",
@@ -84923,6 +85159,12 @@
           "url": "https://www.blackfriarsartscentre.co.uk/facilities",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://blackfriarsartscentre.co.uk/facilities",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Blackfriars Theatre and Arts Centre Boston UK",
@@ -85074,6 +85316,18 @@
           "url": "https://www.totalntertainment.com/music/millie-manders-and-the-shutup-announce-age-disgracefully-tour/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mashcambridge.com/contact",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/mash",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "MASH Cambridge Cambridge UK",
@@ -91069,6 +91323,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/platform-one-at-the-railway",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rutland.camra.org.uk/viewnode.php?id=177424",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Platform One at the Railway Oakham UK",
@@ -91080,7 +91346,32 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "no preference"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/platform-one-at-the-railway",
+          "kind": "artist-enquiry",
+          "conditions": "Venue invites phone or email enquiries with website or social links."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/platform-one-at-the-railway",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "bookingModelBasis": "Venue invites phone or email enquiries with website or social links.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "london-the-pelton-arms",
@@ -94403,7 +94694,7 @@
       "towns": [
         {
           "name": "Cambridge",
-          "venueCount": 7,
+          "venueCount": 5,
           "sourceRecordsReviewed": 28,
           "researchStatus": "source-reviewed; independent verification pending"
         },
@@ -101096,6 +101387,133 @@
         "checkedOn": "2026-12-15"
       },
       "mergedInto": "chatham-poco-loco"
+    },
+    {
+      "id": "cambridge-the-six-six-bar",
+      "name": "The Six Six Bar",
+      "area": "Cambridge",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.thesixsixbars.com/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/six-six-bar-cambridge-131283",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gofundme.com/f/keep-the-music-alive-help-us-finish-this-chapter-properly",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stonegatepubpartners.co.uk/find-a-pub/six-six-cambridge_024149",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Six Six Bar Cambridge UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Six%20Six%20Bar%20Cambridge%20UK%20live%20music%20upcoming%20events",
+      "county": "Cambridgeshire",
+      "nation": "England",
+      "capacity": 160,
+      "capacitySource": "https://www.thesixsixbars.com/venue-hire",
+      "capacityNote": "Operator's hire and production specification; separate FAQ advertises 180 without a layout, so confirm per show.",
+      "nationalBandResearch": {
+        "status": "operator-hire",
+        "url": "https://www.thesixsixbars.com/venue-hire",
+        "note": "Operator publishes 160 as venue capacity and an event enquiry. The number is not labelled standing in the source accessed; a hire pitch is not the same as a support slot.",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.thesixsixbars.com/venue-hire",
+          "kind": "private-hire",
+          "conditions": "Operator publishes 160 as venue capacity and an event enquiry. The number is not labelled standing in the source accessed; a hire pitch is not the same as a support slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thesixsixbars.com/venue-hire",
+              "checkedOn": "2026-12-13"
+            }
+          ],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "closed-reopening-unconfirmed",
+      "archiveEvidence": {
+        "url": "https://camra.org.uk/pubs/six-six-bar-cambridge-131283",
+        "note": "Local CAMRA records last trading 30 June 2026 and long-term closure while seeking new tenants. Prior owner's closure statement and landlord marketing corroborate; historic 160/180 hire pages do not establish current trade.",
+        "checkedOn": "2026-12-15"
+      }
+    },
+    {
+      "id": "cambridge-cambridge-junction",
+      "name": "Cambridge Junction",
+      "area": "Cambridge",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "ticketSearch": "Cambridge Junction Cambridge UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=Cambridge%20Junction%20Cambridge%20UK%20live%20music%20upcoming%20events",
+      "county": "Cambridgeshire",
+      "nation": "England",
+      "networkEvidence": [
+        {
+          "network": "Independent Venue Week",
+          "edition": 2025,
+          "status": "announced-participant",
+          "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "nationalBandResearch": {
+        "status": "operator-rooms",
+        "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+        "note": "Operator documentation distinguishes venue spaces. Potential alias of The Junction should be reconciled before changing pins or assigning J1 figures to the entire site.",
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "merged-duplicate",
+      "archiveEvidence": {
+        "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf#page=2",
+        "note": "The generic organisation row does not identify a separate room. Preserve source history under the pinned J1 record; retain J2 and J3 room identity in its room notes.",
+        "checkedOn": "2026-12-15"
+      },
+      "mergedInto": "cambridge-the-junction"
     }
   ]
 }
