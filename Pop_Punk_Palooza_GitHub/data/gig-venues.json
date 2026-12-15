@@ -38109,6 +38109,12 @@
           "url": "https://clwb.net/blog/clwb-ifor-bach-crosstown-concerts/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://clwb.net/access/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Clwb Ifor Bach Cardiff UK",
@@ -38251,6 +38257,12 @@
           "url": "https://www.fuelrockclub.co.uk/about/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wildingpromotions.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Fuel Rock Club Cardiff UK",
@@ -38332,7 +38344,17 @@
         "url": "https://www.fuelrockclub.co.uk/contact/",
         "note": "Official contact URL located; direct read encountered an access challenge. No public artist intake or room-specific standing capacity verified in this pass.",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Wilding Promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Survivalist & Gradience",
+          "eventDate": "2027-03-07",
+          "url": "https://wildingpromotions.com/",
+          "checkedOn": "2026-12-15"
+        }
+      ]
     },
     {
       "id": "cardiff-the-globe",
@@ -38871,6 +38893,12 @@
           "url": "https://www.thebunkhouseswansea.com/promoting",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.musicvenueproperties.com/thebunkhouse",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bunkhouse Swansea UK",
@@ -39026,6 +39054,12 @@
           "url": "https://www.sincityclub.co.uk/venue-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://divergentvenues.com/uploads/guideUrl-1725809393629-310469663.pdf#page=1",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Sin City Swansea UK",
@@ -39066,10 +39100,10 @@
       "capacitySource": "https://www.sincityclub.co.uk/venue-hire/",
       "capacityNote": "Operator lists 500 in Main Room; check other spaces and layouts separately.",
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://www.sincityclub.co.uk/venue-hire/",
-        "note": "Operator publishes 500 for main room, 250 for top room and 750 combined. Main room has stage and house sound; numbers are not explicitly marked standing in the source. Hire is not an open booking slot.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-room-and-production",
+        "url": "https://divergentvenues.com/uploads/guideUrl-1725809393629-310469663.pdf#page=1",
+        "note": "Production pack gives 500 main and 250 top room with separate equipment. Operator hire page repeats the main room figure but does not label it standing. Preserve the specific-room reference, not a combined standing total.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -39188,6 +39222,24 @@
           "kind": "venue",
           "url": "https://www.lepublicspace.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lepublicspace.co.uk/info-for-promoters",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.countrymusic.co.uk/locations/le-pub-newport/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/le-pub",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Le Pub Newport UK",
@@ -39195,8 +39247,8 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Le%20Pub%20Newport%20UK%20live%20music%20upcoming%20events",
       "capacity": 100,
-      "capacitySource": "https://www.lepublicspace.co.uk/info-for-promoters",
-      "capacityNote": "Operator gives 100 for the gig room, with 24 stage inputs and four monitor mixes. A separate Musicians’ Union profile quotes 140; use the operator’s promoter figure pending direct confirmation.",
+      "capacitySource": "https://www.countrymusic.co.uk/locations/le-pub-newport/",
+      "capacityNote": "Unconfirmed standing estimate: specialist listing labels 100 standing; the venue's promoter page gives the same number without specifying layout, while the separate Fair Play profile quotes 140. Check event allocation.",
       "county": "Newport",
       "nation": "Wales",
       "postcode": "NP20 1FW",
@@ -39267,7 +39319,38 @@
           "note": "Same premises and gig room. Prefer operator’s 100-person figure; alternative 140 from the Musicians’ Union remains in evidence and is not a saleable allocation.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "support-route-and-capacity-conflict",
+        "url": "https://www.lepublicspace.co.uk/info-for-promoters",
+        "note": "Venue accepts band pitches for support and separately lists hire, local show and touring routes. Operator states 100 without layout; its Fair Play profile gives 140. Use 100 as an unconfirmed standing estimate from a specialist listing, not a verified limit.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "all genres"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.lepublicspace.co.uk/info-for-promoters",
+          "kind": "support-enquiry",
+          "conditions": "Send origin, genre and a recording link to the support address published by the venue. Separate route for hire, local headline and touring packages."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.lepublicspace.co.uk/info-for-promoters",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "wrexham-the-rockin-chair",
@@ -48273,6 +48356,18 @@
           "kind": "venue",
           "url": "https://blackcatbridgend.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wildingpromotions.com/venues",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/g/blackcatbridgend/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Black Cat Bridgend Bridgend UK",
@@ -48293,10 +48388,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "provisional-standing",
-        "url": "https://gigxchange.app/gigs/venues/cardiff/bridgend/black-cat",
-        "note": "Directory specifically labels about 120 standing as unverified; separate copy says around 175 without layout. Do not use the higher unspecified number as the standing figure.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-originals-and-promoter",
+        "url": "https://blackcatbridgend.co.uk/",
+        "note": "Venue explicitly presents original live music and alternative nights; Wilding's venue list and primary ticket stream identify the promoter. The 120 figure remains provisional standing, not an operator confirmation.",
+        "checkedOn": "2026-12-15"
       },
       "capacity": 120,
       "capacitySource": "https://gigxchange.app/gigs/venues/cardiff/bridgend/black-cat",
@@ -48307,7 +48402,33 @@
         "status": "unconfirmed-standing-estimate",
         "note": "Unconfirmed standing estimate. Directory specifically labels about 120 standing as unverified; separate copy says around 175 without layout. Do not use the higher unspecified number as the standing figure.",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "observedProgramming": {
+          "url": "https://blackcatbridgend.co.uk/",
+          "note": "Venue explicitly presents original live music and alternative nights; Wilding's venue list and primary ticket stream identify the promoter. The 120 figure remains provisional standing, not an operator confirmation.",
+          "checkedOn": "2026-12-15",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-15"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Wilding Promotions",
+          "kind": "dated-original-band-event",
+          "artist": "King Kraken",
+          "eventDate": "2027-03-12",
+          "url": "https://www.skiddle.com/g/blackcatbridgend/",
+          "checkedOn": "2026-12-15"
+        }
+      ]
     },
     {
       "id": "bridlington-bridlington-spa-centre",
@@ -50132,6 +50253,12 @@
           "url": "https://bute-park.com/wp-content/uploads/Blackweir-Fees.pdf",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blackweirlive.com/aboutus",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Blackweir Fields, Cardiff Cardiff UK",
@@ -50164,7 +50291,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "promoter-outdoor-series",
+        "url": "https://www.blackweirlive.com/aboutus",
+        "note": "Operator confirms an outdoor concert series at Blackweir Fields. Do not count a provisional launch/licence attendance figure as a permanent live room limit.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "cardiff-brewhouse",
@@ -50192,6 +50325,12 @@
           "url": "https://www.designmynight.com/cardiff/pubs/city-centre/brewhouse-cardiff",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brewhousecardiff.co.uk/events/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brewhouse Cardiff UK",
@@ -50210,6 +50349,12 @@
         "lng": -3.177346,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-hospitality-programme",
+        "url": "https://www.brewhousecardiff.co.uk/events/",
+        "note": "Operator includes house-band Bandeoke and general entertainment. No standalone public band-submission route or exact standing concert allocation shown.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -50334,6 +50479,12 @@
         "lng": -3.181657,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-live-music-not-artist-policy",
+        "url": "https://bootleggerbars.com/venues/cardiff/",
+        "note": "Operator advertises live music at its Cardiff lounge. Table reservations are not artist booking; no proven standing allocation or regular pop-punk originals.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -67337,6 +67488,12 @@
           "kind": "venue",
           "url": "https://www.facebook.com/merthyrlabourclub",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Cardiff/Merthyr-Labour-Club/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Merthyr Labour Club Merthyr Tydfil UK",
@@ -67352,6 +67509,12 @@
         "lng": -3.375927,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "ticketing-identity-unresolved-programme",
+        "url": "https://www.skiddle.com/whats-on/Cardiff/Merthyr-Labour-Club/",
+        "note": "Ticket outlet has a venue identity listing but no usable original-band evidence or house technical terms found. Do not infer current operation or permanent closure from a sparse listing.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -67661,6 +67824,12 @@
           "kind": "venue",
           "url": "https://www.cornexchangenewport.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cornexchangenewport.com/about-us",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Corn Exchange Newport UK",
@@ -67683,7 +67852,13 @@
       },
       "capacity": 500,
       "capacitySource": "https://www.cornexchangenewport.com/about-us",
-      "capacityNote": "High Street live music room: 500 per operator. Separate venue from Le Public Space."
+      "capacityNote": "High Street live music room: 500 per operator. Separate venue from Le Public Space.",
+      "nationalBandResearch": {
+        "status": "operator-current-programme",
+        "url": "https://www.cornexchangenewport.com/about-us",
+        "note": "Operator presents a 500-capacity original live music and performance space. Published total is not explicitly standing; do not import figures from similarly named venues.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "newry-bellini-s",
@@ -70579,6 +70754,12 @@
           "url": "https://www.greenroomswales.co.uk/service-page/show-hire",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.greenroomswales.co.uk/booking",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Greenrooms Treforest Pontypridd UK",
@@ -75122,6 +75303,12 @@
           "url": "https://www.elysiumgallery.com/venue-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.swanseafringe.com/venues",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Down By Here Swansea",
@@ -75214,6 +75401,12 @@
           "url": "https://hangar18musicvenue.co.uk/about/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hangar18musicvenue.co.uk/venue-hire-large-event-space-swansea/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hangar 18 Swansea UK",
@@ -75235,14 +75428,15 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 300,
-      "capacitySource": "https://hangar18musicvenue.co.uk/about/",
-      "capacityNote": "Operator lists 300 in the first-floor live room with stage and PA. Broader hire page quotes 370; do not use that for the individual room.",
+      "capacitySource": "https://hangar18musicvenue.co.uk/venue-hire-large-event-space-swansea/",
+      "capacityNote": "Operator hire sheet gives up to 300 standing and 100 seated; a separate 370 room headline is not the stated standing hire allocation. Stage and sound/lighting provided.",
       "nationalBandResearch": {
-        "status": "operator-room",
-        "url": "https://hangar18musicvenue.co.uk/about/",
-        "note": "Operator distinguishes the 300-capacity first-floor room with stage and PA from other parts of the venue. Capacity not explicitly labelled standing on this source.",
-        "checkedOn": "2026-12-13"
-      }
+        "status": "operator-hire-standing",
+        "url": "https://hangar18musicvenue.co.uk/venue-hire-large-event-space-swansea/",
+        "note": "Operator hire sheet gives up to 300 standing and 100 seated; a separate 370 room headline is not the stated standing hire allocation. Stage and sound/lighting provided.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "swansea-the-hanbury",
@@ -75279,6 +75473,12 @@
         "lng": -3.944257,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-rock-pub-programme",
+        "url": "https://thehanburyrocks.co.uk/",
+        "note": "Operator identifies a Swansea rock pub and its live scene links. Current capacity, full-band logistics and unsolicited originals policy were not established.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -75325,6 +75525,12 @@
         "lng": -3.94112,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-weekend-programme",
+        "url": "https://www.perchswansea.co.uk/",
+        "note": "Operator advertises weekend live music. Its customer booking form is not a band-pitch channel; named genre preference and room standing allocation remain unknown.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -75347,6 +75553,12 @@
           "kind": "venue",
           "url": "https://www.greeneking.co.uk/pubs/west-glamorgan/uplands-tavern?utm_source=g_places&utm_medium=locations&utm_campaign=UC_pubpage",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.greeneking.co.uk/pubs/west-glamorgan/uplands-tavern/live-at-your-local",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Uplands Tavern Swansea UK",
@@ -75366,6 +75578,12 @@
         "lng": -3.9667,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-entertainment-only",
+        "url": "https://www.greeneking.co.uk/pubs/west-glamorgan/uplands-tavern/live-at-your-local",
+        "note": "Operator confirms local entertainment listing and publishes pub information. Do not infer that original bands can apply or that the old 80-person directory figure is confirmed standing.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -84194,6 +84412,18 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cardiffboxoffice.com/accessibility-great-hall/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cardiff.ac.uk/study/student-life/students-union/venues-and-live-music/great-hall",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Great Hall Cardiff UK",
@@ -84215,8 +84445,15 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 1500,
-      "capacitySource": "https://www.cardiffstudents.com/whatson/live-music/venues/",
-      "capacityNote": "Students’ Union and its box office give 1,500. A university page quotes 1,600; use the concert operator’s figure and confirm for the event."
+      "capacitySource": "https://www.cardiffboxoffice.com/accessibility-great-hall/",
+      "capacityNote": "Venue box office gives 1,500 standing general admission for Great Hall. A separate university page quotes 1,600 as a broad figure, not the same current published standing layout.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.cardiffboxoffice.com/accessibility-great-hall/",
+        "note": "Venue box office gives 1,500 standing general admission for Great Hall. A separate university page quotes 1,600 as a broad figure, not the same current published standing layout.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "cardiff-y-plas",
@@ -84232,6 +84469,18 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cardiffboxoffice.com/accessibility-y-plas/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cardiffboxoffice.com/venues/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Y Plas Cardiff UK",
@@ -84253,8 +84502,15 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 1000,
-      "capacitySource": "https://www.cardiffboxoffice.com/venues/",
-      "capacityNote": "Live music configuration 1,000, with a 1,200 upgrade. Different room from Great Hall."
+      "capacitySource": "https://www.cardiffboxoffice.com/accessibility-y-plas/",
+      "capacityNote": "Venue box office gives 1,000 standing general admission with a separate quiet seated area. The advertised upgrade to 1,200 is configuration dependent, not the standard main room count.",
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.cardiffboxoffice.com/accessibility-y-plas/",
+        "note": "Venue box office gives 1,000 standing general admission with a separate quiet seated area. The advertised upgrade to 1,200 is configuration dependent, not the standard main room count.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "bristol-exchange-basement",
@@ -87637,6 +87893,12 @@
           "url": "https://thecabsouthwales.bigcartel.com/product/bad-beat-cosmic-joke-the-cab-newport-161126",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://realitytheatre.org/the-cab-events/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cab Newport UK",
@@ -87677,7 +87939,29 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "postcode": "NP20 4AB"
+      "postcode": "NP20 4AB",
+      "nationalBandResearch": {
+        "status": "operator-punk-hardcore-programme",
+        "url": "https://realitytheatre.org/the-cab/gigs-at-the-cab/",
+        "note": "Operator explicitly describes original punk and hardcore bills with international touring acts. No verified standing allocation or public artist-pitch policy from this page.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "observedProgramming": {
+          "url": "https://realitytheatre.org/the-cab/gigs-at-the-cab/",
+          "note": "Operator explicitly describes original punk and hardcore bills with international touring acts. No verified standing allocation or public artist-pitch policy from this page.",
+          "checkedOn": "2026-12-15",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "falmouth-fives-cyderhouse",
@@ -88070,7 +88354,37 @@
       "capacity": 500,
       "capacitySource": "https://queensacademynewport.co.uk/about",
       "capacityStatus": "confirmed-standing",
-      "capacityNote": "Operator’s indexed venue specification says 500 standing on the main floor, corroborated by its public homepage. The hire page’s ‘up to 1,000’ includes balcony viewing and is not a main-floor figure."
+      "capacityNote": "Operator’s indexed venue specification says 500 standing on the main floor, corroborated by its public homepage. The hire page’s ‘up to 1,000’ includes balcony viewing and is not a main-floor figure.",
+      "nationalBandResearch": {
+        "status": "operator-hire-distinction",
+        "url": "https://queensacademynewport.co.uk/venue-hire",
+        "note": "Operator offers independent organiser hire for the Bridge Street venue. Retain previously sourced 500 standing, while keeping event hire separate from an offer to book an unsolicited band.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://queensacademynewport.co.uk/venue-hire",
+          "kind": "event-hire",
+          "conditions": "Organiser enquiries; no public open support application established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://queensacademynewport.co.uk/venue-hire",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "bradford-bradford-live",
@@ -89033,6 +89347,12 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://menterabertawe.org/t%C5%B7-tawe",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ty Tawe Swansea UK",
@@ -89046,7 +89366,13 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-community-booking",
+        "url": "https://menterabertawe.org/t%C5%B7-tawe",
+        "note": "Welsh-language arts and community centre has a published space-booking contact. That is not an open pub gig slot or a standing/PA confirmation.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "widnes-the-studio-widnes",
@@ -90323,6 +90649,18 @@
           "url": "https://wildingpromotions.com/show/6b1220a0ee442c4a639f46bb",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wildingpromotions.com/venues",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.spitandsawdust.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Spit & Sawdust Cardiff UK",
@@ -90338,6 +90676,22 @@
       "discoveryGenres": [
         "alternative",
         "metal"
+      ],
+      "nationalBandResearch": {
+        "status": "promoter-alternative-bill",
+        "url": "https://wildingpromotions.com/venues",
+        "note": "Independent promoter records shows at Cardiff's Spit & Sawdust; venue also depicts live performance. Observed heavier original programming does not establish standing allocation or a general policy.",
+        "checkedOn": "2026-12-15"
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Wilding Promotions",
+          "kind": "dated-original-band-event",
+          "artist": "Waterlines",
+          "eventDate": "2026-12-12",
+          "url": "https://wildingpromotions.com/",
+          "checkedOn": "2026-12-15"
+        }
       ]
     },
     {
@@ -90453,6 +90807,12 @@
           "url": "https://www.cultvr.cymru/get-involved/live-sessions/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cultvr.cymru/about-us/our-facilities/theatre-dome/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "CULTVR Lab Cardiff UK",
@@ -90467,7 +90827,13 @@
       "address": "327 Penarth Road, Cardiff CF11 8TT",
       "discoveryGenres": [
         "experimental"
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-dome-facilities",
+        "url": "https://www.cultvr.cymru/about-us/our-facilities/theatre-dome/",
+        "note": "Operator distinguishes the 12-metre immersive Theatre Dome and documents a stage and specialist AV. No compatible standing limit or open original-band slot established.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "newcastle-upon-tyne-boiler-shop",
