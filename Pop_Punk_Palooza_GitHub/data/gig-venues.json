@@ -23751,6 +23751,18 @@
           "url": "https://www.codauk.com/event-list",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.codauk.com/event-list",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.codauk.com/event-details/the-pangs",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Coda Colchester UK",
@@ -23760,10 +23772,10 @@
       "county": "Essex",
       "nation": "England",
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://www.codauk.com/event-list",
-        "note": "Visible operator event list helps discover bills at Coda. No separate standing cap or general act application established.",
-        "checkedOn": "2026-12-13"
+        "status": "programme-and-layout-gap",
+        "url": "https://www.codauk.com/event-details/the-pangs",
+        "note": "Operator publicises The Pangs and a venue capacity of 200 without specifying standing. Original-band programming is distinct from band-aoke; full-band booking route not clear.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -23796,6 +23808,24 @@
           "url": "https://threewisemonkeyscolchester.com/private-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://threewisemonkeyscolchester.com/private-hire/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://threewisemonkeyscolchester.com/wp-content/uploads/2023/12/Corporate-Brochure-DEC-2023_compressed.pdf#page=4",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://threewisemonkeyscolchester.com/basement-bar/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Three Wise Monkeys Colchester UK",
@@ -23830,10 +23860,10 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://threewisemonkeyscolchester.com/private-hire/",
-        "note": "Operator offers hire at the Colchester venue. Separate basement and live-event spaces; avoid borrowing capacity from another location in the group.",
-        "checkedOn": "2026-12-13"
+        "status": "top-floor-standing-confirmed",
+        "url": "https://threewisemonkeyscolchester.com/wp-content/uploads/2023/12/Corporate-Brochure-DEC-2023_compressed.pdf#page=4",
+        "note": "Operator's Colchester hire brochure gives 180 standing for the top-floor event space with stage. Do not apply that capacity to the separately advertised Basement Bar.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -23858,7 +23888,11 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
-      }
+      },
+      "capacity": 180,
+      "capacitySource": "https://threewisemonkeyscolchester.com/wp-content/uploads/2023/12/Corporate-Brochure-DEC-2023_compressed.pdf#page=4",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Top floor event room only; operator hire brochure lists 180 standing. Basement Bar is separate."
     },
     {
       "id": "colchester-colchester-arts-centre",
@@ -23884,6 +23918,18 @@
           "url": "https://colchesterartscentre.com/hire-our-venue/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://colchesterartscentre.com/hire-our-venue/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://colchesterartscentre.com/tech-info/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Colchester Arts Centre Colchester UK",
@@ -23908,13 +23954,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 400,
-      "capacitySource": "https://colchesterartscentre.com/hire-our-venue/",
-      "capacityNote": "Operator's all-standing show layout with artist on stage; seated layout is separate.",
+      "capacitySource": "https://colchesterartscentre.com/tech-info/",
+      "capacityNote": "Operator's maximum with all audience standing. Seated and mixed layouts are lower.",
       "nationalBandResearch": {
-        "status": "operator-hire",
+        "status": "standing-and-hire-confirmed",
         "url": "https://colchesterartscentre.com/hire-our-venue/",
-        "note": "Operator offers public gig hire and confirms step-free entry. This does not establish an open support slot or clearly labelled standing limit on the hire page.",
-        "checkedOn": "2026-12-13"
+        "note": "Operator lists 400 with the audience standing and gives a hire route for gigs; layout-specific seated limits differ.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -23926,20 +23972,21 @@
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "url": "https://colchesterartscentre.com/hire-our-venue/",
-          "kind": "private-hire",
-          "conditions": "Operator offers public gig hire and confirms step-free entry. This does not establish an open support slot or clearly labelled standing limit on the hire page."
+          "kind": "venue-hire",
+          "conditions": "Operator accepts gig hire requests, not an advertised programmed support route."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://colchesterartscentre.com/hire-our-venue/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-15"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-15"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "chelmsford-hot-box-live",
@@ -23958,15 +24005,39 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hotboxlive.co.uk/promoters-tech-specs/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cmld.org.uk/fileadmin/groups/75/Documents/Imported/chelmsford-liberal-democrats/public-documents/Essex_Chronicle/Essex_Chronicle_2024-02-15_A_018_TEC1ST.pdf#page=1",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/hot-box-live",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hotboxlive.co.uk/whats-on/wilswood-buoys-11-dec-2026/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "HOT BOX Live Chelmsford UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=HOT%20BOX%20Live%20Chelmsford%20UK%20live%20music%20upcoming%20events",
-      "capacity": 110,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacity": 100,
+      "capacitySource": "https://www.cmld.org.uk/fileadmin/groups/75/Documents/Imported/chelmsford-liberal-democrats/public-documents/Essex_Chronicle/Essex_Chronicle_2024-02-15_A_018_TEC1ST.pdf#page=1",
+      "capacityNote": "Unconfirmed standing estimate: 2024 reporting specifies 100 standing. Operator's newer tech page lists up to 110 in main room, layout unspecified, with lower limits for some shows.",
       "county": "Essex",
       "nation": "England",
       "networkEvidence": [
@@ -23982,7 +24053,38 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "direct-artist-route-and-tech",
+        "url": "https://hotboxlive.co.uk/promoters-tech-specs/",
+        "note": "Promoter spec identifies 110 as the main-room maximum, with some shows capped lower; venue boxes it separately from the back room. Direct artist enquiry is advertised independently of hire.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "any"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://hotboxlive.co.uk/promoters-tech-specs/",
+          "kind": "direct-band-enquiry",
+          "conditions": "Email links to music and dates as directed on the venue's promoter and tech page. Venue offers separate options for promoters and hire."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hotboxlive.co.uk/promoters-tech-specs/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "southend-on-sea-chinnerys",
@@ -24007,6 +24109,18 @@
           "kind": "evidence",
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.chinnerys.co.uk/faq",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.chinnerys.co.uk/_files/ugd/83c2af_069e8676321541ae99e595f413fad4b0.pdf#page=2",
+          "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -24042,6 +24156,40 @@
         "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
         "note": "Riskee & The Ridicule listed at this venue (2024-06-21); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "essex-artist-form-and-standing",
+        "url": "https://www.chinnerys.co.uk/faq",
+        "note": "Operator publishes a form for Essex-based acts. Its standing-only FAQ and associated tech spec give 400 plus 20 guest places; use 400 as the public figure.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 400,
+      "capacitySource": "https://www.chinnerys.co.uk/_files/ugd/83c2af_069e8676321541ae99e595f413fad4b0.pdf#page=2",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Venue technical pack lists 400 plus 20 guest places; operator FAQ states standing only. Guest allocation recorded separately.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "local",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.chinnerys.co.uk/faq",
+          "kind": "artist-form",
+          "conditions": "Essex-based artists only for the published Live & Local form; use the link in the venue FAQ."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.chinnerys.co.uk/faq",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -24062,6 +24210,12 @@
           "kind": "venue",
           "url": "https://therailwaysouthend.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therailwaysouthend.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Railway Hotel Southend-on-Sea UK",
@@ -24084,6 +24238,12 @@
         "lng": 0.710988,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-confirmed-live-programme",
+        "url": "https://therailwaysouthend.co.uk/",
+        "note": "The Railway Pub & Kitchen operator identifies this as the Railway Hotel premises and advertises live music. Do not infer a full-band standing limit or open pitch process.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -24109,6 +24269,24 @@
           "kind": "venue",
           "url": "https://www.harwichfestival.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/harwich-arts-and-heritage-centre",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/ipswich/harwich/harwich-arts-and-heritage-centre",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://harwichfestival.com/hire-the-harwich-arts-heritage-centre/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Harwich Arts and Heritage Centre Harwich UK",
@@ -24116,8 +24294,8 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Harwich%20Arts%20and%20Heritage%20Centre%20Harwich%20UK%20live%20music%20upcoming%20events",
       "capacity": 120,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/ipswich/harwich/harwich-arts-and-heritage-centre",
+      "capacityNote": "Unconfirmed standing estimate: specialist listing specifies about 120 standing and venue-authored Fair Play profile states 120 without layout. Direct hire guide quotes 100 for Main Hall without layout; check exact allocation before booking.",
       "county": "Essex",
       "nation": "England",
       "postcode": "CO12 4AJ",
@@ -24130,6 +24308,37 @@
         "lng": 1.270646,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "acoustic-led-direct-enquiry",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/harwich-arts-and-heritage-centre",
+        "note": "Venue's Fair Play profile invites enquiries for support and touring shows, says the Main Hall is mainly suited to acoustic acts and quotes 120 without a standing layout.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "mostly acoustic"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/harwich-arts-and-heritage-centre",
+          "kind": "direct-band-enquiry",
+          "conditions": "Use the email published in the venue's Fair Play profile for support and touring enquiries; main hall mostly suits acoustic acts."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/harwich-arts-and-heritage-centre",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -24174,6 +24383,24 @@
           "url": "https://www.brightenthecorners.co.uk/the-smokehouse",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brightenthecorners.co.uk/the-smokehouse",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesmokehouse.org/venuehire",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/ipswich/the-smokehouse",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Smokehouse Ipswich UK",
@@ -24207,8 +24434,8 @@
         }
       ],
       "capacity": 70,
-      "capacitySource": "https://static1.squarespace.com/static/573dcdf6b654f93b1f9d19ab/t/67597f65c9184972d6de79a4/1733918565726/Smokehouse%2B-%2BVENUE%2BINFO%2B%2B%2BBACKLINE-3.pdf#page=1",
-      "capacityNote": "The operator’s venue pack gives a saleable capacity of 70; it does not separately label the standing layout.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/ipswich/the-smokehouse",
+      "capacityNote": "Unconfirmed standing estimate: venue pack confirms 70 saleable without a layout; specialist directory identifies about 70 standing.",
       "originalMusicEvidence": {
         "url": "https://www.brightenthecorners.co.uk/events/rad-pitt-feb",
         "note": "Operator lists a three-band original alternative bill at The Smokehouse.",
@@ -24224,10 +24451,35 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-venue-programme",
-        "url": "https://www.brightenthecorners.co.uk/the-smokehouse",
-        "note": "Operator gives 70 capacity and lists a raised stage, PA and lights. Standing is not explicit on this page; venue programme is not a general support application.",
-        "checkedOn": "2026-12-13"
+        "status": "technical-hire-and-estimate",
+        "url": "https://www.thesmokehouse.org/venuehire",
+        "note": "Venue gives a hire route and links its tech pack. Operator pack confirms 70 saleable but does not distinguish layout; third-party standing description makes 70 a provisional estimate, not a separately confirmed standing limit.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.thesmokehouse.org/venuehire",
+          "kind": "venue-hire",
+          "conditions": "Official booking route for self-promoted events; separate from programming by Brighten The Corners."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thesmokehouse.org/venuehire",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -24254,6 +24506,18 @@
           "url": "https://www.ipswich.camra.org.uk/pubguide",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ipswich.camra.org.uk/pubguide",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesteamboattavern.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Steamboat Tavern Ipswich UK",
@@ -24278,10 +24542,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "coverage-gap",
-        "url": "https://www.ipswich.camra.org.uk/pubguide",
-        "note": "Local pub guide is useful for identity only in this check. No live original bill, standing capacity or current band route independently verified.",
-        "checkedOn": "2026-12-13"
+        "status": "live-music-format-gap",
+        "url": "https://thesteamboattavern.co.uk/",
+        "note": "Pub operator advertises live music at New Cut West. No direct artist submission policy or standing layout confirmed.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -24302,6 +24566,24 @@
           "url": "https://www.whatsonwestsuffolk.co.uk/whats-on/details.cfm?id=1079947&ins=1806190",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whatsonwestsuffolk.co.uk/whats-on/details.cfm?id=1079947&ins=1806190",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hunterclub.offbeattickets.com/regular-users/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/ipswich/bury-saint-edmunds/hunter-club-bury-st-edmunds",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hunter Club Bury St Edmunds UK",
@@ -24311,10 +24593,35 @@
       "county": "Suffolk",
       "nation": "England",
       "nationalBandResearch": {
-        "status": "event-evidence",
-        "url": "https://www.whatsonwestsuffolk.co.uk/whats-on/details.cfm?id=1079947&ins=1806190",
-        "note": "Official local events service documents the BurySOUND heat as specific original-music programme evidence. No standing certification or open band policy inferred from a competition listing.",
-        "checkedOn": "2026-12-13"
+        "status": "resident-promoter-route",
+        "url": "https://hunterclub.offbeattickets.com/regular-users/",
+        "note": "Operator names resident promoter Washing Machine for mixed-genre all-ages shows. This verifies the promoter relationship, not an invitation for unsolicited pitches.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 120,
+      "capacitySource": "https://gigxchange.app/gigs/venues/ipswich/bury-saint-edmunds/hunter-club-bury-st-edmunds",
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: specialist venue listing labels roughly 120 standing; operator confirmation is unavailable.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-15"
+        },
+        "observedProgramming": {
+          "note": "Operator names resident promoter Washing Machine for mixed-genre all-ages shows. This verifies the promoter relationship, not an invitation for unsolicited pitches.",
+          "url": "https://hunterclub.offbeattickets.com/regular-users/",
+          "checkedOn": "2026-12-15",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -24323,13 +24630,32 @@
       "area": "Lowestoft",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://theseagull.co.uk/visiting-companies/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://housetheatre.org.uk/members/the-seagull-theatre",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Seagull Theatre Lowestoft UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Seagull%20Theatre%20Lowestoft%20UK%20live%20music%20upcoming%20events",
       "county": "Suffolk",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "programming-enquiry-seated",
+        "url": "https://theseagull.co.uk/visiting-companies/",
+        "note": "Operator gives guidance for visiting productions including new work; regional network reports 114 seats. No standing layout or pop-punk support route established.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "sudbury-sudbury-sessions",
@@ -24337,13 +24663,57 @@
       "area": "Sudbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://sudburysessions.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/sudbury-sessions",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "Sudbury Sessions Sudbury UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Sudbury%20Sessions%20Sudbury%20UK%20live%20music%20upcoming%20events",
       "county": "Suffolk",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "acoustic-originals-room-identified",
+        "url": "https://sudburysessions.com/",
+        "note": "Organiser identifies The Watering Place café at the Gainsborough's House complex as its home; the Fair Play profile describes acoustic and folk originals and a dedicated live-music contact. Treat as a series, not an amplified rock room.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "acoustic",
+          "folk"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/sudbury-sessions",
+          "kind": "artist-enquiry",
+          "conditions": "Organiser lists a named artist contact through Fair Play; no open pop-punk call-out."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/sudbury-sessions",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "norwich-norwich-arts-centre",
@@ -50902,6 +51272,18 @@
           "kind": "venue",
           "url": "https://bassmentchelmsford.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.musicglue.com/bassment/info",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bassmentchelmsford.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bassment Chelmsford UK",
@@ -50919,6 +51301,36 @@
         "lng": 0.467288,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "direct-band-application",
+        "url": "https://www.musicglue.com/bassment/info",
+        "note": "Venue's own Music Glue page invites band and promoter enquiries; current venue homepage corroborates operation. Standing capacity not confirmed.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.musicglue.com/bassment/info",
+          "kind": "direct-band-enquiry",
+          "conditions": "Use venue's published play/contact guidance; accepts enquiries from musicians, bands and promoters."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.musicglue.com/bassment/info",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -50941,6 +51353,12 @@
           "kind": "venue",
           "url": "https://hylandsestate.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hylandsestate.co.uk/events/state-fayre/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hylands Park Chelmsford Chelmsford UK",
@@ -50961,6 +51379,12 @@
         "lng": 0.437706,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "festival-only-evidence",
+        "url": "https://hylandsestate.co.uk/events/state-fayre/",
+        "note": "Estate advertises State Fayre 18–20 June 2027. This verifies an outdoor festival site, not a year-round grassroots stage or venue-run band application.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -50983,6 +51407,12 @@
           "kind": "venue",
           "url": "https://www.radiocitysocial.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.radiocitysocial.co.uk/event-details-registration/bay-days-festival-2026",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Radio City Social Chelmsford UK",
@@ -51001,6 +51431,33 @@
         "lng": 0.466793,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "heavy-programme-evidence",
+        "url": "https://www.radiocitysocial.co.uk/event-details-registration/bay-days-festival-2026",
+        "note": "Venue's 1 August 2026 bill named Raging Speedhorn, Mastiff and Penshui; shows actual original heavy-band programming. General public WhatsApp is not explicit submissions.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-15"
+        },
+        "observedProgramming": {
+          "note": "Venue's 1 August 2026 bill named Raging Speedhorn, Mastiff and Penshui; shows actual original heavy-band programming. General public WhatsApp is not explicit submissions.",
+          "url": "https://www.radiocitysocial.co.uk/event-details-registration/bay-days-festival-2026",
+          "checkedOn": "2026-12-15",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -51023,6 +51480,18 @@
           "kind": "venue",
           "url": "https://ubchelmsford.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ubchelmsford.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/united-brethren-also-known-as-ub-chelmsford-185860",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The United Brethren Chelmsford UK",
@@ -51044,6 +51513,12 @@
         "lng": 0.470983,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "live-pub-format-unresolved",
+        "url": "https://ubchelmsford.co.uk/",
+        "note": "Operator describes a community pub; CAMRA confirms regular live music/DJs, but suitable original full-band booking and standing layout are unverified.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -58516,6 +58991,12 @@
           "url": "https://ipswichtheatres.co.uk/about-us/venue-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ipswichtheatres.co.uk/about-us/venue-hire/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Corn Exchange Ipswich Ipswich UK",
@@ -58538,12 +59019,12 @@
       },
       "capacity": 850,
       "capacitySource": "https://ipswichtheatres.co.uk/about-us/venue-hire/",
-      "capacityNote": "Grand Hall standing floor; optional 176 seats on the balcony bring the combined layout to 1,026.",
+      "capacityNote": "Grand Hall standing floor only. Operator lists 176 seated balcony places separately; do not use 1,026 as standing.",
       "nationalBandResearch": {
-        "status": "operator-hire",
+        "status": "standing-confirmed-with-balcony-separate",
         "url": "https://ipswichtheatres.co.uk/about-us/venue-hire/",
-        "note": "Operator identifies theatre hire at the Corn Exchange. No single concert standing figure adopted where seated, flexible and combined numbers differ.",
-        "checkedOn": "2026-12-13"
+        "note": "Operator quotes 850 standing on Grand Hall floor, plus 176 seated balcony. Keep 850 as standing, not 1,026 combined.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -58568,7 +59049,8 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
-      }
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "ipswich-isaacs-on-the-quay",
@@ -58590,6 +59072,12 @@
           "kind": "venue",
           "url": "http://www.isaaclord.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.isaaclord.org/whats-on",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Isaacs On The Quay Ipswich UK",
@@ -58607,6 +59095,12 @@
         "lng": 1.160911,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "public-calendar-format-unverified",
+        "url": "https://www.isaaclord.org/whats-on",
+        "note": "Operator advertises live music but no confirmed regular original pop-punk programme or dedicated artist submission channel.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -58629,6 +59123,18 @@
           "kind": "venue",
           "url": "http://www.themusicroom.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/29928",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/the-music-room-ipswich",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Music Room Ipswich UK",
@@ -58647,6 +59153,33 @@
         "lng": 1.165866,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "original-punk-and-hardcore-evidence",
+        "url": "https://wegottickets.com/f/29928",
+        "note": "Seller's promoter listing gives a 7 November 2026 bill with Sheer Terror and The Drowns. A directory quotes 450 without standing layout; do not infer a capacity or open route.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-15"
+        },
+        "observedProgramming": {
+          "note": "Seller's promoter listing gives a 7 November 2026 bill with Sheer Terror and The Drowns. A directory quotes 450 without standing layout; do not infer a capacity or open route.",
+          "url": "https://wegottickets.com/f/29928",
+          "checkedOn": "2026-12-15",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -58707,6 +59240,12 @@
           "kind": "venue",
           "url": "https://www.venue16.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.venue16.co.uk/events",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Venue 16 Ipswich UK",
@@ -58725,6 +59264,12 @@
         "lng": 1.179617,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "event-programme-layout-unresolved",
+        "url": "https://www.venue16.co.uk/events",
+        "note": "Official calendar covers music and event nights across a broader event venue. No single standing figure for all gigs and no open original-band route established.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -78765,6 +79310,24 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://images.savoysystems.co.uk/JPC/362846.pdf#page=1",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://johnpeelcentre.com/JohnPeelCentre.dll/Page?m=m&p=334366&sp=420378",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://johnpeelcentre.com/JohnPeelCentre.dll/Page?m=m&p=334366&sp=659126",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "John Peel Centre Stowmarket UK",
@@ -78783,7 +79346,17 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "auditorium-standing-confirmed",
+        "url": "https://images.savoysystems.co.uk/JPC/362846.pdf#page=1",
+        "note": "Operator's technical pack identifies 240 standing in the auditorium and another 30 in the mezzanine; use main auditorium alone. Emerge is a separate local showcase.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 240,
+      "capacitySource": "https://images.savoysystems.co.uk/JPC/362846.pdf#page=1",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator tech pack: 240 standing in auditorium, 30 separately in mezzanine. Venue describes 300 as a proposed redevelopment capacity, not a verified current limit."
     },
     {
       "id": "worksop-dukeries-brewery-tap",
@@ -83617,6 +84190,12 @@
           "url": "https://www.ticketmaster.co.uk/latitude",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.latitudefestival.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Henham Park Beccles UK",
@@ -83628,7 +84207,13 @@
         "checkedOn": "2026-12-08"
       },
       "notes": "Latitude 2026 original artists; seasonal festival site, not regular grassroots booking room.",
-      "bookingScope": "seasonal-festival-only"
+      "bookingScope": "seasonal-festival-only",
+      "nationalBandResearch": {
+        "status": "festival-only-evidence",
+        "url": "https://www.latitudefestival.com/",
+        "note": "Latitude organiser confirms Henham Park, 22–25 July 2027, with multiple event stages. Not a standing capacity or independent venue booking route.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "bedford-bedford-park",
