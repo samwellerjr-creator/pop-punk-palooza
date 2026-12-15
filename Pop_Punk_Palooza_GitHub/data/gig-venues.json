@@ -43450,6 +43450,12 @@
           "kind": "venue",
           "url": "https://dreadnoughtrock.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dreadnoughtrock.co.uk/wantashow",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "DreadnoughtRock Bathgate UK",
@@ -43470,6 +43476,33 @@
         "lng": -3.64051,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "both",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "email",
+          "label": "Dreadnought Rock artist enquiries",
+          "url": "https://www.dreadnoughtrock.co.uk/wantashow",
+          "email": "bands@dreadnoughtrock.com",
+          "conditions": "Send full act details with links to socials, tracks and live videos."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.dreadnoughtrock.co.uk/wantashow",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -54115,6 +54148,12 @@
           "kind": "venue",
           "url": "https://www.b-baredinburgh.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.b-baredinburgh.co.uk/play-at-b-bar",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "B Bar Edinburgh Edinburgh UK",
@@ -54137,6 +54176,32 @@
         "lng": -3.186775,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Play at B Bar form",
+          "url": "https://www.b-baredinburgh.co.uk/play-at-b-bar",
+          "conditions": "Send band details and links to recorded audio and video."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.b-baredinburgh.co.uk/play-at-b-bar",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -54864,6 +54929,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Caves Edinburgh UK",
@@ -54892,7 +54963,33 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live music hire enquiry",
+          "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
+          "conditions": "Discuss the specific concert and access requirements with the venue team."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "edinburgh-the-outhouse",
@@ -55080,6 +55177,12 @@
           "kind": "venue",
           "url": "https://www.usherhall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cultureedinburgh.com/hire-usher-hall",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Usher Hall Edinburgh UK",
@@ -55099,6 +55202,36 @@
         "lng": -3.205025,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 2900,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://cultureedinburgh.com/hire-usher-hall",
+      "capacityNote": "Culture Edinburgh lists 2,900 standing, distinct from 2,200 seated. The stage is 19.3 m wide with an extension available.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Concert hire enquiry",
+          "url": "https://cultureedinburgh.com/hire-usher-hall",
+          "conditions": "Ask the venue team about hiring for a performance; normal programmed shows partner with promoters."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://cultureedinburgh.com/hire-usher-hall",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
