@@ -32108,6 +32108,12 @@
           "url": "https://thecrescentyork.com/events/tom-robinson-band-4/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecrescentyork.com/about/accessibility/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Crescent York UK",
@@ -32173,8 +32179,15 @@
         }
       ],
       "capacity": 300,
-      "capacitySource": "https://thecrescentyork.com/about/",
-      "capacityNote": "Operator lists a 300-capacity concert room; no seating or show-specific layout inferred."
+      "capacitySource": "https://gigxchange.app/gigs/venues/york/the-crescent",
+      "capacityNote": "Unconfirmed standing estimate: 300 for the concert room. Operator confirms 300 total and normally standing concerts, but offers other layouts; no explicit numeric standing allocation found on operator pages.",
+      "nationalBandResearch": {
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/york/the-crescent",
+        "note": "Unconfirmed standing estimate: 300 for the concert room. Operator confirms 300 total and normally standing concerts, but offers other layouts; no explicit numeric standing allocation found on operator pages.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "york-the-york-vaults",
@@ -32206,6 +32219,12 @@
           "url": "https://democracy.york.gov.uk/ieListDocuments.aspx?MId=15775",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visityork.org/business-directory/the-york-vaults",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The York Vaults York UK",
@@ -32265,13 +32284,32 @@
       "area": "Harrogate",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.bluesbar.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bluesbar.co.uk/food-and-bookings/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Blues Bar Harrogate UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Blues%20Bar%20Harrogate%20UK%20live%20music%20upcoming%20events",
       "county": "North Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "alias-check-and-original-programming",
+        "url": "https://www.bluesbar.co.uk/",
+        "note": "Operator presents original blues-rock and local bands; Yorkshire Tapas is at the same Blues Bar address. Count the live bar once and leave records intact until pin/ID reconciliation.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "scarborough-the-cask-inn",
@@ -32455,7 +32493,37 @@
       ],
       "capacity": 200,
       "capacitySource": "https://www.theadelphi.com/book-a-gig/",
-      "capacityNote": "Operator booking page lists 200 capacity. Confirm event allocation and stage fit separately."
+      "capacityNote": "Operator booking page lists 200 capacity. Confirm event allocation and stage fit separately.",
+      "nationalBandResearch": {
+        "status": "operator-originals-only",
+        "url": "https://www.theadelphi.com/book-a-gig/",
+        "note": "Operator explicitly champions originals and does not book cover bands; it publishes a booking route and works with local promoters. The 200 figure is labelled capacity but not explicitly standing.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.theadelphi.com/book-a-gig/",
+          "kind": "artist-enquiry",
+          "conditions": "Use the published booking managers. Original music only; cover bands are not booked."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theadelphi.com/book-a-gig/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hull-the-welly",
@@ -32481,6 +32549,12 @@
           "url": "https://www.tko-live.com/venues/the-welly/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "booking",
+          "url": "https://www.giveitsomewelly.com/contact/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Welly Hull UK",
@@ -32506,6 +32580,36 @@
         "lng": -0.348593,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-two-room-booking",
+        "url": "https://www.tko-live.com/venues/the-welly/",
+        "note": "Venue's named diary partner lists Welly 1 at 600 and Welly 2 at 350, without stating equivalent standing layouts. Do not combine or substitute a conflicting venue-wide listing.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.giveitsomewelly.com/contact/",
+          "kind": "booking-enquiry",
+          "conditions": "The venue lists a separate contact for its diary and gigs; an open artist application is not stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.giveitsomewelly.com/contact/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -32544,6 +32648,18 @@
           "url": "https://www.polarbearmusicclub.co.uk/whatson/a-femme-centric-queer-tastic-party-part-4-polar-bear-hull",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.polarbearmusicclub.co.uk/sesh",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.polarbearmusicclub.co.uk/promoters",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Polar Bear Hull UK",
@@ -32591,7 +32707,37 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-open-showcase-application",
+        "url": "https://www.polarbearmusicclub.co.uk/sesh",
+        "note": "Polar Bear links an application for its free Tuesday showcase. It describes regional, national and international emerging acts across genres; applications are not a confirmed booking or a weekend offer.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "varied"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.polarbearmusicclub.co.uk/sesh",
+          "kind": "showcase-application",
+          "conditions": "Apply for The Sesh through the operator’s page. It is a Tuesday emerging-artist showcase; this is not a guaranteed slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.polarbearmusicclub.co.uk/sesh",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hull-the-social",
@@ -32635,6 +32781,12 @@
           "url": "https://socialhumberstreet.co.uk/whats-on/the-ruts-50-years-of-ruts-music-1977-2027/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://socialhumberstreet.co.uk/venue-hire/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Social Hull UK",
@@ -32693,7 +32845,37 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-promoter-hire-and-production",
+        "url": "https://socialhumberstreet.co.uk/venue-hire/",
+        "note": "Venue publishes a public-event promoter enquiry and a production pack, with house PA, stage, lighting and engineer. This is a hire enquiry rather than an offer of a support slot.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://socialhumberstreet.co.uk/venue-hire/",
+          "kind": "promoter-hire",
+          "conditions": "Bands and promoters can enquire about hiring the room for their own public event. It does not establish support-slot availability."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://socialhumberstreet.co.uk/venue-hire/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hull-the-dive",
@@ -32707,6 +32889,18 @@
           "url": "https://www.skiddle.com/whats-on/Hull/Dive-/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.com/e/music-mixer-tickets-2004603053696",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Hull/DIVE-HU5/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Dive Hull UK",
@@ -32714,7 +32908,13 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Dive%20Hull%20UK%20live%20music%20upcoming%20events",
       "county": "East Riding of Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "promoter-event-address-conflict",
+        "url": "https://www.eventbrite.com/e/music-mixer-tickets-2004603053696",
+        "note": "Promoter's 9 December music-networking event verifies Dive HU5 on Princes Avenue; vendor records disagree on the street number. The mixer does not establish an original-band booking route, independent current standing figure or exact door.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "manchester-gullivers",
@@ -48129,6 +48329,12 @@
           "kind": "venue",
           "url": "https://www.bridspa.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bridspa.com/venue/conferences/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bridlington Spa Centre Bridlington UK",
@@ -48159,7 +48365,17 @@
           "note": "Same Bridlington Spa complex at South Marine Drive; neither generic record identifies a separate bookable room.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-confirmed-standing",
+        "url": "https://www.bridspa.com/venue/conferences/",
+        "note": "Operator confirms 3,500 standing for the Royal Hall ballroom. The separate Spa Theatre holds 675 seated; do not treat this as a combined capacity.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 3500,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.bridspa.com/venue/conferences/",
+      "capacityNote": "Operator confirms 3,500 standing for the Royal Hall ballroom. The separate Spa Theatre holds 675 seated; do not treat this as a combined capacity."
     },
     {
       "id": "bridlington-harbour-tavern",
@@ -48176,6 +48392,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/index.php/pubs/harbour-tavern-bridlington-180860",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Harbour Tavern Bridlington UK",
@@ -48192,6 +48414,12 @@
         "lng": -0.190163,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "local-directory-pub-evidence",
+        "url": "https://camra.org.uk/index.php/pubs/harbour-tavern-bridlington-180860",
+        "note": "Local pub directory identifies the Harbour Tavern; current original-band bookings and standing layout still need independent confirmation.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -56467,6 +56695,12 @@
           "kind": "venue",
           "url": "https://www.murmurationbars.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.murmurationbars.co.uk/corporate-and-events/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Starling Harrogate UK",
@@ -56485,6 +56719,12 @@
         "lng": -1.542371,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-private-hire-only",
+        "url": "https://www.murmurationbars.co.uk/corporate-and-events/",
+        "note": "Operator offers private and corporate events. Not a public artist application; regular original-band shows, stage facilities and standing capacity remain unverified.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -57398,6 +57638,12 @@
           "url": "https://assets-cdn.sums.su/HU/images/website/Rate_Card_May_24.pdf#page=3",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://assets-cdn.sums.su/HU/images/website/Rate_Card_March_24.pdf#page=3",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Asylum Hull University Union Hull UK",
@@ -57418,7 +57664,13 @@
       "capacity": 1000,
       "capacitySource": "https://assets-cdn.sums.su/HU/images/website/Rate_Card_May_24.pdf#page=3",
       "capacityNote": "Students’ Union pack confirms 1,000 sellable standing tickets; current union hire page corroborates a 1,000 gig maximum.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "status": "operator-standing-confirmation",
+        "url": "https://assets-cdn.sums.su/HU/images/website/Rate_Card_March_24.pdf#page=3",
+        "note": "Union technical document confirms 1,000 saleable standing for Asylum, with seated configurations available separately; retain existing standing count.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hull-connexin-live",
@@ -57446,6 +57698,18 @@
           "url": "https://connexinlivehull.com/your-visit/seating-plans/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.axs.com/venues/126775/connexin-live-hull-tickets/staticDetails",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://connexinlivehull.com/about/venue-information/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Connexin Live Hull UK",
@@ -57464,8 +57728,15 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 4000,
-      "capacitySource": "https://connexinlivehull.com/about/venue-information/",
-      "capacityNote": "Current operator gives up to 4,000 for concerts and live events; this is a maximum, not a fixed show allocation or a seated figure."
+      "capacitySource": "https://www.axs.com/venues/126775/connexin-live-hull-tickets/staticDetails",
+      "capacityNote": "Unconfirmed standing estimate: AXS gives around 4,000 for standing events, versus about 2,500 fully seated. Operator quotes up to 4,000 for concerts and live events but does not independently label its figure standing.",
+      "nationalBandResearch": {
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.axs.com/venues/126775/connexin-live-hull-tickets/staticDetails",
+        "note": "Unconfirmed standing estimate: AXS gives around 4,000 for standing events, versus about 2,500 fully seated. Operator quotes up to 4,000 for concerts and live events but does not independently label its figure standing.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "hull-the-sailmakers-arms",
@@ -57487,6 +57758,12 @@
           "kind": "venue",
           "url": "http://www.thesailmakersarms.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesailmakersarms.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Sailmakers Arms Hull UK",
@@ -57505,6 +57782,12 @@
         "lng": -0.331173,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-pub-no-artist-policy",
+        "url": "https://www.thesailmakersarms.com/",
+        "note": "Current pub operator identifies the venue but does not establish a current original-band booking programme or standing concert limit.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -70928,6 +71211,18 @@
           "kind": "venue",
           "url": "https://www.scarboroughspa.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.scarboroughspa.co.uk/whats-on/back-to-the-seaside",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Scarborough Spa Scarborough UK",
@@ -70950,7 +71245,17 @@
         "lng": -0.397304,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "primary-ticketing-standing-layout",
+        "url": "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845",
+        "note": "Primary ticketing venue page separates a 2,000 standing Grand Hall from its seated layout and separate Spa Theatre. Operator bills Back to The Seaside with Bar Stool Preachers in the Grand Hall; operator numeric standing layout not independently confirmed.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 2000,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845",
+      "capacityNote": "Unconfirmed standing estimate: primary venue ticketing lists 2,000 standing for the Grand Hall. Separate from Spa Theatre seating; the operator's public numeric standing capacity has not been confirmed independently."
     },
     {
       "id": "scarborough-the-cask-keg",
@@ -70967,6 +71272,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/cask-keg-scarborough-152411",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cask & Keg Scarborough UK",
@@ -70985,6 +71296,12 @@
         "lng": -0.403367,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "alias-check-hold",
+        "url": "https://camra.org.uk/pubs/cask-keg-scarborough-152411",
+        "note": "CAMRA identifies Cask & Keg as the former Cask Inn. Count the physical pub once this pass; compare the two records, sources and pins before merging. Regular original-band policy not verified.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -71007,6 +71324,12 @@
           "kind": "venue",
           "url": "http://www.selbytownhall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://selbytowncouncil.gov.uk/your-venue/room-booking/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Selby Town Hall Selby UK",
@@ -71025,6 +71348,12 @@
         "lng": -1.073313,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-seated-room-differentiation",
+        "url": "https://selbytowncouncil.gov.uk/your-venue/room-booking/",
+        "note": "Council room booking specifies 140 seated in the Main Hall with stage and tiered seats. Earlier 180 overall hiring guidance is not standing-only.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -75752,6 +76081,12 @@
           "kind": "venue",
           "url": "https://www.whitbypavilion.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whitbypavilion.co.uk/venue-hire/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Whitby Pavilion Whitby UK",
@@ -75770,7 +76105,17 @@
         "lng": -0.620472,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/scarborough/whitby/whitby-pavilion",
+        "note": "Unconfirmed standing estimate: about 400 for the Northern Lights Suite. Operator confirms it is the flexible festival/live-music room and the primary seller identifies an unreserved standing setup. Do not transfer the Pavilion Theatre’s seated layout.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 400,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/scarborough/whitby/whitby-pavilion",
+      "capacityNote": "Unconfirmed standing estimate: about 400 for the Northern Lights Suite. Operator confirms it is the flexible festival/live-music room and the primary seller identifies an unreserved standing setup. Do not transfer the Pavilion Theatre’s seated layout."
     },
     {
       "id": "whitley-bay-playhouse-whitley-bay",
@@ -76939,6 +77284,12 @@
         "lng": -1.086352,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-original-artist-programme",
+        "url": "https://www.fortyfiveuk.com/whatson",
+        "note": "Operator lists ticketed music alongside other events. Small cafe and record shop; its calendar does not establish standing allocation, a direct artist pitch or full-band fit.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -76984,6 +77335,36 @@
         "lng": -1.090805,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-hire-distinct-rooms",
+        "url": "https://www.micklegatesocial.co.uk/room-hire",
+        "note": "Operator offers hire of the larger Den and smaller Shop and describes previous live music. Does not establish an open artist slot or a numerical standing allocation.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.micklegatesocial.co.uk/room-hire",
+          "kind": "event-hire",
+          "conditions": "Use operator room hire for the Den; separate Shop is a smaller room. No existing-bill application identified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.micklegatesocial.co.uk/room-hire",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -77031,7 +77412,13 @@
       },
       "capacity": 172,
       "capacitySource": "https://ncem.co.uk/wp-content/uploads/2026/08/NCEM-Hire-Pack-Concerts-Performances-1.pdf",
-      "capacityNote": "Operator hire pack caps amplified audiences at 172. The 200-person licence includes staff and performers. Flexible staging up to 6 m × 4 m; house PA is for background sound and announcements, with separate amplified PA hire available."
+      "capacityNote": "Operator hire pack caps amplified audiences at 172. The 200-person licence includes staff and performers. Flexible staging up to 6 m × 4 m; house PA is for background sound and announcements, with separate amplified PA hire available.",
+      "nationalBandResearch": {
+        "status": "operator-concert-hire",
+        "url": "https://ncem.co.uk/concerts/",
+        "note": "Operator provides a public-performance hire route. Early music and compatible programming do not establish a pop-punk fit; retain the existing 172 as a layout-unspecified reference unless better evidence surfaces.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "york-the-basement",
@@ -77059,6 +77446,12 @@
           "url": "https://jobs.picturehouses.com/food-and-drink/18/the-basement",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.picturehouses.com/food-and-drink/18/the-basement",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Basement York UK",
@@ -77083,7 +77476,13 @@
       },
       "capacity": 100,
       "capacitySource": "https://www.picturehouses.com/cinema/018/venue-hire",
-      "capacityNote": "City Screen Picturehouse confirms licensed capacity of 100 for The Basement, separate from cinema screens; check exact allocation and stage fit before booking."
+      "capacityNote": "City Screen Picturehouse confirms licensed capacity of 100 for The Basement, separate from cinema screens; check exact allocation and stage fit before booking.",
+      "nationalBandResearch": {
+        "status": "operator-room-identity",
+        "url": "https://www.picturehouses.com/food-and-drink/18/the-basement",
+        "note": "Operator identifies the 100-person events room beneath City Screen Picturehouse. No comparable standing allocation or live-band booking terms confirmed.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "york-the-stone-roses-bar",
@@ -77144,6 +77543,12 @@
           "kind": "venue",
           "url": "http://www.valhallayork.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://valhallayork.com/?direct=true",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Valhalla York York UK",
@@ -77161,6 +77566,12 @@
         "lng": -1.080751,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-music-theme-not-booking-policy",
+        "url": "https://valhallayork.com/?direct=true",
+        "note": "Operator describes a rock/metal-themed bar; the local guide lists live sessions, which do not establish regular full-band originals, booking conditions or standing capacity.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -81509,7 +81920,37 @@
       },
       "capacity": 300,
       "capacitySource": "https://gigxchange.app/gigs/venues/hull/orileys-live-music-venue",
-      "capacityNote": "Third-party approximate capacity."
+      "capacityNote": "Third-party approximate capacity.",
+      "nationalBandResearch": {
+        "status": "operator-alternative-booking",
+        "url": "https://www.orileyshull.uk/",
+        "note": "Venue describes alternative live music and accepts booking enquiries via its published route. Its 300–400 range does not specify standing or sellable allocations; retain existing 300 as a legacy reference only.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "alternative"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.orileyshull.uk/",
+          "kind": "event-enquiry",
+          "conditions": "Operator offers venue booking enquiries and describes alternative live music; scope of unsolicited artist submissions not stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.orileyshull.uk/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "wellingborough-the-castle-theatre",
