@@ -1,5 +1,5 @@
 {
-  "version": 67,
+  "version": 68,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -74604,9 +74604,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 200,
+      "capacity": 275,
       "capacitySource": "https://theatticsouthampton.co.uk/pages/southampton-live-music-comedy-venue-hire-rental",
-      "capacityNote": "Specific main-stage standing hire layout (150 seated). Homepage lists a larger configuration; confirm applicable setup with operator. Alias totton-the-attic not counted twice.",
+      "capacityNote": "Venue operator confirmed 275 standing following an extension on 14 December 2026; older hire information listed 200. Confirm room configuration before booking.",
       "identityEvidence": [
         {
           "url": "https://theatticsouthampton.co.uk/pages/directions",
@@ -74628,13 +74628,13 @@
         "checkedOn": "2026-12-11"
       },
       "bookingResearch": {
-        "route": "Use the venue’s performer enquiry with one live clip and a stage plot. Ask if they programme a DIY original pop-punk bill before considering hire.",
+        "route": "Venue hire welcomed by operator. Performer enquiry form is available; existing-bill and support-slot route remains unconfirmed.",
         "url": "https://theatticsouthampton.co.uk/pages/contact",
-        "production": "Main indoor stage 6 × 3.55 m; specific hire sheet 200 standing. Tech pack lists 16 stage-box inputs; confirm actual patch and monitor mixes. This is a stronger local stage lead, not confirmed fit.",
+        "production": "Main stage 6 × 3.55 m; house PA in published technical specification, confirmed current by operator on 14 December 2026. 275 standing confirmed.",
         "productionUrl": "https://theatticsouthampton.co.uk/pages/tech-spec",
         "programming": "Operator advertised Tony Moore playing original songs in February 2026; proves original music programming, but not a recent matching pop-punk bill.",
         "programmingUrl": "https://theatticsouthampton.co.uk/products/tony-moore-thursday-12th-february-2026",
-        "checkedOn": "2026-12-11",
+        "checkedOn": "2026-12-14",
         "availability": "not confirmed",
         "sevenPieceFit": "not confirmed"
       },
@@ -74664,15 +74664,21 @@
             {
               "url": "https://theatticsouthampton.co.uk/pages/contact",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "sourceType": "venue-email-reply",
+              "confirmedByRole": "venue operator",
+              "confirmedOn": "2026-12-14",
+              "checkedOn": "2026-12-14"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-14"
         },
-        "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
-        "checkedOn": "2026-12-13"
+        "bookingModelBasis": "Venue hire confirmed by operator; performer form invites band enquiries. Existing-bill and support-slot route remains unconfirmed.",
+        "checkedOn": "2026-12-14"
       },
       "bandReadyResearch": {
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-14",
         "status": "reviewed-gaps-remain",
         "sources": [
           {
@@ -74690,9 +74696,15 @@
           {
             "url": "https://theatticsouthampton.co.uk/pages/access",
             "checkedOn": "2026-12-13"
+          },
+          {
+            "sourceType": "venue-email-reply",
+            "confirmedByRole": "venue operator",
+            "confirmedOn": "2026-12-14",
+            "checkedOn": "2026-12-14"
           }
         ],
-        "finding": "The performer form explicitly invites bands. Send genre, home town, socials and a live clip; hire is a separate option.",
+        "finding": "Venue hire welcomed by operator. Performer enquiry form is available; existing-bill and support-slot route remains unconfirmed.",
         "publicRoute": {
           "url": "https://theatticsouthampton.co.uk/pages/contact",
           "kind": "direct-band-enquiry"
@@ -74714,10 +74726,18 @@
           "originals/covers policy",
           "stated genre preference",
           "backline",
-          "approved photo"
+          "approved photo",
+          "existing-bill/support-slot booking route"
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "capacityStatus": "operator-confirmed-standing",
+      "capacityConfirmation": {
+        "sourceType": "venue-email-reply",
+        "confirmedByRole": "venue operator",
+        "confirmedOn": "2026-12-14",
+        "checkedOn": "2026-12-14"
       }
     },
     {
