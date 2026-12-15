@@ -1,5 +1,5 @@
 {
-  "version": 69,
+  "version": 70,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -32674,7 +32674,20 @@
       "area": "Todmorden",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.goldenliontodmorden.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/venues/golden-lion-todmorden/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "The Golden Lion Todmorden UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
@@ -60606,6 +60619,12 @@
           "kind": "venue",
           "url": "http://www.duckndrake.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://duckndrake.co.uk/events/list/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Duck & Drake Leeds UK",
@@ -60645,6 +60664,12 @@
           "kind": "venue",
           "url": "https://harewood.org/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://harewood.org/events/becky-hill-live-at-harewood/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Harewood House Leeds UK",
@@ -60683,6 +60708,12 @@
           "kind": "venue",
           "url": "https://www.operanorth.co.uk/howard-assembly-room/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.operanorth.co.uk/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Howard Assembly Room Leeds UK",
@@ -60705,7 +60736,33 @@
       },
       "capacity": 450,
       "capacitySource": "https://www.operanorth.co.uk/venue-hire/",
-      "capacityNote": "Opera North's standing figure for this auditorium; up to 330 seated in another layout. Do not use for Leeds Grand Theatre or other Opera North rooms."
+      "capacityNote": "Opera North specifies up to 450 standing or 330 seated for the same auditorium and offers venue hire.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire",
+          "url": "https://www.operanorth.co.uk/venue-hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.operanorth.co.uk/venue-hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "leeds-leeds-beckett-students-union",
@@ -60778,6 +60835,18 @@
           "kind": "venue",
           "url": "https://www.leedsbeckettsu.co.uk/whats-on/gigs/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.leedsbeckettsu.co.uk/whats-on/coming-to-a-gig-at-lbsu/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.leedsbeckett.ac.uk/student-experience/life-in-leeds/why-leeds-is-great-if-youre-into-music/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Leeds Beckett University Leeds UK",
@@ -60817,7 +60886,14 @@
         {
           "kind": "venue",
           "url": "https://www.millsqleeds.com/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.millsqleeds.com/venue-hire-jg6y",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Millennium Square Leeds Leeds UK",
@@ -60835,6 +60911,35 @@
         "lng": -1.548107,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 5904,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.millsqleeds.com/venue-hire-jg6y",
+      "capacityNote": "Operator advertises an outdoor layout up to 5,904 standing with hire enquiries; allocation is event-specific.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiry",
+          "url": "https://www.millsqleeds.com/venue-hire-jg6y"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.millsqleeds.com/venue-hire-jg6y",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -60857,6 +60962,18 @@
           "kind": "venue",
           "url": "https://www.anationofshopkeepers.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.anationofshopkeepers.com/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitleeds.co.uk/things-to-do/view-all/a-nation-of-shopkeepers/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Nation of Shopkeepers Leeds UK",
@@ -60998,6 +61115,18 @@
           "kind": "venue",
           "url": "https://www.rhythmandrye.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rhythmandrye.com/live-music",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rhythmandrye.com/faqs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Rhythm & Rye Leeds UK",
@@ -61020,6 +61149,34 @@
         "lng": -1.602764,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "jazz",
+          "funk",
+          "soul"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Performance enquiries",
+          "url": "https://www.rhythmandrye.com/live-music",
+          "conditions": "Operator requests performance footage in jazz, funk and soul."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.rhythmandrye.com/live-music",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -61368,6 +61525,12 @@
           "kind": "venue",
           "url": "http://templenewsam.leeds.gov.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slamdunkfestival.com/north-travel",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Temple Newsam Leeds UK",
@@ -61462,6 +61625,18 @@
           "kind": "venue",
           "url": "https://www.backroomleeds.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://backroomleeds.co.uk/private-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://backroomleeds.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Backroom Leeds UK",
@@ -61501,6 +61676,18 @@
           "kind": "venue",
           "url": "https://www.thebotanist.uk.com/locations/trinity-leeds",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/locations/leeds/whats-on",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/live-music",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Botanist Trinity Leeds Leeds UK",
@@ -61628,6 +61815,12 @@
           "kind": "venue",
           "url": "http://thehopleeds.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ossett-brewery.co.uk/pages/the-hop-leeds",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Hop Leeds UK",
@@ -61669,18 +61862,31 @@
         {
           "kind": "venue",
           "url": "https://www.craftunionpubs.com/pack-horse-briggate-leeds?utm_source=gmb&utm_medium=organic&utm_campaign=homepage",
-          "initialAccess": "pending"
+          "initialAccess": "wrong-location",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "evidence",
           "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitleeds.co.uk/things-to-do/view-all/the-pack-horse-woodhouse/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://clothcatleeds.org.uk/projects/open-mic-nights/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Pack Horse Leeds UK",
       "verificationStatus": "original-band-event-evidence",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently. Woodhouse Lane pub shares its address with Upstairs At The Pack Horse; do not count as a separate live room. The Briggate operator link is for a different pub.",
       "postcode": "LS2 9DX",
       "discoveryGenres": [
         "alternative",
@@ -61730,7 +61936,8 @@
         {
           "kind": "venue",
           "url": "https://vinylwhistle.co.uk/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "promoter",
@@ -61743,6 +61950,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tickets.notathing.co.uk/venues/the-vinyl-whistle",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Vinyl Whistle Leeds UK",
@@ -61801,6 +62014,18 @@
           "kind": "venue",
           "url": "https://www.theleedswarehouse.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/The-Warehouse-Leeds-Venue-Information-and-Tech-Spec-September-2025-1.pdf#page=2",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theleedswarehouse.com/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Warehouse Leeds Leeds UK",
@@ -61819,8 +62044,34 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 475,
-      "capacitySource": "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/The-Warehouse-Leeds-Venue-Information-and-Tech-Spec-September-2025-1.pdf",
-      "capacityNote": "Promoter's general-admission live standing figure for Somers Street. Pack lists an 8 m × 4 m stage on decks, 0.56 m high, with PA in front. Technical fit still requires the event layout."
+      "capacitySource": "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/The-Warehouse-Leeds-Venue-Information-and-Tech-Spec-September-2025-1.pdf#page=2",
+      "capacityNote": "Live promoter production pack confirms 475 general admission standing, 8 × 4 m stage. Venue hire separately lists a smaller room; do not combine.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.theleedswarehouse.com/hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/The-Warehouse-Leeds-Venue-Information-and-Tech-Spec-September-2025-1.pdf#page=2",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "leeds-upstairs-at-the-pack-horse",
@@ -61837,6 +62088,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://notathing.co.uk/projects/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://clothcatleeds.org.uk/projects/open-mic-nights/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Upstairs At The Pack Horse Leeds UK",
@@ -85042,8 +85305,8 @@
         {
           "kind": "venue",
           "url": "https://ampedhudd.co.uk/",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Amped Huddersfield UK",
@@ -85054,7 +85317,33 @@
         "note": "CARSICK listed for 30 November 2026; official venue https://ampedhudd.co.uk/ also active.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "CARSICK listed for 30 November 2026; official venue https://ampedhudd.co.uk/ also active."
+      "notes": "CARSICK listed for 30 November 2026; official venue https://ampedhudd.co.uk/ also active.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Artist enquiries",
+          "url": "https://ampedhudd.co.uk/",
+          "conditions": "Operator explicitly says to get in touch to perform at its shows."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://ampedhudd.co.uk/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "liverpool-outpost-liverpool",
@@ -86494,6 +86783,18 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://kirkgatecentre.org.uk/kcc-live/upcoming-events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.goldencabinet.co.uk/about-us.html",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Kirkgate Community Centre Shipley UK",
@@ -86536,6 +86837,18 @@
           "url": "https://www.skiddle.com/whats-on/ska-events/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/beehive-shipley-126416",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/venues/beehive/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Beehive Shipley UK",
@@ -89544,6 +89857,12 @@
           "url": "https://www.splitbox.uk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/grindhouse-leeds-197294",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Grindhouse Leeds UK",
@@ -90667,6 +90986,18 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://publicnoticeportal.uk/notice/alcohol-and-licensing/69a8d86855b193da5c1170be",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wydirectory.launchpad-music.com/Venues?entry=69c011bbf1e64fa59c35aaad",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Northern Social Pontefract UK",
@@ -90735,6 +91066,18 @@
           "url": "https://moshradar.com/artist/national-citizens-3877",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldchapelleeds.org/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldchapelleeds.org/book-a-room/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Old Chapel Studios Leeds UK",
@@ -90769,6 +91112,18 @@
           "url": "https://wonkunit.com/wonk-gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.undergroundbradford.co.uk/angel-of-the-odd/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://itsoninbradford.co.uk/events/blues-rock-at-angel-of-the-odd-w-hipper-street-west/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Angel of the Odd Bradford UK",
@@ -91368,6 +91723,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wadsworthcommunityassociation.org.uk/centre-management/activities/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bgrevents.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Wadsworth Community Centre Hebden Bridge UK",
@@ -91612,6 +91979,18 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://northernguitars.co.uk/get-in-touch",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://northernguitars.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Northern Guitars Leeds UK",
@@ -91625,7 +92004,33 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "music-enquiry",
+          "label": "Gigs contact",
+          "url": "https://northernguitars.co.uk/get-in-touch",
+          "conditions": "Dedicated venue gig inbox; no broader policy assumed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://northernguitars.co.uk/get-in-touch",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "leeds-old-woollen",
@@ -91893,6 +92298,12 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://shipleytriangle.com/pages/about-the-triangle",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Triangle Shipley UK",
@@ -92349,6 +92760,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theliveroom.info/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.carolineclub.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Live Room Shipley UK",
@@ -93676,7 +94099,7 @@
       }
     }
   ],
-  "updatedOn": "2026-12-15",
+  "updatedOn": "2026-12-16",
   "coverage": [
     {
       "nation": "England",
