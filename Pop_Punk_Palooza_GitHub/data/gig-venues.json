@@ -11909,6 +11909,18 @@
           "url": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf#page=4",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theblackprincenn.com/about",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Black Prince Northampton",
@@ -11958,10 +11970,10 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf",
-        "status": "operator-capacity-context",
-        "note": "Tech pack gives 250 total and 240 sellable, without explicitly labelling this a standing-only layout. Narrow van load-in; in-house engineer and PA, backline limited to cabs.",
-        "checkedOn": "2026-12-14"
+        "status": "room-total-and-saleable-limits",
+        "url": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf#page=4",
+        "note": "Operator technical pack lists 250 total and 240 saleable, without specifying a standing layout in that section. Keep the existing total label, not confirmed standing.",
+        "checkedOn": "2026-12-15"
       },
       "capacity": 250,
       "capacitySource": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf",
@@ -25440,6 +25452,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bedfordesquires.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bedfordesquires.co.uk/contact-us/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/bedford/esquires",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bedford Esquires Bedford UK",
@@ -25469,9 +25499,16 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 280,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary."
+      "capacity": 300,
+      "capacitySource": "https://gigxchange.app/gigs/venues/bedford/esquires",
+      "capacityNote": "Unconfirmed standing estimate: specialist lists 300 standing for the Main Stage. Operator lists 300 Main Stage and a separate 180 Holy Molys, and says most gigs are standing. Older 280 figure lacks a present layout.",
+      "nationalBandResearch": {
+        "status": "main-stage-standing-estimate",
+        "url": "https://www.bedfordesquires.co.uk/",
+        "note": "Operator gives 300 for Main Stage and 180 for separate Holy Molys; FAQs say most gigs are standing. Specialist source specifies 300 standing. Older directory’s 280 is not a verified standing layout.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "st-albans-the-horn",
@@ -25503,6 +25540,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thehorn.co.uk/faq",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-horn",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Horn St Albans UK",
@@ -25547,7 +25596,39 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "standing-and-artist-route-confirmed",
+        "url": "https://www.thehorn.co.uk/faq",
+        "note": "St Albans venue room is 200 standing. Official parent FAQ accepts band details and links via email or form, shares booking contact with Hertford but the rooms are separate.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 200,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.thehorn.co.uk/faq",
+      "capacityNote": "Operator FAQ gives 200 standing for St Albans venue room, not for the Watford pub or the separate Hertford venue.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.thehorn.co.uk/faq",
+          "kind": "direct-band-enquiry",
+          "conditions": "Email info@thehorn.co.uk or use the official band form. Send artist details and links only, without attachments unless requested."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thehorn.co.uk/faq",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "watford-the-horns",
@@ -25567,6 +25648,18 @@
           "kind": "venue",
           "url": "https://www.thehornswatford.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hornswatford.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thehornswatford.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Horns Watford UK",
@@ -25588,6 +25681,12 @@
         "lng": -0.403708,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "watford-identity-and-calendar",
+        "url": "https://hornswatford.com/",
+        "note": "Watford pub is 1 Hempstead Road, separate from The Horn St Albans. Operator features live music; local schedule is a cross-check. No current standing/artist-intake verification.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -25596,13 +25695,36 @@
       "area": "Hemel Hempstead",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://oldtownhall.co.uk/venue-hire",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldtownhall.co.uk/visit/how-to-book",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Old Town Hall Hemel Hempstead UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Old%20Town%20Hall%20Hemel%20Hempstead%20UK%20live%20music%20upcoming%20events",
       "county": "Hertfordshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "cellar-standing-confirmed",
+        "url": "https://oldtownhall.co.uk/venue-hire",
+        "note": "Venue hire gives Cellar Club 65 standing/55 seated; visitor page says 60 standing comfortably. Main theatre is 110 fixed seats and Gallery 80 standing for a separate space.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 65,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://oldtownhall.co.uk/venue-hire",
+      "capacityNote": "Cellar Club capacity of 65 standing in hire guide; visitor page describes 60 comfortably standing. Main theatre 110 seats and Gallery 80 standing are separate."
     },
     {
       "id": "hertford-the-corn-exchange",
@@ -25610,13 +25732,58 @@
       "area": "Hertford",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.cornexchangehertford.co.uk/faqs",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cornexchangehertford.co.uk/s/HertfordCornExchange_TechSpec.pdf#page=1",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Corn Exchange Hertford UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Corn%20Exchange%20Hertford%20UK%20live%20music%20upcoming%20events",
       "county": "Hertfordshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "standing-and-artist-route-confirmed",
+        "url": "https://www.cornexchangehertford.co.uk/faqs",
+        "note": "First-floor Hertford room is 250 saleable standing/150 seated. Official FAQ gives shared Horn band-intake email or form and asks for links, not attachments.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.cornexchangehertford.co.uk/faqs",
+      "capacityNote": "Official venue FAQ gives 250 saleable standing or 150 seated.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://www.cornexchangehertford.co.uk/faqs",
+          "kind": "direct-band-enquiry",
+          "conditions": "Send artist details and links to info@thehorn.co.uk or use the official form. The venue asks not to send attachments unless requested."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.cornexchangehertford.co.uk/faqs",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hitchin-club-85",
@@ -25641,6 +25808,18 @@
           "kind": "evidence",
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://club-85.co.uk/tech-specs/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://club-85.co.uk/about/",
+          "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -25675,7 +25854,17 @@
         "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
         "note": "Millie Manders and The Shutup listed at this venue (2025-04-25); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "reopened-operator-capacity-and-hire",
+        "url": "https://club-85.co.uk/tech-specs/",
+        "note": "Club 85 CIC took over in 2026. Official tech spec gives 300 room cap with 275 max saleable, no standing descriptor; specialist standing estimate 300. Hire is not an unsolicited support policy.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 300,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/luton/hitchin/club-85",
+      "capacityNote": "Unconfirmed standing estimate: specialist source labels 300 standing; venue technical pack gives 300 total and caps sales at 275 without a standing descriptor."
     },
     {
       "id": "northampton-the-lab",
@@ -25707,6 +25896,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thelabnorthampton.club/wp-content/uploads/2022/08/TheLab_TechSpec_August2022.pdf#page=1",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://publications.parliament.uk/pa/cm5804/cmselect/cmcumeds/527/report.html",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lab Northampton UK",
@@ -25752,7 +25953,17 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "dated-tech-and-standing-estimate",
+        "url": "https://thelabnorthampton.club/wp-content/uploads/2022/08/TheLab_TechSpec_August2022.pdf#page=1",
+        "note": "Operator publishes a dated tech sheet; 100 total in 2024 Parliamentary evidence and c.100 standing in a specialist directory, not new operator confirmation.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/northampton/the-lab",
+      "capacityNote": "Unconfirmed standing estimate: specialist lists about 100 standing; 2024 Parliamentary evidence quotes 100 total without layout. Operator pack is dated August 2022."
     },
     {
       "id": "northampton-the-charles-bradlaugh",
@@ -25784,6 +25995,12 @@
           "url": "https://www.thecharlesbradlaugh.com/events-venue",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecharlesbradlaugh.com/visit",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Charles Bradlaugh Northampton UK",
@@ -25819,10 +26036,10 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
+        "status": "upstairs-hire-layout-unresolved",
         "url": "https://www.thecharlesbradlaugh.com/events-venue",
-        "status": "operator-venue-hire",
-        "note": "Upstairs room has a stage and multiple layouts; operator asks hirers to confirm capacity for their event.",
-        "checkedOn": "2026-12-14"
+        "note": "Official site distinguishes upstairs events from pub and asks users to confirm layout/capacity. Regular band karaoke and jazz/blues do not prove an open originals pitch route.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -25861,6 +26078,12 @@
           "url": "https://www.thepicturedrome.com/hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thepicturedrome.com/contact-us/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Picturedrome Northampton UK",
@@ -25870,10 +26093,10 @@
       "county": "Northamptonshire",
       "nation": "England",
       "nationalBandResearch": {
+        "status": "live-hire-route-only",
         "url": "https://www.thepicturedrome.com/hire/",
-        "status": "operator-venue-hire",
-        "note": "Operator offers hire separately from the public live programme. No evidence of open artist intake on the hire page.",
-        "checkedOn": "2026-12-14"
+        "note": "Venue confirms event hire for live music and other uses; no current standing layout or artist-placement rule on official source reviewed.",
+        "checkedOn": "2026-12-15"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -25906,13 +26129,32 @@
       "area": "Kettering",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.theyardskettering.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://static1.squarespace.com/static/5da8772df6d96b1bf0e45f54/t/68e3b64ae342f10d70680c80/1759753802793/EVENTS%2BAT%2BTHE%2BYARDS_25.pdf#page=6",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Yards Kettering UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Yards%20Kettering%20UK%20live%20music%20upcoming%20events",
       "county": "Northamptonshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "dry-hire-production-gap",
+        "url": "https://www.theyardskettering.co.uk/",
+        "note": "Kettering cultural complex, dry-hire pack allows bands but requires PA to be arranged. No operator-confirmed live-room standing or original-band booking; ignore same-name brewery hire PDFs.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "birmingham-the-asylum",
@@ -46664,6 +46906,18 @@
           "kind": "venue",
           "url": "https://www.bedfordcornexchange.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bedford.gov.uk/leisure-parks-and-sport/arts-and-culture/bedford-corn-exchange",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lovebedford.co.uk/businesses/harpur-suite/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bedford Corn Exchange Bedford UK",
@@ -46680,7 +46934,17 @@
         "lng": -0.467392,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "main-auditorium-estimate",
+        "url": "https://www.bedford.gov.uk/leisure-parks-and-sport/arts-and-culture/bedford-corn-exchange",
+        "note": "Local BID and specialist sources agree up to 1,000 standing in main auditorium, not Harpur Suite. Council confirms venue hire; exact primary exhibit not independently retrieved.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 1000,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/bedford/bedford-corn-exchange",
+      "capacityNote": "Unconfirmed standing estimate: local BID and specialist both identify 1,000 standing in the main auditorium; not a full building or Harpur Suite limit."
     },
     {
       "id": "bedford-brewpoint-taproom-brewery",
@@ -46702,6 +46966,18 @@
           "kind": "venue",
           "url": "https://www.brewpoint.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brewpoint.co.uk/events/live-entertainment",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brewpoint.co.uk/function",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brewpoint Taproom & Brewery Bedford UK",
@@ -46720,6 +46996,12 @@
         "lng": -0.487349,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "taproom-programme-layout-gap",
+        "url": "https://www.brewpoint.co.uk/events/live-entertainment",
+        "note": "Operator advertises weekly local talent. Operator’s 50 standing is a separate function space; directory’s approximately 300 is not matched to the main performance room. Don't substitute one for the other.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -58078,6 +58360,12 @@
           "kind": "venue",
           "url": "https://www.hhtheatreco.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hhtheatreco.com/private-hire",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Boxmoor Playhouse Hemel Hempstead UK",
@@ -58094,6 +58382,12 @@
         "lng": -0.480235,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "theatre-hire-only",
+        "url": "https://www.hhtheatreco.com/private-hire",
+        "note": "Company operates the Boxmoor Playhouse and advertises hire including a booking pack. No standing gig layout or current original band booking route confirmed.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -58214,6 +58508,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/dog-and-whistle",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Hertford/The-Dog-And-Whistle/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Dog And Whistle Hertford UK",
@@ -58240,7 +58546,13 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "genre-and-origin-evidence-gap",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/dog-and-whistle",
+        "note": "Venue-authored Fair Play profile describes varied live genres from rockabilly to indie; operator/contact and 2026 ticket activity align to 112 Fore Street. Verify full-band standing and current promoter for each gig.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "hexham-queen-s-hall-hexham",
@@ -61441,6 +61753,24 @@
           "kind": "venue",
           "url": "https://www.crookedcrowbar.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.crookedcrowbar.com/gigs",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.crookedcrowbar.com/about",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/20588/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Crooked Crow Bar Leighton Buzzard UK",
@@ -61457,6 +61787,12 @@
         "lng": -0.662866,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "originals-promoter-evidence",
+        "url": "https://www.crookedcrowbar.com/gigs",
+        "note": "Original Sound Promotions bills original artists here; gig listings and venue contact are separate from availability or generic support intake. Seated sessions cannot supply standing count.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -66186,6 +66522,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.luton.gov.uk/business-licences-permits/finance-support-businesses/conference-venue-hire-facilities/hire-hat-factory-arts-centre",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hat Factory Arts Centre Luton UK",
@@ -66226,7 +66568,13 @@
           "note": "The operator uses both names for the arts centre; separate performance rooms are not merged by this decision.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "factory-floor-room-identified",
+        "url": "https://www.culturetrust.com/venues/hat-factory-arts-centre",
+        "note": "Operator names 230-capacity Factory Floor gig space, separate from Studio Theatre and Basement Bar. No explicit standing configuration recorded.",
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "luton-the-castle",
@@ -66254,6 +66602,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://castlelive.co.uk/contact/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://castlelive.co.uk/event/pengshui/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Castle Luton UK",
@@ -66295,7 +66655,35 @@
           "note": "Same live music pub at 1 Castle Street, Luton.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "direct-band-enquiry",
+        "url": "https://castlelive.co.uk/contact/",
+        "note": "Operator explicitly invites bands to contact Castle Live. Own event pages include alternative original acts. Room-specific standing, application acceptance criteria and gear pending.",
+        "checkedOn": "2026-12-15"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://castlelive.co.uk/contact/",
+          "kind": "direct-band-enquiry",
+          "conditions": "Use the official contact page, which expressly invites band enquiries."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://castlelive.co.uk/contact/",
+              "checkedOn": "2026-12-15"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "luton-the-george-ii",
@@ -66317,6 +66705,18 @@
           "kind": "venue",
           "url": "https://www.thegeorgeluton.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegeorgeluton.co.uk/events/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegeorgeluton.co.uk/contact-us/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The George II Luton UK",
@@ -66332,6 +66732,12 @@
         "lng": -0.414028,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "covers-and-regular-music-evidence",
+        "url": "https://www.thegeorgeluton.co.uk/events/",
+        "note": "Official programme includes weekend live music and advertised covers. No verified regular original-band intake or standing capacity.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -66354,6 +66760,12 @@
           "kind": "venue",
           "url": "https://www.venue360.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.venue360.co.uk/meetings",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Venue 360 Luton UK",
@@ -66373,6 +66785,12 @@
         "lng": -0.398719,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "complex-layout-unresolved",
+        "url": "https://www.venue360.co.uk/meetings",
+        "note": "Operator advertises conference/event and leisure spaces. Specialist 500 standing estimate not tied to an identifiable live room in the operator material checked; no public number added.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -69015,6 +69433,12 @@
           "url": "https://www.starpubs.co.uk/-/media/project/starpubs/pubs/2302385101-king-william-iv-northampton/documents/king-billy-i4s.pdf#page=2",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.northampton.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/657/Detail?LIC_ID=1301",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "King Billy Music Bar Northampton UK",
@@ -69032,10 +69456,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.starpubs.co.uk/-/media/project/starpubs/pubs/2302385101-king-william-iv-northampton/documents/king-billy-i4s.pdf#page=2",
-        "status": "operator-identity",
-        "note": "Pub estate brochure identifies King Billy at 2 Commercial Street. Property materials do not establish open artist booking or standing limit.",
-        "checkedOn": "2026-12-14"
+        "status": "licence-and-format-gap",
+        "url": "https://licensing.northampton.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/657/Detail?LIC_ID=1301",
+        "note": "Council confirms live-music permission for The King Billy. Licence isn't current original bills or a booking policy; precise standing and stronger operator evidence required.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -69102,10 +69526,10 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
+        "status": "main-room-operator-figure-layout-gap",
         "url": "https://www.theroadmender.com/hire/",
-        "status": "operator-room-capacity",
-        "note": "Main event room listed at 800; smaller spaces listed separately. No layout attached to this figure on the hire page.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator gives Main Room gross 800 without standing label, separate from other rooms. Specialist c.850 standing conflicts; retain 800 expressly layout-unspecified until operator clarifies. Hire enquiry has a gig option.",
+        "checkedOn": "2026-12-15"
       },
       "capacity": 800,
       "capacitySource": "https://www.theroadmender.com/hire/",
@@ -69162,6 +69586,18 @@
           "kind": "venue",
           "url": "http://www.royalandderngate.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://royalandderngate.co.uk/wp-content/uploads/2025/12/RATE-CARD-Dec-25.pdf#page=7",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://royalandderngate.co.uk/your-visit/building/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Royal and Derngate Northampton UK",
@@ -69178,6 +69614,12 @@
         "lng": -0.893265,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "reception-is-not-standing-gig",
+        "url": "https://royalandderngate.co.uk/wp-content/uploads/2025/12/RATE-CARD-Dec-25.pdf#page=7",
+        "note": "Operator's 1,000 standing-reception configuration differs from 1,446 concert arena and separately named Royal theatre. No verified standing gig figure inferred from event format.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -69206,6 +69648,12 @@
           "url": "https://www.thelamplighter.co.uk/whats-on",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.northampton.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/695/Detail?LIC_ID=1302",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Lamplighter Northampton UK",
@@ -69225,10 +69673,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.thelamplighter.co.uk/whats-on",
-        "status": "operator-programme",
-        "note": "Operator maintains its own events page; no dedicated band submissions or standing limit independently established.",
-        "checkedOn": "2026-12-14"
+        "status": "licence-and-band-policy-gap",
+        "url": "https://licensing.northampton.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/695/Detail?LIC_ID=1302",
+        "note": "Council identifies 66 Overstone Road premises and live-music permission; does not establish current original-band frequency, standing limit or band intake.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -75186,6 +75634,18 @@
           "kind": "venue",
           "url": "https://www.pioneerclub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.pioneerclub.co.uk/_files/ugd/d56c25_3c03f0997b26409ba416d9d5b8bfe374.pdf#page=6",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.pioneerclub.co.uk/live-music",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Pioneer Club St Albans UK",
@@ -75204,7 +75664,17 @@
         "lng": -0.333488,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "main-hall-standing-confirmed",
+        "url": "https://www.pioneerclub.co.uk/_files/ugd/d56c25_3c03f0997b26409ba416d9d5b8bfe374.pdf#page=6",
+        "note": "Operator gives Main Hall 250 standing, 350 with mezzanine; Suet Yard separately 120. Generic 500 headline isn't a room limit. JBL PA and event hire confirmed.",
+        "checkedOn": "2026-12-15"
+      },
+      "capacity": 250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.pioneerclub.co.uk/_files/ugd/d56c25_3c03f0997b26409ba416d9d5b8bfe374.pdf#page=6",
+      "capacityNote": "Operator pack gives 250 standing in the Main Hall alone, or 350 including mezzanine; Suet Yard is a separate 120 standing. Generic 500 homepage headline has no corresponding layout."
     },
     {
       "id": "stamford-mama-liz-s-voodoo-lounge",
@@ -79171,6 +79641,18 @@
           "url": "https://wegottickets.com/location/27997",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesteelbarvenue.co.uk/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesteelbarvenue.co.uk/the-steel-bar-launch/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Steel Bar Venue Corby UK",
@@ -79182,10 +79664,10 @@
       },
       "notes": "June 2026 mixed bill includes original punk band Janus Stark.",
       "nationalBandResearch": {
-        "url": "https://wegottickets.com/location/27997",
-        "status": "ticket-source-venue-identity",
-        "note": "Ticket location identifies Corby’s distinct venue, not a band booking route. Operator launch page was inaccessible in this check; no standing limit asserted.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-programme-and-capacity-gap",
+        "url": "https://thesteelbarvenue.co.uk/",
+        "note": "Corby operator identifies venue and publishes events. Check event-specific promoter, recent original-band calendar and exact standing before calling it band-ready.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -81795,6 +82277,18 @@
           "url": "https://www.hertfordshireonline.com/pubs/bishops-stortford/the-horn-at-the-half-moon",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/half-moon-inn-bishops-stortford-182189",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thehalfmoonbs.reservio.com/",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Half Moon Bishop's Stortford UK",
@@ -81803,6 +82297,12 @@
         "url": "https://www.hertfordshireonline.com/pubs/bishops-stortford/the-horn-at-the-half-moon",
         "note": "Venue profile explicitly welcomes original and touring acts.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "long-room-identity-verified",
+        "url": "https://camra.org.uk/pubs/half-moon-inn-bishops-stortford-182189",
+        "note": "31 North Street local pub Long Room, not similarly named London theatre. Weekend live music documented; check current policy, standing and tech with correctly identified venue.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -83055,6 +83555,12 @@
           "url": "https://www.lemonrock.com/kevolutionatthehertfordclubhertford",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whatsonhertford.co.uk/the-hertford-club",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hertford Club (Kevolution) Hertford UK",
@@ -83063,6 +83569,12 @@
         "url": "https://www.lemonrock.com/kevolutionatthehertfordclubhertford",
         "note": "Promoter profile explicitly states mostly original bands, including punk and ska.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "promoter-and-venue-distinguished",
+        "url": "https://www.whatsonhertford.co.uk/the-hertford-club",
+        "note": "Hertford Club is the venue; Kevolution is one presenter, Fatmod Records credited for October 2026 Eternal Karma and Garage Canvas. Do not assume exclusive booker or create separate room.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -83148,6 +83660,12 @@
           "url": "https://www.parkwoodtheatres.co.uk/castle-theatre/about-us",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://northnorthants.moderngov.co.uk/documents/s21212/Appendix%20A.pdf#page=62",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Castle Theatre Wellingborough UK",
@@ -83158,10 +83676,10 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
+        "status": "theatre-programming-layout-gap",
         "url": "https://www.parkwoodtheatres.co.uk/castle-theatre/about-us",
-        "status": "operator-venue-identity",
-        "note": "Parkwood’s venue page distinguishes the theatre from other spaces; no standing limit or suitable original pop-punk artist pathway established.",
-        "checkedOn": "2026-12-14"
+        "note": "Wellingborough venue's mixed arts programme verified; council business plan separates venue spaces. No confirmed standing band layout or direct originals intake.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -90213,6 +90731,12 @@
           "url": "https://mjazz.co.uk/find-a-venue/the-garibaldi/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/garibaldi-hotel-northampton-160884",
+          "checkedOn": "2026-12-15",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Garibaldi Hotel Northampton UK",
@@ -90228,10 +90752,10 @@
         }
       ],
       "nationalBandResearch": {
+        "status": "reopening-and-programme-evidence",
         "url": "https://mjazz.co.uk/find-a-venue/the-garibaldi/",
-        "status": "promoter-programme",
-        "note": "Regional music organisation identifies pub music programme. Programme evidence is not open originals band intake or standing limit.",
-        "checkedOn": "2026-12-14"
+        "note": "Jazz circuit source reports 23 July 2026 reopening, CAMRA corroborates current live use. Record standing, dedicated booking and current original-band fit as unresolved.",
+        "checkedOn": "2026-12-15"
       }
     },
     {
