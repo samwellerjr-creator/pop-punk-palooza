@@ -35074,6 +35074,18 @@
           "kind": "venue",
           "url": "https://www.thewitchwood.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thewitchwood.co.uk/play-at-the-witchwood/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thewitchwood.co.uk/live-music-gigs-in-tameside/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Witchwood Ashton-under-Lyne UK",
@@ -35098,7 +35110,33 @@
       },
       "capacity": 200,
       "capacitySource": "https://thewitchwood.co.uk/live-music-gigs-in-tameside/",
-      "capacityNote": "Operator’s current description for the original-band live room. Stage width and depth not verified."
+      "capacityNote": "Operator’s current description for the original-band live room. Stage width and depth not verified.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Apply to play",
+          "url": "https://thewitchwood.co.uk/play-at-the-witchwood/",
+          "conditions": "Operator asks artists, bands and agencies to use the form."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thewitchwood.co.uk/play-at-the-witchwood/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "liverpool-quarry",
@@ -49126,6 +49164,18 @@
           "kind": "venue",
           "url": "https://www.alberthalls-bolton.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bolton.gov.uk/premises-room-hire-events/conference-hall-meeting-room-hire/1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.alberthalls-bolton.co.uk/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Albert Halls Bolton Bolton UK",
@@ -49144,7 +49194,11 @@
         "lng": -2.430657,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "capacity": 800,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.bolton.gov.uk/premises-room-hire-events/conference-hall-meeting-room-hire/1",
+      "capacityNote": "Bolton Council lists 800 standing including balcony and 673 seated in Albert Hall Theatre; confirm any alternative layout."
     },
     {
       "id": "bolton-the-venue-bolton",
@@ -67364,6 +67418,12 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alberthallmanchester.com/information/live-club-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Albert Hall Manchester UK",
@@ -67406,8 +67466,35 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 1900,
-      "capacitySource": "https://alberthallmanchester.com/information/",
-      "capacityNote": "Operator’s fully standing gig capacity across both floors; higher club-night figures are separate."
+      "capacitySource": "https://alberthallmanchester.com/information/live-club-hire/",
+      "capacityNote": "Operator lists 1,900 standing for its main Manchester hall.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live or club venue hire",
+          "url": "https://alberthallmanchester.com/information/live-club-hire/",
+          "conditions": "Ask about live hire availability and production. Not a support-slot application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://alberthallmanchester.com/information/live-club-hire/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "manchester-aviva-studios-warehouse",
@@ -67429,6 +67516,12 @@
           "kind": "venue",
           "url": "https://factoryinternational.org/aviva-studios/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "Aviva Studios - Warehouse Manchester UK",
@@ -67445,6 +67538,36 @@
         "lng": -2.25787,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 4500,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
+      "capacityNote": "Maximum full Warehouse end-on gig layout, not individual split rooms or Andrew Law Hall.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Factory International music hire",
+          "url": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
+          "conditions": "Selected dates are available to external promoters; submit your event proposal."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -68185,6 +68308,32 @@
         "lng": -2.232767,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live gig venue hire",
+          "url": "https://offthesquaremcr.co.uk/",
+          "conditions": "Use the venue-hire route to propose your own event; programmed support not promised."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://offthesquaremcr.co.uk/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -68482,6 +68631,24 @@
           "kind": "venue",
           "url": "https://www.thedeafinstitute.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thedeafinstitute.co.uk/hire/live/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thedeafinstitute.co.uk/hire/private-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thedeafinstitute.co.uk/hire/club/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Lodge, Manchester Manchester UK",
@@ -68503,7 +68670,34 @@
       },
       "capacity": 130,
       "capacitySource": "https://www.thedeafinstitute.co.uk/hire/private-hire/",
-      "capacityNote": "Operator gives 130 standing for the ground-floor Lodge, distinct from the Music Hall."
+      "capacityNote": "Operator’s listed Lodge gig capacity and specified 130 standing hire layout match. Separate club configuration is 200.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "email",
+          "label": "Live bookings",
+          "url": "https://www.thedeafinstitute.co.uk/hire/live/",
+          "conditions": "Use the operator’s live booking contact. Ask about the 130-capacity Lodge specifically."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thedeafinstitute.co.uk/hire/live/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
+      }
     },
     {
       "id": "manchester-the-mother-of-invention",
@@ -68646,6 +68840,24 @@
           "kind": "venue",
           "url": "https://roseandmonkeyhotel.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bandonthewall.org/rose-monkey/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bandonthewall.org/inner-city-music/venues/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://roseandmonkeyhotel.com/wp-content/uploads/2023/04/ROSE.2023-Rate-Card-Venue-Specification.V5.pdf#page=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Rose & Monkey Manchester UK",
@@ -68663,6 +68875,32 @@
         "lng": -2.23434,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Venue hire enquiries",
+          "url": "https://bandonthewall.org/rose-monkey/",
+          "conditions": "Opening-hour restrictions and nearby guest rooms limit late or excessive noise."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bandonthewall.org/rose-monkey/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
@@ -68685,6 +68923,18 @@
           "kind": "venue",
           "url": "https://thesnug.live/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://businessdirectory.wigan.gov.uk/business/the-snug-coffee-house",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-snug-coffee-house",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-15"
         }
       ],
       "ticketSearch": "The Snug Coffee House Manchester UK",
@@ -68703,6 +68953,32 @@
         "lng": -2.493465,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Apply to play at The Snug",
+          "url": "https://thesnug.live/",
+          "conditions": "Use the official artist application; verify Atherton address."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thesnug.live/",
+              "checkedOn": "2026-12-15",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-15"
+        },
+        "checkedOn": "2026-12-15"
       }
     },
     {
