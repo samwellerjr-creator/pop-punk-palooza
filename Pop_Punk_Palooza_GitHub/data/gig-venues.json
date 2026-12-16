@@ -1,5 +1,5 @@
 {
-  "version": 75,
+  "version": 76,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -18638,6 +18638,18 @@
           "kind": "venue",
           "url": "https://www.facebook.com/gryphonbristol",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/p/the-gryphon-bristol",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/gryphon-bristol-113992",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Gryphon Bristol UK",
@@ -18659,7 +18671,13 @@
       },
       "capacity": 50,
       "capacitySource": "https://www.fatsoma.com/p/the-gryphon-bristol",
-      "capacityNote": "Venue’s ticketing profile lists its upstairs live room at 50. Heavy music programming; layout unspecified."
+      "capacityNote": "Venue’s ticketing profile lists its upstairs live room at 50. Heavy music programming; layout unspecified.",
+      "nationalBandResearch": {
+        "url": "https://www.fatsoma.com/p/the-gryphon-bristol",
+        "status": "room-or-programme-source-check",
+        "note": "Operator ticketing profile identifies a 50-capacity upstairs room focused on heavy metal; layout and unsolicited pitch policy unspecified.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "bristol-the-thunderbolt",
@@ -19024,7 +19042,20 @@
       "area": "Bristol",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://fmbristol.co.uk/private-hire/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://fmbristol.co.uk/events/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Full Moon & Attic Bar Bristol UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -19033,7 +19064,37 @@
       "nation": "England",
       "capacity": 240,
       "capacitySource": "https://fmbristol.co.uk/private-hire/",
-      "capacityNote": "Attic Bar music room; the venue advertises Thursday hire. This is not the wider Full Moon site capacity."
+      "capacityNote": "Attic Bar music room; the venue advertises Thursday hire. This is not the wider Full Moon site capacity.",
+      "nationalBandResearch": {
+        "url": "https://fmbristol.co.uk/private-hire/",
+        "status": "operator-booking-route",
+        "note": "The 750 hire figure relates to the wider site; keep the separate Attic Bar room figure and do not treat the site maximum as gig capacity.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://fmbristol.co.uk/private-hire/",
+          "conditions": "Private hire enquiry; check the Attic Bar room and Thursday availability separately."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://fmbristol.co.uk/private-hire/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "bristol-the-jam-jar",
@@ -23524,13 +23585,60 @@
       "area": "Exeter",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://exeterphoenix.org.uk/space-hire/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://exeterphoenix.org.uk/your-visit/access/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Phoenix Exeter UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Phoenix%20Exeter%20UK%20live%20music%20upcoming%20events",
       "county": "Devon",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://exeterphoenix.org.uk/space-hire/",
+        "status": "operator-booking-route",
+        "note": "Operator confirms 450 standing in the Auditorium; 510 includes balcony seating. Technical charges and the spec can be discussed via space hire.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 450,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://exeterphoenix.org.uk/space-hire/",
+      "capacityNote": "Operator confirms 450 standing in the Auditorium; 510 includes balcony seating. Technical charges and the spec can be discussed via space hire.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://exeterphoenix.org.uk/space-hire/",
+          "conditions": "Auditorium space-hire enquiry; ask for the technical pack and layout for the bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://exeterphoenix.org.uk/space-hire/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "exeter-the-junction",
@@ -23538,13 +23646,32 @@
       "area": "Exeter",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.visitdevon.info/what-is-on/the-junction",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitexeter.com/whats-on/live-music-venues",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Junction Exeter UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Junction%20Exeter%20UK%20live%20music%20upcoming%20events",
       "county": "Devon",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.visitdevon.info/what-is-on/the-junction",
+        "status": "venue-identity-unresolved",
+        "note": "Search results identify the well-documented Junction in Plymouth, not a verified Exeter venue. Exeter tourism live venue directory did not establish this identity; do not merge, remap or borrow capacity.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "plymouth-the-junction",
@@ -48205,6 +48332,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.northdevongazette.co.uk/news/rebirth-of-the-tavern-barnstaple-live-lounge-opens-9343155",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://onlicence.uk/premises/the-tavern-ex32-9f36341e49",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tavern Barnstaple UK",
@@ -48222,6 +48361,12 @@
         "lng": -4.058045,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.northdevongazette.co.uk/news/rebirth-of-the-tavern-barnstaple-live-lounge-opens-9343155",
+        "status": "room-or-programme-source-check",
+        "note": "Local reporting confirms a reopened Tavern Live Lounge and upgraded stage/lighting. A premises-level figure is not evidence of the room’s saleable standing layout.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -48300,6 +48445,18 @@
           "kind": "venue",
           "url": "http://www.widcombesocialclub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.widcombesocialclub.co.uk/booking-form",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.widcombesocialclub.co.uk/events",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Widcombe Social Club Bath UK",
@@ -48321,7 +48478,37 @@
       },
       "capacity": 200,
       "capacitySource": "https://www.widcombesocialclub.co.uk/booking-form",
-      "capacityNote": "Upstairs Wharf Room hire maximum. Seating and ticket allocation depend on layout."
+      "capacityNote": "Upstairs Wharf Room hire maximum. Seating and ticket allocation depend on layout.",
+      "nationalBandResearch": {
+        "url": "https://www.widcombesocialclub.co.uk/booking-form",
+        "status": "operator-booking-route",
+        "note": "Official hire enquiries cover several rooms; the Waterside Arts Bar is listed separately at 100 without a named layout. Do not combine this with Wharf Room figures.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.widcombesocialclub.co.uk/booking-form",
+          "conditions": "Use the operator form and select the intended room; this is a hire route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.widcombesocialclub.co.uk/booking-form",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "bedford-bedford-corn-exchange",
@@ -50981,6 +51168,18 @@
           "kind": "venue",
           "url": "http://www.henandchicken.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.henandchicken.com/the-studio-events/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.henandchicken.com/the-chicken-shed-event-hire/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hen & Chicken Bristol UK",
@@ -51001,7 +51200,38 @@
       },
       "capacity": 275,
       "capacitySource": "https://www.henandchicken.com/the-studio-events/",
-      "capacityNote": "Upstairs Main Studio standing layout with a 3 m deep stage. Published seated and cabaret capacities vary with setup."
+      "capacityNote": "Main Studio 275 standing with a 3 m-deep stage; in-house sound and lighting, separate engineer charge. Self-promoted hire; the promoter runs tickets.",
+      "nationalBandResearch": {
+        "url": "https://www.henandchicken.com/the-studio-events/",
+        "status": "operator-booking-route",
+        "note": "Main Studio 275 standing with a 3 m-deep stage; in-house sound and lighting, separate engineer charge. Self-promoted hire; the promoter runs tickets.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.henandchicken.com/the-studio-events/",
+          "conditions": "Request a Studio Events quote; promoters handle their own ticket sales."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.henandchicken.com/the-studio-events/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "bristol-loco-klub",
@@ -51023,6 +51253,18 @@
           "kind": "venue",
           "url": "https://www.locoklub.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.locoklub.com/site-plan/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.locoklub.com/hire-our-venue/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Loco Klub Bristol UK",
@@ -51043,7 +51285,38 @@
       },
       "capacity": 300,
       "capacitySource": "https://www.locoklub.com/site-plan/",
-      "capacityNote": "Published gig layout: 300 standing or 170 seated. Club nights have a separate capacity."
+      "capacityNote": "Tunnel 2 has 300 standing for gigs, 170 seated, and a distinct 400 club-night layout. Operator lists L-Acoustics PA and stage lighting; independent hire route exists.",
+      "nationalBandResearch": {
+        "url": "https://www.locoklub.com/site-plan/",
+        "status": "operator-booking-route",
+        "note": "Tunnel 2 has 300 standing for gigs, 170 seated, and a distinct 400 club-night layout. Operator lists L-Acoustics PA and stage lighting; independent hire route exists.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.locoklub.com/hire-our-venue/",
+          "conditions": "Use the operator hire enquiry; specify Tunnel 2 gig layout."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.locoklub.com/site-plan/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "bristol-mother-s-ruin",
@@ -51259,6 +51532,12 @@
           "url": "https://www.outertownfest.com/outertownvenues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oldmarketassembly.co.uk/venue-hire/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Old Market Assembly Bristol UK",
@@ -51293,7 +51572,37 @@
       ],
       "capacity": 300,
       "capacitySource": "https://www.oldmarketassembly.co.uk/venue-hire/",
-      "capacityNote": "Current hire page lists up to 300 for dancing; the wedding brochure lists 250. Not a fixed gig allocation or the Wardrobe Theatre."
+      "capacityNote": "Current hire page lists up to 300 for dancing; the wedding brochure lists 250. Not a fixed gig allocation or the Wardrobe Theatre.",
+      "nationalBandResearch": {
+        "url": "https://www.oldmarketassembly.co.uk/venue-hire/",
+        "status": "operator-booking-route",
+        "note": "Private hire figures distinguish 300 dancing and 70 standing on the roof terrace. Neither is verified as a saleable standing gig layout for this listing.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.oldmarketassembly.co.uk/venue-hire/",
+          "conditions": "Hire enquiry only; confirm live-music setup and ticket allocation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.oldmarketassembly.co.uk/venue-hire/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "bristol-prospect-bristol",
@@ -57206,6 +57515,18 @@
           "kind": "venue",
           "url": "https://thebotanist.uk.com/locations/exeter",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/locations/exeter/whats-on",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/live-music",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Botanist Exeter UK",
@@ -57224,6 +57545,12 @@
         "lng": -3.531623,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://thebotanist.uk.com/locations/exeter/whats-on",
+        "status": "room-or-programme-source-check",
+        "note": "Operator lists entertainment at the Exeter restaurant/bar; the format and current source do not establish an originals/full-band or pop-punk booking route.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -73266,6 +73593,18 @@
           "kind": "venue",
           "url": "https://fordehallsocialclub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/forde-hall-social-club-newton-abbot-148884",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lemonrock.com/fordehallsocialclubnewtonabbot",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Forde Hall Social Club Newton Abbot UK",
@@ -73282,6 +73621,12 @@
         "lng": -3.597202,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/forde-hall-social-club-newton-abbot-148884",
+        "status": "room-or-programme-source-check",
+        "note": "CAMRA corroborates live bands at the social club. Listing shows free live music, but repertoire, house spec, and artist enquiry route remain unverified.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76077,6 +76422,18 @@
           "kind": "venue",
           "url": "http://www.plymouth.gov.uk/homepage/leisureandtourism/parksnatureandgreenspaces/parks/centralpark.htm",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.plymouth.gov.uk/hold-event-our-land",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.plymouth.gov.uk/1/LicensingActPremises/Search/1064/Detail?LIC_ID=19673",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Central Park Plymouth Plymouth UK",
@@ -76093,6 +76450,36 @@
         "lng": -4.151437,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.plymouth.gov.uk/hold-event-our-land",
+        "status": "operator-booking-route",
+        "note": "Council has a public outdoor event hire route; concert capacities depend on licensed event layout, not a permanent sellable room.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.plymouth.gov.uk/hold-event-our-land",
+          "conditions": "Council event-on-public-land application; for event promoters only."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.plymouth.gov.uk/hold-event-our-land",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -81989,6 +82376,18 @@
           "kind": "venue",
           "url": "https://babbacombe-theatre.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1277/Detail?LIC_ID=3705",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://babbacombe-theatre.com/theatre-hire/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Babbacombe Theatre Torquay UK",
@@ -82010,7 +82409,37 @@
       },
       "capacity": 600,
       "capacitySource": "https://babbacombe-theatre.com/theatre-hire/",
-      "capacityNote": "Theatre auditorium: 600 seats. Torbay's licence specifies seated only."
+      "capacityNote": "Theatre auditorium: 600 seats. Torbay's licence specifies seated only.",
+      "nationalBandResearch": {
+        "url": "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1277/Detail?LIC_ID=3705",
+        "status": "operator-booking-route",
+        "note": "Licence says no standing and no more than 600 seats. Operator advertises theatre hire separately; keep the seated reference, not a standing figure.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1277/Detail?LIC_ID=3705",
+          "conditions": "Theatre hire enquiry for a seated event only."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1277/Detail?LIC_ID=3705",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "torquay-the-foundry-torquay",
@@ -84297,7 +84726,38 @@
       ],
       "capacity": 80,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "MU directory published capacity; room configuration may vary."
+      "capacityNote": "MU directory published capacity; room configuration may vary.",
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-etsome-arms",
+        "status": "operator-booking-route",
+        "note": "Venue-supplied Fair Play profile welcomes soloists and duos across genres, with originals and covers, not full bands. Public booking email is on the page. The 80 figure has no standing layout.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "both",
+        "preferredGenresOrTypes": [
+          "all genres",
+          "solo or duo artists"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-etsome-arms",
+          "conditions": "Use the booking email listed on the Fair Play profile; solo or duo only."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-etsome-arms",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "corby-the-steel-bar-venue",
@@ -87370,6 +87830,24 @@
           "url": "https://studio24wells.com/about/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://studio24wells.com/whats-on/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://studio24wells.com/event-type/live/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonsouthwest.com/wells-studio-24/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Studio 24 Wells UK",
@@ -87378,6 +87856,12 @@
         "url": "https://studio24wells.com/about/",
         "note": "Official venue supports emerging and national acts alongside tributes.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://studio24wells.com/whats-on/",
+        "status": "room-or-programme-source-check",
+        "note": "Official event and live archive distinguish the Wells venue. The reported 500 is a two-level venue figure without comparable standing room or saleable layout; do not add.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -87622,6 +88106,18 @@
           "url": "https://www.lemonrock.com/grapevineexmouth",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.crossedanchors.co.uk/grapevine/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.eastdevon.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/3157",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Grapevine Exmouth UK",
@@ -87630,6 +88126,12 @@
         "url": "https://www.lemonrock.com/grapevineexmouth",
         "note": "Welcomes emerging local bands.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.crossedanchors.co.uk/grapevine/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator lists live music at the Exmouth pub and council register corroborates premises identity. No reliable standing layout or original-band submission policy.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -87979,6 +88481,18 @@
           "url": "https://www.visitexeter.com/whats-on/the-blockheads-p4071123",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visitmiddevon.co.uk/listing/tiverton-community-arts-theatre/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://onlicence.uk/premises/tiverton-community-arts-theatre-ex16-1f76c78525",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Tiverton Community Arts Theatre Tiverton UK",
@@ -87990,7 +88504,13 @@
       },
       "capacity": 300,
       "capacitySource": "https://visitmiddevon.co.uk/listing/tiverton-community-arts-theatre/",
-      "capacityNote": "Local tourism listing gives 300 seats in the community theatre; confirm precise event allocation."
+      "capacityNote": "Local tourism listing gives 300 seats in the community theatre; confirm precise event allocation.",
+      "nationalBandResearch": {
+        "url": "https://visitmiddevon.co.uk/listing/tiverton-community-arts-theatre/",
+        "status": "room-or-programme-source-check",
+        "note": "Local tourism body lists a 300-seat theatre; current checks do not establish standing or a general band submission process.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "northallerton-pealie-s-barn",
@@ -95079,6 +95599,18 @@
           "url": "https://www.visitbristol.info/whats-on/outcider-festival-somerset-2027-08-05",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fernhill-farm.co.uk/festivals",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Bristol/Fernhill-Farm/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Fernhill Farm Compton Martin UK",
@@ -95110,7 +95642,37 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.fernhill-farm.co.uk/festivals",
+        "status": "operator-booking-route",
+        "note": "Landowner invites festival producers, not individual artists; Outcider is a separate festival booking route. Site-wide 15,000 maximum is not a stage or indoor-room capacity.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.fernhill-farm.co.uk/festivals",
+          "conditions": "Festival/event site hire for organisers, not an artist application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.fernhill-farm.co.uk/festivals",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "newport-queen-s-academy",
@@ -95406,6 +95968,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thedavidhall.com/content/hiring-the-hall",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thedavidhall.com/pd/d4403a241cddcb28#page=2",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "David Hall South Petherton UK",
@@ -95422,7 +95996,37 @@
       ],
       "capacity": 160,
       "capacitySource": "https://octagon-theatre.co.uk/media/7667/somerset-dance-brochure.pdf#page=23",
-      "capacityNote": "Performance venue brochure published by a regional arts partner gives 160 seated; not standing and should be reconfirmed for a particular event."
+      "capacityNote": "Performance venue brochure published by a regional arts partner gives 160 seated; not standing and should be reconfirmed for a particular event.",
+      "nationalBandResearch": {
+        "url": "https://thedavidhall.com/content/hiring-the-hall",
+        "status": "operator-booking-route",
+        "note": "Operator explicitly accepts live music hire enquiries and runs a roots, folk, blues and acoustic programme. The listed 160 seated has no verified standing equivalent.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://thedavidhall.com/content/hiring-the-hall",
+          "conditions": "Use the hall booking form for self-promoted live-music hire."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thedavidhall.com/content/hiring-the-hall",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "stanley-white-room-music-cafe",
@@ -96955,6 +97559,24 @@
           "url": "https://wegottickets.com/f/30538",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thingshappenhere.co.uk/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thingshappenhere.co.uk/whats-the-story/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thingshappenhere.co.uk/wp-content/uploads/2025/10/Things-Happen-Here-tech-spec.pdf",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Things Happen Here Dartington UK",
@@ -96976,7 +97598,14 @@
       "verificationStatus": "original-band-event-evidence",
       "capacity": 220,
       "capacitySource": "https://thingshappenhere.co.uk/wp-content/uploads/2025/10/Things-Happen-Here-tech-spec.pdf",
-      "capacityNote": "Operator tech pack: 220 standing or 100 seated at main Meadowbrook taproom, not CLASH. Stage 4 × 3 m, 24-input digital stage box, four wedges and house engineer; seven-piece fit is not confirmed."
+      "capacityNote": "Operator tech pack: 220 standing or 100 seated at main Meadowbrook taproom, not CLASH. Stage 4 × 3 m, 24-input digital stage box, four wedges and house engineer; seven-piece fit is not confirmed.",
+      "nationalBandResearch": {
+        "url": "https://thingshappenhere.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator distinguishes Things Happen Here at Meadowbrook, which hosts local and touring acts, from CLASH. Existing operator tech pack is for the 220 standing Meadowbrook room, not CLASH.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "dunfermline-mcq-s-at-coadys",
@@ -97176,6 +97805,12 @@
           "url": "https://wegottickets.com/f/27858",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://butcombe.com/the-archangel-inn-somerset/offers/%F0%9F%8E%B6-live-music-in-frome-%F0%9F%8E%B6/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Archangel Frome UK",
@@ -97194,7 +97829,13 @@
         "note": "Dekker / Blackaby advertised for 2027-02-25.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "url": "https://butcombe.com/the-archangel-inn-somerset/offers/%F0%9F%8E%B6-live-music-in-frome-%F0%9F%8E%B6/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator advertises live music; council confirms the 1 King Street premises and event spaces. Standing gig layout and unsolicited originals booking remain unknown.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "oxford-truck-store",
