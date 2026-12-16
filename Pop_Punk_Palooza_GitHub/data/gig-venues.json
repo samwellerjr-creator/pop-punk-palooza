@@ -1,5 +1,5 @@
 {
-  "version": 72,
+  "version": 73,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -65260,6 +65260,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/venues/endeavour-deptford/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/endeavour-deptford-196799",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Endeavour Deptford London UK",
@@ -65278,6 +65290,12 @@
         "lng": -0.024533,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.punx.co.uk/venues/endeavour-deptford/",
+        "status": "local-music-evidence",
+        "note": "Deptford site at 39 Deptford Broadway corroborated by local venue reference and CAMRA. Independent punk listing points to room; no operator standing limit or stated booking route.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65491,6 +65509,18 @@
           "kind": "venue",
           "url": "https://g-a-yandheaven.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://g-a-yandheaven.co.uk/wp-content/uploads/2026/02/Heaven-Tech-Spec-Jan-2026.pdf#page=12",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://g-a-yandheaven.co.uk/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Heaven London UK",
@@ -65510,7 +65540,17 @@
         "lng": -0.1278,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://g-a-yandheaven.co.uk/wp-content/uploads/2026/02/Heaven-Tech-Spec-Jan-2026.pdf#page=12",
+        "status": "official-live-standing",
+        "note": "2026 operator technical spec explicitly gives 1,200 standing for live gigs (ground floor and balcony); 1,100 ticketed plus 100 guests. Not 1,725 all-room club configuration.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 1200,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://g-a-yandheaven.co.uk/wp-content/uploads/2026/02/Heaven-Tech-Spec-Jan-2026.pdf#page=12",
+      "capacityNote": "January 2026 operator spec: ground floor plus balcony live gigs, standing only, 1,100 ticketed plus 100 guests. Club-night all-room maximum separate."
     },
     {
       "id": "london-here-at-outernet-london",
@@ -66458,6 +66498,24 @@
           "kind": "venue",
           "url": "https://www.thelondonreign.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.strongarmhospitality.com/venues",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://westminster.moderngov.co.uk/mgAi.aspx?ID=19154",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nightrain.co.uk/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Nightrain London UK",
@@ -66474,6 +66532,12 @@
         "lng": -0.134958,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.strongarmhospitality.com/venues",
+        "status": "identity-source-conflict",
+        "note": "The London directory record points to 215–217 Piccadilly, which the operator and Westminster identify as The London Reign. Bradford Nightrain is separately confirmed at Queensgate. London historical alias unverified; do not merge, copy Bradford facts, or present as a confirmed active original-band room.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67031,6 +67095,18 @@
           "kind": "venue",
           "url": "https://theblueskitchen.com/camden/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theblueskitchen.com/camden/bookings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitlondon.com/things-to-do/place/7283058-the-blues-kitchen",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Blues Kitchen Camden London UK",
@@ -67049,6 +67125,12 @@
         "lng": -0.141236,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://theblueskitchen.com/camden/bookings/",
+        "status": "operator-programme-focused",
+        "note": "Camden pub hosts live blues/soul programming; operator hire page covers group/private bookings. No independent original-band roster route or standing cap confirmed.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67071,6 +67153,18 @@
           "kind": "venue",
           "url": "https://www.theboogaloo.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theboogaloo.co.uk/whats-on/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/boogaloo-highgate-124860",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Boogaloo London UK",
@@ -67089,6 +67183,12 @@
         "lng": -0.143771,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://theboogaloo.co.uk/whats-on/",
+        "status": "operator-calendar-mixed",
+        "note": "Official Highgate what’s-on advertises regular bar activity and entertainment. Distinguish the pub from Boogaloo Radio; no standing cap or general original-band intake verified.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67742,6 +67842,18 @@
           "kind": "venue",
           "url": "https://the-macbeth.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hackney.moderngov.co.uk/ieDecisionDetails.aspx?Id=8588",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirespace.com/Venues/London/81413/The-Macbeth",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Macbeth London UK",
@@ -67759,6 +67871,12 @@
         "lng": -0.080128,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://hackney.moderngov.co.uk/ieDecisionDetails.aspx?Id=8588",
+        "status": "licence-vs-directory",
+        "note": "Council’s decision discussion reports revised overall capacity 100, against directory standing 150 and historic hire claims 250–300. Comparable current standing and booking terms unresolved.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67781,6 +67899,18 @@
           "kind": "venue",
           "url": "https://www.theothers.uk.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theothers.uk.com/venue-hire-specs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theothers.uk.com/live-music",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Others London UK",
@@ -67799,6 +67929,38 @@
         "lng": -0.074779,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.theothers.uk.com/venue-hire-specs",
+        "status": "live-space-hire-and-tech",
+        "note": "Operator invites creative one-offs/residencies and publishes 160 without identifying layout, 17×10m room, GL2400 desk, PA, monitors and backline. Do not use dimensions as stage size.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live-event hire or residency",
+          "url": "https://www.theothers.uk.com/venue-hire-specs",
+          "conditions": "Venue welcomes original event ideas; this routes organisers and does not guarantee a support slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theothers.uk.com/venue-hire-specs",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67821,6 +67983,18 @@
           "kind": "venue",
           "url": "https://yeolderoseandcrowntheatrepub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://yeolderoseandcrowntheatrepub.co.uk/whats-on",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://walthamstowfolk.co.uk/find/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Rose & Crown London UK",
@@ -67839,6 +68013,12 @@
         "lng": -0.020627,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://yeolderoseandcrowntheatrepub.co.uk/whats-on",
+        "status": "separate-stage-areas",
+        "note": "Operator lists live music in main pub and separately identifies the theatre. Walthamstow Folk Club is a separate organiser; no pub standing figure or general unsolicited policy.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67899,6 +68079,18 @@
           "kind": "venue",
           "url": "https://www.stagsheadhoxton.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stagsheadhoxton.com/live-music-room-with-stage/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stagsheadhoxton.com/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Stags Head London UK",
@@ -67917,6 +68109,38 @@
         "lng": -0.080727,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.stagsheadhoxton.com/live-music-room-with-stage/",
+        "status": "band-hire-route",
+        "note": "Operator explicitly invites organisers, promoters and bands to hire a stage-equipped Live Music Room. General contact form is not for venue bookings; standing figure unresolved.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live Music Room hire",
+          "url": "https://www.stagsheadhoxton.com/live-music-room-with-stage/",
+          "conditions": "Use the dedicated room-hire link; no general support application verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.stagsheadhoxton.com/live-music-room-with-stage/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67931,14 +68155,21 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/london/the-steel-yard",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "venue",
           "url": "https://thesteelyard.london/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesteelyard.london/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Steel Yard London UK",
@@ -67958,6 +68189,42 @@
         "lng": -0.090417,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://thesteelyard.london/hire/",
+        "status": "official-live-standing-and-hire",
+        "note": "Operator confirms 1,000 live-music standing using three arches, with reconfigurable stage and in-house lighting/audio. Not single-arch capacities or legacy directory 700.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 1000,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://thesteelyard.london/hire/",
+      "capacityNote": "Operator’s live-music hire capacity for three arches combined is explicitly 1,000 standing. Per-arch setups and saleable counts differ.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live-music hire",
+          "url": "https://thesteelyard.london/hire/",
+          "conditions": "Contact venue hire team for configuration; no artist application identified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thesteelyard.london/hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67986,6 +68253,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.troubadourlondon.com/play-at-the-troubadour",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.troubadourlondon.com/contact-faq",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.troubadourlondon.com/_files/ugd/3bb075_72594215cc22409d8095df0595c1839a.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Troubadour London UK",
@@ -68012,7 +68297,43 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.troubadourlondon.com/play-at-the-troubadour",
+        "status": "artist-application-and-tech",
+        "note": "Operator has a Play at the Troubadour application and Club spec: 3×3m stage, Martin Audio PA and Midas M32. Regular Club gigs stand except Sunday jazz.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 120,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.troubadourlondon.com/_files/ugd/3bb075_72594215cc22409d8095df0595c1839a.pdf",
+      "capacityNote": "Unconfirmed standing estimate: operator’s Club technical spec lists 120 house capacity including staff, and FAQ says usual Club gigs are standing except Sunday jazz. Do not treat 120 as saleable tickets.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Play at the Troubadour",
+          "url": "https://www.troubadourlondon.com/play-at-the-troubadour",
+          "conditions": "Submit proposed and alternate dates, support, expected audience, and music/video links via official form or its listed music email."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.troubadourlondon.com/play-at-the-troubadour",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-the-underbelly",
@@ -68034,6 +68355,12 @@
           "kind": "venue",
           "url": "https://gigishoxton.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigishoxton.com/underbelly/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Underbelly London UK",
@@ -68052,6 +68379,12 @@
         "lng": -0.0816,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://gigishoxton.com/underbelly/",
+        "status": "operator-programme-verified",
+        "note": "Operator presents Hoxton Underbelly as the downstairs live-music and DJ space at Gigi’s, with stage. No confirmed standing cap or unsolicited artist route.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -68066,20 +68399,28 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/london/the-victoria-dalston",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "venue",
           "url": "https://www.jaguarshoes.com/pages/the-victoria",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "evidence",
           "url": "https://www.bandsintown.com/a/1059438-buds.?came_from=209",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitlondon.com/things-to-do/place/2240745-the-victoria",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Victoria Dalston London UK",
@@ -68113,7 +68454,17 @@
         "url": "https://www.bandsintown.com/a/1059438-buds.?came_from=209",
         "note": "Buds. listed at this venue (2025-12-19); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://www.jaguarshoes.com/pages/the-victoria",
+        "status": "provisional-standing-and-live-programme",
+        "note": "JaguarShoes identifies the Dalston live venue. Directory gives about 150 standing for the gig room, not an operator capacity; venue hire is distinct from direct artist applications.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/london/the-victoria-dalston",
+      "capacityNote": "Unconfirmed standing estimate for the live room from a specialist directory, not a published operator or ticket allocation."
     },
     {
       "id": "london-union-chapel-islington",
@@ -68135,6 +68486,18 @@
           "kind": "venue",
           "url": "https://unionchapel.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://unionchapel.org.uk/plan-your-visit",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://unionchapel.org.uk/projects/news-views/union-chapel-strengthens-commercial-board-and-events-team-ahead-of-ambitious-live-programme-and-150th-anniversary",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Union Chapel Islington London UK",
@@ -68155,6 +68518,12 @@
         "lng": -0.102517,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://unionchapel.org.uk/plan-your-visit",
+        "status": "seated-only",
+        "note": "Operator says auditorium is fully seated in pews; operator 900 room capacity is not standing. Do not transfer third-party standing layouts from other rooms.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -68177,6 +68546,18 @@
           "kind": "venue",
           "url": "http://www.vennstreetrecords.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.vennstreetrecords.com/faqs/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.vennstreetrecords.com/whats-on/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Venn Street Records London UK",
@@ -68197,6 +68578,38 @@
         "lng": -0.137998,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.vennstreetrecords.com/faqs/",
+        "status": "covers-only-policy",
+        "note": "Operator explicitly takes cover bands for its roster only, no one-off bookings. Not a route for original pop-punk shows.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "covers-tributes",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "roster-enquiry",
+          "label": "Cover-band roster only",
+          "url": "https://www.vennstreetrecords.com/faqs/",
+          "conditions": "Operator rules out one-off shows and original bands for this roster."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.vennstreetrecords.com/faqs/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -68265,6 +68678,24 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://helix-salamander-l5rf.squarespace.com/hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://walthamstowtradeshall.com/renew",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://walthamstowtradeshall.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Walthamstow Trades Hall London UK",
@@ -68291,7 +68722,39 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://helix-salamander-l5rf.squarespace.com/hire",
+        "status": "member-only-hire",
+        "note": "Operator publishes 250 main hall maximum and 50 upstairs bar maximum without standing qualification; only members may hire. Venue programmes original live music and metal among other events.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Members’ venue hire",
+          "url": "https://helix-salamander-l5rf.squarespace.com/hire",
+          "conditions": "Membership required for room hire; this route is not an artist application."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://helix-salamander-l5rf.squarespace.com/hire",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-west-hampstead-arts-club",
@@ -68313,6 +68776,24 @@
           "kind": "venue",
           "url": "https://westhampsteadarts.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tickettailor.com/events/westhampsteadartsclub/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://westhampsteadarts.com/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/west-hampstead-arts-club",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "West Hampstead Arts Club London UK",
@@ -68331,6 +68812,12 @@
         "lng": -0.201417,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.tickettailor.com/events/westhampsteadartsclub/",
+        "status": "conflicting-layout-unspecified",
+        "note": "Operator ticket shop describes 100 without layout; separate production-directory entry gives 80, also not explicitly standing. No standing cap adopted.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -68353,6 +68840,18 @@
           "kind": "venue",
           "url": "http://www.the-wooden-cross.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.the-wooden-cross.com/faqs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/wooden-cross-crouch-end-124953",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Wooden Cross (formerly Harringay Arms) London UK",
@@ -68371,6 +68870,12 @@
         "lng": -0.123761,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.the-wooden-cross.com/faqs",
+        "status": "small-pub-no-private-hire",
+        "note": "Operator confirms Crouch Hill pub and does not offer private hire. Local directory lists music; this does not establish an original-band application policy or standing room.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -88179,6 +88684,18 @@
           "url": "https://www.punx.co.uk/gigs/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/biddle-bros-builders-ltd-clapton-154696",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/london/biddle-bros",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Biddle Bros London UK",
@@ -88199,6 +88716,12 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "Rites of Hadda / Hagar the Womb listed at this venue (2026-12-19).",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/biddle-bros-builders-ltd-clapton-154696",
+        "status": "recent-live-listings",
+        "note": "Lower Clapton venue address and live evenings corroborated by CAMRA and recent event listing. No verified preferred artist application, room spec or standing cap.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -90673,6 +91196,24 @@
           "url": "https://guestpectacular.com/artists/the-hype-theory",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academyislington/contact-us",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academyislington/faqs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/venues/o2-academy-islington/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "O2 Academy Islington London UK",
@@ -90705,6 +91246,38 @@
         "url": "https://www.concertarchives.org/bands/slackrr?year=2025",
         "note": "Slackrr listed in tour history at this venue (2025-08-03); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.academymusicgroup.com/o2academyislington/contact-us",
+        "status": "operator-hire-layout-varies",
+        "note": "AMG publishes a general hire route and confirms shows can be standing or seated. Main and Academy2 are different rooms; 800/250 secondary reports are not standing-qualified.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Operator venue-hire enquiries",
+          "url": "https://www.academymusicgroup.com/o2academyislington/contact-us",
+          "conditions": "General hire contact; unsolicited band pitches not verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.academymusicgroup.com/o2academyislington/contact-us",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -92266,6 +92839,24 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.colourfactory.com/hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headbox.com/spaces/35205-book-the-mezz-colour-factory-london",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/london/colour-factory",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Colour Factory London UK",
@@ -92284,7 +92875,39 @@
         "note": "The Chisel listed at venue (2023-09-01); current operation unverified.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "url": "https://www.colourfactory.com/hire",
+        "status": "official-live-layout-stance-unconfirmed",
+        "note": "Operator gives Factory 700 live vs 1,000 club, Mezz 400 and 1,600 overall. Third-party 200 standing Mezz and 1,800 aggregate conflict; do not award umbrella standing number. Hire route verified.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Colour Factory event hire",
+          "url": "https://www.colourfactory.com/hire",
+          "conditions": "Describe room and event; operator offers wet/dry hire, not a confirmed artist slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.colourfactory.com/hire",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "leeds-old-chapel-studios",
@@ -93759,6 +94382,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/chandos-arms",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.chandosarms.co.uk/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Chandos Arms London UK",
@@ -93770,7 +94405,44 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/chandos-arms",
+        "status": "documented-band-enquiry",
+        "note": "Operator confirms live events. Venue’s MU profile invites submissions of new material with photos, music and short bio; acoustic, folk, blues, Americana, country and twee pop are stated. Current preferred email should be checked if using the older profile.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "acoustic",
+          "folk",
+          "blues",
+          "twee pop",
+          "Americana",
+          "country"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Fair Play artist submission guidance",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/chandos-arms",
+          "conditions": "Send photos, music links and a short bio; compare current operator details before pitching."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/chandos-arms",
+              "checkedOn": "2026-12-16",
+              "sourceType": "musicians-union-venue-profile"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "oakham-platform-one-at-the-railway",
@@ -93850,6 +94522,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.peltonarms.com/contact.php",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-pelton-arms",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.peltonarms.com/events.php",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Pelton Arms London UK",
@@ -93861,7 +94551,39 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.peltonarms.com/contact.php",
+        "status": "operator-band-form-and-open-policy",
+        "note": "Current pub site provides a Band Enquiries form. Venue’s MU profile explicitly welcomes both covers and originals and lists an email route. No standing or production spec verified.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "both",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Pelton Arms Band Enquiries",
+          "url": "https://www.peltonarms.com/contact.php",
+          "conditions": "Use the Band Enquiries form on the operator site; the MU profile lists examples of music and an indicative fee."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.peltonarms.com/contact.php",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-vespers",
@@ -93877,6 +94599,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/vespers",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/276438",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Vespers London UK",
@@ -93888,7 +94622,40 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/vespers",
+        "status": "documented-release-show-enquiry",
+        "note": "Venue’s MU profile identifies 133A Rye Lane, a 220 unspecified total, early-week release shows on a ticket split and in-house bills. Separate from Peckham Levels; standing layout not verified.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Vespers release-show enquiries",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/vespers",
+          "conditions": "Describe the release and proposed show; venue favours early-week EP launches or similar."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/vespers",
+              "checkedOn": "2026-12-16",
+              "sourceType": "musicians-union-venue-profile"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      },
+      "postcode": "SE15 4BQ"
     },
     {
       "id": "wigan-the-snug-coffee-house",
