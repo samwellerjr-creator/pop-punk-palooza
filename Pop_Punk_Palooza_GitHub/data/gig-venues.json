@@ -1,5 +1,5 @@
 {
-  "version": 73,
+  "version": 74,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -47286,6 +47286,18 @@
           "kind": "venue",
           "url": "https://barnsleylamproom.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://barnsleylamproom.com/about-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://barnsleylamproom.com/visiting-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Lamproom Theatre Barnsley UK",
@@ -47304,6 +47316,12 @@
         "lng": -1.485827,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://barnsleylamproom.com/about-us/",
+        "status": "theatre-layout-unverified",
+        "note": "Operator confirms Westgate auditorium and a current theatre and concert programme; no credible standing layout or general band intake.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -47326,6 +47344,18 @@
           "kind": "venue",
           "url": "https://www.whitebearbarnsley.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whitebearbarnsley.com/whats-on/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whitebearbarnsley.com/functions/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The White Bear Barnsley UK",
@@ -47343,6 +47373,12 @@
         "lng": -1.481521,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.whitebearbarnsley.com/whats-on/",
+        "status": "operator-pub-programme",
+        "note": "Church Street operator advertises live music and entertainment, and has a separate functions page. No confirmed current original-band route or standing layout.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -53918,6 +53954,24 @@
           "kind": "venue",
           "url": "https://www.facebook.com/pages/Vintage-Rockbar/143539178994036",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/vintage-rock-bar-doncaster-145569",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://onlicence.uk/premises/vintage-dn1-7c1e2e8c5a",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Doncaster/VINTAGE-ROCK-BAR/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Vintage Bar Doncaster UK",
@@ -53934,6 +53988,12 @@
         "lng": -1.131116,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/vintage-rock-bar-doncaster-145569",
+        "status": "rock-programme-and-address",
+        "note": "CAMRA confirms Vintage Rock Bar at 64–66 Silver Street, with rock and live music. Listings and licence reference corroborate the site; no confirmed standing layout or artist enquiry policy.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -75937,14 +75997,33 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/sheffield/arundel-emporium",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "venue",
           "url": "https://linktr.ee/arundelemporium?utm_source=linktree_profile_share&ltsid=9fe14a31-4f9e-4441-8ef2-efd30a83354d",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.welcometosheffield.co.uk/content/businesses-external/the-arundel-emporium/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.sheffield.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/11457/Detail?APP_ID=1271366",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.co.uk/e/steel-city-americana-fest-tickets-2003735247063",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Arundel Emporium Sheffield UK",
@@ -75965,9 +76044,16 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 150,
-      "capacitySource": "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/11457/Detail?LIC_ID=431636",
-      "capacityNote": "Council premises licence caps events at 150 persons. This is a licensed ceiling, not a guarantee of 150 saleable tickets. Record Junkee Arts CIC operates here; do not copy the historic Earl Street venue capacity or conflate it with Network."
+      "capacity": 140,
+      "capacitySource": "https://gigxchange.app/gigs/venues/sheffield/arundel-emporium",
+      "capacityNote": "Unconfirmed standing estimate for Arundel Emporium from a specialist directory. Do not substitute downstairs Network. Supersedes prior unqualified 150 record; no operator cap verified.",
+      "nationalBandResearch": {
+        "url": "https://www.welcometosheffield.co.uk/content/businesses-external/the-arundel-emporium/",
+        "status": "independent-bill-and-provisional-standing",
+        "note": "Council and tourism sources identify first-floor Matilda Street space, distinct from Network. Promoter Eventbrite listed a dated 12 December artists’ bill. Specialist directory estimates 140 standing; exact live-room capacity, booking contact and technical spec unverified.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "sheffield-delicious-clam",
@@ -76078,6 +76164,24 @@
           "kind": "venue",
           "url": "https://sheffieldolympiclegacypark.co.uk/sport/don-valley-bowl/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://rocknrollcircus.co.uk/news/kaiser-chiefs-headline-sheffield-2027",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/10738/Detail?LIC_ID=425580",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/news/what-s-on-don-valley-bowl",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Don Valley Bowl Sheffield UK",
@@ -76098,6 +76202,12 @@
         "lng": -1.421265,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://rocknrollcircus.co.uk/news/kaiser-chiefs-headline-sheffield-2027",
+        "status": "event-specific-outdoor-site",
+        "note": "Promoter confirms 2027 original live music at Don Valley Bowl. Current licence is event-specific; published past festival daily attendance and older 7,500 venue article are not a permanent standing layout.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76120,6 +76230,24 @@
           "kind": "venue",
           "url": "https://www.factoryfloor.bar/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.factoryfloor.bar/events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.factoryfloor.bar/area-1/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/events/2607773",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Factory Floor Sheffield UK",
@@ -76136,6 +76264,12 @@
         "lng": -1.476306,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.factoryfloor.bar/events/",
+        "status": "operator-mixed-programme",
+        "note": "Operator site has Burton Road events and Area 1 information; dated promoter listings corroborate the electronic programme. Independent live band intake and numeric standing layout not verified.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76151,7 +76285,7 @@
           "kind": "venue",
           "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
           "initialAccess": "reviewed",
-          "checkedOn": "2026-12-11"
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "directory",
@@ -76159,6 +76293,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://onlicence.uk/premises/waterbear-green-room-s3-62d472ad84",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/306744",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "WaterBear Green Room Sheffield UK",
@@ -76189,7 +76335,13 @@
           "note": "WaterBear confirms it took over and refurbished the same venue, which is available for external live music bookings.",
           "checkedOn": "2026-12-11"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+        "status": "education-venue-programme",
+        "note": "WaterBear confirms it operates the Sheffield Green Room for performances and educational use. Published licence evidence describes mixed seating, and no venue-stated standing or external band intake verified.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "sheffield-gut-level-sheffield",
@@ -76372,14 +76524,27 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/sheffield/hatch",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "venue",
           "url": "https://hatchsheffield.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Sheffield/Hatch/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/hatch",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Hatch Sheffield UK",
@@ -76398,7 +76563,17 @@
         "lng": -1.472645,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://gigxchange.app/gigs/venues/sheffield/hatch",
+        "status": "provisional-standing-current-programme-unverified",
+        "note": "Directory and ticket listing agree on a small Harwood Street DIY room. Directory states about 60 standing; current programming not established and another source says no confirmed later listings, not evidence of closure.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/sheffield/hatch",
+      "capacityNote": "Unconfirmed standing estimate from a specialist directory, corroborated by 60 headline capacity on Skiddle. Verify current operation and layout before pitching."
     },
     {
       "id": "sheffield-milestone",
@@ -76420,6 +76595,18 @@
           "kind": "venue",
           "url": "https://www.milestonepubsheffield.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/milestone-sheffield-147490",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/milestone-sheffield-147648",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Milestone Sheffield UK",
@@ -76438,6 +76625,12 @@
         "lng": -1.353395,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/milestone-sheffield-147490",
+        "status": "postcode-disambiguated",
+        "note": "This is Crystal Peaks, S20 7PH, not the former Kelham Island restaurant/pub. CAMRA confirms address and live-music indication; current originals and standing unverified.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76459,7 +76652,14 @@
         {
           "kind": "venue",
           "url": "https://www.castlerockbrewery.co.uk/pubs/new-barrack-tavern/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/new-barrack-tavern-sheffield-north-147618",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "New Barrack Tavern Sheffield UK",
@@ -76473,6 +76673,12 @@
         "lng": -1.490875,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.castlerockbrewery.co.uk/pubs/new-barrack-tavern/",
+        "status": "operator-pub-programme",
+        "note": "Brewery confirms Hillsborough live music and comedy and lists a general venue contact. No operator statement on policy for unsolicited original bands or credible standing figure.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76494,13 +76700,26 @@
         {
           "kind": "venue",
           "url": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "promoter",
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://performancevenues.group.shef.ac.uk/wp-content/uploads/2024/05/Octagon-Centre-Specifications-May-2024-v1.pdf#page=11",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/3841/Detail?LIC_ID=40310",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Octagon Sheffield UK",
@@ -76518,9 +76737,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 1800,
-      "capacitySource": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
-      "capacityNote": "University's standing live-music configuration, separate from 1,230 fully seated and from Sheffield Students' Union Foundry. Existing unpinned Octagon Centre record retained as an alias candidate for P12.",
+      "capacity": 1500,
+      "capacitySource": "https://performancevenues.group.shef.ac.uk/wp-content/uploads/2024/05/Octagon-Centre-Specifications-May-2024-v1.pdf#page=11",
+      "capacityNote": "University's detailed Full Hall standing technical layout gives 1,500. Its hire page advertises 1,800 live standing. Confirm applicable event layout and saleable capacity.",
       "aliases": [
         "Octagon Centre"
       ],
@@ -76548,7 +76767,40 @@
           "eventDate": "2027-02-15",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
+        "status": "operator-standing-configurations-conflict",
+        "note": "University’s current hire page advertises 1,800 live standing, but its detailed plan identifies 1,500 for the full-hall standing layout. Use the documented 1,500 layout; confirm saleable capacity for the event.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "University performance venue hire",
+          "url": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
+          "conditions": "Check standing layout and technical requirements with operator; no direct artist slots verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://performancevenues.group.shef.ac.uk/hire-spaces/octagon-centre/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "sheffield-plot-22",
@@ -76617,14 +76869,21 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/sheffield/the-rutland-arms",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "venue",
           "url": "https://www.rutlandarmssheffield.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therutlandarmssheffield.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Rutland Arms Sheffield UK",
@@ -76643,6 +76902,12 @@
         "lng": -1.467497,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://therutlandarmssheffield.co.uk/",
+        "status": "venue-identity-current-music-unverified",
+        "note": "Operator identifies Sheffield Rutland Arms at Brown Street, distinct from Chesterfield. Secondary gig-venue lead retained; no confirmed current original band programme or standing layout.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76665,6 +76930,24 @@
           "kind": "venue",
           "url": "http://www.shakespeares-sheffield.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.welcometosheffield.co.uk/content/food-drink-and-nightlife/shakespeares/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/shakespeares-ale-cider-house-sheffield-kelham-island-147443",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Sheffield/Shakespeare%27s/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Shakespeare's Sheffield UK",
@@ -76683,6 +76966,12 @@
         "lng": -1.471558,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.welcometosheffield.co.uk/content/food-drink-and-nightlife/shakespeares/",
+        "status": "retained-gig-room",
+        "note": "Official visitor guide and CAMRA identify Gibraltar Street live music pub; independent tickets for this venue exist. No verified live room standing number or operator artist intake.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76705,6 +76994,18 @@
           "kind": "venue",
           "url": "https://www.sheffieldcityhall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sheffieldcityhall.co.uk/business-events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.venuescanner.com/gb/venues/sheffield/book/sheffield-city-hall/memorial-hall",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Sheffield City Hall Memorial Hall Sheffield UK",
@@ -76724,7 +77025,40 @@
       },
       "capacity": 476,
       "capacitySource": "https://www.sheffieldcityhall.co.uk/business-events/",
-      "capacityNote": "Operator's maximum in the Memorial Hall section (10–476), not a guaranteed concert allocation. The nearby 850-standing figure belongs to the Ballroom, not Memorial Hall."
+      "capacityNote": "Operator gives up to 476 for Memorial Hall without labelling that number standing. Ballroom’s 850 standing applies to a different room.",
+      "nationalBandResearch": {
+        "url": "https://www.sheffieldcityhall.co.uk/business-events/",
+        "status": "operator-layout-unspecified",
+        "note": "Operator Memorial Hall hire page gives a range of 10–476 without standing qualification. The separate Ballroom’s 850 standing must not transfer. Keep existing 476 only as room figure with layout unspecified.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "operator-layout-unspecified",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Memorial Hall hire",
+          "url": "https://www.sheffieldcityhall.co.uk/business-events/",
+          "conditions": "General venue hire; confirm layout and capacity for the show."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.sheffieldcityhall.co.uk/business-events/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "sheffield-the-botanist",
@@ -76746,6 +77080,18 @@
           "kind": "venue",
           "url": "https://www.thebotanist.uk.com/locations/sheffield",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/locations/sheffield/whats-on",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/live-music",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Botanist Sheffield UK",
@@ -76767,6 +77113,12 @@
         "lng": -1.47319,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://thebotanist.uk.com/locations/sheffield/whats-on",
+        "status": "operator-hospitality-music",
+        "note": "Operator confirms live music as restaurant programming. No local unsolicited original-band policy or standing music capacity, and a restaurant hire enquiry is not a booker.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76789,6 +77141,18 @@
           "kind": "venue",
           "url": "https://www.greeneking.co.uk/pubs/south-yorkshire/frog-and-parrot",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.greeneking.co.uk/pubs/south-yorkshire/frog-and-parrot/live-at-your-local",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.welcometosheffield.co.uk/content/food-drink-and-nightlife/the-frog-parrot/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Frog & Parrot Sheffield UK",
@@ -76806,6 +77170,12 @@
         "lng": -1.476346,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.greeneking.co.uk/pubs/south-yorkshire/frog-and-parrot/live-at-your-local",
+        "status": "operator-band-programme",
+        "note": "Greene King confirms Division Street pub and dedicated Live at Your Local programme; neither the operator listing nor city profile establishes a normal full-band standing cap or unsolicited policy.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76820,14 +77190,16 @@
         {
           "kind": "directory",
           "url": "https://gigxchange.app/gigs/venues/sheffield/the-harlequin",
-          "initialAccess": "pending",
+          "initialAccess": "reviewed",
           "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-16"
         },
         {
           "kind": "venue",
           "url": "https://linktr.ee/harlequinsheffield",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Harlequin Sheffield UK",
@@ -76844,6 +77216,12 @@
         "lng": -1.466291,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://linktr.ee/harlequinsheffield",
+        "status": "retained-mixed-pub-lead",
+        "note": "Public venue link hub and directory corroborate the Sheffield Harlequin. Avoid older blog as proof of a current operator policy; no standing cap or original-band booking address confirmed.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -76866,6 +77244,24 @@
           "kind": "venue",
           "url": "https://www.theharleysheffield.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/news/43572",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/harley-sheffield-147400",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/7708",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Harley Sheffield UK",
@@ -76883,6 +77279,12 @@
         "lng": -1.48492,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://ra.co/news/43572",
+        "status": "historic-closure-current-programme-unverified",
+        "note": "2019 venue closure reporting is historical; current CAMRA and directory describe the 334 Glossop Road premises. No dated current original-band programme or operator confirmation; neither archive nor assert reopened booking.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -77016,6 +77418,18 @@
           "kind": "venue",
           "url": "http://www.whitelionsheffield.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/white-lion-sheffield-147581",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yorkshire.com/heeley/food-drink/bars/the-white-lion-1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The White Lion Sheffield UK",
@@ -77034,6 +77448,12 @@
         "lng": -1.473569,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/white-lion-sheffield-147581",
+        "status": "live-pub-repertoire-unverified",
+        "note": "Heeley pub confirmed by CAMRA at London Road, with local live music. No credible standing room figure or confirmed unsolicited original-band intake.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -77056,6 +77476,24 @@
           "kind": "venue",
           "url": "http://weststreetlive.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://weststreetlive.co.uk/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://weststreetlive.co.uk/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sheffieldcitycentre.com/organisations/west-street-live",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "West Street Live Sheffield UK",
@@ -77073,6 +77511,38 @@
         "lng": -1.47604,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://weststreetlive.co.uk/contact-us/",
+        "status": "official-gig-enquiry",
+        "note": "Operator contact pages agree on a dedicated gig enquiries email. City centre profile describes both covers and original local/touring bills via selected promoters; confirm current appetite and standing layout.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "West Street Live gig team",
+          "url": "https://weststreetlive.co.uk/contact-us/",
+          "conditions": "Use dedicated gig enquiries, not table reservations; ask whether support is placed directly or via promoter."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://weststreetlive.co.uk/contact-us/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -90974,8 +91444,20 @@
         {
           "kind": "promoter",
           "url": "https://brickmakersnorwich.co.uk/home/b2/gig-guide/",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "B2 at The Brickmakers Norwich UK",
@@ -90995,6 +91477,42 @@
         "url": "https://brickmakersnorwich.co.uk/home/b2/gig-guide/",
         "note": "Venue's own guide lists grassroots rock/metal bands; separate B2 room.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+        "status": "operator-standing-and-originals-route",
+        "note": "Operator explicitly offers the separate B2 for originals year-round and publishes 150 standing inclusive of staff and bands, with separate Main Stage terms and artist enquiry route.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 150,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+      "capacityNote": "Operator B2 technical specification: 150 standing including staff and bands. Separate from The Brickmakers main stage; ticket allocation lower.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Brickmakers B2 band enquiries",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+          "conditions": "Operator explicitly welcomes original bands; check hire and door-cover requirements first."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -94126,6 +94644,24 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.absoluteradiotickets.co.uk/venue/the-garrison/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/garrison-barnsley-116117",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Barnsley/The-Garrison-Barnsley/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Garrison Barnsley UK",
@@ -94139,7 +94675,13 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.absoluteradiotickets.co.uk/venue/the-garrison/",
+        "status": "current-ticketed-venue",
+        "note": "See Tickets-backed store shows upcoming music at the Hanson Street venue; hosted bills are not a stated general booking preference. Different indoor and courtyard/venue use; no comparable live-room standing figure confirmed.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "shipley-triangle",
