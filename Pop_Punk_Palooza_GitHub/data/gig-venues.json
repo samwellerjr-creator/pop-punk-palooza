@@ -1,5 +1,5 @@
 {
-  "version": 71,
+  "version": 72,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -65300,6 +65300,18 @@
           "kind": "venue",
           "url": "https://falkor.london/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://folklorehoxton.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.canvas-events.co.uk/venues/1156/folklore",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Folklore London UK",
@@ -65350,8 +65362,14 @@
         {
           "kind": "evidence",
           "url": "https://foxfirkin.com/venue/the-fox-and-firkin/",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://foxfirkin.com/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Fox And Firkin, London London UK",
@@ -65378,6 +65396,31 @@
         "url": "https://foxfirkin.com/venue/the-fox-and-firkin/",
         "note": "Official original artist programme includes Natalie Williams album anniversary and emerging artists.",
         "checkedOn": "2026-12-08"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Performer enquiries",
+          "url": "https://foxfirkin.com/contact/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://foxfirkin.com/contact/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65399,7 +65442,14 @@
         {
           "kind": "venue",
           "url": "https://harrisonvenuelondon.com/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theharrisonpub.com/kings-cross-venue-gigs-live-music-comedy/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Harrison Venue London UK",
@@ -65488,6 +65538,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.outernet.com/faqs/what-is-the-capacity-of-outernet-london",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.outernet.com/b2b/spaces/here-at-outernet",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "HERE at Outernet, London London UK",
@@ -65538,6 +65600,12 @@
           "kind": "venue",
           "url": "https://www.howlmoonbar.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.howlhoxton.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Howl at the Moon London UK",
@@ -65578,6 +65646,18 @@
           "kind": "venue",
           "url": "https://www.hoxtonhall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hoxtonhall.co.uk/the-main-hall",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hoxtonhall.co.uk/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Hoxton Hall London UK",
@@ -65594,6 +65674,35 @@
         "lng": -0.080014,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 350,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.hoxtonhall.co.uk/the-main-hall",
+      "capacityNote": "Venue lists Main Hall 350 standing or 231 seated including balconies; not an automatic concert allocation.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.hoxtonhall.co.uk/the-main-hall"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.hoxtonhall.co.uk/the-main-hall",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65616,6 +65725,12 @@
           "kind": "venue",
           "url": "https://www.ica.art/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ica.art/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "ICA London UK",
@@ -65821,6 +65936,18 @@
           "kind": "venue",
           "url": "https://www.koko.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hire.koko.co.uk/locations/koko",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirecms.koko.co.uk/wp-content/uploads/2025/03/KOKO_VenueHire.pdf#page=9",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "KOKO London UK",
@@ -65839,6 +65966,35 @@
         "lng": -0.138257,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 1500,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://hire.koko.co.uk/locations/koko",
+      "capacityNote": "Main KOKO theatre standing hire up to 1,500, also labelled standing reception in pack. Confirm live production saleable capacity for specific gigs.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://hire.koko.co.uk/locations/koko"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hire.koko.co.uk/locations/koko",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65861,6 +66017,18 @@
           "kind": "venue",
           "url": "https://raeslondon.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://raeslondon.co.uk/space/omeara-live/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://soma-spaces.com/central-london/omeara-live",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "London Omeara London UK",
@@ -65880,6 +66048,35 @@
         "lng": -0.094722,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 320,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://raeslondon.co.uk/space/omeara-live/",
+      "capacityNote": "Operator describes 320 in Live room and named hire-agent layout corroborates. Retain as unconfirmed standing estimate until operator explicitly qualifies layout; not full site.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://raeslondon.co.uk/space/omeara-live/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://raeslondon.co.uk/space/omeara-live/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65902,6 +66099,18 @@
           "kind": "venue",
           "url": "https://www.theoldchurch.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theoldchurch.org.uk/venue-hire-london-live-music-performance",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theoldchurch.org.uk/our-facilities",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "London The Old Church (Stoke Newington) London UK",
@@ -65921,6 +66130,31 @@
         "lng": -0.08472,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.theoldchurch.org.uk/venue-hire-london-live-music-performance"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theoldchurch.org.uk/venue-hire-london-live-music-performance",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65943,6 +66177,18 @@
           "kind": "venue",
           "url": "http://www.mascarabar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/mascara-stoke-newington-124552",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.openmiclondon.net/MoreInfo/MzQ4NyMjIyNURVhU",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Mascara Bar London UK",
@@ -65989,6 +66235,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.moroccobound.co.uk/general-8",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.moroccobound.co.uk/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Morocco Bound Bermondsey London UK",
@@ -66017,7 +66275,32 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "music-enquiry",
+          "label": "Music enquiries",
+          "url": "https://www.moroccobound.co.uk/general-8"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.moroccobound.co.uk/general-8",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-music-room",
@@ -66086,6 +66369,18 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://newriverstudios.com/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://newriverstudios.com/events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "New River Studios London UK",
@@ -66116,6 +66411,31 @@
         "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
         "note": "The Chisel listed at venue (2026-07-10); current operation unverified.",
         "checkedOn": "2026-12-08"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "music-enquiry",
+          "label": "Music enquiries",
+          "url": "https://newriverstudios.com/contact/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://newriverstudios.com/contact/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -66176,6 +66496,12 @@
           "kind": "venue",
           "url": "https://nottinghillartsclub.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nottinghillartsclub.com/live-music-event-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Notting Hill Arts Club London UK",
@@ -66195,6 +66521,31 @@
         "lng": -0.194499,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://nottinghillartsclub.com/live-music-event-hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://nottinghillartsclub.com/live-music-event-hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -66256,6 +66607,12 @@
           "kind": "venue",
           "url": "https://www.oldstreetrecords.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oldstreetrecords.com/faqs/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Old Street Records London UK",
@@ -66276,6 +66633,27 @@
         "lng": -0.080649,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "covers/tributes",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "notes": "Only cover bands considered; no one-off bookings.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.oldstreetrecords.com/faqs/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -66304,6 +66682,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://richmix.org.uk/hire-a-space/the-stage/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://richmix.org.uk/hire-a-space/the-studio/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Rich Mix London UK",
@@ -66327,7 +66717,36 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacity": 370,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://richmix.org.uk/hire-a-space/the-stage/",
+      "capacityNote": "Operator lists 370 standing in street-level The Stage, 180 theatre; separate from upstairs Studio, not total building.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://richmix.org.uk/hire-a-space/the-stage/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://richmix.org.uk/hire-a-space/the-stage/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-riverside-east",
@@ -66349,6 +66768,18 @@
           "kind": "venue",
           "url": "https://www.riverside-east.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.riverside-east.co.uk/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.queenelizabetholympicpark.co.uk/venues/riverside-east",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Riverside East London UK",
@@ -66389,6 +66820,18 @@
           "kind": "venue",
           "url": "http://www.slimjimsliquorstore.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slimjimsliquorstore.com/events/1721-live-rock-music-london-bar/?mo=11&yr=2026",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slimjimsliquorstore.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Slim Jim's Liquor Store London UK",
@@ -66466,6 +66909,18 @@
           "kind": "venue",
           "url": "https://www.stpancrasoldchurchmusic.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stpancrasoldchurch.posp.co.uk/concerts-gigs-event-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stpancrasoldchurch.posp.co.uk/space-to-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "St Pancras Old Church London UK",
@@ -66482,6 +66937,31 @@
         "lng": -0.130188,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://stpancrasoldchurch.posp.co.uk/concerts-gigs-event-hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://stpancrasoldchurch.posp.co.uk/concerts-gigs-event-hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -66503,7 +66983,14 @@
         {
           "kind": "venue",
           "url": "https://www.thebetsey.com/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebetsey.com/private-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Betsey Trotswood London UK",
@@ -66624,6 +67111,18 @@
           "kind": "venue",
           "url": "https://www.cartandhorses.london/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cartandhorses.london/news-offers-events/545495-ratchet-dolls-us-anthem-kabuki-sinners-in-the-city/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cartandhorses.london/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Cart And Horses London UK",
@@ -66675,6 +67174,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecav.uk/livemusic",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecav.uk/about-us",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Cavendish Arms London UK",
@@ -66716,7 +67227,32 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Performer enquiries",
+          "url": "https://www.thecav.uk/livemusic"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thecav.uk/livemusic",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-the-courtyard-theatre",
@@ -66738,6 +67274,18 @@
           "kind": "venue",
           "url": "https://www.thecourtyard.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecourtyard.org.uk/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecourtyard.org.uk/wp-content/uploads/2025/03/Tech-Spec-2025_-Theatre-show-CYT.pdf#page=3",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Courtyard Theatre London UK",
@@ -66756,6 +67304,35 @@
         "lng": -0.083433,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacity": 216,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://thecourtyard.org.uk/hire/",
+      "capacityNote": "Venue lists the Studio live music room at 216 ticketed standing; Main House up to 200 standing is separate. Studio 100 seated.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://thecourtyard.org.uk/hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thecourtyard.org.uk/hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -67097,6 +67674,18 @@
           "url": "https://events.musicofourdesire.com/artist/lucky-hit",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thejagodalston.com/booking/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thejagodalston.com/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Jago London UK",
