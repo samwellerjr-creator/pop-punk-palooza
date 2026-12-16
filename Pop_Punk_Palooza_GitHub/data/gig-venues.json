@@ -1,5 +1,5 @@
 {
-  "version": 70,
+  "version": 71,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -9136,6 +9136,18 @@
           "url": "https://guestpectacular.com/artists/the-bottom-line",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.domelondon.co.uk/private-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.domelondon.co.uk/faq",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Dome London",
@@ -9183,8 +9195,33 @@
       ],
       "capacity": 600,
       "capacityStatus": "confirmed-standing",
-      "capacitySource": "https://www.domelondon.co.uk/live-events-hire",
-      "capacityNote": "Operator lists 600 standing upstairs; the 300-standing Downstairs venue has its own record."
+      "capacitySource": "https://www.domelondon.co.uk/private-hire",
+      "capacityNote": "Upstairs 600 standing, separate from 300 downstairs; operator notes stairs-only access to upstairs.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.domelondon.co.uk/private-hire"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.domelondon.co.uk/private-hire",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-electric-ballroom",
@@ -9608,6 +9645,18 @@
           "kind": "venue",
           "url": "https://troxy.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://troxy.co.uk/venue-hire/venue-specifications/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://troxy.co.uk/troxys-venue-capacity-just-jumped-to-3600/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Troxy London",
@@ -9655,6 +9704,18 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://scala.co.uk/admission/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://scala.co.uk/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Scala London",
@@ -9679,7 +9740,36 @@
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityNote": "Scala explicitly lists 800 standing for live events, not the 1,145 club-night/full-hire layout.",
+      "capacity": 800,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://scala.co.uk/admission/",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://scala.co.uk/venue-hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://scala.co.uk/venue-hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-the-garage",
@@ -10328,6 +10418,12 @@
           "kind": "venue",
           "url": "https://blondiesbar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://blondiesbar.co.uk/contact-1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Blondies London",
@@ -19835,7 +19931,20 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.thegoodmixer.co.uk/contact",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegoodmixer.co.uk/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "The Good Mixer London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -19936,6 +20045,18 @@
           "kind": "venue",
           "url": "https://theoldqueenshead.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theoldqueenshead.com/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theoldqueenshead.com/parties-group-bookings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Old Queen's Head London UK",
@@ -19959,13 +20080,51 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.ramjamrecords.co.uk/rehearsal-space-room-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ramjamrecords.co.uk/gig-event-calendar",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "Ram Jam Records London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Ram%20Jam%20Records%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.ramjamrecords.co.uk/rehearsal-space-room-hire"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ramjamrecords.co.uk/rehearsal-space-room-hire",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-amersham-arms",
@@ -20384,6 +20543,18 @@
           "kind": "venue",
           "url": "https://www.spiceoflifesoho.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.spiceoflifesoho.com/app/uploads/2025/01/SOL-Functions-Events-Brochure.pdf#page=2",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.spiceoflifesoho.com/events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Spice of Life London UK",
@@ -20405,6 +20576,31 @@
         "lng": -0.129777,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.spiceoflifesoho.com/app/uploads/2025/01/SOL-Functions-Events-Brochure.pdf#page=2"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.spiceoflifesoho.com/app/uploads/2025/01/SOL-Functions-Events-Brochure.pdf#page=2",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -20431,6 +20627,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thelowerthird.co.uk/information/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thelowerthird.co.uk/tlt_hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Lower Third London UK",
@@ -20487,6 +20695,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesocial.com/info/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tko-live.com/venues/the-social/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Social London UK",
@@ -20503,7 +20723,32 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "music-enquiry",
+          "label": "Music enquiries",
+          "url": "https://www.thesocial.com/info/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thesocial.com/info/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-the-shacklewell-arms",
@@ -21579,6 +21824,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hootanannybrixton.co.uk/performer-submission-form/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hootanannybrixton.co.uk/contact-hootananny-brixton/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Hootananny London UK",
@@ -21595,7 +21852,32 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Performer enquiries",
+          "url": "https://hootanannybrixton.co.uk/performer-submission-form/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hootanannybrixton.co.uk/performer-submission-form/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-trinity-bar",
@@ -21609,6 +21891,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.trinitybar.co.uk/faq/?amp=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.trinitybar.co.uk/band-information-tech-spec/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trinity-bar",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Trinity Bar London UK",
@@ -21623,7 +21923,32 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "label": "Performer enquiries",
+          "url": "https://www.trinitybar.co.uk/faq/?amp=1"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.trinitybar.co.uk/faq/?amp=1",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-bush-hall",
@@ -21655,6 +21980,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bushhallmusic.co.uk/pages/faq",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bushhallmusic.co.uk/pages/promoters",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bushhallmusic.co.uk/pages/parties",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Bush Hall London UK",
@@ -21688,9 +22031,35 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 400,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary."
+      "capacity": 450,
+      "capacitySource": "https://bushhallmusic.co.uk/pages/faq",
+      "capacityNote": "Current operator gives 450 standing / 280 seated for events. Its private reception cap is separately 350 standing; older MU listing 400 is configuration-unspecified. Previous directory figure: 400 (https://musiciansunion.org.uk/fair-play-music-venues?page=2).",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://bushhallmusic.co.uk/pages/promoters"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bushhallmusic.co.uk/pages/promoters",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-the-bread-roses",
@@ -21709,7 +22078,14 @@
         {
           "kind": "venue",
           "url": "https://breadandrosespub.co.uk/",
-          "initialAccess": "pending"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://breadandrosespub.co.uk/artists-bookings",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Bread & Roses London UK",
@@ -21737,7 +22113,20 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://theovaltavern.co.uk/about-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://eastcroydon.org.uk/2026/12/04/live-music-in-december-2026-at-the-oval-tavern-131-oval-road-croydon/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "The Oval Tavern London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -21751,7 +22140,20 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.frontroom.space/services-2",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.frontroom.space/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "The Front Room London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -21789,6 +22191,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.halfmoon.co.uk/parties-events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.halfmoon.co.uk/youngs/uploads/sites/173/2019/02/The-Half-Moon-Access-Information.pdf#page=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "The Half Moon London UK",
@@ -21837,13 +22251,45 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.ivyhousenunhead.com/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "The Ivy House London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Ivy%20House%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "music-enquiry",
+          "label": "Music enquiries",
+          "url": "https://www.ivyhousenunhead.com/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ivyhousenunhead.com/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-peckham-levels",
@@ -21875,6 +22321,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://peckhamlevels.org/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://peckhamlevels.org/faqs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/news/85870",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Peckham Levels London UK",
@@ -21921,7 +22385,20 @@
       "area": "London",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-sound-lounge",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesoundlounge.org.uk/who-we-are",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        }
+      ],
       "ticketSearch": "The Sound Lounge London UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
@@ -64008,6 +64485,18 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.acesandeightssaloonbar.com/hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.acesandeightssaloonbar.com/venue/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Aces & Eights London UK",
@@ -64043,7 +64532,32 @@
       ],
       "capacity": 160,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-      "capacityNote": "MU published capacity; layout may vary."
+      "capacityNote": "MU published capacity; layout may vary.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.acesandeightssaloonbar.com/hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.acesandeightssaloonbar.com/hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-alexandra-palace-park",
@@ -64165,6 +64679,12 @@
           "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://blondiesbar.co.uk/contact-1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Blondies Brewery London UK",
@@ -64342,6 +64862,12 @@
           "kind": "venue",
           "url": "https://claphamgrand.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://claphamgrand.com/private-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Clapham Grand London UK",
@@ -64359,6 +64885,35 @@
         "lng": -0.169399,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "capacityNote": "Operator advertises up to 1,250 standing or 725 seated for the Grand; stage/production layout can reduce event capacity.",
+      "capacity": 1250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://claphamgrand.com/private-hire/",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://claphamgrand.com/private-hire/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://claphamgrand.com/private-hire/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64481,6 +65036,18 @@
           "url": "https://guestpectacular.com/artists/the-bottom-line",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.domelondon.co.uk/private-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.domelondon.co.uk/faq",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Downstairs at The Dome London UK",
@@ -64523,8 +65090,33 @@
       },
       "capacity": 300,
       "capacityStatus": "confirmed-standing",
-      "capacitySource": "https://www.domelondon.co.uk/live-events-hire",
-      "capacityNote": "Operator lists 300 standing for the ground-floor room, previously Boston Music Room. Do not use the upstairs 600 figure."
+      "capacitySource": "https://www.domelondon.co.uk/private-hire",
+      "capacityNote": "Downstairs lists 300 standing, with wheelchair access according to the FAQ; not the upstairs 600.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://www.domelondon.co.uk/private-hire"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.domelondon.co.uk/private-hire",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-earth",
@@ -64546,6 +65138,18 @@
           "kind": "venue",
           "url": "https://earthackney.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://earthackney.co.uk/wp-content/uploads/2025/09/EartH-EVENTS-BROCHURE-2025.pdf#page=4",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://earthackney.co.uk/wp-content/uploads/2024/02/EartH-Deck-EH-only.pdf#page=4",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "EartH London UK",
@@ -65071,6 +65675,18 @@
           "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://islingtonassemblyhall.co.uk/app/uploads/2026/03/IAH-TECH-SPEC-2026-WEBSITE.pdf#page=3",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://islingtonassemblyhall.co.uk/hire-the-venue/live-music-and-events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
         }
       ],
       "ticketSearch": "Islington Assembly Hall London UK",
@@ -65116,7 +65732,36 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "capacityNote": "Spec distinguishes 732 main floor standing and 218 mixed balcony; 950 aggregate is not all-standing. Operator offers live hire.",
+      "capacity": 732,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://islingtonassemblyhall.co.uk/app/uploads/2026/03/IAH-TECH-SPEC-2026-WEBSITE.pdf#page=3",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Live venue hire",
+          "url": "https://islingtonassemblyhall.co.uk/hire-the-venue/live-music-and-events/"
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://islingtonassemblyhall.co.uk/hire-the-venue/live-music-and-events/",
+              "checkedOn": "2026-12-16",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "london-king-s-hall",
