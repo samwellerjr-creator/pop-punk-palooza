@@ -36212,6 +36212,18 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/228326",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/Artefact/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Artefact Liverpool UK",
@@ -36229,7 +36241,13 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://ra.co/clubs/228326",
+        "status": "room-or-programme-source-check",
+        "note": "Ticket platform records previous grassroots showcases at Artefact; latest checked listing is not proof of a current pop-punk booking policy. Secondary room figures 60 and around 150 are not comparable; retain the existing figure with caution.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "liverpool-the-jacaranda",
@@ -36976,6 +36994,18 @@
           "url": "https://gigxchange.app/gigs/venues/liverpool/saint-helens/citadel-arts-centre",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://liveatcitadel.co.uk/about",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://liveatcitadel.co.uk/wp-content/uploads/2024/07/Citadel-Production-Guide.pdf#page=2",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Citadel St Helens UK",
@@ -36991,7 +37021,38 @@
       },
       "capacity": 120,
       "capacitySource": "https://gigxchange.app/gigs/venues/liverpool/saint-helens/citadel-arts-centre",
-      "capacityNote": "Third-party approximate standing capacity."
+      "capacityNote": "Theatre operator lists 307 without a standing layout and invites show and venue-hire enquiries. The separate directory estimate of 120 is unconfirmed standing; do not substitute 307.",
+      "nationalBandResearch": {
+        "url": "https://liveatcitadel.co.uk/about",
+        "status": "operator-booking-route",
+        "note": "Theatre operator lists 307 without a standing layout and invites show and venue-hire enquiries. The separate directory estimate of 120 is unconfirmed standing; do not substitute 307.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://liveatcitadel.co.uk/about",
+          "conditions": "Use the theatre’s show/hire enquiry form. This is not an advertised support slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://liveatcitadel.co.uk/about",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "chester-the-live-rooms",
@@ -37723,13 +37784,60 @@
       "area": "Lancaster",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gregson.co.uk/the-hall/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gregson.co.uk/new-stages/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Gregson Centre Lancaster UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Gregson%20Centre%20Lancaster%20UK%20live%20music%20upcoming%20events",
       "county": "Lancashire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://gregson.co.uk/the-hall/",
+        "status": "operator-booking-route",
+        "note": "Operator confirms 150 standing in the Hall with 94 seated rows plus 12 on the balcony. The Hall page specifically invites public gig or show enquiries; the theatre-focused New Stages programme is separate.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://gregson.co.uk/the-hall/",
+          "conditions": "Use the Hall booking contact for a public gig and ask about bar and house requirements."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://gregson.co.uk/the-hall/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 150,
+      "capacitySource": "https://gregson.co.uk/the-hall/",
+      "capacityNote": "Operator confirms 150 standing in the Hall with 94 seated rows plus 12 on the balcony. The Hall page specifically invites public gig or show enquiries; the theatre-focused New Stages programme is separate.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "morecambe-the-platform",
@@ -41492,6 +41600,18 @@
           "url": "https://neuaddogwen.com/en/current-events/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://neuaddogwen.com/en/venue-spec/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://neuaddogwen.com/en/book-a-room/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Neuadd Ogwen Bethesda UK",
@@ -41510,7 +41630,41 @@
         "url": "https://neuaddogwen.com/en/current-events/",
         "note": "Official calendar includes Bwncath and Music Venue Trust live music programme.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://neuaddogwen.com/en/venue-spec/",
+        "status": "operator-booking-route",
+        "note": "Detailed Main Theatre spec lists 350 standing and an 8 m stage; top summary and room booking page say 400 standing. Use 350 as a conservative provisional standing estimate pending confirmation for the event layout. Bar and Small Events Room are separate.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://neuaddogwen.com/en/book-a-room/",
+          "conditions": "Use the operator’s event-space bookings contact; verify event-specific standing layout."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://neuaddogwen.com/en/book-a-room/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 350,
+      "capacitySource": "https://neuaddogwen.com/en/venue-spec/",
+      "capacityNote": "Detailed Main Theatre spec lists 350 standing and an 8 m stage; top summary and room booking page say 400 standing. Use 350 as a conservative provisional standing estimate pending confirmation for the event layout. Bar and Small Events Room are separate.",
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "aberystwyth-the-bank-vault",
@@ -41530,6 +41684,12 @@
           "kind": "venue",
           "url": "https://bankvault.cymru/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musicfestaberystwyth.org/locations/the-bank-vault/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bank Vault Aberystwyth UK",
@@ -41550,6 +41710,36 @@
         "lng": -4.086967,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://bankvault.cymru/",
+        "status": "operator-booking-route",
+        "note": "Operator says it hosts local and touring acts and points to an events calendar and hire route. No room figure or standing pop-punk pitch policy clarified. Festival venue entry corroborates identity.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "show-enquiry",
+          "url": "https://bankvault.cymru/",
+          "conditions": "Operator invites event ideas and indicates room hire; no open support offer or response promise."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bankvault.cymru/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -41570,6 +41760,18 @@
           "kind": "venue",
           "url": "https://www.aberystwythartscentre.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://aberystwythartscentre.co.uk/wp-content/uploads/2023/10/AAC-Great-Hall-Technical-Spec-2023_compressed.pdf#page=15",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ceredigion.gov.uk/media/fhab2all/aberystwyth-arts-centre-aberystwyth-university-aberystwyth.pdf#page=10",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Aberystwyth Arts Centre Aberystwyth UK",
@@ -41592,6 +41794,12 @@
         "lng": -4.062778,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://aberystwythartscentre.co.uk/wp-content/uploads/2023/10/AAC-Great-Hall-Technical-Spec-2023_compressed.pdf#page=15",
+        "status": "room-or-programme-source-check",
+        "note": "Great Hall technical pack is room-specific. Subcommittee material describes 1,250 as downstairs standing plus upstairs seated; do not enter as a standalone standing figure for the Arts Centre.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64361,6 +64569,18 @@
           "kind": "venue",
           "url": "http://www.heebiejeebiesliverpool.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://heebiejeebiesliverpool.com/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://heebiejeebiesliverpool.com/__trashed/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Heebie Jeebies Liverpool UK",
@@ -64379,6 +64599,12 @@
         "lng": -2.978252,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://heebiejeebiesliverpool.com/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator describes several spaces and provides hire; venue events identify Tunnel as the basement. Do not attach a basement show or capacity to the whole complex by default.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64401,6 +64627,18 @@
           "kind": "venue",
           "url": "https://www.hobokiosk.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hobokiosk.com/newpage",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://licensing.liverpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/4004/Detail?LIC_ID=24784",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hobo Kiosk Liverpool UK",
@@ -64417,6 +64655,12 @@
         "lng": -2.981128,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.hobokiosk.com/newpage",
+        "status": "room-or-programme-source-check",
+        "note": "Operator programme includes live-music nights; council licence corroborates indoor live music at 9 Bridgewater Street. No current original-pop-punk submission process or saleable capacity confirmed.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64732,7 +64976,13 @@
       "capacity": 300,
       "capacitySource": "https://merakiliverpool.co.uk/Spaces",
       "capacityStatus": "confirmed-standing",
-      "capacityNote": "Operator states the indoor club room holds 300; venue's hire listing specifies standing. The outdoor garden's 500 is a separate capacity."
+      "capacityNote": "Operator states the indoor club room holds 300; venue's hire listing specifies standing. The outdoor garden's 500 is a separate capacity.",
+      "nationalBandResearch": {
+        "url": "https://merakiliverpool.co.uk/Spaces",
+        "status": "room-or-programme-source-check",
+        "note": "Operator still identifies the 300-capacity indoor club layout at Dickson Street. Garden is a distinct space. No original-band booking policy inferred from the club programme.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "liverpool-phase-one",
@@ -64754,6 +65004,12 @@
           "kind": "venue",
           "url": "https://www.phaseonelpool.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://uncoverliverpool.com/community/phase-one-venue-re-opens/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Phase One Liverpool UK",
@@ -64773,6 +65029,12 @@
         "lng": -2.981703,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://uncoverliverpool.com/community/phase-one-venue-re-opens/",
+        "status": "current-gig-status-unresolved",
+        "note": "December 2021 reopening is historical. The record’s listed site did not yield a current programme. Do not assume the venue is open or merge the Seel Street room into Baltic without operator confirmation.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64795,6 +65057,18 @@
           "kind": "venue",
           "url": "https://www.onthewaterfrontfestival.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.onthewaterfrontfestival.com/tickets",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cultureliverpool.co.uk/news/on-the-waterfront-returns-in-2027-first-headliner-announced/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Pier Head Liverpool UK",
@@ -64814,6 +65088,12 @@
         "lng": -2.997182,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.onthewaterfrontfestival.com/tickets",
+        "status": "room-or-programme-source-check",
+        "note": "Promoter confirms June 2027 event series at Pier Head. Outdoor event configuration and promoter-specific bookings; no year-round band submission or fixed standing capacity inferred.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64836,6 +65116,18 @@
           "kind": "venue",
           "url": "https://www.pinssocialclub.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headbox.com/spaces/53948-book-pins-rooftop-pins-social-club-liverpool",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitliverpool.com/listing/pins-social-club/69199101/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "PINS Social Club Liverpool UK",
@@ -64856,6 +65148,12 @@
         "lng": -2.982735,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.headbox.com/spaces/53948-book-pins-rooftop-pins-social-club-liverpool",
+        "status": "room-or-programme-source-check",
+        "note": "Hire listing puts 300 standing on the rooftop only. Do not assign this private-event figure across the premises or assume grassroots touring-band fit.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64942,6 +65240,18 @@
           "kind": "venue",
           "url": "https://www.reddogsaloon.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.reddogsaloon.co.uk/red-dog-live",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.reddogsaloon.co.uk/venues/liverpool",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Red Dog Saloon Liverpool Restaurant Liverpool UK",
@@ -64959,6 +65269,12 @@
         "lng": -2.978768,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.reddogsaloon.co.uk/red-dog-live",
+        "status": "room-or-programme-source-check",
+        "note": "Restaurant operator promotes ticketed live blues and similar dining events. No verified pop-punk band pitch route or standing figure.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -64981,6 +65297,18 @@
           "kind": "venue",
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000999",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://liverpool.gov.uk/parks-and-greenspaces/explore-our-parks/sefton-park",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.intheparkfestival.com/info-liverpool",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Sefton Park Liverpool UK",
@@ -64998,6 +65326,12 @@
         "lng": -2.937035,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://liverpool.gov.uk/parks-and-greenspaces/explore-our-parks/sefton-park",
+        "status": "room-or-programme-source-check",
+        "note": "Council describes park events and separate Palm House performance venue. Organiser documents an unallocated-standing festival layout; not an everyday park capacity or permanent room.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65020,6 +65354,18 @@
           "kind": "venue",
           "url": "https://www.sgt-peppers.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sgt-peppers.co.uk/live-music-8-days-a-week/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sgt-peppers.co.uk/contact-sgt-peppers/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "SGT Peppers Liverpool UK",
@@ -65040,6 +65386,12 @@
         "lng": -2.98809,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://sgt-peppers.co.uk/live-music-8-days-a-week/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator advertises daily live music. Artist submission, original-band repertoire and standing capacity remain unknown.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -65062,6 +65414,18 @@
           "kind": "venue",
           "url": "https://www.instagram.com/sisterray.bar",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sisterray.bar/contact",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sisterray.bar/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Sister Ray, Liverpool Liverpool UK",
@@ -65080,6 +65444,36 @@
         "lng": -2.981266,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.sisterray.bar/contact",
+        "status": "operator-booking-route",
+        "note": "Operator offers contact and private-hire route for the cocktail bar. This is not a verified band-booking invitation; standing layout and technical provision unknown.",
+        "checkedOn": "2026-12-16"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.sisterray.bar/contact",
+          "conditions": "Contact and private-hire only. No artist submission policy established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.sisterray.bar/contact",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -79744,6 +80138,12 @@
           "kind": "venue",
           "url": "https://discoversouthport.co.uk/business/the-southport-coaster/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/index.php/pubs/southport-coaster-southport-147037",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Southport Coaster Southport UK",
@@ -79759,6 +80159,12 @@
         "lng": -3.009616,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://discoversouthport.co.uk/business/the-southport-coaster/",
+        "status": "room-or-programme-source-check",
+        "note": "Local destination page places the pub on Lord Street and describes entertainment; CAMRA confirms regular live music but no original-band policy or specific standing layout.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -87108,6 +87514,18 @@
           "url": "https://www.discoverceredigion.wales/events-whats-on/music-and-performance-venues-and-festivals/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lampeter21.co.uk/organisations/venue-llambed-victoria-hall-lampeter/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://canolfanffilmcymru.org/aelodau/victoria-hall/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Victoria Hall Lampeter UK",
@@ -87116,6 +87534,12 @@
         "url": "https://www.discoverceredigion.wales/events-whats-on/music-and-performance-venues-and-festivals/",
         "note": "Tourism board identifies rock and pop performances.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://lampeter21.co.uk/organisations/venue-llambed-victoria-hall-lampeter/",
+        "status": "room-or-programme-source-check",
+        "note": "Local community listing identifies Victoria Hall as Venue Llambed and distinguishes its spaces; no reliable standing-room figure or direct band booking policy established.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -87132,6 +87556,12 @@
           "url": "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ceredigion.gov.uk/media/petaydv1/minds-eye-the-old-quarry-lampeter-bilingual.pdf#page=1",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Minds Eye Venue Lampeter UK",
@@ -87140,6 +87570,12 @@
         "url": "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/",
         "note": "2023 music listing; current status to verify.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/",
+        "status": "room-or-programme-source-check",
+        "note": "Local directory identifies Minds Eye live-music venue at the Old Quarry; council premises licence supports the location. No specific saleable standing figure or open submissions confirmed.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -91935,6 +92371,12 @@
           "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.81renshaw.co.uk/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "81 Renshaw Liverpool UK",
@@ -91962,6 +92404,12 @@
         "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
         "note": "Mexican Dogs listed at 81 Renshaw (2026-12-11).",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.81renshaw.co.uk/",
+        "status": "current-gig-status-unresolved",
+        "note": "Current operator page is a record-shop site and does not verify a current live gig programme. Keep the old arts-cafe event association as historical pending a current primary bill.",
+        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -91978,10 +92426,22 @@
           "url": "https://gigspot.co.uk/merseyside/liverpool/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/The-Tunnel/Big-Condo-Records-Presents-Arrhythmia-13/43213729/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://heebiejeebiesliverpool.com/__trashed/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tunnel Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
       "promoterEvidence": [
         {
@@ -91992,7 +92452,18 @@
           "eventDate": "2026-12-12",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.skiddle.com/whats-on/Liverpool/The-Tunnel/Big-Condo-Records-Presents-Arrhythmia-13/43213729/",
+        "status": "room-or-programme-source-check",
+        "note": "Organiser’s 12 December Big Condo Records showcase lists original grassroots bands in The Tunnel at Heebie Jeebies, 80–82 Seel Street. Retain the basement room as distinct from the parent venue.",
+        "checkedOn": "2026-12-16"
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Liverpool/The-Tunnel/Big-Condo-Records-Presents-Arrhythmia-13/43213729/",
+        "note": "Organiser’s 12 December Big Condo Records showcase lists original grassroots bands in The Tunnel at Heebie Jeebies, 80–82 Seel Street. Retain the basement room as distinct from the parent venue.",
+        "checkedOn": "2026-12-16"
+      }
     },
     {
       "id": "liverpool-rough-trade-liverpool",
