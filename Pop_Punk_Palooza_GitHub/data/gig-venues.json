@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -36683,6 +36683,12 @@
           "url": "https://www.manchesterpunkfestival.co.uk/info/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.manchesterpunkfestival.co.uk/venue/yes-basement/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "YES Manchester UK",
@@ -36749,7 +36755,17 @@
           "url": "https://www.manchesterpunkfestival.co.uk/info/"
         }
       ],
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.manchesterpunkfestival.co.uk/venue/yes-basement/",
+        "note": "MPF's Basement page independently identifies the downstairs room and live event usage; Pink Room is upstairs. Do not reassign the Pink Room's 250 to the whole site or use Basement's festival allocation as universal standing.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.manchesterpunkfestival.co.uk/info/",
+          "https://www.yes-manchester.com/"
+        ]
+      }
     },
     {
       "id": "manchester-band-on-the-wall",
@@ -39048,6 +39064,18 @@
           "url": "https://www.punx.co.uk/gigs/the-bar-stool-preachers-party-eternal-uk-tour/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.waterloomusicbar.com/contact-us",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.waterloomusicbar.com/gigs",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Waterloo Music Bar Blackpool UK",
@@ -39089,10 +39117,20 @@
       "capacitySource": "https://www.waterloomusicbar.com/infomation-for-bands-artists",
       "capacityNote": "Unconfirmed standing estimate. Technical pack gives 300 total for standing-led live configuration with rear seating available. Specialist directory puts standing at around 300; exact standalone standing allocation is unconfirmed.",
       "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
         "url": "https://www.waterloomusicbar.com/infomation-for-bands-artists",
-        "status": "operator-technical-pack",
-        "note": "Operator gives 300 total with standing at the stage and accessible viewing seats at the rear, not a separately quantified standing limit. Stage 7 × 4 m; loading doors beside stage.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator technical page confirms capacity 300 total in standing-led layout, but rear seating and exact fully-standing allocation differ. Existing standing estimate remains unconfirmed. Use published band technical information; a customer FAQ contact is not a band submission route.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.waterloomusicbar.com/contact-us",
+          "https://www.waterloomusicbar.com/gigs"
+        ],
+        "previousResearch": {
+          "url": "https://www.waterloomusicbar.com/infomation-for-bands-artists",
+          "status": "operator-technical-pack",
+          "note": "Operator gives 300 total with standing at the stage and accessible viewing seats at the rear, not a separately quantified standing limit. Stage 7 × 4 m; loading doors beside stage.",
+          "checkedOn": "2026-12-14"
+        }
       }
     },
     {
@@ -39155,6 +39193,18 @@
           "url": "https://bootlegsocial.co.uk/contact/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bootlegsocial.co.uk/contact/bookings/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bootlegsocial.co.uk/about/venue-specs/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bootleg Social Blackpool UK",
@@ -39227,10 +39277,20 @@
       "capacitySource": "https://bootlegsocial.co.uk/wp-content/uploads/2025/05/Bootleg-Venue-Pack-2024.pdf#page=3",
       "capacityNote": "Unconfirmed standing estimate. Operator lists audience capacity 330 including guests; specialist directory identifies that as standing, not separately confirmed by the operator.",
       "nationalBandResearch": {
-        "url": "https://bootlegsocial.co.uk/contact/",
-        "status": "operator-promoter-hire",
-        "note": "Venue accepts hire enquiries for public external promotions through its booking form. Tech specifications give total capacity 330, not an explicitly standing-only figure.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://bootlegsocial.co.uk/contact/bookings/",
+        "note": "Dedicated public external promoter form confirmed distinct from general contact. Operator pack reports 330 audience including guest list and rear load-in via Back Topping Street; keep standing estimate explicitly unconfirmed.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://bootlegsocial.co.uk/about/venue-specs/",
+          "https://bootlegsocial.co.uk/wp-content/uploads/2025/05/Bootleg-Venue-Pack-2024.pdf#page=3"
+        ],
+        "previousResearch": {
+          "url": "https://bootlegsocial.co.uk/contact/",
+          "status": "operator-promoter-hire",
+          "note": "Venue accepts hire enquiries for public external promotions through its booking form. Tech specifications give total capacity 330, not an explicitly standing-only figure.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -39240,21 +39300,24 @@
         ],
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
-        "checkedOn": "2026-12-14",
+        "checkedOn": "2026-12-17",
         "submissionRoute": {
           "kind": "venue-hire-enquiry",
-          "label": "Public external promotions enquiry",
-          "url": "https://bootlegsocial.co.uk/contact/",
-          "conditions": "Venue accepts hire enquiries for public external promotions through its booking form. Tech specifications give total capacity 330, not an explicitly standing-only figure."
+          "url": "https://bootlegsocial.co.uk/contact/bookings/",
+          "conditions": "Dedicated public external promoter form confirmed distinct from general contact. Operator pack reports 330 audience including guest list and rear load-in via Back Topping Street; keep standing estimate explicitly unconfirmed."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://bootlegsocial.co.uk/contact/",
               "checkedOn": "2026-12-14"
+            },
+            {
+              "url": "https://bootlegsocial.co.uk/contact/bookings/",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-17"
         }
       }
     },
@@ -52900,6 +52963,12 @@
         "lng": -3.053823,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://licensingservice.blackpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1153/Detail?LIC_ID=5804",
+        "note": "Council premises record covers Rose & Crown and The Tache. Establishes identity, not current public original-band programme or independently verified standing capacity for the club room.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -73814,6 +73883,12 @@
           "url": "https://alberthallmanchester.com/information/live-club-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alberthallmanchester.com/information/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Albert Hall Manchester UK",
@@ -73868,10 +73943,9 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Live or club venue hire",
+          "kind": "venue-hire-enquiry",
           "url": "https://alberthallmanchester.com/information/live-club-hire/",
-          "conditions": "Ask about live hire availability and production. Not a support-slot application."
+          "conditions": "Operator’s live hire is separate from corporate/private events. Official visitor information confirms 1,900 standing gigs across both floors and 2,200 club layout. No sound or capacity assumptions for a seated show."
         },
         "statedPolicy": {
           "sources": [
@@ -73881,9 +73955,18 @@
               "sourceType": "venue-website"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://alberthallmanchester.com/information/live-club-hire/",
+        "note": "Operator’s live hire is separate from corporate/private events. Official visitor information confirms 1,900 standing gigs across both floors and 2,200 club layout. No sound or capacity assumptions for a seated show.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://alberthallmanchester.com/information/"
+        ]
       }
     },
     {
@@ -73912,6 +73995,24 @@
           "url": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://factoryinternational.org/aviva-studios/hire/our-spaces/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://factoryinternational.org/aviva-studios/hire/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://factoryinternational.org/whats-on/bloc-party-interpol/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Aviva Studios - Warehouse Manchester UK",
@@ -73939,13 +74040,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "independent-promoters",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Factory International music hire",
+          "kind": "venue-hire-enquiry",
           "url": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
-          "conditions": "Selected dates are available to external promoters; submit your event proposal."
+          "conditions": "Operator full Warehouse end-on gig specification remains 4,500; technical spaces table lists separate North/South gig capacities of 1,100 and 2,200. Use music@factoryinternational.org for concert hire rather than general venue hire. Bloc Party/Interpol organiser listing evidences touring originals, not support intake."
         },
         "statedPolicy": {
           "sources": [
@@ -73955,9 +74055,20 @@
               "sourceType": "venue-website"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://factoryinternational.org/aviva-studios/hire/music-hire/",
+        "note": "Operator full Warehouse end-on gig specification remains 4,500; technical spaces table lists separate North/South gig capacities of 1,100 and 2,200. Use music@factoryinternational.org for concert hire rather than general venue hire. Bloc Party/Interpol organiser listing evidences touring originals, not support intake.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://factoryinternational.org/aviva-studios/hire/our-spaces/",
+          "https://factoryinternational.org/aviva-studios/hire/",
+          "https://factoryinternational.org/whats-on/bloc-party-interpol/"
+        ]
       }
     },
     {
@@ -74084,6 +74195,12 @@
           "kind": "venue",
           "url": "http://dulcimer-bar.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dulcimer-bar.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dulcimer Manchester UK",
@@ -74101,6 +74218,12 @@
         "lng": -2.276514,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://dulcimer-bar.co.uk/",
+        "note": "Operator homepage identifies Chorlton bar (not Bolton). Do not infer a fixed standing capacity or open route for pop-punk acts from directory/club listings.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -74123,6 +74246,18 @@
           "kind": "venue",
           "url": "http://www.grandcentralmanchester.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.grandcentralmanchester.com/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/grand-central-manchester-137690",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Grand Central Alt Bar & Live Music Venue Manchester UK",
@@ -74142,6 +74277,15 @@
         "lng": -2.240912,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.grandcentralmanchester.com/",
+        "note": "Operator and CAMRA support independent rock/alternative bar identity; live and DJ events mixed. No current public standing number or open originals submission route independently established.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/grand-central-manchester-137690"
+        ]
       }
     },
     {
@@ -74348,6 +74492,12 @@
           "url": "https://www.fatsoma.com/e/vgy2vkh7/stay-safe-downcast-summer-uk-tour-2026-manchester",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/lionsdenmcr",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lions Den Manchester Manchester UK",
@@ -74378,6 +74528,36 @@
         "url": "https://www.fatsoma.com/e/vgy2vkh7/stay-safe-downcast-summer-uk-tour-2026-manchester",
         "note": "Downcast / Stay Safe listed in tour history at this venue (2026-08-29); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://linktr.ee/lionsdenmcr",
+        "note": "Venue-owned hub offers contact@lionsdenmcr.com and official ticket links. Generic contact and open-mic leads do not constitute a booked-band or support submission invitation.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://linktr.ee/lionsdenmcr",
+          "conditions": "Venue-owned hub offers contact@lionsdenmcr.com and official ticket links. Generic contact and open-mic leads do not constitute a booked-band or support submission invitation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://linktr.ee/lionsdenmcr",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -74437,6 +74617,24 @@
           "kind": "venue",
           "url": "https://www.manchesteracademy.net/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www2.manchesteracademy.net/files/2024/manchester-academy-2-venue-information.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://m.manchesteracademy.net/files/2024/manchester-academy-2-venue-information.pdf#page=4",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cdn.manchesteracademy.net/info/accessibility",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Manchester Academy 2 Manchester UK",
@@ -74456,7 +74654,24 @@
       },
       "capacity": 900,
       "capacitySource": "https://www2.manchesteracademy.net/files/2024/manchester-academy-2-venue-information.pdf#page=1",
-      "capacityNote": "Operator production pack lists 900 standing plus a separate 30-guest allowance, or 375 seated. Do not substitute higher third-party totals."
+      "capacityNote": "Operator production pack lists 900 standing plus a separate 30-guest allowance, or 375 seated. Do not substitute higher third-party totals.",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www2.manchesteracademy.net/files/2024/manchester-academy-2-venue-information.pdf#page=1",
+        "note": "Operator MDH Academy 2 pack distinguishes 900 standing plus 30 guests from 375 seated. Students’ Union room, not the separate Academy 1 building. Tech and diary pack is room-specific.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://m.manchesteracademy.net/files/2024/manchester-academy-2-venue-information.pdf#page=4",
+          "https://cdn.manchesteracademy.net/info/accessibility"
+        ]
+      },
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "url": "https://www2.manchesteracademy.net/files/2024/manchester-academy-2-venue-information.pdf#page=1",
+        "status": "confirmed-standing",
+        "note": "Operator production pack lists 900 standing plus a separate 30-guest allowance, or 375 seated. Do not substitute higher third-party totals.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "manchester-manchester-academy-3",
@@ -74489,6 +74704,24 @@
           "kind": "evidence",
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.manchesteracademy.net/files/2024/manchester-academy-3-venue-information.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.manchesteracademy.net/files/2024/manchester-academy-3-venue-information.pdf#page=4",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cdn.manchesteracademy.net/info/accessibility",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -74532,7 +74765,17 @@
       },
       "capacity": 450,
       "capacitySource": "https://m.manchesteracademy.net/files/2024/manchester-academy-3-venue-information.pdf#page=1",
-      "capacityNote": "Operator’s Hop & Grape pack lists 450 free flow plus a separate 30-guest allowance. Published stage is 4.87 m wide × 3.65 m deep; full seven-piece fit unverified."
+      "capacityNote": "Operator’s Hop & Grape pack lists 450 free flow plus a separate 30-guest allowance. Published stage is 4.87 m wide × 3.65 m deep; full seven-piece fit unverified.",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.manchesteracademy.net/files/2024/manchester-academy-3-venue-information.pdf#page=1",
+        "note": "October 2024 operator pack specifies Hop & Grape at 450 free-flow plus 30 guest places. Production page confirms L-Acoustics Kara and DigiCo Quantum 225 at FOH and monitors. Distinct from Club Academy and other rooms.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.manchesteracademy.net/files/2024/manchester-academy-3-venue-information.pdf#page=4",
+          "https://cdn.manchesteracademy.net/info/accessibility"
+        ]
+      }
     },
     {
       "id": "manchester-mulligans",
@@ -74661,6 +74904,12 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nightnday.org/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Night and Day Manchester UK",
@@ -74688,7 +74937,40 @@
       "capacity": 250,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://crescat.io/venues/night-day-cafe",
-      "capacityNote": "Unconfirmed standing estimate: About 250 standing in the Oldham Street room in the cited listing; the older 260 figure is not used as standing."
+      "capacityNote": "Unconfirmed standing estimate: About 250 standing in the Oldham Street room in the cited listing; the older 260 figure is not used as standing.",
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://nightnday.org/contact/",
+        "note": "Operator directs live-music bookings to bookings@nightnday.org. General bar contact is separate. Preserve about 250 standing as explicitly unconfirmed; no generic guarantees for unsolicited or touring support offers.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/manchester/night-and-day"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://nightnday.org/contact/",
+          "conditions": "Operator directs live-music bookings to bookings@nightnday.org. General bar contact is separate. Preserve about 250 standing as explicitly unconfirmed; no generic guarantees for unsolicited or touring support offers."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://nightnday.org/contact/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "manchester-off-the-square-manchester",
@@ -74710,6 +74992,18 @@
           "kind": "venue",
           "url": "https://offthesquaremcr.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://offthesquaremcr.co.uk/book-our-venue/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://offthesquaremcr.co.uk/events/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Off The Square Manchester Manchester UK",
@@ -74738,10 +75032,9 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Live gig venue hire",
-          "url": "https://offthesquaremcr.co.uk/",
-          "conditions": "Use the venue-hire route to propose your own event; programmed support not promised."
+          "kind": "venue-hire-enquiry",
+          "url": "https://offthesquaremcr.co.uk/book-our-venue/",
+          "conditions": "Operator publishes an event enquiry email and official calendar. Calendar covers varied live and club events. No authoritative standing layout established; no guarantee of artist placement."
         },
         "statedPolicy": {
           "sources": [
@@ -74749,11 +75042,24 @@
               "url": "https://offthesquaremcr.co.uk/",
               "checkedOn": "2026-12-15",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://offthesquaremcr.co.uk/book-our-venue/",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://offthesquaremcr.co.uk/book-our-venue/",
+        "note": "Operator publishes an event enquiry email and official calendar. Calendar covers varied live and club events. No authoritative standing layout established; no guarantee of artist placement.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://offthesquaremcr.co.uk/events/"
+        ]
       }
     },
     {
@@ -74864,6 +75170,18 @@
           "kind": "venue",
           "url": "http://www.projektsmcr.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://projektsmcr.com/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.manchester.gov.uk/online-directories/parks-leisure-and-the-arts-directories/sport-activities-and-fitness-directories/leisure-centres/find-a-leisure-centre/projekts-skatepark",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Projekts Skate Park Manchester UK",
@@ -74883,6 +75201,39 @@
         "lng": -2.228962,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://projektsmcr.com/",
+        "note": "Operator advertises event hire including gigs under Mancunian Way. City Council confirms skatepark location. Not evidence of a regular original-band programme or standing layout; don't use 2021 hire prices as current.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.manchester.gov.uk/online-directories/parks-leisure-and-the-arts-directories/sport-activities-and-fitness-directories/leisure-centres/find-a-leisure-centre/projekts-skatepark"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://projektsmcr.com/",
+          "conditions": "Operator advertises event hire including gigs under Mancunian Way. City Council confirms skatepark location. Not evidence of a regular original-band programme or standing layout; don't use 2021 hire prices as current."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://projektsmcr.com/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -74905,6 +75256,18 @@
           "kind": "venue",
           "url": "https://www.stageandradio.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stageandradio.co.uk/venue-hire",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stageandradio.co.uk/externalpromoterfaq",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Stage And Radio Manchester UK",
@@ -74924,6 +75287,39 @@
         "lng": -2.231798,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.stageandradio.co.uk/venue-hire",
+        "note": "Modular basement accepts live music hire; operator promoter FAQ confirms band backline options including Mapex kit without cymbals and three wedges, subject to advance. Resident Advisor restriction is for dance club events, not live band events. Do not use Radio Room figures for basement.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.stageandradio.co.uk/externalpromoterfaq"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.stageandradio.co.uk/venue-hire",
+          "conditions": "Modular basement accepts live music hire; operator promoter FAQ confirms band backline options including Mapex kit without cymbals and three wedges, subject to advance. Resident Advisor restriction is for dance club events, not live band events. Do not use Radio Room figures for basement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.stageandradio.co.uk/venue-hire",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75004,6 +75400,18 @@
           "url": "https://www.manchesterpunkfestival.co.uk/info/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bread-shed.com/contact-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bread-shed.com/tech-spec/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bread Shed Manchester UK",
@@ -75047,7 +75455,41 @@
       ],
       "capacity": 450,
       "capacitySource": "https://www.manchesterpunkfestival.co.uk/info/",
-      "capacityNote": "MPF2026 published stage capacity; may vary by layout."
+      "capacityNote": "MPF2026 published stage capacity; may vary by layout.",
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://bread-shed.com/contact-us/",
+        "note": "Venue publishes direct event enquiries to john@idwc.co.uk. House technical page lists Midas M32 / DL32. MPF identifies a 450-person festival stage, not proof of a standing-only general saleable figure; retain event-specific distinction.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://bread-shed.com/tech-spec/",
+          "https://www.manchesterpunkfestival.co.uk/info/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://bread-shed.com/contact-us/",
+          "conditions": "Venue publishes direct event enquiries to john@idwc.co.uk. House technical page lists Midas M32 / DL32. MPF identifies a 450-person festival stage, not proof of a standing-only general saleable figure; retain event-specific distinction."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bread-shed.com/contact-us/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "manchester-the-lodge-manchester",
@@ -75212,6 +75654,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ratandpigeon.co.uk/whats-on/yyusb6g4yskgsxtqhrjvsssrf74eo9",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Rat And Pidgeon Manchester UK",
@@ -75262,6 +75710,39 @@
         "note": "Property listing says 65 first-floor customers; event/room sources give 70 or 90 without comparable standing layouts.",
         "checkedOn": "2026-12-11",
         "status": "reviewed-no-standing-figure"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.ratandpigeon.co.uk/",
+        "note": "Operator labels sam@ratandpigeon.com for gig enquiries and event hire; table bookings are separate. Operator listings show independent original-rock bills; no universal standing capacity or pop-punk intake policy established.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.ratandpigeon.co.uk/whats-on/yyusb6g4yskgsxtqhrjvsssrf74eo9"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://www.ratandpigeon.co.uk/",
+          "conditions": "Operator labels sam@ratandpigeon.com for gig enquiries and event hire; table bookings are separate. Operator listings show independent original-rock bills; no universal standing capacity or pop-punk intake policy established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ratandpigeon.co.uk/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75302,6 +75783,12 @@
           "url": "https://roseandmonkeyhotel.com/wp-content/uploads/2023/04/ROSE.2023-Rate-Card-Venue-Specification.V5.pdf#page=1",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://roseandmonkeyhotel.com/events/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Rose & Monkey Manchester UK",
@@ -75326,14 +75813,8 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "conditional",
-        "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Venue hire enquiries",
-          "url": "https://bandonthewall.org/rose-monkey/",
-          "conditions": "Opening-hour restrictions and nearby guest rooms limit late or excessive noise."
-        },
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
         "statedPolicy": {
           "sources": [
             {
@@ -75344,7 +75825,32 @@
           ],
           "checkedOn": "2026-12-15"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17",
+        "alternateSubmissionRoute": {
+          "kind": "private-hire",
+          "url": "https://bandonthewall.org/rose-monkey/",
+          "conditions": "Upstairs library only; 15 seated, stairs/no lift and restrictions due to nearby guest rooms. Not a full-band booking route."
+        }
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://roseandmonkeyhotel.com/events/",
+        "note": "Official programme has artist bills. 2023 pack gives 60 standing for full bands and 75 for small acts; treat 60 as historical/provisional pending current operator configuration. Band on the Wall’s current hire page describes a separate 15-seat upstairs library with limited noise and no lift, not a replacement main-room gig offer.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://roseandmonkeyhotel.com/wp-content/uploads/2023/04/ROSE.2023-Rate-Card-Venue-Specification.V5.pdf#page=1",
+          "https://bandonthewall.org/rose-monkey/"
+        ]
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://roseandmonkeyhotel.com/wp-content/uploads/2023/04/ROSE.2023-Rate-Card-Venue-Specification.V5.pdf#page=1",
+      "capacityNote": "Unconfirmed standing estimate: 60 for full bands in the 2023 venue pack (75 only for smaller acts). Current operator configuration not verified; 15-seat upstairs library is a separate hire space.",
+      "capacityReview": {
+        "url": "https://roseandmonkeyhotel.com/wp-content/uploads/2023/04/ROSE.2023-Rate-Card-Venue-Specification.V5.pdf#page=1",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Unconfirmed standing estimate: 60 for full bands in the 2023 venue pack (75 only for smaller acts). Current operator configuration not verified; 15-seat upstairs library is a separate hire space.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75379,6 +75885,12 @@
           "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-snug-coffee-house",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thesnug.live/events/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Snug Coffee House Manchester UK",
@@ -75400,7 +75912,7 @@
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
+        "preferredActType": "originals",
         "preferredGenresOrTypes": [
           "unknown"
         ],
@@ -75408,9 +75920,8 @@
         "unsolicitedApplications": "yes",
         "submissionRoute": {
           "kind": "artist-application",
-          "label": "Apply to play at The Snug",
-          "url": "https://thesnug.live/",
-          "conditions": "Use the official artist application; verify Atherton address."
+          "url": "https://thesnug.live/events/",
+          "conditions": "Operator confirms same Atherton venue as Wigan-area canonical record, Apply to Play for original music, and 80 venue capacity without layout. Council corroborates 80; MU 100 not layout-qualified. Flag for alias reconciliation rather than claiming standing."
         },
         "statedPolicy": {
           "sources": [
@@ -75418,11 +75929,25 @@
               "url": "https://thesnug.live/",
               "checkedOn": "2026-12-15",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://thesnug.live/events/",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://thesnug.live/events/",
+        "note": "Operator confirms same Atherton venue as Wigan-area canonical record, Apply to Play for original music, and 80 venue capacity without layout. Council corroborates 80; MU 100 not layout-qualified. Flag for alias reconciliation rather than claiming standing.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://businessdirectory.wigan.gov.uk/business/the-snug-coffee-house",
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-snug-coffee-house"
+        ]
       }
     },
     {
@@ -75445,6 +75970,30 @@
           "kind": "venue",
           "url": "https://soupmanchester.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/soup-manchester",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://soupmanchester.com/info/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://soupmanchester.com/wp-content/uploads/2026/03/SOUP-Access-Doc-March-2026.pdf",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.alttickets.com/venue/manchester/soup-kitchen",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Soup Kitchen Manchester UK",
@@ -75463,6 +76012,17 @@
         "lng": -2.234655,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/soup-manchester",
+        "note": "Current venue is SOUP, 31–33 Spear Street; different site from Stage & Radio. Venue-supplied profile provides a general venue email. Operator access notes cover lift access and separately direct ticket/access enquiries; no band intake or current standing figure inferred.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://soupmanchester.com/info/",
+          "https://soupmanchester.com/wp-content/uploads/2026/03/SOUP-Access-Doc-March-2026.pdf",
+          "https://www.alttickets.com/venue/manchester/soup-kitchen"
+        ]
       }
     },
     {
@@ -75485,6 +76045,12 @@
           "kind": "venue",
           "url": "https://www.starandgarter.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://purchase.seetickets.com/venue/the-star-and-garter/17648",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Star And Garter Manchester Manchester UK",
@@ -75513,6 +76079,15 @@
         "url": "https://www.manchesterpunkfestival.co.uk/wp-content/uploads/2026/03/MPF2026-programme-for-online.pdf#page=36",
         "note": "Promoter programme lists The Toasters with Plot 32 and Lola on 11 September 2026; historical original ska/punk booking evidence.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://purchase.seetickets.com/venue/the-star-and-garter/17648",
+        "note": "See Tickets and operator identify the Fairfield Street venue. Other canonical record manchester-the-star-garter is an alias candidate to reconcile, not a separately proven room. No current operator standing confirmation; preserve provisional evidence.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.starandgarter.co.uk/"
+        ]
       }
     },
     {
@@ -80092,6 +80667,18 @@
           "kind": "venue",
           "url": "https://www.chewsyard.info/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.chewsyard.info/faqs",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.installation-international.com/case-studies/array-of-technology-installed-at-chews-yard-creative-hub",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Chew's Yard Preston UK",
@@ -80111,10 +80698,20 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
         "url": "https://www.chewsyard.info/",
-        "status": "operator-event-space",
-        "note": "Operator identifies Preston food hall, garden and events space. Site-wide usage is not a room-specific gig capacity or a standing booking policy.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator distinguishes the events room from food hall, general contact and group table bookings. Installation case study describes moveable stage and Yamaha MRX7-D processing; not a definitive current touring spec or standing limit.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.chewsyard.info/faqs",
+          "https://www.installation-international.com/case-studies/array-of-technology-installed-at-chews-yard-creative-hub"
+        ],
+        "previousResearch": {
+          "url": "https://www.chewsyard.info/",
+          "status": "operator-event-space",
+          "note": "Operator identifies Preston food hall, garden and events space. Site-wide usage is not a room-specific gig capacity or a standing booking policy.",
+          "checkedOn": "2026-12-14"
+        }
       }
     },
     {
@@ -80137,6 +80734,12 @@
           "kind": "venue",
           "url": "https://www.facebook.com/p/The-Vinyl-Tap-Preston-61561456113752/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Preston/Vinyl-Tap-Preston/Admiral-Sir-Cloudesley-Shovell-plus-Requiem-Blues/43261967/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Vinyl Tap Preston Preston UK",
@@ -80160,7 +80763,13 @@
       "capacity": 100,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/preston/vinyl-tap",
-      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates around 100 standing and house PA. CAMRA backs regular live music, not the capacity or a specific originals bill."
+      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates around 100 standing and house PA. CAMRA backs regular live music, not the capacity or a specific originals bill.",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.skiddle.com/whats-on/Preston/Vinyl-Tap-Preston/Admiral-Sir-Cloudesley-Shovell-plus-Requiem-Blues/43261967/",
+        "note": "Ticketed original heavy-rock bill on 16 April 2027 with Admiral Sir Cloudesley Shovell and Requiem Blues. This is observed programming, not a stated booking policy. Existing circa 100 standing remains provisional.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "ramsgate-the-music-hall-ramsgate",
@@ -98270,6 +98879,18 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.retromanchester.com/event/r-fest-feat-linnea-may-amy-wild-lifelines-moon-before-dawn-kaleido-james-gerrard-falling-frank/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.retromanchester.com/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Retro Bar Manchester UK",
@@ -98314,10 +98935,19 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "venue-status-unresolved",
-        "url": "https://www.retromanchester.com/",
-        "note": "Operator calendar returned no events, contemporary commercial pages conflict on operating status, and the old fundraising page is not proof of reopening. Hold active booking recommendation; no archive on thin evidence.",
-        "checkedOn": "2026-12-16"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.retromanchester.com/event/r-fest-feat-linnea-may-amy-wild-lifelines-moon-before-dawn-kaleido-james-gerrard-falling-frank/",
+        "note": "Official archive confirms multi-artist R-Fest bill and current operator listings. No open application, current public standing layout or all-purpose promoter established.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.retromanchester.com/"
+        ],
+        "previousResearch": {
+          "status": "venue-status-unresolved",
+          "url": "https://www.retromanchester.com/",
+          "note": "Operator calendar returned no events, contemporary commercial pages conflict on operating status, and the old fundraising page is not proof of reopening. Hold active booking recommendation; no archive on thin evidence.",
+          "checkedOn": "2026-12-16"
+        }
       }
     },
     {
@@ -98910,6 +99540,18 @@
           "url": "https://guestpectacular.com/artists/the-hype-theory",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://m.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://m.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=3",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Club Academy Manchester UK",
@@ -98944,15 +99586,30 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "nationalBandResearch": {
-        "status": "operator-confirmed-standing",
-        "url": "https://www.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=1",
-        "note": "Operator specification gives 620 standing tickets plus 30 guests for gigs, distinct from the club’s 700 standing plus 30 guests. Use verified gig format, not club or another Academy room.",
-        "checkedOn": "2026-12-16"
+        "status": "room-or-programme-source-check",
+        "url": "https://m.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=1",
+        "note": "Room rider confirms 620 gig standing plus 30 guests; 700 plus 30 guests is club format only. Tech pack's 2.74m stage-to-ceiling measurement is a clearance, not stage depth.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://m.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=3"
+        ],
+        "previousResearch": {
+          "status": "operator-confirmed-standing",
+          "url": "https://www.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=1",
+          "note": "Operator specification gives 620 standing tickets plus 30 guests for gigs, distinct from the club’s 700 standing plus 30 guests. Use verified gig format, not club or another Academy room.",
+          "checkedOn": "2026-12-16"
+        }
       },
       "capacity": 620,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://www.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=1",
-      "capacityNote": "Operator standard gig layout: 620 standing tickets plus 30 guests; club layout 700 plus 30 guests is separate. Exact production inventory may vary."
+      "capacityNote": "Operator standard gig layout: 620 standing tickets plus 30 guests; club layout 700 plus 30 guests is separate. Exact production inventory may vary.",
+      "capacityReview": {
+        "url": "https://www.manchesteracademy.net/files/2024/club-academy-venue-information.pdf#page=1",
+        "status": "confirmed-standing",
+        "note": "Operator standard gig layout: 620 standing tickets plus 30 guests; club layout 700 plus 30 guests is separate. Exact production inventory may vary.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "morecambe-johnny-s-warehouse-bar-and-events-venue",
@@ -99457,6 +100114,18 @@
           "url": "https://camra.org.uk/pubs/bobbin-lancaster-119209",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.viciousbishop.com/about",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Lancaster/The-Bobbin/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bobbin Lancaster UK",
@@ -99475,7 +100144,17 @@
         "note": "Pizzatramp listed at venue; current operation unverified.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.viciousbishop.com/about",
+        "note": "Artist’s own gig history lists Vicious Bishop with No Agenda and Bard Company at the Bobbin on 20 February 2026. This supports originals history, not a new forthcoming listing, current booking route, or room standing limit.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/bobbin-lancaster-119209",
+          "https://www.skiddle.com/whats-on/Lancaster/The-Bobbin/"
+        ]
+      }
     },
     {
       "id": "newport-the-cab",
