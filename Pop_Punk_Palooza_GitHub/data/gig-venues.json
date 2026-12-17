@@ -1,5 +1,5 @@
 {
-  "version": 79,
+  "version": 80,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -7949,6 +7949,24 @@
           "url": "https://wegottickets.com/divineschism/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/location/9546",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/library-oxford-157041",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dailyinfo.co.uk/places/food-and-drink/pubs/t4-p1763/the-library-pub",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Library Oxford",
@@ -7985,10 +8003,10 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://wegottickets.com/divineschism/",
-        "status": "promoter-bill",
-        "note": "Divine Schism lists Mock Tudors for 4 February 2027 at the Oxford Library. This establishes a named promoter on an original bill, not an open venue booking policy.",
-        "checkedOn": "2026-12-13"
+        "url": "https://wegottickets.com/location/9546",
+        "status": "room-or-programme-source-check",
+        "note": "Ticket seller ties the room to 182 Cowley Road. Local CAMRA identifies basement gigs; no room-rated standing number, current open intake or permissioned image established.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -8020,6 +8038,18 @@
           "url": "https://wegottickets.com/f/12861/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://independentoxford.com/portfolio/the-port-mahon/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oxforddrinker.camra.org.uk/2024/09/slow-steady-and-port-mahon-both-re-open-in-september/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Port Mahon Oxford",
@@ -8041,10 +8071,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://wegottickets.com/f/12861/",
-        "status": "historical-event-only",
-        "note": "Divine Schism and Idiot King named this room on their October 2022 all-dayer. Current originals booking route remains unverified.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.theportmahon.com/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator confirms the trading pub and public contact. Independent Oxford and CAMRA distinguish the reopened pub from old listings; current upstairs original-band intake and configuration are not established.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -14361,6 +14391,24 @@
           "url": "https://whatsonreading.com/venues/storm-teacup-presents/about-us",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonreading.com/venues/butler/whats-on/olm-original-live-music",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebutlerreading.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://berkshireartistree.co.uk/live-music-event/original-live-music-at-the-butler-reading/2027-01-28/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Butler Reading UK",
@@ -14400,10 +14448,34 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "url": "https://whatsonreading.com/venues/storm-teacup-presents/about-us",
-        "status": "promoter-bill",
-        "note": "The organiser describes a recurring alt-pop-punk night at the Butler hosted by Missing The Scene. Keep this distinct from the originals-only open mic and do not infer its policy applies to all bookings.",
-        "checkedOn": "2026-12-13"
+        "url": "https://whatsonreading.com/venues/butler/whats-on/olm-original-live-music",
+        "status": "operator-or-promoter-route",
+        "note": "A named Original Live Music series is active, with future sessions corroborated by Berkshire Artistree. The venue’s general contact is not an open promise of a slot or confirmation of capacity.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "series-enquiry",
+          "url": "https://www.thebutlerreading.co.uk/",
+          "conditions": "Reference the Original Live Music series when enquiring through the venue’s general channel; eligibility not published."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thebutlerreading.co.uk/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -14424,6 +14496,18 @@
           "kind": "venue",
           "url": "https://www.purpleturtlebar.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.purpleturtlebar.com/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.purpleturtlebar.com/about",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Purple Turtle Reading UK",
@@ -14448,10 +14532,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://gigxchange.app/gigs/venues/reading/purple-turtle",
-        "status": "provisional-standing",
-        "note": "About 250 standing in GigXchange; no operator confirmation. Operator promotes live bands, but the room allocation and public original-band application route remain unverified.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.purpleturtlebar.com/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator describes support for emerging local bands and names Readipop among collaborators. That is a stated programming emphasis, not a restriction against touring acts or an open intake policy. Keep 250 standing explicitly provisional.",
+        "checkedOn": "2026-12-17"
       },
       "capacity": 250,
       "capacitySource": "https://gigxchange.app/gigs/venues/reading/purple-turtle",
@@ -20066,53 +20150,43 @@
       "capacityStatus": "unknown"
     },
     {
-      "id": "high-wycombe-the-phoenix-bar",
-      "name": "The Phoenix Bar",
+      "id": "high-wycombe-the-antelope",
+      "name": "The Antelope",
       "area": "High Wycombe",
       "type": "unclassified",
       "guide": "national",
       "sources": [
         {
           "kind": "evidence",
-          "url": "https://www.bandslate.com/band/the-jb-conspiracy",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        }
-      ],
-      "ticketSearch": "The Phoenix Bar High Wycombe UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "original-band-event-evidence",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Phoenix%20Bar%20High%20Wycombe%20UK%20live%20music%20upcoming%20events",
-      "county": "Buckinghamshire",
-      "nation": "England",
-      "tourEvidence": [
+          "url": "https://mywycombe.com/places/the-antelope/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
         {
-          "artist": "The JB Conspiracy",
-          "eventDate": null,
-          "url": "https://www.bandslate.com/band/the-jb-conspiracy",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/antelope-high-wycombe-114893",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lemonrock.com/antelopehighwycombe",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
-      "originalMusicEvidence": {
-        "url": "https://www.bandslate.com/band/the-jb-conspiracy",
-        "note": "The JB Conspiracy listed at this venue; listing is not assurance of occurrence or current availability.",
-        "checkedOn": "2026-12-08"
-      }
-    },
-    {
-      "id": "high-wycombe-the-antelope",
-      "name": "The Antelope",
-      "area": "High Wycombe",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [],
       "ticketSearch": "The Antelope High Wycombe UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Antelope%20High%20Wycombe%20UK%20live%20music%20upcoming%20events",
       "county": "Buckinghamshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://mywycombe.com/places/the-antelope/",
+        "status": "room-or-programme-source-check",
+        "note": "Town centre listing and CAMRA corroborate the Church Square pub. The pub gig listing does not establish a current original-band pathway or standing layout.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "high-wycombe-bucks-students-union",
@@ -20166,13 +20240,32 @@
       "area": "Aylesbury",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://therockwood.co.uk/what-is-on/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therockwood.co.uk/contact-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Rockwood Aylesbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Rockwood%20Aylesbury%20UK%20live%20music%20upcoming%20events",
       "county": "Buckinghamshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://therockwood.co.uk/what-is-on/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator promotes live music and an occasional multi-band event. Public general enquiries are available, but the site does not state how to apply as an original pop-punk band or a standing-room maximum.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "aylesbury-queens-park-arts-centre",
@@ -47658,12 +47751,54 @@
           "kind": "venue",
           "url": "https://oldtickethall.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldtickethall.co.uk/about-us",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lemonrock.com/oldtickethallwindsor",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Old Ticket Hall Windsor UK",
       "verificationStatus": "research-lead",
       "notes": "Dedicated live music venue; original-band bills still need checking",
-      "discoveryUrl": "https://www.google.com/search?q=Old%20Ticket%20Hall%20Windsor%20live%20music%20events"
+      "discoveryUrl": "https://www.google.com/search?q=Old%20Ticket%20Hall%20Windsor%20live%20music%20events",
+      "nationalBandResearch": {
+        "url": "https://oldtickethall.co.uk/about-us",
+        "status": "operator-or-promoter-route",
+        "note": "Operator confirms full bands and acoustic acts and links a public contact and private hire. Not verified as an original-band support route; no room-rated standing figure.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "url": "https://oldtickethall.co.uk/about-us",
+          "conditions": "Use the listed venue contact to enquire; no originals intake or saleable capacity is published."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://oldtickethall.co.uk/about-us",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "camberley-mr-bumble",
@@ -48022,6 +48157,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/brasenose-arms-cropredy-155895",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fairportconvention.com/festival-information/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Brasenose Arms Banbury UK",
@@ -48043,6 +48190,12 @@
         "lng": -1.318961,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thebrasenose.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator and CAMRA establish the Cropredy pub; Fairport’s festival information provides separate local festival context. Do not attribute festival field capacity or festival bookings to the pub room.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -61536,6 +61689,24 @@
           "kind": "venue",
           "url": "http://www.henleyregatta.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://south.rewindfestival.com/info/dates-times",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/temple-island-meadows-tickets-henley-on-thames/venue/444588?language=en-gb",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hrr.co.uk/temple-island/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Temple Island Meadows Henley-on-Thames UK",
@@ -61554,6 +61725,12 @@
         "lng": -0.891073,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://south.rewindfestival.com/info/dates-times",
+        "status": "room-or-programme-source-check",
+        "note": "Rewind and Ticketmaster identify the Henley outdoor festival site. It is not the separately marketed Temple Island venue. Artist access is festival-specific; no permanent standing room capacity.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -61806,6 +61983,18 @@
           "kind": "venue",
           "url": "https://www.madsquirrelwycombe.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.madsquirrelwycombe.co.uk/events",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://madsquirrelbrew.co.uk/pages/high-wycombe",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Mad Squirrel High Wycombe UK",
@@ -61831,6 +62020,12 @@
         "lng": -0.7489,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.madsquirrelwycombe.co.uk/events",
+        "status": "room-or-programme-source-check",
+        "note": "Operator’s programme includes local artists, open-mic sessions and covers. These are individual events; no standing layout, dedicated full-band intake or confirmed original pop-punk policy.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -77165,6 +77360,24 @@
           "kind": "venue",
           "url": "https://www.staldatestavernoxford.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.staldatestavernoxford.co.uk/whats-on",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.staldatestavernoxford.co.uk/parties-events",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/open-mics/oxford/st-aldates-tavern",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "St Aldates Tavern Oxford UK",
@@ -77184,6 +77397,12 @@
         "lng": -1.257447,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.staldatestavernoxford.co.uk/whats-on",
+        "status": "room-or-programme-source-check",
+        "note": "Operator publishes the tavern programme and a separate parties page. Open-mic evidence does not make the hospitality hire form an artist route or verify an amplified full-band layout.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -77206,6 +77425,24 @@
           "kind": "venue",
           "url": "https://www.titanicbrewery.co.uk/our-pubs/the-royal-blenheim/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/royal-blenheim-oxford-156999",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/open-mics/oxford/the-royal-blenheim",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whatsonoxford.com/asset/6825/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Royal Blenheim Oxford UK",
@@ -77223,6 +77460,12 @@
         "lng": -1.259344,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/royal-blenheim-oxford-156999",
+        "status": "room-or-programme-source-check",
+        "note": "CAMRA establishes the pub identity; a specialist open-mic entry exists, but regular original-band operations and a standing layout remain unverified.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -77245,6 +77488,24 @@
           "kind": "venue",
           "url": "https://www.musicinoxford.co.uk/venue/the-wheatsheaf/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/wheatsheaf-oxford-157008",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theguardian.com/music/2025/sep/15/live-music-gig-venue-closures",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bartrender.co.uk/offer/live-sheafstock-45ef122a60d4",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Wheatsheaf Oxford UK",
@@ -77264,6 +77525,12 @@
         "lng": -1.25627,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/wheatsheaf-oxford-157008",
+        "status": "room-or-programme-source-check",
+        "note": "Sources conflict on the upstairs live room. Local CAMRA describes historic upstairs music, and September 2025 reporting describes closure of the grassroots venue; an event reference does not verify that room reopened. Keep the pub identity but flag the live room and do not infer current standing capacity.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -78211,6 +78478,24 @@
           "kind": "venue",
           "url": "https://reading.mccaffertysbars.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://reading.mccaffertysbars.com/whats-on-reading/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://reading.mccaffertysbars.com/about-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/mccaffertys-reading-155790",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "McCafferty's Bar Reading UK",
@@ -78228,6 +78513,12 @@
         "lng": -0.971343,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://reading.mccaffertysbars.com/whats-on-reading/",
+        "status": "room-or-programme-source-check",
+        "note": "Reading-specific operator programme confirms live entertainment; do not mix in the Bicester branch. No explicit original pop-punk intake or standing layout on the programme.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -78250,6 +78541,24 @@
           "kind": "venue",
           "url": "https://www.oakfordsocialclub.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonreading.com/venues/readipop/whats-on/readipop-presents-xox-live-oakford-social-club",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.citizenticket.com/events/readipop-3/readipop-presents-xox-live-at-oakford-social-w-means-of-production-bovine-boy-fingerwolf-and-asteroid-lily/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oakfordsocialclub.com/faq",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Oakford Social Club Reading UK",
@@ -78268,6 +78577,36 @@
         "lng": -0.971637,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://whatsonreading.com/venues/readipop/whats-on/readipop-presents-xox-live-oakford-social-club",
+        "status": "operator-or-promoter-route",
+        "note": "Readipop is named organiser for XOX at Oakford and its ticket page corroborates that series. This is series-specific, not the pub’s general booker. Pub reservations are not gig submissions.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "event-promoter-enquiry",
+          "url": "https://whatsonreading.com/venues/readipop/whats-on/readipop-presents-xox-live-oakford-social-club",
+          "conditions": "Readipop is the organiser for the XOX nights only; check individual bills for other promoters."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://whatsonreading.com/venues/readipop/whats-on/readipop-presents-xox-live-oakford-social-club",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -78290,6 +78629,18 @@
           "kind": "venue",
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000589",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://democracy.reading.gov.uk/mgAi.aspx?ID=12694",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://democracy.reading.gov.uk/documents/s29481/Raver%20Tots%20-%20Committee%20Report%20Appendices.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Prospect Park Reading Reading UK",
@@ -78307,6 +78658,12 @@
         "lng": -1.00942,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://democracy.reading.gov.uk/mgAi.aspx?ID=12694",
+        "status": "room-or-programme-source-check",
+        "note": "Council decision concerns Raver Tots at Prospect Park. Treat as event-specific outdoor use, not a year-round independent gig room or repeatable standing allocation.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -78329,6 +78686,18 @@
           "kind": "venue",
           "url": "https://www.readingfestival.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://democracy.reading.gov.uk/mgAi.aspx?ID=19057",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.readingfestival.com/accessibility-guide",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Richfield Avenue Reading UK",
@@ -78348,6 +78717,12 @@
         "lng": -0.983178,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://democracy.reading.gov.uk/mgAi.aspx?ID=19057",
+        "status": "room-or-programme-source-check",
+        "note": "Council identifies Little John’s Farm, Richfield Avenue, for Reading Festival. Official festival access guide corroborates the event site; any stage capacity or artist enquiries are festival-specific.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -85587,6 +85962,18 @@
           "url": "https://www.lemonrock.com/bellbicester",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebellbicester.com/LocalMusic.html",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebellbicester.com/Facilities.html",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bell Bicester UK",
@@ -85596,7 +85983,13 @@
         "note": "Venue profile explicitly describes original band nights.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Venue profile explicitly describes original band nights."
+      "notes": "Venue profile explicitly describes original band nights.",
+      "nationalBandResearch": {
+        "url": "https://www.thebellbicester.com/LocalMusic.html",
+        "status": "room-or-programme-source-check",
+        "note": "Pub’s music page and local gig listing establish live music at the Bell. No normal standing layout or confirmed open original-band applications.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "bexhill-de-la-warr-pavilion",
@@ -95566,6 +95959,18 @@
           "url": "https://www.concertarchives.org/bands/making-friends",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecastletap.co.uk/info/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonreading.com/venues/castle-tap/whats-on-events",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Castle Tap Reading UK",
@@ -95584,7 +95989,37 @@
         "note": "Making Friends listed at this venue (2026-11-28); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "url": "https://thecastletap.co.uk/info/",
+        "status": "operator-or-promoter-route",
+        "note": "Operator publishes a bookings address and describes regular live music, folk and open-mic events. Small pub format; do not assume an amplified seven-piece fits without asking.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-events-enquiry",
+          "url": "https://thecastletap.co.uk/info/",
+          "conditions": "Use the pub’s published events address; no guarantee of original-band or full-band fit."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thecastletap.co.uk/info/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "norwich-space-studios",
@@ -96415,6 +96850,18 @@
           "url": "https://guestpectacular.com/artists/millie-manders-and-the-shutup",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wycombeartscentre.com/the-venue/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wycombeartscentre.com/venue-hire/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Wycombe Arts Centre High Wycombe UK",
@@ -96435,7 +96882,38 @@
       "verificationStatus": "original-band-event-evidence",
       "capacity": 275,
       "capacitySource": "https://wycombeartscentre.com/the-venue/",
-      "capacityNote": "Theatre Space standing; 150 theatre-style or 120 at tables. Separate Café Space figure not used for the theatre."
+      "capacityNote": "Operator confirms up to 275 standing in the Church Space; seated configurations and the separate Café Space are not interchangeable.",
+      "nationalBandResearch": {
+        "url": "https://wycombeartscentre.com/the-venue/",
+        "status": "operator-or-promoter-route",
+        "note": "Operator distinguishes the Church Space and Café Space. Church Space allows 275 standing, 150 theatre-style or 120 seated at tables; larger live bands and festivals are expressly mentioned. Hire is not a support-slot application.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://wycombeartscentre.com/venue-hire/",
+          "conditions": "Ask for the Church Space when making a larger live-band hire enquiry."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://wycombeartscentre.com/venue-hire/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "lancaster-the-bobbin",
@@ -99251,6 +99729,24 @@
           "url": "https://www.gigantic.com/gans-tickets/oxford-truck/2027-03-02-18-00",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://truckmusic.store/pages/events",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://truckmusic.store/pages/event-faqs",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://truckmusic.gigantic.com/stornoway-tickets/oxford-truck/2026-10-18-13-00",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Truck Store Oxford UK",
@@ -99269,7 +99765,13 @@
         "note": "GANS advertised for 2027-03-02.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "url": "https://truckmusic.store/pages/events",
+        "status": "room-or-programme-source-check",
+        "note": "Official programme and primary ticket seller establish Oxford record-shop in-stores, including Stornoway. Treat as an in-store performance lead, not a dedicated full-band touring venue. No normal standing cap or open submissions confirmed.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "brighton-and-hove-pink-moon",
@@ -108803,6 +109305,71 @@
         "checkedOn": "2026-12-15"
       },
       "mergedInto": "cambridge-the-junction"
+    },
+    {
+      "id": "high-wycombe-the-phoenix-bar",
+      "name": "The Phoenix Bar",
+      "area": "High Wycombe",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.bandslate.com/band/the-jb-conspiracy",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.christie.com/3858306/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/High-Wycombe/The-Phoenix-Bar/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/phoenix-next-gen-high-wycombe-114895",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Phoenix Bar High Wycombe UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "original-band-event-evidence",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Phoenix%20Bar%20High%20Wycombe%20UK%20live%20music%20upcoming%20events",
+      "county": "Buckinghamshire",
+      "nation": "England",
+      "tourEvidence": [
+        {
+          "artist": "The JB Conspiracy",
+          "eventDate": null,
+          "url": "https://www.bandslate.com/band/the-jb-conspiracy",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.bandslate.com/band/the-jb-conspiracy",
+        "note": "The JB Conspiracy listed at this venue; listing is not assurance of occurrence or current availability.",
+        "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.christie.com/3858306/",
+        "status": "closed-reopening-unconfirmed",
+        "note": "Landlord’s commercial agent explicitly says currently closed; Skiddle ties the historic original-music room to the same Bridge Street address and CAMRA records long-term closure. Retain historic evidence but remove it from current leads. Do not import marketing capacity.",
+        "checkedOn": "2026-12-17"
+      },
+      "tradingStatus": "closed-reopening-unconfirmed",
+      "archiveEvidence": {
+        "url": "https://www.christie.com/3858306/",
+        "note": "Landlord’s commercial agent explicitly says currently closed; Skiddle ties the historic original-music room to the same Bridge Street address and CAMRA records long-term closure. Retain historic evidence but remove it from current leads. Do not import marketing capacity.",
+        "checkedOn": "2026-12-17"
+      }
     }
   ]
 }
