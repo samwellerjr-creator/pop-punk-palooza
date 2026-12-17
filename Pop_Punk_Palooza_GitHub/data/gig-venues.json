@@ -12293,10 +12293,13 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "room-total-and-saleable-limits",
         "url": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf#page=4",
-        "note": "Operator technical pack lists 250 total and 240 saleable, without specifying a standing layout in that section. Keep the existing total label, not confirmed standing.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator’s March venue pack says 250 total and 240 sellable, with the layout not explicitly labelled standing. General event hire includes front-of-house PA, sound and lighting engineers and cabs only as backline; the pack gives side-drive load-in. Original touring acts are documented in the venue history.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.theblackprincenn.com/about"
+        ]
       },
       "capacity": 250,
       "capacitySource": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf",
@@ -12307,6 +12310,34 @@
         "status": "operator-total-not-standing",
         "note": "Tech pack gives 250 total and 240 sellable, without explicitly labelling this a standing-only layout. Narrow van load-in; in-house engineer and PA, backline limited to cabs.",
         "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.theblackprincenn.com/about",
+          "kind": "private-hire",
+          "conditions": "Operator’s March venue pack says 250 total and 240 sellable, with the layout not explicitly labelled standing. General event hire includes front-of-house PA, sound and lighting engineers and cabs only as backline; the pack gives side-drive load-in. Original touring acts are documented in the venue history."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theblackprincenn.com/about",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.theblackprincenn.com/_files/ugd/a7edbf_cff4f46f5aaf44e89e985061fc1d53f4.pdf#page=4",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -26480,10 +26511,46 @@
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
       "capacityNote": "MU directory published capacity; room configuration may vary.",
       "nationalBandResearch": {
-        "status": "fair-play-evidence",
-        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-portland-arms",
-        "note": "Musicians’ Union confirms Fair Play affiliation. This is not a claim of open artist submissions or a newly verified standing layout.",
-        "checkedOn": "2026-12-13"
+        "url": "https://theportlandarms.co.uk/wp/about-the-venue/hiring/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Independent pub venue with dedicated music room. Venue-supplied Musicians’ Union profile directs enquiries to its hire page and says venue, PA and engineer are generally hired together for self-promoted shows. Cambridge Arts Network lists 200 without layout in its headline; confirm before quoting standing or event ticket allocation.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-portland-arms",
+          "https://www.cambridgeartsnetwork.com/spaces/the-portland-arms-1663603062"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://theportlandarms.co.uk/wp/about-the-venue/hiring/",
+          "kind": "private-hire",
+          "conditions": "Independent pub venue with dedicated music room. Venue-supplied Musicians’ Union profile directs enquiries to its hire page and says venue, PA and engineer are generally hired together for self-promoted shows. Cambridge Arts Network lists 200 without layout in its headline; confirm before quoting standing or event ticket allocation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theportlandarms.co.uk/wp/about-the-venue/hiring/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-portland-arms",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.cambridgeartsnetwork.com/spaces/the-portland-arms-1663603062",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -26563,10 +26630,35 @@
       "capacityNote": "Unconfirmed standing estimate for the live room, from the specialist venue directory. Not verified by the operator.",
       "capacityStatus": "unconfirmed-standing-estimate",
       "nationalBandResearch": {
-        "status": "directory-lead",
-        "url": "https://musiclivecambridge.com/venues/the-blue-moon",
-        "note": "Local programme distinguishes this Cambridge pub from other Blue Moon venues. No operator-confirmed capacity or artist intake on the source read.",
-        "checkedOn": "2026-12-13"
+        "url": "https://cambridge.pub/blue-moon/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Official pub group lists indie gigs, open mics and electronic sessions; separate event-enquiry email is published. Use it rather than the table reservations address. No standing capacity, stage plan, backline or pop-punk policy verified.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://cambridge.pub/blue-moon/",
+          "kind": "promoter-event-enquiry",
+          "conditions": "Official pub group lists indie gigs, open mics and electronic sessions; separate event-enquiry email is published. Use it rather than the table reservations address. No standing capacity, stage plan, backline or pop-punk policy verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://cambridge.pub/blue-moon/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -26644,10 +26736,14 @@
       "capacitySource": "https://gigxchange.app/gigs/venues/peterborough/the-met-lounge",
       "capacityNote": "Unconfirmed standing estimate. Specialist listing gives about 200 standing. Ticket seller and city venue profile quote 200 without a layout.",
       "nationalBandResearch": {
-        "status": "room-identity",
         "url": "https://www.discoverpeterborough.co.uk/entertainment-and-nightlife/met-lounge/",
-        "note": "Local visitor body identifies the city-centre live music room and club nights. No room-specific standing certification or currently open band intake from this source.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "note": "Bridge Street, PE1 1HA. City visitor body describes an independent alternative room operating since 1999. Visitor listing and ticket seller say 200 without specifying layout; leave standing provisional. Skiddle has the fan listings; council links to the venue Facebook. No confirmed house kit, promoter arrangement or dedicated band pitch path.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Peterborough/The-Met-Lounge/",
+          "https://www.facebook.com/TheMetLounge/"
+        ]
       },
       "capacityStatus": "unconfirmed-standing-estimate"
     },
@@ -26696,6 +26792,13 @@
         "lng": -0.243937,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.ostrichinnpeterborough.com/",
+        "status": "room-or-programme-source-check",
+        "note": "North Street, PE1 2RA. Operator lists regular original songwriter sessions and December bills including Janus Stark with Healthy Junkies and a Socks On Records event. Socks On Records is evidenced for that event only. Official listings and general Facebook Messenger enquiry are on the homepage; no dedicated booking policy, standing capacity or technical pack verified.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": []
       }
     },
     {
@@ -26764,15 +26867,63 @@
         }
       ],
       "capacity": 300,
-      "capacitySource": "https://gigxchange.app/gigs/venues/bedford/esquires",
-      "capacityNote": "Unconfirmed standing estimate: specialist lists 300 standing for the Main Stage. Operator lists 300 Main Stage and a separate 180 Holy Molys, and says most gigs are standing. Older 280 figure lacks a present layout.",
+      "capacitySource": "https://www.bedfordesquires.co.uk/",
+      "capacityNote": "Operator’s Main Stage is 300 and standard gigs are standing per venue FAQ; do not apply that capacity to Holy Moly’s. Operator invites acts to use its form; on-site parking is primarily for crew/bands. Esquires Bedford is a parallel database alias; flag identity without deleting historic records during this pass.",
       "nationalBandResearch": {
-        "status": "main-stage-standing-estimate",
         "url": "https://www.bedfordesquires.co.uk/",
-        "note": "Operator gives 300 for Main Stage and 180 for separate Holy Molys; FAQs say most gigs are standing. Specialist source specifies 300 standing. Older directory’s 280 is not a verified standing layout.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-standing",
+        "note": "Operator’s Main Stage is 300 and standard gigs are standing per venue FAQ; do not apply that capacity to Holy Moly’s. Operator invites acts to use its form; on-site parking is primarily for crew/bands. Esquires Bedford is a parallel database alias; flag identity without deleting historic records during this pass.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.bedfordesquires.co.uk/contact-us/",
+          "https://www.bedfordesquires.co.uk/find-us/"
+        ]
       },
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "confirmed-standing",
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "priorCapacity": 300,
+        "priorSource": "https://gigxchange.app/gigs/venues/bedford/esquires",
+        "priorNote": "Unconfirmed standing estimate: specialist lists 300 standing for the Main Stage. Operator lists 300 Main Stage and a separate 180 Holy Molys, and says most gigs are standing. Older 280 figure lacks a present layout."
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.bedfordesquires.co.uk/contact-us/",
+          "kind": "direct-application",
+          "conditions": "Operator’s Main Stage is 300 and standard gigs are standing per venue FAQ; do not apply that capacity to Holy Moly’s. Operator invites acts to use its form; on-site parking is primarily for crew/bands. Esquires Bedford is a parallel database alias; flag identity without deleting historic records during this pass."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.bedfordesquires.co.uk/contact-us/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.bedfordesquires.co.uk/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.bedfordesquires.co.uk/find-us/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      },
+      "aliasReview": {
+        "relatedVenueId": "bedford-esquires-bedford",
+        "status": "same-operator-and-venue-confirmed; deduplication pending record review",
+        "checkedOn": "2026-12-17",
+        "url": "https://www.bedfordesquires.co.uk/"
+      }
     },
     {
       "id": "st-albans-the-horn",
@@ -27219,10 +27370,14 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "dated-tech-and-standing-estimate",
-        "url": "https://thelabnorthampton.club/wp-content/uploads/2022/08/TheLab_TechSpec_August2022.pdf#page=1",
-        "note": "Operator publishes a dated tech sheet; 100 total in 2024 Parliamentary evidence and c.100 standing in a specialist directory, not new operator confirmation.",
-        "checkedOn": "2026-12-15"
+        "url": "https://linktr.ee/thelabnorthampton",
+        "status": "room-or-programme-source-check",
+        "note": "Venue’s own link hub is usable; the older site linked by council now shows a parked domain. A Picky New-promoted original-band event provides dated programming evidence; not an exclusive booking route.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thelabnorthampton.club/",
+          "https://bandfinder.uk/gigguide/onegigWGT.php?entry=241670034"
+        ]
       },
       "capacity": 100,
       "capacityStatus": "unconfirmed-standing-estimate",
@@ -27300,10 +27455,13 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "upstairs-hire-layout-unresolved",
         "url": "https://www.thecharlesbradlaugh.com/events-venue",
-        "note": "Official site distinguishes upstairs events from pub and asks users to confirm layout/capacity. Regular band karaoke and jazz/blues do not prove an open originals pitch route.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "note": "Public hire page covers the upstairs events room rather than downstairs pub. Operator requests an event-specific capacity check and warns anyone requiring step-free access to enquire beforehand. Hire contact is not an artist intake statement.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thecharlesbradlaugh.com/visit"
+        ]
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -27314,20 +27472,24 @@
         "bookingModel": "venue-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
           "url": "https://www.thecharlesbradlaugh.com/events-venue",
-          "conditions": "Upstairs room has a stage and multiple layouts; operator asks hirers to confirm capacity for their event."
+          "kind": "private-hire",
+          "conditions": "Public hire page covers the upstairs events room rather than downstairs pub. Operator requests an event-specific capacity check and warns anyone requiring step-free access to enquire beforehand. Hire contact is not an artist intake statement."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.thecharlesbradlaugh.com/events-venue",
-              "checkedOn": "2026-12-14"
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.thecharlesbradlaugh.com/visit",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -27357,10 +27519,14 @@
       "county": "Northamptonshire",
       "nation": "England",
       "nationalBandResearch": {
-        "status": "live-hire-route-only",
-        "url": "https://www.thepicturedrome.com/hire/",
-        "note": "Venue confirms event hire for live music and other uses; no current standing layout or artist-placement rule on official source reviewed.",
-        "checkedOn": "2026-12-15"
+        "url": "https://www.northamptonchron.co.uk/news/people/one-hell-of-a-ride-northamptons-picturedrome-to-close-as-rising-costs-bite-9069149",
+        "status": "operation-unconfirmed",
+        "note": "Former operator announced closure in September. The promoter subsequently held a farewell event and moved listings elsewhere; the old venue homepage remains visible. Flag operational review and do not treat stale pages as an open pitch route or infer no new operator at the property.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.northamptonchron.co.uk/news/people/picture-special-the-party-isnt-over-boombastic-announces-exciting-new-northampton-events-after-emotional-picturedrome-farewell-9219942?page=16",
+          "https://www.thepicturedrome.com/tickets/"
+        ]
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -27385,6 +27551,12 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
+      },
+      "operationalReview": {
+        "status": "closure-reported-current-operator-unverified",
+        "checkedOn": "2026-12-17",
+        "url": "https://www.northamptonchron.co.uk/news/people/one-hell-of-a-ride-northamptons-picturedrome-to-close-as-rising-costs-bite-9069149",
+        "note": "Former operator announced closure in September. The promoter subsequently held a farewell event and moved listings elsewhere; the old venue homepage remains visible. Flag operational review and do not treat stale pages as an open pitch route or infer no new operator at the property."
       }
     },
     {
@@ -49804,10 +49976,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "main-auditorium-estimate",
         "url": "https://www.bedford.gov.uk/leisure-parks-and-sport/arts-and-culture/bedford-corn-exchange",
-        "note": "Local BID and specialist sources agree up to 1,000 standing in main auditorium, not Harpur Suite. Council confirms venue hire; exact primary exhibit not independently retrieved.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "note": "Council venue hire and investment papers distinguish main hall, Harpur Suite and Howard Room. No comparable confirmed standing mode or current band submission found. Avoid transferring capacities across layouts during refurbishment.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://apps.bedford.gov.uk/ExecDecisions/Files/D457704229116435.pdf#page=5"
+        ]
       },
       "capacity": 1000,
       "capacityStatus": "unconfirmed-standing-estimate",
@@ -49866,10 +50041,14 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "taproom-programme-layout-gap",
         "url": "https://www.brewpoint.co.uk/events/live-entertainment",
-        "note": "Operator advertises weekly local talent. Operator’s 50 standing is a separate function space; directory’s approximately 300 is not matched to the main performance room. Don't substitute one for the other.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "note": "Operator advertises local live artists, open mics and private hire; an event-specific temporary licensing notice is not general stage standing inventory. No confirmed standard standing layout or original full-band intake.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.brewpoint.co.uk/functions/",
+          "https://www.bedford.gov.uk/files/weekly-la-2003-and-ga-2005-applications-13-april-3-may-2026.pdf/download?inline=#page=12"
+        ]
       }
     },
     {
@@ -54041,8 +54220,8 @@
         }
       ],
       "capacity": 150,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary.",
+      "capacitySource": "https://www.countrymusic.co.uk/locations/arts-club-cambridge/",
+      "capacityNote": "Unconfirmed standing estimate. Operator confirms mainly standing with limited seating and a lift at Bridge House, CB2 1UF. Venue-supplied MU profile says 150 without layout; local listing explicitly calls 150 standing. Treat as an unconfirmed standing estimate for this room.",
       "bookingSuitability": {
         "preferredArtistOrigin": "both",
         "preferredActType": "unknown",
@@ -54067,7 +54246,24 @@
         },
         "bookingModelBasis": "Venue sets out direct proposal route and arranges local support. Jazz-adjacent nights are one strand, not an exclusive requirement.",
         "checkedOn": "2026-12-15"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://www.artsclubcambridge.com/about",
+        "status": "provisional-standing",
+        "note": "Operator confirms mainly standing with limited seating and a lift at Bridge House, CB2 1UF. Venue-supplied MU profile says 150 without layout; local listing explicitly calls 150 standing. Treat as an unconfirmed standing estimate for this room.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/arts-club-cambridge",
+          "https://www.countrymusic.co.uk/locations/arts-club-cambridge/"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "priorCapacity": 150,
+        "priorSource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+        "priorNote": "MU directory published capacity; room configuration may vary."
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "cambridge-the-junction",
@@ -54154,23 +54350,41 @@
           "unknown"
         ],
         "bookingModel": "venue-hire",
-        "unsolicitedApplications": "unknown",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "url": "https://www.junction.co.uk/wp-content/uploads/2024/05/Corporate-Opportunities-at-Cambridge-Junction.pdf#page=4",
-          "kind": "promoter-event-enquiry",
-          "conditions": "Operator gives a commercial hire route. Check J1 vs J2 and promoter; not evidence of unsolicited support policy."
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-junction",
+          "kind": "direct-application",
+          "conditions": "Keep three rooms separate. Operator pack says J1 music 850 standing (club layout differs); J2 220 seated and 350 standing; J3 is multipurpose. Operator-supplied Musicians’ Union profile accepts artist enquiries with bio, music and a reason for playing. Verify room availability, current tech and event layout separately."
         },
         "statedPolicy": {
           "sources": [
             {
-              "url": "https://www.junction.co.uk/wp-content/uploads/2024/05/Corporate-Opportunities-at-Cambridge-Junction.pdf#page=4",
-              "checkedOn": "2026-12-15"
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-junction",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.junction.co.uk/",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
         "bookingModelBasis": "Operator gives a commercial hire route. Check J1 vs J2 and promoter; not evidence of unsolicited support policy.",
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.junction.co.uk/wp-content/uploads/2023/04/Trustee-Information-Pack.pdf",
+        "status": "operator-standing",
+        "note": "Keep three rooms separate. Operator pack says J1 music 850 standing (club layout differs); J2 220 seated and 350 standing; J3 is multipurpose. Operator-supplied Musicians’ Union profile accepts artist enquiries with bio, music and a reason for playing. Verify room availability, current tech and event layout separately.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-junction",
+          "https://www.junction.co.uk/"
+        ]
       }
     },
     {
@@ -66307,10 +66521,46 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "originals-promoter-evidence",
         "url": "https://www.crookedcrowbar.com/gigs",
-        "note": "Original Sound Promotions bills original artists here; gig listings and venue contact are separate from availability or generic support intake. Seated sessions cannot supply standing count.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "note": "Venue specifically sends artists and promoters to OSP Promotions for gigs. Venue identifies itself as independent with live music and dispatches fans to its event listings. No facility-wide capacity or unsolicited guarantee inferred.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.crookedcrowbar.com/event",
+          "https://wegottickets.com/crookedcrowbar/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.crookedcrowbar.com/gigs",
+          "kind": "promoter-event-enquiry",
+          "conditions": "Venue specifically sends artists and promoters to OSP Promotions for gigs. Venue identifies itself as independent with live music and dispatches fans to its event listings. No facility-wide capacity or unsolicited guarantee inferred."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.crookedcrowbar.com/gigs",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.crookedcrowbar.com/event",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://wegottickets.com/crookedcrowbar/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75327,6 +75577,43 @@
         "lng": -0.810057,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.newark.gov.uk/the-local-area/town-hall/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Market Place, NG24 1DU. Town Council identifies first-floor Assembly Room/Ballroom separately from Council Chamber and Mayor’s Parlour. Council hire page links to its events provider. Treat as a hire lead, not a current original-band spot; confirm sound restrictions, access, technical facilities and layout with operator.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.newark.gov.uk/sports-clubs-venues/town-hall-hire/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.newark.gov.uk/sports-clubs-venues/town-hall-hire/",
+          "kind": "private-hire",
+          "conditions": "Market Place, NG24 1DU. Town Council identifies first-floor Assembly Room/Ballroom separately from Council Chamber and Mayor’s Parlour. Council hire page links to its events provider. Treat as a hire lead, not a current original-band spot; confirm sound restrictions, access, technical facilities and layout with operator."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.newark.gov.uk/sports-clubs-venues/town-hall-hire/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.newark.gov.uk/the-local-area/town-hall/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75890,10 +76177,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "licence-and-format-gap",
-        "url": "https://licensing.northampton.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/657/Detail?LIC_ID=1301",
-        "note": "Council confirms live-music permission for The King Billy. Licence isn't current original bills or a booking policy; precise standing and stronger operator evidence required.",
-        "checkedOn": "2026-12-15"
+        "url": "https://www.discovernorthampton.co.uk/venue/the-king-billy-rock-bar/",
+        "status": "room-or-programme-source-check",
+        "note": "Local BID venue page and CAMRA distinguish the Commercial Street rock pub from similarly named pubs elsewhere. Standing figure, stage spec and published artist intake are still unverified.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/king-billy-music-bar-northampton-160655"
+        ]
       }
     },
     {
@@ -75960,10 +76250,14 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "main-room-operator-figure-layout-gap",
         "url": "https://www.theroadmender.com/hire/",
-        "note": "Operator gives Main Room gross 800 without standing label, separate from other rooms. Specialist c.850 standing conflicts; retain 800 expressly layout-unspecified until operator clarifies. Hire enquiry has a gig option.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "note": "Official hire and fan event pages confirmed. Operator hire total lacks explicit standing layout; only a secondary 850 standing estimate was found. Keep existing evidence and confirm the music-room configuration and inventory rather than treating the figures as comparable.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.theroadmender.com/",
+          "https://gigxchange.app/gigs/venues/northampton/roadmender"
+        ]
       },
       "capacity": 800,
       "capacitySource": "https://www.theroadmender.com/hire/",
@@ -75984,20 +76278,28 @@
         "bookingModel": "venue-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
           "url": "https://www.theroadmender.com/hire/",
-          "conditions": "Main event room listed at 800; smaller spaces listed separately. No layout attached to this figure on the hire page."
+          "kind": "private-hire",
+          "conditions": "Official hire and fan event pages confirmed. Operator hire total lacks explicit standing layout; only a secondary 850 standing estimate was found. Keep existing evidence and confirm the music-room configuration and inventory rather than treating the figures as comparable."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.theroadmender.com/hire/",
-              "checkedOn": "2026-12-14"
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.theroadmender.com/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://gigxchange.app/gigs/venues/northampton/roadmender",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -76050,10 +76352,41 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "reception-is-not-standing-gig",
-        "url": "https://royalandderngate.co.uk/wp-content/uploads/2025/12/RATE-CARD-Dec-25.pdf#page=7",
-        "note": "Operator's 1,000 standing-reception configuration differs from 1,446 concert arena and separately named Royal theatre. No verified standing gig figure inferred from event format.",
-        "checkedOn": "2026-12-15"
+        "url": "https://royalandderngate.co.uk/your-visit/building/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Venue distinguishes Royal auditorium (450 seats), multi-layout Derngate (maximum 1,500, configuration not specified in this source), and Underground studio. Venue hire route covers productions and events, not routine unsolicited band support.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://royalandderngate.co.uk/about-us/building/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://royalandderngate.co.uk/your-visit/building/",
+          "kind": "private-hire",
+          "conditions": "Venue distinguishes Royal auditorium (450 seats), multi-layout Derngate (maximum 1,500, configuration not specified in this source), and Underground studio. Venue hire route covers productions and events, not routine unsolicited band support."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://royalandderngate.co.uk/your-visit/building/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://royalandderngate.co.uk/about-us/building/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -76107,10 +76440,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "licence-and-band-policy-gap",
-        "url": "https://licensing.northampton.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/695/Detail?LIC_ID=1302",
-        "note": "Council identifies 66 Overstone Road premises and live-music permission; does not establish current original-band frequency, standing limit or band intake.",
-        "checkedOn": "2026-12-15"
+        "url": "https://www.thelamplighter.co.uk/private-hire",
+        "status": "room-or-programme-source-check",
+        "note": "Operator describes live music alongside DJs and books different pub areas for private events. Fan events page verified; no house technical specs, standing figure or original-band application policy established.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thelamplighter.co.uk/whats-on"
+        ]
       }
     },
     {
@@ -78766,20 +79102,38 @@
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "url": "https://newtheatre-peterborough.com/venue-hire/enquire-now/",
-          "kind": "promoter-event-enquiry",
-          "conditions": "Landmark Theatres offers technical support and a commercial venue enquiry for visiting productions."
+          "kind": "private-hire",
+          "conditions": "Venue operator Landmark Theatres publishes 1,079 cinema-style seats in Main Auditorium, not a standing count. Commercial hire and production enquiries via the venue form; technical specifications include stage, audio and staffing details. Confirm event-specific equipment and charges. Not an open support-slot route."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://newtheatre-peterborough.com/venue-hire/enquire-now/",
-              "checkedOn": "2026-12-15"
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://newtheatre-peterborough.com/venue-hire/main-auditorium/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://newtheatre-peterborough.com/visiting-companies/technical-specifications/",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
         "bookingModelBasis": "Landmark Theatres offers technical support and a commercial venue enquiry for visiting productions.",
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "url": "https://newtheatre-peterborough.com/venue-hire/main-auditorium/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Venue operator Landmark Theatres publishes 1,079 cinema-style seats in Main Auditorium, not a standing count. Commercial hire and production enquiries via the venue form; technical specifications include stage, audio and staffing details. Confirm event-specific equipment and charges. Not an open support-slot route.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://newtheatre-peterborough.com/venue-hire/enquire-now/",
+          "https://newtheatre-peterborough.com/visiting-companies/technical-specifications/"
+        ]
       }
     },
     {
@@ -78844,21 +79198,49 @@
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "url": "https://www.cresset.co.uk/venue-hire/",
-          "kind": "promoter-event-enquiry",
-          "conditions": "Promoters and producers contact the venue programming team for production hire. Not a direct support-slot application."
+          "kind": "private-hire",
+          "conditions": "Operator’s floor plan lists 1,000 for a standing concert in Sovereign Hall, with separate seated and banquet configurations and adjacent Studio 2. Promoter hire is via Programming Manager and the technical pack is linked. Capacity is layout-specific, not a guaranteed allocation."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.cresset.co.uk/venue-hire/",
-              "checkedOn": "2026-12-15"
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.cresset.co.uk/wp-content/uploads/2024/06/Cresset-Conference-Brochure-2024.pdf#page=3",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.cresset.co.uk/wp-content/uploads/2024/06/Tech-Spec-July-24.pdf",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-17"
         },
         "bookingModelBasis": "Promoters and producers contact the venue programming team for production hire. Not a direct support-slot application.",
-        "checkedOn": "2026-12-15"
-      }
+        "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.cresset.co.uk/wp-content/uploads/2024/06/Cresset-Conference-Brochure-2024.pdf#page=3",
+        "status": "operator-standing",
+        "note": "Operator’s floor plan lists 1,000 for a standing concert in Sovereign Hall, with separate seated and banquet configurations and adjacent Studio 2. Promoter hire is via Programming Manager and the technical pack is linked. Capacity is layout-specific, not a guaranteed allocation.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.cresset.co.uk/venue-hire/",
+          "https://www.cresset.co.uk/wp-content/uploads/2024/06/Tech-Spec-July-24.pdf"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "priorCapacity": null,
+        "priorSource": null,
+        "priorNote": null
+      },
+      "capacity": 1000,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.cresset.co.uk/wp-content/uploads/2024/06/Cresset-Conference-Brochure-2024.pdf#page=3",
+      "capacityNote": "Operator’s floor plan lists 1,000 for a standing concert in Sovereign Hall, with separate seated and banquet configurations and adjacent Studio 2. Promoter hire is via Programming Manager and the technical pack is linked. Capacity is layout-specific, not a guaranteed allocation."
     },
     {
       "id": "plymouth-central-park-plymouth",
@@ -83374,9 +83756,50 @@
       },
       "nationalBandResearch": {
         "url": "https://mamaliz.co.uk/whats-on/",
-        "status": "operator-programme",
-        "note": "Operator event calendar supports the venue discovery route. Voodoo Lounge is not interchangeable with the bar; no verified capacity or slot offer.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "note": "Dedicated Voodoo Lounge, not generic upstairs restaurant or bar. Operator explicitly programmes up-and-coming original acts across genres and offers a band-booking contact form. Operator lists Voodoo Lounge Live and Brainache Promotions on distinct events. Wonk Unit archived tour date supports punk relevance; no current slot or standing figure inferred.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://mamaliz.co.uk/contact-us/",
+          "https://mamaliz.co.uk/product-category/whatson/",
+          "https://wonkunit.com/wonk-gigs/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://mamaliz.co.uk/contact-us/",
+          "kind": "direct-application",
+          "conditions": "Dedicated Voodoo Lounge, not generic upstairs restaurant or bar. Operator explicitly programmes up-and-coming original acts across genres and offers a band-booking contact form. Operator lists Voodoo Lounge Live and Brainache Promotions on distinct events. Wonk Unit archived tour date supports punk relevance; no current slot or standing figure inferred."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://mamaliz.co.uk/contact-us/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://mamaliz.co.uk/whats-on/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://mamaliz.co.uk/product-category/whatson/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://wonkunit.com/wonk-gigs/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -84281,6 +84704,15 @@
         "lng": 0.796808,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://wegottickets.com/location/23562",
+        "status": "room-or-programme-source-check",
+        "note": "Seasonal concert site listed separately by ticket provider. Do not conflate with National Trust Lavenham Guildhall visitor venue, or repurpose that venue’s group-booking email. Current event operation, booking controller, configuration and tech remain unconfirmed; retain as a research lead, not a band pitch.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.nationaltrust.org.uk/visit/suffolk/lavenham-guildhall"
+        ]
       }
     },
     {
@@ -87630,10 +88062,46 @@
       },
       "notes": "June 2026 mixed bill includes original punk band Janus Stark.",
       "nationalBandResearch": {
-        "status": "operator-programme-and-capacity-gap",
         "url": "https://thesteelbarvenue.co.uk/",
-        "note": "Corby operator identifies venue and publishes events. Check event-specific promoter, recent original-band calendar and exact standing before calling it band-ready.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "note": "Corby Town FC operator identifies this as a licensed music/bar venue and confirms Club House Music Venue is its former name. Preserve one room identity; ticket seller lists a general hire route, with no new standing or original-band intake confirmation.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://thesteelbarvenue.co.uk/the-steel-bar-launch/",
+          "https://www.skiddle.com/whats-on/Northampton/The-Steel-Bar/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://thesteelbarvenue.co.uk/",
+          "kind": "private-hire",
+          "conditions": "Corby Town FC operator identifies this as a licensed music/bar venue and confirms Club House Music Venue is its former name. Preserve one room identity; ticket seller lists a general hire route, with no new standing or original-band intake confirmation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thesteelbarvenue.co.uk/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://thesteelbarvenue.co.uk/the-steel-bar-launch/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.skiddle.com/whats-on/Northampton/The-Steel-Bar/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -91924,10 +92392,13 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "theatre-programming-layout-gap",
-        "url": "https://www.parkwoodtheatres.co.uk/castle-theatre/about-us",
-        "note": "Wellingborough venue's mixed arts programme verified; council business plan separates venue spaces. No confirmed standing band layout or direct originals intake.",
-        "checkedOn": "2026-12-15"
+        "url": "https://www.parkwoodtheatres.co.uk/castle-theatre/about-us?cky_preview=true",
+        "status": "room-or-programme-source-check",
+        "note": "Operator separates 503 seats in auditorium from 114 seats in Studio and documents venue hire historically. Neither is a standing figure; accessible visit/parking details are published separately. No published contemporary support-slot intake.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.parkwoodtheatres.co.uk/castle-theatre/your-visit"
+        ]
       }
     },
     {
@@ -93427,7 +93898,16 @@
           "kind": "tour-history",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://mashcambridge.com/",
+        "status": "room-or-programme-source-check",
+        "note": "Market Passage venue; keep distinct from Bridge Street Arts Club. Official calendar separates live gigs from club nights: future examples include Ingested and Lo Fidelity Allstars. Approved ticket channels vary by event; no artist intake policy or primary room capacity established.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://mashcambridge.com/brand/live-events"
+        ]
+      }
     },
     {
       "id": "frome-the-tree-house",
@@ -99905,10 +100385,19 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "reopening-and-programme-evidence",
-        "url": "https://mjazz.co.uk/find-a-venue/the-garibaldi/",
-        "note": "Jazz circuit source reports 23 July 2026 reopening, CAMRA corroborates current live use. Record standing, dedicated booking and current original-band fit as unresolved.",
-        "checkedOn": "2026-12-15"
+        "url": "https://www.bexofficial.co.uk/products/bex-fairies-release-party-friday-25th-september-the-garibaldi-northampton?variant=57390300037495",
+        "status": "room-or-programme-source-check",
+        "note": "Artist’s own September 2026 release-party listing corroborates post-reopening original programming on Bailiff Street. Picky New’s January HUTCH event predates the ownership change; current promoter arrangements, technical spec and room capacity remain unverified.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://wegottickets.com/event/682355/",
+          "https://www.northamptonchron.co.uk/news/people/we-stand-on-the-shoulders-of-giants-popular-northampton-pub-reopens-under-new-owners-8816534"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.bexofficial.co.uk/products/bex-fairies-release-party-friday-25th-september-the-garibaldi-northampton?variant=57390300037495",
+        "checkedOn": "2026-12-17",
+        "note": "The artist’s own listing advertises the BEX release show on 25 September 2026 at The Garibaldi. It corroborates advertised original programming after the July reopening, not attendance or booking policy."
       }
     },
     {
