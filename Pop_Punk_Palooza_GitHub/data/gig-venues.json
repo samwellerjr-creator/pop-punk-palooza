@@ -1,5 +1,5 @@
 {
-  "version": 81,
+  "version": 82,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -27475,10 +27475,15 @@
       "capacitySource": "https://www.theasylumvenue.com/hire/",
       "capacityNote": "Operator hire cap for Asylum 1; Asylum 2 is a distinct 120-capacity room. Do not use third-party 600 or add the rooms together.",
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://www.theasylumvenue.com/hire/",
-        "note": "Operator publishes separate Asylum 1 (420) and Asylum 2 (120) rooms and hire route. The figures are not explicitly standing on this source; no support-slot intake inferred.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.theasylumvenue.com/get-in-touch/",
+        "status": "operator-or-venue-booking-route",
+        "note": "The venue assigns gig hire and booking enquiries to Joe; operator hire page includes sound and lighting engineers, security and backstage rooms. The 420/120 caps are not stated as standing.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.theasylumvenue.com/hire/",
+          "checkedOn": "2026-12-13",
+          "note": "Operator publishes separate Asylum 1 (420) and Asylum 2 (120) rooms and hire route. The figures are not explicitly standing on this source; no support-slot intake inferred."
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -27672,15 +27677,19 @@
         "note": "Millie Manders and The Shutup listed at this venue (2024-10-31); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "capacity": 150,
-      "capacityStatus": "confirmed-standing",
-      "capacitySource": "https://theactressandbishop.co.uk/private-hire/",
-      "capacityNote": "Up to 150 standing in the lower-ground stage space, 120 standing in the upstairs private room; not whole-building capacity.",
+      "capacity": null,
+      "capacitySource": "https://theactressandbishop.co.uk/faqs/",
+      "capacityNote": "Operator identifies the first-floor gig room as stair-only and routes access questions to the venue. The private-hire page's 150-person lower-ground layout cannot substantiate the upper gig-room standing capacity.",
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://theactressandbishop.co.uk/private-hire/",
-        "note": "Operator publishes private hire, not a promise of artist placement. Keep upstairs room and full-venue figures distinct.",
-        "checkedOn": "2026-12-13"
+        "url": "https://theactressandbishop.co.uk/faqs/",
+        "status": "capacity-scope-corrected",
+        "note": "Operator identifies the first-floor gig room as stair-only and routes access questions to the venue. The private-hire page's 150-person lower-ground layout cannot substantiate the upper gig-room standing capacity.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://theactressandbishop.co.uk/private-hire/",
+          "checkedOn": "2026-12-13",
+          "note": "Operator publishes private hire, not a promise of artist placement. Keep upstairs room and full-venue figures distinct."
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -27753,10 +27762,39 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://www.academymusicgroup.com/o2institutebirmingham/events",
-        "note": "Use official room-specific event listings. Building-level hire figure not comparable to individual live-room standing capacity.",
-        "checkedOn": "2026-12-14"
+        "url": "https://www.academymusicgroup.com/o2institutebirmingham/contact-us",
+        "status": "operator-or-venue-booking-route",
+        "note": "AMG publishes a venue-specific hire address, distinguishes access and tickets, and names Ticketmaster as its ticket partner. Hire is for events and not an artist-support pitch.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.academymusicgroup.com/o2institutebirmingham/events",
+          "checkedOn": "2026-12-14",
+          "note": "Use official room-specific event listings. Building-level hire figure not comparable to individual live-room standing capacity."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.academymusicgroup.com/o2institutebirmingham/contact-us",
+          "kind": "private-hire",
+          "conditions": "AMG publishes a venue-specific hire address, distinguishes access and tickets, and names Ticketmaster as its ticket partner. Hire is for events and not an artist-support pitch."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.academymusicgroup.com/o2institutebirmingham/contact-us",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -27894,10 +27932,15 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "promoter-led-route",
-        "url": "https://www.thevictoriabirmingham.co.uk/perform/",
-        "note": "Operator says it does not book live shows in-house. Follow promoter recommendations; private hire is separate.",
-        "checkedOn": "2026-12-14"
+        "url": "https://www.thevictoriabirmingham.co.uk/live-music-at-the-vic/",
+        "status": "operator-standing",
+        "note": "Operator confirms 100 standing for the music room and explicitly offers self-promoted ticketed hire to artists and promoters. This sits alongside the external promoter route to existing bills.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.thevictoriabirmingham.co.uk/perform/",
+          "checkedOn": "2026-12-14",
+          "note": "Operator says it does not book live shows in-house. Follow promoter recommendations; private hire is separate."
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -27905,24 +27948,39 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "independent-promoters",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://www.thevictoriabirmingham.co.uk/perform/",
-          "kind": "promoter-referral",
-          "conditions": "Live bookings are handled through promoters. Private room hire is a separate route."
+          "url": "https://www.thevictoriabirmingham.co.uk/live-music-at-the-vic/",
+          "kind": "private-hire",
+          "conditions": "Operator confirms 100 standing for the music room and explicitly offers self-promoted ticketed hire to artists and promoters. This sits alongside the external promoter route to existing bills."
         },
         "statedPolicy": {
           "sources": [
             {
+              "url": "https://www.thevictoriabirmingham.co.uk/live-music-at-the-vic/",
+              "checkedOn": "2026-12-17"
+            },
+            {
               "url": "https://www.thevictoriabirmingham.co.uk/perform/",
-              "checkedOn": "2026-12-14"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-14"
-      }
+        "checkedOn": "2026-12-17",
+        "alternativeRoutes": [
+          {
+            "url": "https://www.thevictoriabirmingham.co.uk/perform/",
+            "kind": "promoter-referral",
+            "conditions": "Live bookings are handled through promoters. Private room hire is a separate route."
+          }
+        ]
+      },
+      "capacity": 100,
+      "capacitySource": "https://www.thevictoriabirmingham.co.uk/live-music-at-the-vic/",
+      "capacityNote": "Operator confirms 100 standing for the music room and explicitly offers self-promoted ticketed hire to artists and promoters. This sits alongside the external promoter route to existing bills.",
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "birmingham-the-night-owl",
@@ -27974,10 +28032,15 @@
       "capacitySource": "https://hirespace.com/Spaces/Birmingham/132823/The-Night-Owl/Main-Room/Events",
       "capacityNote": "Unconfirmed standing estimate: Main-room hire listing specifies 250 standing and operator lists up to 250 guests; fit and show capacities vary.",
       "nationalBandResearch": {
-        "status": "hire-not-artist-submission",
-        "url": "https://thenightowl.club/venue-hire/",
-        "note": "Soul/retro-led venue advertises flexible events and live space; private event enquiries do not confirm an original pop-punk booking policy.",
-        "checkedOn": "2026-12-14"
+        "url": "https://thenightowl.club/about/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator identifies soul, ska, garage, psych, rock and indie among its live and DJ programme, including covers/tributes. Private hire gives 250 guests but does not explicitly confirm concert standing or artist intake.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://thenightowl.club/venue-hire/",
+          "checkedOn": "2026-12-14",
+          "note": "Soul/retro-led venue advertises flexible events and live space; private event enquiries do not confirm an original pop-punk booking policy."
+        }
       }
     },
     {
@@ -28057,10 +28120,43 @@
       "capacitySource": "https://www.kkssteelmill.co.uk/venue",
       "capacityNote": "Operator's largest format. 550 and 1,100 also offered; separate lounge up to 200. Show-specific allocation and band fit are unverified.",
       "nationalBandResearch": {
-        "status": "operator-room",
-        "url": "https://www.kkssteelmill.co.uk/venue",
-        "note": "Operator lists formats of 550, 1,100 and 2,000, plus a separate 200-capacity lounge. Not all shows use the maximum, and the source does not label them as standing.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.kkssteelmill.co.uk/contact",
+        "status": "operator-or-venue-booking-route",
+        "note": "Official contact form and box-office details are available; operator distinguishes 550/1,100/2,000 layouts and 200 lounge. General contact is not a published artist-intake channel; do not equate layout figures with standing.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.kkssteelmill.co.uk/venue",
+          "checkedOn": "2026-12-13",
+          "note": "Operator lists formats of 550, 1,100 and 2,000, plus a separate 200-capacity lounge. Not all shows use the maximum, and the source does not label them as standing."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.kkssteelmill.co.uk/contact",
+          "kind": "general-enquiry",
+          "conditions": "Official contact form and box-office details are available; operator distinguishes 550/1,100/2,000 layouts and 200 lounge. General contact is not a published artist-intake channel; do not equate layout figures with standing."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.kkssteelmill.co.uk/contact",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.kkssteelmill.co.uk/venue",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -28134,10 +28230,15 @@
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacityNote": "Unconfirmed standing estimate for the first-floor live room. The specialist directory gives about 80 standing; not verified by the venue.",
       "nationalBandResearch": {
-        "status": "promoter-source",
-        "url": "https://wegottickets.com/KMSEvents",
-        "note": "KMS Events is an organiser source for Black Country live listings. A ticket calendar is not evidence of a venue-wide direct booking route or a standing capacity.",
-        "checkedOn": "2026-12-13"
+        "url": "https://giffardarms.co.uk/about-the-giffard-arms/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator identifies the upstairs Darkroom as the live room at its rock pub. KMS remains one evidenced promoter, not an exclusive booking route. No operator standing figure.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://wegottickets.com/KMSEvents",
+          "checkedOn": "2026-12-13",
+          "note": "KMS Events is an organiser source for Black Country live listings. A ticket calendar is not evidence of a venue-wide direct booking route or a standing capacity."
+        }
       }
     },
     {
@@ -28180,10 +28281,47 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-room",
-        "url": "https://www.katiessecretgarden.com/about",
-        "note": "Operator identifies the Secret Garden at Katie Fitzgerald’s. Keep garden and indoor room identities separate; no comparable room-specific standing figure or general band intake verified.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.katiessecretgarden.com/spaces",
+        "status": "operator-standing",
+        "note": "Venue gives the refurbished indoor concert room 130 standing and 90–100 seated, with stage, PA and lighting. This does not apply to the garden or Cellar Bar; public contact is a room/hire enquiry.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.katiessecretgarden.com/about",
+          "checkedOn": "2026-12-13",
+          "note": "Operator identifies the Secret Garden at Katie Fitzgerald’s. Keep garden and indoor room identities separate; no comparable room-specific standing figure or general band intake verified."
+        }
+      },
+      "capacity": 130,
+      "capacitySource": "https://www.katiessecretgarden.com/spaces",
+      "capacityNote": "Venue gives the refurbished indoor concert room 130 standing and 90–100 seated, with stage, PA and lighting. This does not apply to the garden or Cellar Bar; public contact is a room/hire enquiry.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.katiessecretgarden.com/spaces",
+          "kind": "private-hire",
+          "conditions": "Venue gives the refurbished indoor concert room 130 standing and 90–100 seated, with stage, PA and lighting. This does not apply to the garden or Cellar Bar; public contact is a room/hire enquiry."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.katiessecretgarden.com/spaces",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.katiessecretgarden.com/about",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -50307,9 +50445,9 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 700,
-      "capacitySource": "https://therobin.co.uk/frequently-asked-questions/",
+      "capacitySource": "https://therobin.co.uk/wp-content/uploads/2024/09/The-Robin-Venue-Spec-2024-Sep.pdf#page=1",
       "capacityStatus": "confirmed-standing",
-      "capacityNote": "Operator explicitly states 700 standing. Technical spec: 7.5 m wide × 4.2 m deep usable stage and house production.",
+      "capacityNote": "Operator tech pack explicitly separates 700 standing, 287 seated and 400 hybrid, and gives separate live music and technical advance contact routes. Check latest spec for individual shows.",
       "tourEvidence": [
         {
           "artist": "Johnny Dowd",
@@ -50323,6 +50461,40 @@
         "url": "https://therobin.co.uk/js_events/johnny-dowd/",
         "note": "Operator lists an original alternative-country touring artist and band.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://therobin.co.uk/wp-content/uploads/2024/09/The-Robin-Venue-Spec-2024-Sep.pdf#page=1",
+        "status": "operator-standing",
+        "note": "Operator tech pack explicitly separates 700 standing, 287 seated and 400 hybrid, and gives separate live music and technical advance contact routes. Check latest spec for individual shows.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://therobin.co.uk/wp-content/uploads/2024/09/The-Robin-Venue-Spec-2024-Sep.pdf#page=1",
+          "kind": "music-enquiry",
+          "conditions": "Operator tech pack explicitly separates 700 standing, 287 seated and 400 hybrid, and gives separate live music and technical advance contact routes. Check latest spec for individual shows."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://therobin.co.uk/wp-content/uploads/2024/09/The-Robin-Venue-Spec-2024-Sep.pdf#page=1",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://therobin.co.uk/the-venue/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -50493,10 +50665,15 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "direct-artist-enquiry",
-        "url": "https://theflapper.co.uk/faqs/",
-        "note": "Operator asks bands for social and music links and proposed dates. Band members must be 18+. Operator and third-party promoters present different shows; steps to the music room, no accessible toilet.",
-        "checkedOn": "2026-12-13"
+        "url": "https://theflapper.co.uk/wp-content/uploads/2024/11/the-flapper-venue-rate-card-171125.pdf#page=7",
+        "status": "room-or-programme-source-check",
+        "note": "Operator publishes equipment and staffing detail in its show rate card. Keep 180 standing plus 20 separate guests and the existing separate artist enquiry; the rate card is for self-promoters, not a support-slot guarantee.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://theflapper.co.uk/faqs/",
+          "checkedOn": "2026-12-13",
+          "note": "Operator asks bands for social and music links and proposed dates. Band members must be 18+. Operator and third-party promoters present different shows; steps to the music room, no accessible toilet."
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -50566,10 +50743,43 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-identity-programme-gap",
-        "url": "https://cherryreds.com/",
-        "note": "City-centre independent cafe and bar matched; event tickets appear via WeGotTickets. No ongoing original-band policy or gig room capacity found on operator page.",
-        "checkedOn": "2026-12-14"
+        "url": "https://cherryreds.com/hireinfo/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator publishes room hire for the café; this is a room enquiry and not confirmation of amplified original-band booking. No evidenced standing limit for regular live gigs.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://cherryreds.com/",
+          "checkedOn": "2026-12-14",
+          "note": "City-centre independent cafe and bar matched; event tickets appear via WeGotTickets. No ongoing original-band policy or gig room capacity found on operator page."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://cherryreds.com/hireinfo/",
+          "kind": "private-hire",
+          "conditions": "Operator publishes room hire for the café; this is a room enquiry and not confirmation of amplified original-band booking. No evidenced standing limit for regular live gigs."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://cherryreds.com/hireinfo/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://cherryreds.com/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -50674,10 +50884,15 @@
       "capacitySource": "https://www.tagvenue.com/rooms/birmingham/102923/dead-wax-digbeth/function-room",
       "capacityNote": "Unconfirmed standing estimate: 120 standing for the Adderley Street function room, corroborated by GigXchange. Do not substitute site-wide private-hire numbers.",
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://www.deadwaxdigbeth.pub/hire",
-        "note": "Operator offers hire enquiries. No standing limit or open route for support pitches established in this source; keep bar and gig room separate.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.deadwaxdigbeth.pub/faqs",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator explicitly separates a designated bands, promoters and events address from general enquiries and table reservations. A preferred route exists; the policy for accepting unsolicited acts remains unknown.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.deadwaxdigbeth.pub/hire",
+          "checkedOn": "2026-12-13",
+          "note": "Operator offers hire enquiries. No standing limit or open route for support pitches established in this source; keep bar and gig room separate."
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -50688,20 +50903,24 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://www.deadwaxdigbeth.pub/hire",
-          "kind": "private-hire",
-          "conditions": "Venue hire, not artist placement."
+          "url": "https://www.deadwaxdigbeth.pub/faqs",
+          "kind": "music-enquiry",
+          "conditions": "Operator explicitly separates a designated bands, promoters and events address from general enquiries and table reservations. A preferred route exists; the policy for accepting unsolicited acts remains unknown."
         },
         "statedPolicy": {
           "sources": [
             {
+              "url": "https://www.deadwaxdigbeth.pub/faqs",
+              "checkedOn": "2026-12-17"
+            },
+            {
               "url": "https://www.deadwaxdigbeth.pub/hire",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -50841,10 +51060,43 @@
       },
       "capacityStatus": "unconfirmed-standing-estimate",
       "nationalBandResearch": {
-        "status": "operator-rooms",
-        "url": "https://hareandhoundskingsheath.co.uk/the-venue/",
-        "note": "Official page establishes distinct performance rooms and tech information. Don't apply one room's capacity to the whole site or infer a currently open artist slot.",
-        "checkedOn": "2026-12-13"
+        "url": "https://hareandhoundskingsheath.co.uk/private-hire/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Official venue-hire route is for putting on your own gig; operator venue notes distinguish V1 and V2 and say both are upstairs. No assumption that an agent accepts support pitches or that two capacities can be added.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://hareandhoundskingsheath.co.uk/the-venue/",
+          "checkedOn": "2026-12-13",
+          "note": "Official page establishes distinct performance rooms and tech information. Don't apply one room's capacity to the whole site or infer a currently open artist slot."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://hareandhoundskingsheath.co.uk/private-hire/",
+          "kind": "private-hire",
+          "conditions": "Official venue-hire route is for putting on your own gig; operator venue notes distinguish V1 and V2 and say both are upstairs. No assumption that an agent accepts support pitches or that two capacities can be added."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hareandhoundskingsheath.co.uk/private-hire/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://hareandhoundskingsheath.co.uk/the-venue/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -50894,10 +51146,43 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-mixed-programme",
-        "url": "https://www.joejoejims.co.uk/whats-on/",
-        "note": "Operator listings include 9 January 2027 live show with Loz Rabone. Mixed programme and live venue confirmed, original pop-punk intake not established.",
-        "checkedOn": "2026-12-14"
+        "url": "https://www.joejoejims.co.uk/parties/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Separate public parties route is not artist intake. Event programme has blues/rock and open mic; a separate original-pop-punk bill policy and standing layout remain unverified.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.joejoejims.co.uk/whats-on/",
+          "checkedOn": "2026-12-14",
+          "note": "Operator listings include 9 January 2027 live show with Loz Rabone. Mixed programme and live venue confirmed, original pop-punk intake not established."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.joejoejims.co.uk/parties/",
+          "kind": "private-hire",
+          "conditions": "Separate public parties route is not artist intake. Event programme has blues/rock and open mic; a separate original-pop-punk bill policy and standing layout remain unverified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.joejoejims.co.uk/parties/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.joejoejims.co.uk/whats-on/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -50944,16 +51229,49 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "original-band-event",
-        "url": "https://www.ticketmaster.co.uk/event/1F006583EBAE88A1",
-        "note": "Ticket seller confirms The Rare Occasions on 10 March 2027 at Mama Roux’s. A named touring original act confirms programming, not a pitch policy.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.mamarouxs.co.uk/uploads/b/c2350de0-2427-11eb-8ed0-a369df033a18/48411c30-296f-11ef-a50c-3de039d0911f.pdf#page=11",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator concert pack distinguishes programming, club-show enquiries and production contacts; stage-side deliveries need pre-arrangement. No inference of unsolicited band policy or current support availability.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.ticketmaster.co.uk/event/1F006583EBAE88A1",
+          "checkedOn": "2026-12-13",
+          "note": "Ticket seller confirms The Rare Occasions on 10 March 2027 at Mama Roux’s. A named touring original act confirms programming, not a pitch policy."
+        }
       },
       "nationalBandResearchFollowUp": {
         "status": "operator-multiroom-hire",
         "url": "https://www.mamarouxs.co.uk/",
         "note": "Operator publishes 800 combined three-room hire with AV, distinct from individual show capacity. Lower Trinity Street advertises a main-room live production spec; no exact standing figure inferred.",
         "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.mamarouxs.co.uk/uploads/b/c2350de0-2427-11eb-8ed0-a369df033a18/48411c30-296f-11ef-a50c-3de039d0911f.pdf#page=11",
+          "kind": "music-enquiry",
+          "conditions": "Operator concert pack distinguishes programming, club-show enquiries and production contacts; stage-side deliveries need pre-arrangement. No inference of unsolicited band policy or current support availability."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.mamarouxs.co.uk/uploads/b/c2350de0-2427-11eb-8ed0-a369df033a18/48411c30-296f-11ef-a50c-3de039d0911f.pdf#page=11",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.mamarouxs.co.uk/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -51088,10 +51406,43 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-heavy-programme",
-        "url": "https://www.scruffymurphysrocks.com/about",
-        "note": "Operator establishes rock/metal pub and live focus. Current public artist submission and room-specific technical specification not verified.",
-        "checkedOn": "2026-12-14"
+        "url": "https://www.scruffymurphysrocks.com/contact-us",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator contact lists a dedicated live-show email and the About page describes putting on touring and local signed/unsigned bands. This is a public show route; a commitment to accept every submission is not stated.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.scruffymurphysrocks.com/about",
+          "checkedOn": "2026-12-14",
+          "note": "Operator establishes rock/metal pub and live focus. Current public artist submission and room-specific technical specification not verified."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.scruffymurphysrocks.com/contact-us",
+          "kind": "music-enquiry",
+          "conditions": "Operator contact lists a dedicated live-show email and the About page describes putting on touring and local signed/unsigned bands. This is a public show route; a commitment to accept every submission is not stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.scruffymurphysrocks.com/contact-us",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.scruffymurphysrocks.com/about",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -51277,10 +51628,15 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-standing",
-        "url": "https://www.thecrossingdigbeth.co.uk/venue-info/",
-        "note": "Operator specifies up to 600 standing or 350 seated in the main auditorium, with retractable seating. This is not an artist intake or a support vacancy.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.thecrossingdigbeth.co.uk/travel-access/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator confirms a limited seated viewing area, advance access requests and promoter/ticketing responsibility for companion tickets. Existing 600 standing is unchanged. The programme is not a direct ticket office or band application route.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.thecrossingdigbeth.co.uk/venue-info/",
+          "checkedOn": "2026-12-13",
+          "note": "Operator specifies up to 600 standing or 350 seated in the main auditorium, with retractable seating. This is not an artist intake or a support vacancy."
+        }
       },
       "capacityReview": {
         "url": "https://www.thecrossingdigbeth.co.uk/venue-info/",
@@ -51341,16 +51697,48 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "general-route-only",
         "url": "https://darkhorsemoseley.co.uk/bookings/",
-        "note": "Operator's public bookings page is not an open artist call. No specific standing figure verified; keep existing blank rather than promote directory estimate.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-standing",
+        "note": "Operator explicitly confirms up to 200 standing upstairs for private hire, with stage, sound system and a dedicated bar; it is an upstairs event configuration, not an in-house pitch or lower-bar cap.",
+        "checkedOn": "2026-12-17"
       },
       "nationalBandResearchFollowUp": {
         "status": "operator-room-programme",
         "url": "https://darkhorsemoseley.co.uk/events/?category=all",
         "note": "Operator identifies gigs in the separate upstairs room; private-booking route states sound system and stage. No room standing figure or independent artist intake established.",
         "checkedOn": "2026-12-14"
+      },
+      "capacity": 200,
+      "capacitySource": "https://darkhorsemoseley.co.uk/bookings/",
+      "capacityNote": "Operator explicitly confirms up to 200 standing upstairs for private hire, with stage, sound system and a dedicated bar; it is an upstairs event configuration, not an in-house pitch or lower-bar cap.",
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://darkhorsemoseley.co.uk/bookings/",
+          "kind": "private-hire",
+          "conditions": "Operator explicitly confirms up to 200 standing upstairs for private hire, with stage, sound system and a dedicated bar; it is an upstairs event configuration, not an in-house pitch or lower-bar cap."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://darkhorsemoseley.co.uk/bookings/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://darkhorsemoseley.co.uk/events/?category=all",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -51449,12 +51837,46 @@
       },
       "capacity": 605,
       "capacitySource": "https://thejamhouse.com/birmingham/frequently-asked-questions/",
-      "capacityNote": "Operator Birmingham FAQ states 605 standing, also used in venue events pack. An older/general hire presentation gives 550; confirm event layout, policy and allocation.",
+      "capacityNote": "Operator FAQ explicitly lists 605 standing for the venue and welcomes speculative band bios, with weekends often booked 12 months ahead. Programme alignment remains separate from permission to pitch.",
       "nationalBandResearch": {
-        "status": "operator-configuration-check",
-        "url": "https://thejamhouse.com/wp-content/uploads/2024/05/The-Jam-House-Events-Pack-24.pdf",
-        "note": "Operator events pack is for corporate/mixed bookings; do not assume existing 605 total equals normal standing concert capacity. Programming typically soul, jazz and blues.",
-        "checkedOn": "2026-12-14"
+        "url": "https://thejamhouse.com/birmingham/frequently-asked-questions/",
+        "status": "operator-standing",
+        "note": "Operator FAQ explicitly lists 605 standing for the venue and welcomes speculative band bios, with weekends often booked 12 months ahead. Programme alignment remains separate from permission to pitch.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://thejamhouse.com/wp-content/uploads/2024/05/The-Jam-House-Events-Pack-24.pdf",
+          "checkedOn": "2026-12-14",
+          "note": "Operator events pack is for corporate/mixed bookings; do not assume existing 605 total equals normal standing concert capacity. Programming typically soul, jazz and blues."
+        }
+      },
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://thejamhouse.com/birmingham/frequently-asked-questions/",
+          "kind": "application",
+          "conditions": "Operator FAQ explicitly lists 605 standing for the venue and welcomes speculative band bios, with weekends often booked 12 months ahead. Programme alignment remains separate from permission to pitch."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thejamhouse.com/birmingham/frequently-asked-questions/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://thejamhouse.com/birmingham/plan-your-party/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55287,10 +55709,43 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-room",
-        "url": "https://justdroppedin.co.uk/pages/about-us",
-        "note": "Operator identifies FarGo Village record shop and its live-event role. General shop contact does not establish unsolicited artist applications or a standing limit.",
-        "checkedOn": "2026-12-13"
+        "url": "https://justdroppedin.co.uk/pages/contact",
+        "status": "operator-or-venue-booking-route",
+        "note": "Shop directs general enquiries to email and doesn't monitor it over weekends. Operator describes clearing the record floor for a stage and PA; this is an occasional in-store venue, not a stated open support route or a standalone permanent stage.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://justdroppedin.co.uk/pages/about-us",
+          "checkedOn": "2026-12-13",
+          "note": "Operator identifies FarGo Village record shop and its live-event role. General shop contact does not establish unsolicited artist applications or a standing limit."
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://justdroppedin.co.uk/pages/contact",
+          "kind": "general-enquiry",
+          "conditions": "Shop directs general enquiries to email and doesn't monitor it over weekends. Operator describes clearing the record floor for a stage and PA; this is an occasional in-store venue, not a stated open support route or a standalone permanent stage."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://justdroppedin.co.uk/pages/contact",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://justdroppedin.co.uk/pages/about-us",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55404,9 +55859,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 150,
+      "capacity": null,
       "capacitySource": "https://thetinmusicandarts.org.uk/site-v2/wp-content/uploads/2024/02/Party-Brochure-2024-1.pdf#page=2",
-      "capacityNote": "Operator's maximum over the two Coal Vaults for hire, not the separately bookable community space or a guaranteed gig-room ticket allocation.",
+      "capacityNote": "Operator's 150 is a party maximum across two vaults, not an explicitly standing main-room limit; do not re-use the combined number for a single live room. Venue hire and community room have separate booking surfaces.",
       "aliases": [
         "The Tin Music and Arts"
       ],
@@ -55421,16 +55876,49 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "network-evidence",
-        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-tin-music-and-arts",
-        "note": "Musicians’ Union lists it as a Fair Play venue. Affiliation alone does not prove open submissions or an operator-confirmed standing figure.",
-        "checkedOn": "2026-12-13"
+        "url": "https://thetinmusicandarts.org.uk/site-v2/wp-content/uploads/2024/02/Party-Brochure-2024-1.pdf#page=2",
+        "status": "capacity-scope-corrected",
+        "note": "Operator's 150 is a party maximum across two vaults, not an explicitly standing main-room limit; do not re-use the combined number for a single live room. Venue hire and community room have separate booking surfaces.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-tin-music-and-arts",
+          "checkedOn": "2026-12-13",
+          "note": "Musicians’ Union lists it as a Fair Play venue. Affiliation alone does not prove open submissions or an operator-confirmed standing figure."
+        }
       },
       "nationalBandResearchFollowUp": {
         "status": "operator-promoter-hire",
         "url": "https://thetinmusicandarts.org.uk/about/frequently-asked-questions/",
         "note": "New detail beyond Fair Play affiliation: operator invites promoters/hirers through info@thetinmusicandarts.org.uk. Not proof of an open direct artist pitch or 150 standing.",
         "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://thetinmusicandarts.org.uk/site-v2/wp-content/uploads/2024/02/Party-Brochure-2024-1.pdf#page=2",
+          "kind": "private-hire",
+          "conditions": "Operator's 150 is a party maximum across two vaults, not an explicitly standing main-room limit; do not re-use the combined number for a single live room. Venue hire and community room have separate booking surfaces."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thetinmusicandarts.org.uk/site-v2/wp-content/uploads/2024/02/Party-Brochure-2024-1.pdf#page=2",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://thetinmusicandarts.org.uk/venue-hire/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -83117,10 +83605,15 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "direct-artist-enquiry",
-        "url": "https://www.claptrapthevenue.com/artiste-area",
-        "note": "Venue publishes an artist enquiry form and explicitly directs musicians there rather than relying on Facebook messages. Availability and preferred genres not stated.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.claptrapthevenue.com/",
+        "status": "room-or-programme-source-check",
+        "note": "Venue describes its first-floor performance room and directs access questions to staff. Official calendar links to event listings and public artist form is separate. The independently estimated standing capacity stays provisional.",
+        "checkedOn": "2026-12-17",
+        "priorEvidence": {
+          "url": "https://www.claptrapthevenue.com/artiste-area",
+          "checkedOn": "2026-12-13",
+          "note": "Venue publishes an artist enquiry form and explicitly directs musicians there rather than relying on Facebook messages. Availability and preferred genres not stated."
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -109896,4 +110389,4 @@
       }
     }
   ]
-}
+}\n
