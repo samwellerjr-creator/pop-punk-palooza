@@ -1,5 +1,5 @@
 {
-  "version": 82,
+  "version": 83,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -12463,10 +12463,19 @@
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacityNote": "Unconfirmed standing estimate for the Spon End main floor; the specialist listing identifies the Coventry room, not a similarly named Arches venue.",
       "nationalBandResearch": {
-        "status": "programme-evidence",
-        "url": "https://www.skiddle.com/whats-on/Coventry/Arches-Venue/MC-Devvo-20th-Anniversary-One-Last-Tour--Stray-Wolf/42611240/",
-        "note": "Dated December listing names Arches Venue and support Stray Wolf. Does not certify the standing limit or imply open artist intake; similarly named ticket profiles need deduplication.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.skiddle.com/whats-on/Coventry/Arches-Venue/",
+        "note": "Current and legacy ticket pages confirm the Spon End venue identity and mixed rock/tribute programming. Capacity and a preferred artist contact remain unconfirmed; do not merge with other Arches names.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Coventry/New-Arches-Snooker-Club-And-Live-Music-Venue/"
+        ],
+        "priorEvidence": {
+          "status": "programme-evidence",
+          "url": "https://www.skiddle.com/whats-on/Coventry/Arches-Venue/MC-Devvo-20th-Anniversary-One-Last-Tour--Stray-Wolf/42611240/",
+          "note": "Dated December listing names Arches Venue and support Stray Wolf. Does not certify the standing limit or imply open artist intake; similarly named ticket profiles need deduplication.",
+          "checkedOn": "2026-12-13"
+        }
       }
     },
     {
@@ -28367,6 +28376,53 @@
         "lng": -1.534052,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "provisional-standing",
+        "url": "https://assemblyleamington.com/hire/",
+        "note": "Assembly operator publishes venue hire. Third-party 1,000 standing is provisional; do not confuse it with Royal Pump Rooms' Assembly Room (a separate council venue).",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/coventry/leamington-spa/the-assembly"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "priorCapacity": null,
+        "priorSource": null,
+        "priorNote": null
+      },
+      "capacity": 1000,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/coventry/leamington-spa/the-assembly",
+      "capacityNote": "Unconfirmed standing estimate. Assembly operator publishes venue hire. Third-party 1,000 standing is provisional; do not confuse it with Royal Pump Rooms' Assembly Room (a separate council venue).",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://assemblyleamington.com/hire/",
+          "kind": "private-hire",
+          "conditions": "Assembly operator publishes venue hire. Third-party 1,000 standing is provisional; do not confuse it with Royal Pump Rooms' Assembly Room (a separate council venue)."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://assemblyleamington.com/hire/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://gigxchange.app/gigs/venues/coventry/leamington-spa/the-assembly",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -28408,6 +28464,43 @@
         "lng": -1.532525,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.temperance.bar/faq/musician-information/",
+        "note": "Direct artist pitch route invites music links and short video clips. Basement normally seats 50–55 depending on band size; keep this out of standing and do not infer a preference for heavy full bands.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.temperance.bar/faq/attendee-information/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.temperance.bar/faq/musician-information/",
+          "kind": "booking-enquiry",
+          "conditions": "Direct artist pitch route invites music links and short video clips. Basement normally seats 50–55 depending on band size; keep this out of standing and do not infer a preference for heavy full bands."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.temperance.bar/faq/musician-information/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.temperance.bar/faq/attendee-information/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -28422,7 +28515,16 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Zephyr%20Lounge%20Leamington%20Spa%20UK%20live%20music%20upcoming%20events",
       "county": "Warwickshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://camra.org.uk/pubs/zephyr-lounge-leamington-spa-122399",
+        "note": "Former Assembly sister room. 2019 closure coverage and recent directory ambiguity leave reopening/current status unverified; do not infer the Assembly's return included Zephyr.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://thetab.com/2019/06/04/leamington-assembly-is-closing-down-warwick-34693"
+        ]
+      }
     },
     {
       "id": "nuneaton-queens-hall",
@@ -28495,6 +28597,43 @@
         "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
         "note": "The Bar Stool Preachers listed at this venue (2024-08-29); historical listing, not current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://crewrock.co.uk/the-queens-hall/",
+        "note": "Operator separates upstairs Queens Hall from The Crew pub and offers a distinct hire/rehearsal enquiry. This does not establish an open support-slot policy or a standing layout.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://crewrock.co.uk/band-rehearsal-enquiry/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://crewrock.co.uk/the-queens-hall/",
+          "kind": "private-hire",
+          "conditions": "Operator separates upstairs Queens Hall from The Crew pub and offers a distinct hire/rehearsal enquiry. This does not establish an open support-slot policy or a standing layout."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://crewrock.co.uk/the-queens-hall/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://crewrock.co.uk/band-rehearsal-enquiry/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -51516,10 +51655,19 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "conditional-artist-enquiry",
-        "url": "https://www.subsidebar.co.uk/bands.html",
-        "note": "Operator invites local rock and alternative bands to apply via Surprise You’re Dead Music; touring eligibility not stated. Separate outside-promoter hire is available Sunday to Tuesday, with house engineer and PA.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.subsidebar.co.uk/schedule.html",
+        "note": "Operator schedule is the programme source, separate from the conditional local rock/alternative application scheme. Sunday–Tuesday promoter hire remains a separate route.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.subsidebar.co.uk/bands.html"
+        ],
+        "priorEvidence": {
+          "status": "conditional-artist-enquiry",
+          "url": "https://www.subsidebar.co.uk/bands.html",
+          "note": "Operator invites local rock and alternative bands to apply via Surprise You’re Dead Music; touring eligibility not stated. Separate outside-promoter hire is available Sunday to Tuesday, with house engineer and PA.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "local",
@@ -55567,10 +55715,19 @@
       "capacitySource": "https://www.hmvempire.com/venue-hire",
       "capacityNote": "Main stage 1,000 standing; stage two 350 standing and staff bar 150 standing are separate configurations. Official hire route is distinct from band placement.",
       "nationalBandResearch": {
-        "status": "operator-standing",
-        "url": "https://www.hmvempire.com/venue-hire",
-        "note": "Main stage 1,000 standing; stage two 350 standing and staff bar 150 standing are separate configurations. Official hire route is distinct from band placement.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.hmvempire.com/about-contact-2",
+        "note": "Separate operator contact and hire pages for the current hmv Empire. Existing 1,000 main-standing, Stage Two 350, Staff Bar 150 remain individual layouts; do not use old Empire as a second current venue.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.hmvempire.com/venue-hire"
+        ],
+        "priorEvidence": {
+          "status": "operator-standing",
+          "url": "https://www.hmvempire.com/venue-hire",
+          "note": "Main stage 1,000 standing; stage two 350 standing and staff bar 150 standing are separate configurations. Official hire route is distinct from band placement.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -55973,12 +56130,49 @@
       "capacitySource": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
       "capacityNote": "Butterworth Hall operator: 800 standing, up to 1,340 overall configurations; Studio and Helen Martin Studio have distinct layouts. Hire, not artist intake.",
       "nationalBandResearch": {
-        "status": "operator-confirmed-standing",
+        "status": "operator-or-venue-booking-route",
         "url": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
-        "note": "Butterworth Hall operator: 800 standing, up to 1,340 overall configurations; Studio and Helen Martin Studio have distinct layouts. Hire, not artist intake.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator seating plans distinguish Butterworth from other rooms. Preserve 800 standing for Butterworth, not the 1,340-seat configuration; hire is event hire.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.warwickartscentre.co.uk/seating-plans/"
+        ],
+        "priorEvidence": {
+          "status": "operator-confirmed-standing",
+          "url": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
+          "note": "Butterworth Hall operator: 800 standing, up to 1,340 overall configurations; Studio and Helen Martin Studio have distinct layouts. Hire, not artist intake.",
+          "checkedOn": "2026-12-14"
+        }
       },
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
+          "kind": "private-hire",
+          "conditions": "Operator seating plans distinguish Butterworth from other rooms. Preserve 800 standing for Butterworth, not the 1,340-seat configuration; hire is event hire."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.warwickartscentre.co.uk/venue-hire/butterworth-hall/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.warwickartscentre.co.uk/seating-plans/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "derby-darley-park",
@@ -76810,6 +77004,15 @@
         "url": "https://www.gigantic.com/slackrr-parallel-states-sad-vacation-rhythm-eaters-tickets/nottingham-billy-bootleggers-nottingham/2026-12-10-19-30",
         "note": "Promoter's primary ticket listing names Slackrr, Parallel States, Sad Vacation and Rhythm Eaters. It does not identify the floor.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.eventbrite.com/o/15168221474",
+        "note": "Named promoter listings corroborate an active space in Nottingham, including club nights. Do not count DJ listings as original-band evidence or infer an intake policy.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/"
+        ]
       }
     },
     {
@@ -77096,6 +77299,15 @@
           "checkedOn": "2026-12-15"
         },
         "checkedOn": "2026-12-15"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://whatson.saltboxbar.co.uk/events",
+        "note": "Saltbox's operator event calendar is distinct from the adjacent Arena's food and drink information. Current booker for unsigned original bands and standing room total not published in checked sources.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://saltboxbar.co.uk/faq/"
+        ]
       }
     },
     {
@@ -77271,7 +77483,7 @@
       "capacity": 110,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://hirespace.com/Spaces/Nottingham/255988/The-Angel-Microbrewery/The-Chapel/Events",
-      "capacityNote": "Unconfirmed standing estimate for The Chapel upstairs in the standard event configuration. The festival lists 120 people without an equivalent layout; a separate arts configuration lists 50. Not a whole-pub figure.",
+      "capacityNote": "Unconfirmed standing estimate. Operator distinguishes private Chapel hire from pub events. Third-party Hire Space explicitly gives 110 standing for the upstairs Chapel only; rechecked as a provisional estimate, not operator confirmation or whole-pub capacity.",
       "tourEvidence": [
         {
           "artist": "Jahrel JP & The Future",
@@ -77282,10 +77494,19 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "venue-hire",
+        "status": "provisional-standing",
         "url": "https://theangelmicrobrewery.co.uk/thechapel/",
-        "note": "Operator provides a Chapel venue booking route and event tickets. This is promoter/host hire, not an open artist slot. Existing 110 estimate remains unconfirmed by operator.",
-        "checkedOn": "2026-12-13"
+        "note": "Operator distinguishes private Chapel hire from pub events. Third-party Hire Space explicitly gives 110 standing for the upstairs Chapel only; rechecked as a provisional estimate, not operator confirmation or whole-pub capacity.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://hirespace.com/Spaces/Nottingham/255988/The-Angel-Microbrewery/The-Chapel/Events"
+        ],
+        "priorEvidence": {
+          "status": "venue-hire",
+          "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+          "note": "Operator provides a Chapel venue booking route and event tickets. This is promoter/host hire, not an open artist slot. Existing 110 estimate remains unconfirmed by operator.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -77304,12 +77525,16 @@
           "sources": [
             {
               "url": "https://theangelmicrobrewery.co.uk/thechapel/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://hirespace.com/Spaces/Nottingham/255988/The-Angel-Microbrewery/The-Chapel/Events",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -77452,6 +77677,15 @@
         "lng": -1.172499,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.thelionatbasford.co.uk/news-events/",
+        "note": "Pub's own events page verifies live programme and venue identity. Current original-band intake and standing configuration are not stated.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thelionatbasford.co.uk/"
+        ]
       }
     },
     {
@@ -77488,6 +77722,15 @@
         "lng": -1.158642,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.skiddle.com/whats-on/Nottingham/The-Mist-Rolling-Inn/REAL-Goths-UK-presents-Mist-Rolling-Inn-Nottingham/42603194/",
+        "note": "Promoter describes capacity 40 for a specific intimate goth bill; broader 70 is not a comparable confirmed basement standing number. Keep the 40 event setup as evidence, standing blank.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/nottingham/the-mist-rolling-inn"
+        ]
       }
     },
     {
@@ -77592,10 +77835,19 @@
       "capacitySource": "https://hirespace.com/Spaces/Nottingham/255527/The-Vat-Fiddle/The-Old-Cold-Store/Events",
       "capacityNote": "Unconfirmed standing estimate for the Old Cold Store room. Hire Space lists 250 standing; Castle Rock confirms the room and stage but does not state a standing figure. Not the whole Vat & Fiddle.",
       "nationalBandResearch": {
-        "status": "original-band-event",
-        "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
-        "note": "Operator lists UK Subs in The Old Cold Store, separate from the Vat & Fiddle taproom and other function rooms. Hire availability is not a guaranteed artist slot.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.castlerockbrewery.co.uk/function-rooms/old-cold-store/",
+        "note": "Dedicated Castle Rock room hire page supplies the room enquiry and stage context. Existing 250 remains an unconfirmed standing estimate, not a combined Vat & Fiddle licence or operator-confirmed figure.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.castlerockbrewery.co.uk/pubs/vat-and-fiddle/"
+        ],
+        "priorEvidence": {
+          "status": "original-band-event",
+          "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
+          "note": "Operator lists UK Subs in The Old Cold Store, separate from the Vat & Fiddle taproom and other function rooms. Hire availability is not a guaranteed artist slot.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -77603,14 +77855,27 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "url": "https://www.castlerockbrewery.co.uk/function-rooms/old-cold-store/",
+          "kind": "private-hire",
+          "conditions": "Dedicated Castle Rock room hire page supplies the room enquiry and stage context. Existing 250 remains an unconfirmed standing estimate, not a combined Vat & Fiddle licence or operator-confirmed figure."
         },
-        "checkedOn": "2026-12-13",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.castlerockbrewery.co.uk/function-rooms/old-cold-store/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.castlerockbrewery.co.uk/pubs/vat-and-fiddle/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17",
         "observedProgramming": {
           "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
           "note": "Operator lists UK Subs in The Old Cold Store, separate from the Vat & Fiddle taproom and other function rooms. Hire availability is not a guaranteed artist slot.",
@@ -77666,14 +77931,23 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 1100,
+      "capacity": null,
       "capacitySource": "https://www.thepalais.co.uk/hire",
-      "capacityNote": "Operator's current Ballroom hire figure. Separate Disco is 450 and Lounge 250; 2,500 elsewhere is a broader venue figure, not this room.",
+      "capacityNote": "Ballroom lists 1,100 with no explicit standing split, an L-Acoustics PA, stage, green room and step-free access. Separate 450 Disco and 250 Lounge are not added. Preserve 1,100 in notes, not standing field.",
       "nationalBandResearch": {
-        "status": "venue-hire",
+        "status": "capacity-scope-corrected",
         "url": "https://www.thepalais.co.uk/hire",
-        "note": "Operator distinguishes Ballroom 1,100, Disco 450 and Lounge 250 and confirms Ballroom stage and step-free entry. Do not substitute whole-building estimates or treat hire as a band submission.",
-        "checkedOn": "2026-12-13"
+        "note": "Ballroom lists 1,100 with no explicit standing split, an L-Acoustics PA, stage, green room and step-free access. Separate 450 Disco and 250 Lounge are not added. Preserve 1,100 in notes, not standing field.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thepalais.co.uk/contact"
+        ],
+        "priorEvidence": {
+          "status": "venue-hire",
+          "url": "https://www.thepalais.co.uk/hire",
+          "note": "Operator distinguishes Ballroom 1,100, Disco 450 and Lounge 250 and confirms Ballroom stage and step-free entry. Do not substitute whole-building estimates or treat hire as a band submission.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -77692,13 +77966,24 @@
           "sources": [
             {
               "url": "https://www.thepalais.co.uk/hire",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.thepalais.co.uk/contact",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-17"
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "priorCapacity": 1100,
+        "priorSource": "https://www.thepalais.co.uk/hire",
+        "priorNote": "Operator's current Ballroom hire figure. Separate Disco is 450 and Lounge 250; 2,500 elsewhere is a broader venue figure, not this room."
+      },
+      "capacityStatus": "operator-layout-unspecified"
     },
     {
       "id": "nottingham-the-southbank-bar",
@@ -77785,10 +78070,19 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "provisional-standing",
-        "url": "https://gigxchange.app/gigs/venues/nottingham/the-tap-tumbler",
-        "note": "Directory explicitly gives about 120 standing; nearby gig listings show live bands but not an operator-confirmed room standing limit or a current band application route.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.greeneking.co.uk/pubs/nottinghamshire/tap-and-tumbler/live-at-your-local",
+        "note": "Official pub programme provides fan listing route; no published artist-intake policy or confirmed standing figure. Retain any credible estimate only as provisional.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Nottingham/Tap-%27n%27-Tumbler/"
+        ],
+        "priorEvidence": {
+          "status": "provisional-standing",
+          "url": "https://gigxchange.app/gigs/venues/nottingham/the-tap-tumbler",
+          "note": "Directory explicitly gives about 120 standing; nearby gig listings show live bands but not an operator-confirmed room standing limit or a current band application route.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -77850,6 +78144,15 @@
         "lng": -1.148253,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.castlerockbrewery.co.uk/events/live-music-alexa-vat-fiddle/",
+        "note": "Operator distinguishes this live-in-the-pub event from hire rooms at the same address. Do not apply an Old Cold Store figure to the pub.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.castlerockbrewery.co.uk/function-rooms/vat-fiddle/"
+        ]
       }
     },
     {
@@ -85659,10 +85962,47 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://www.twelve12.co.uk/events",
-        "note": "Broad Street venue has an official live music listings filter; no items surfaced on this check. Not proof of no shows, and no official standard artist route.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.twelve12.co.uk/venue-hire",
+        "note": "Operator describes multiple floors, a main room and separate Funktion-One bar room. The up-to-1,000 entire building hire is not a room standing capacity. Main-room public event hire verified, artist policy unknown.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.twelve12.co.uk/contact"
+        ],
+        "priorEvidence": {
+          "status": "operator-programme",
+          "url": "https://www.twelve12.co.uk/events",
+          "note": "Broad Street venue has an official live music listings filter; no items surfaced on this check. Not proof of no shows, and no official standard artist route.",
+          "checkedOn": "2026-12-14"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.twelve12.co.uk/venue-hire",
+          "kind": "private-hire",
+          "conditions": "Operator describes multiple floors, a main room and separate Funktion-One bar room. The up-to-1,000 entire building hire is not a room standing capacity. Main-room public event hire verified, artist policy unknown."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.twelve12.co.uk/venue-hire",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.twelve12.co.uk/contact",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -85711,10 +86051,19 @@
       "capacitySource": "https://www.thehallswolverhampton.co.uk/civic-hall/",
       "capacityNote": "Civic lists 3,408 standing configuration including tiers; Wulfrun separate 1,316. Do not present 3,408 as a fully standing floor.",
       "nationalBandResearch": {
-        "status": "operator-confirmed-standing",
+        "status": "room-or-programme-source-check",
         "url": "https://www.thehallswolverhampton.co.uk/civic-hall/",
-        "note": "Civic lists 3,408 standing configuration including tiers; Wulfrun separate 1,316. Do not present 3,408 as a fully standing floor.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator's 3,408 standing configuration includes distinct stalls/circle/balcony allocations. Separate access/security conditions apply; do not assume whole capacity is an open standing floor.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thehallswolverhampton.co.uk/venue-info/security/"
+        ],
+        "priorEvidence": {
+          "status": "operator-confirmed-standing",
+          "url": "https://www.thehallswolverhampton.co.uk/civic-hall/",
+          "note": "Civic lists 3,408 standing configuration including tiers; Wulfrun separate 1,316. Do not present 3,408 as a fully standing floor.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "capacityStatus": "confirmed-standing"
     },
@@ -94304,10 +94653,19 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "original-band-event",
-        "url": "https://wegottickets.com/event/678657/",
-        "note": "Promoter lists Fortitude Valley and describes a standing, single-level gig room without a raised stage; step at entrance, portable ramp on request. Source does not establish a numerical room limit or suitability for seven performers.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://wegottickets.com/location/10969",
+        "note": "Ticket venue and album-release event confirm 2 Aberdeen Street and recent original-band use. The promoter's event information describes a single-level floor with no raised stage; access correspondence is not general band intake.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://bandfinder.uk/gigguide/onegigWGT.php?entry=15885972"
+        ],
+        "priorEvidence": {
+          "status": "original-band-event",
+          "url": "https://wegottickets.com/event/678657/",
+          "note": "Promoter lists Fortitude Valley and describes a standing, single-level gig room without a raised stage; step at entrance, portable ramp on request. Source does not establish a numerical room limit or suitability for seven performers.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -94450,9 +94808,53 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 180,
-      "capacitySource": "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space",
-      "capacityNote": "Operator lists 180 for the Nottingham first-floor live room; other Rough Trade locations have different capacities."
+      "capacity": 150,
+      "capacitySource": "https://roughtrade.cdn.prismic.io/roughtrade/aQImyrpReVYa3zFF_RTNSpecsPublicFacing25.pdf#page=2",
+      "capacityNote": "Technical pack separates normal live hires: 150 sellable plus 30 guest list, 60 sellable seated plus standing guests, and 170 sellable DJ plus 10. Use 150 as normal public standing inventory; operator's broad 180 includes the buffer. Pack links backline, load-in and PA.",
+      "nationalBandResearch": {
+        "status": "operator-standing",
+        "url": "https://roughtrade.cdn.prismic.io/roughtrade/aQImyrpReVYa3zFF_RTNSpecsPublicFacing25.pdf#page=2",
+        "note": "Technical pack separates normal live hires: 150 sellable plus 30 guest list, 60 sellable seated plus standing guests, and 170 sellable DJ plus 10. Use 150 as normal public standing inventory; operator's broad 180 includes the buffer. Pack links backline, load-in and PA.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "priorCapacity": 180,
+        "priorSource": "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space",
+        "priorNote": "Operator lists 180 for the Nottingham first-floor live room; other Rough Trade locations have different capacities."
+      },
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://roughtrade.cdn.prismic.io/roughtrade/aQImyrpReVYa3zFF_RTNSpecsPublicFacing25.pdf#page=2",
+          "kind": "private-hire",
+          "conditions": "Technical pack separates normal live hires: 150 sellable plus 30 guest list, 60 sellable seated plus standing guests, and 170 sellable DJ plus 10. Use 150 as normal public standing inventory; operator's broad 180 includes the buffer. Pack links backline, load-in and PA."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://roughtrade.cdn.prismic.io/roughtrade/aQImyrpReVYa3zFF_RTNSpecsPublicFacing25.pdf#page=2",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "nottingham-six-barrel-drafthouse",
@@ -94575,7 +94977,16 @@
       ],
       "capacity": 60,
       "capacitySource": "https://www.hockleyhustle.co.uk/venues/the-king-billy",
-      "capacityNote": "2026 Hockley Hustle organiser's figure for the first-floor gig room, not whole premises or an independent ticket allocation."
+      "capacityNote": "2026 Hockley Hustle organiser's figure for the first-floor gig room, not whole premises or an independent ticket allocation.",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.hockleyhustle.co.uk/venues/the-king-billy",
+        "note": "Festival organiser confirms named venue participation; organiser slots do not establish a general year-round band policy, room dimensions or standing capacity.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.hockleyhustle.co.uk/clashfinder"
+        ]
+      }
     },
     {
       "id": "newcastle-upon-tyne-anarchy-brew-co",
