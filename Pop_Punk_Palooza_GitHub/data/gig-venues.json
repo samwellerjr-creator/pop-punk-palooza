@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -37674,6 +37674,12 @@
           "url": "https://www.theliverooms.com/hire-our-venue/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theliverooms.com/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Live Rooms Chester UK",
@@ -37722,10 +37728,10 @@
       "capacitySource": "https://www.theliverooms.com/hire-our-venue/",
       "capacityNote": "Operator quotes about 300 in the fully standing main room (L1); balcony is separate and the L2 side room is about 100 standing.",
       "nationalBandResearch": {
-        "status": "operator-hire",
         "url": "https://www.theliverooms.com/hire-our-venue/",
-        "note": "Operator gives about 300 in the main room, with fully standing or seated configurations, plus a separate front room of approximately 100 standing and its own stage. Keep 300 as approximate and do not apply the front-room figure to the main record.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator identifies an approximately 300 main room and separate 100-standing front room, both with production facilities. The 150 balcony is a separate configuration area; do not add it to the stated main-room figure or assume saleable tickets.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -37736,20 +37742,20 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
+          "kind": "venue-hire",
           "url": "https://www.theliverooms.com/hire-our-venue/",
-          "kind": "private-hire",
-          "conditions": "Public route to hire a room; not an application for an existing bill."
+          "conditions": "Use the operator’s hire enquiry and specify main room or front room. Hire does not establish open support applications."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.theliverooms.com/hire-our-venue/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -37776,6 +37782,24 @@
           "url": "https://www.alexanderslive.com/live-music-comedy/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.alexanderslive.com/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.alexanderslive.com/accessibility/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alexanderslive.seetickets.com/venue/alexander-s-live/8786",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Alexander's Live Chester UK",
@@ -37807,10 +37831,10 @@
       "capacitySource": "https://gigxchange.app/gigs/venues/wrexham/chester/alexanders-live",
       "capacityNote": "Unconfirmed standing estimate. Dedicated grassroots source describes about 120 standing. The operator's 150+ wedding guests and Cvent’s 150 general reception number should not be treated as a comparable gig layout.",
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://www.alexanderslive.com/live-music-comedy/",
-        "note": "Operator distinguishes paid live music/comedy programming and its offer; does not establish a current open artist submission route or a standing room limit.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.alexanderslive.com/contact/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator’s contact and primary listings corroborate an active venue. Specialist 120 standing remains provisional; ticketing and general contact are not confirmed as an open band-submission process.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -37839,6 +37863,24 @@
           "url": "https://visitmacclesfield.co.uk/listing/imperial-bees-shymen-mash-guru-2026-12-12/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visitmacclesfield.co.uk/listing/mash-guru/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visitmacclesfield.co.uk/listing/mash-open-mic-mash-guru-2026-12-17/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/mash-macclesfield-173313",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Mash Guru Macclesfield UK",
@@ -37860,7 +37902,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://visitmacclesfield.co.uk/listing/mash-guru/",
+        "status": "room-or-programme-source-check",
+        "note": "Town listings and CAMRA confirm a live-music bar and current open-mic activity. An open mic is not an originals-band booking policy; no room-rated standing figure identified.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "preston-the-ferret",
@@ -41890,6 +41938,18 @@
           "url": "https://tomasmithmusic.carrd.co/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/the-rockin-chair-tickets-wrexham/venue/254607?language=en-gb",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/therockinchairwrexham",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Rockin' Chair Wrexham UK",
@@ -41924,6 +41984,12 @@
         "url": "https://tomasmithmusic.carrd.co/",
         "note": "Tom A. Smith listed on 2026-12-05; dated original music programme evidence.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.therockinchair.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator confirms this is the former Central Station. Primary ticket listings corroborate the venue; do not confuse it with The Parish at Town Hill. No verified standing layout or standing artist-intake policy in these sources.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -41952,6 +42018,24 @@
           "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/venue-guide-the-tivoli-buckley",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Chester/The-Tivoli%2C-Buckley/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://venues4hire.org/venue/details/33500/the-tivoli",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Tivoli Buckley UK",
@@ -41973,6 +42057,12 @@
         "url": "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00",
         "note": "The Wildhearts listed on 2027-02-05; dated original music programme evidence.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.gigantic.com/venue-guide-the-tivoli-buckley",
+        "status": "room-or-programme-source-check",
+        "note": "Primary seller confirms the operating Buckley venue and named events. Published third-party numbers differ in how they describe capacity; no verifiable operator standing layout or open support route. Do not confuse with the Brisbane Tivoli.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -41998,6 +42088,24 @@
           "kind": "evidence",
           "url": "https://www.gigantic.com/twpsyn-tickets/ruthin-the-assembly-room/2026-10-31-19-00",
           "checkedOn": "2026-12-12",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/venue/ruthin/the-assembly-room",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.unit3-designstudio.com/portfolio/ruthin-town-hall/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.northwalesevents.com/event/twpsyn-with-roadside-assistance-at-ruthin-town-hall/",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
         }
       ],
@@ -42031,6 +42139,12 @@
         "url": "https://www.gigantic.com/twpsyn-tickets/ruthin-the-assembly-room/2026-10-31-19-00",
         "note": "Twpsyn and Roadside Assistance listed on 2026-10-31; dated original music programme evidence.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.gigantic.com/venue/ruthin/the-assembly-room",
+        "status": "room-or-programme-source-check",
+        "note": "Ticketing and the renovation team identify the Assembly Room in Ruthin Town Hall, not the Old Courthouse used by Ruthin All Styles. A named bill corroborates live-band use; no confirmed room cap or artist application route.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -42057,6 +42171,18 @@
           "url": "https://www.blueskybangor.co.uk/events-calendar/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blueskybangor.co.uk/event-page/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/blue-sky-bar-cafe-bangor-146423",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Blue Sky Cafe Bangor (Wales) UK",
@@ -42078,7 +42204,13 @@
         "acoustic",
         "rock"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "nationalBandResearch": {
+        "url": "https://www.blueskybangor.co.uk/events-calendar/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator maintains calendar and events pages for the Bangor café/taproom. Open-mic and event activity are not proof of general full-band intake; max standing is unknown.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "bangor-wales-the-skerries",
@@ -42093,6 +42225,12 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/index.php/pubs/skerries-bangor-146107",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Skerries Bangor (Wales) UK",
@@ -42113,7 +42251,13 @@
         "metal",
         "punk"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/index.php/pubs/skerries-bangor-146107",
+        "status": "room-or-programme-source-check",
+        "note": "CAMRA verifies Bangor, Gwynedd pub identity. Specialist directory lists live entertainment; normal standing layout, pop-punk originals and the booking model remain to be checked.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "bangor-wales-pontio-arts-centre",
@@ -42138,6 +42282,12 @@
           "kind": "evidence",
           "url": "https://www.pontio.co.uk/en/your-visit/the-centre",
           "checkedOn": "2026-12-14",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bangormusicfestival.org.uk/location/",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
         }
       ],
@@ -42165,7 +42315,13 @@
       "capacity": 500,
       "capacitySource": "https://www.pontio.co.uk/en/your-visit/the-centre",
       "capacityNote": "Operator confirms 500 standing gigs in Theatr Bryn Terfel, distinct from 450 seated and the studio.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://www.pontio.co.uk/en/your-visit/the-centre",
+        "status": "room-or-programme-source-check",
+        "note": "Operator attaches 500 standing to Theatr Bryn Terfel, not to the whole centre. The festival organiser independently identifies Pontio as a host; it does not establish an open band route.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "bethesda-neuadd-ogwen",
@@ -78745,6 +78901,24 @@
           "kind": "venue",
           "url": "https://www.rhyllittletheatre.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rhyllittletheatre.co.uk/for-hire",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rhyllittletheatre.co.uk/contact",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rhyllittletheatre.co.uk/booking-information",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Little Theatre Rhyl UK",
@@ -78763,6 +78937,36 @@
         "lng": -3.485474,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.rhyllittletheatre.co.uk/for-hire",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator offers theatre hire; capacities for seated rooms or unexplained directory totals are not standing gig limits. No stable band-support application identified.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.rhyllittletheatre.co.uk/for-hire",
+          "conditions": "Contact the theatre for hire; ask which live music layouts are suitable."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.rhyllittletheatre.co.uk/for-hire",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -84231,6 +84435,12 @@
           "url": "https://gswarrington.com/event/starsailor-special-guests-at-old-market-square/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gswarrington.com/event/warrington-music-festival-2026/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old Market Square, Warrington Warrington UK",
@@ -84262,7 +84472,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://gswarrington.com/event/warrington-music-festival-2026/",
+        "status": "room-or-programme-source-check",
+        "note": "Host identifies Old Market Square as the Warrington Music Festival site. Treat as an event-specific outdoor stage, not a year-round music room or fixed standing allocation.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "warrington-walton-hall-and-gardens",
@@ -84284,6 +84500,12 @@
           "kind": "venue",
           "url": "https://waltonhallgardens.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://waltonhallgardens.co.uk/weddings-catering/event-hire/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Walton Hall and Gardens Warrington UK",
@@ -84300,6 +84522,36 @@
         "lng": -2.601583,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://waltonhallgardens.co.uk/weddings-catering/event-hire/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Official hire distinguishes event arrangements and venue grounds. Use the event enquiry for a hire project; no standard standing gig allocation across the hall and gardens.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "event-hire",
+          "url": "https://waltonhallgardens.co.uk/weddings-catering/event-hire/",
+          "conditions": "Use official event hire and specify indoor or outdoor requirements."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://waltonhallgardens.co.uk/weddings-catering/event-hire/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -85295,6 +85547,18 @@
           "url": "https://www.saithseren.org/event-list",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.saithseren.org.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/saith-seren-wrexham-136885",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Saith Seren Wrexham UK",
@@ -85313,6 +85577,12 @@
         "lng": -2.991884,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.saithseren.org/event-list",
+        "status": "room-or-programme-source-check",
+        "note": "Venue events and CAMRA establish a community pub with live programming. No confirmed room-rated standing figure or standard pop-punk band application.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -85330,11 +85600,6 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://theparishindiebar.co.uk/",
-          "initialAccess": "pending"
         },
         {
           "kind": "evidence",
@@ -85382,6 +85647,12 @@
         "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/",
         "note": "Ugly Ozo listed on 2027-01-31; dated original music programme evidence.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "url": "https://focuswales.com/fp_venue/the-parish/",
+        "status": "venue-link-correction",
+        "note": "Festival and ticket seller corroborate 21 Town Hill and original-music use. The previously listed website now resolves to unrelated content; use official event sources instead. Do not count the generic Parish alias or infer open booking.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -85410,6 +85681,18 @@
           "url": "https://www.typawb.wales/venue-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://news.wrexham.gov.uk/hire-ty-pawb-for-your-event-2/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.wrexfest.com/venues/ty-pawb/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Tŷ Pawb Wrexham UK",
@@ -85433,7 +85716,37 @@
       "capacity": null,
       "capacitySource": null,
       "capacityNote": "109 is explicitly theatre-style seating in Performance Space. Separate Flexible Space hosts live performance. No credible standing limit for the Performance Space from this source.",
-      "capacityStatus": "unknown"
+      "capacityStatus": "unknown",
+      "nationalBandResearch": {
+        "url": "https://www.typawb.wales/venue-hire/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Official hire distinguishes 109 theatre-style seats in the Performance Space from a Flexible Space with house PA and lighting. Wrexfest corroborates use; no transferable standing number across rooms.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.typawb.wales/venue-hire/",
+          "conditions": "Use official venue hire and specify the Performance Space or Flexible Space."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.typawb.wales/venue-hire/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "wrexham-william-aston-hall",
@@ -85467,6 +85780,12 @@
           "url": "https://williamastonwrexham.com/footer/hires-programming",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wrexham.ac.uk/business/conferencing/wrexham/william-aston-hall/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "William Aston Hall Wrexham UK",
@@ -85488,7 +85807,37 @@
       "capacity": 1200,
       "capacitySource": "https://williamastonwrexham.com/about/about-us",
       "capacityNote": "Operator and university confirm 1,200 standing, distinct from 880 seated.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "url": "https://williamastonwrexham.com/footer/hires-programming",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator publishes hires and programming routes including how amateur or community groups should pitch. University confirms 1,200 standing and 880 seated as different layouts. Neither figure guarantees ticket allocation.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "hires-and-programming",
+          "url": "https://williamastonwrexham.com/footer/hires-programming",
+          "conditions": "Use the operator’s route matching your proposal; the community performance invitation is not a general support offer."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://williamastonwrexham.com/footer/hires-programming",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "yeovil-westlands-entertainment-venue",
@@ -87180,6 +87529,18 @@
           "url": "https://www.gonorthwales.co.uk/things-to-do/y-segontiwm-music-venue-and-art-gallery-p461111",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://creativecaernarfon.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://creativecaernarfon.co.uk/contact-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Y Segontiwm Caernarfon UK",
@@ -87189,7 +87550,13 @@
         "note": "Music and art space; regular original-band bookings unverified.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Music and art space; regular original-band bookings unverified."
+      "notes": "Music and art space; regular original-band bookings unverified.",
+      "nationalBandResearch": {
+        "url": "https://creativecaernarfon.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator and regional visitor body identify a music/live arts space. Public contact is general; no open original-band criteria or verified standing configuration.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "inverurie-the-drouthy-laird",
@@ -89405,6 +89772,24 @@
           "url": "https://www.reddeathmedia.co.uk/post/live-review-ogun-dam-g-the-revenants-inhuman-remains-alchemy-runcorn",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ratings.food.gov.uk/business/1000650",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Warrington/Alchemy-Live-Music-Bar/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://moderngov.halton.gov.uk/documents/g9393/Public%20reports%20pack%2009th-Apr-2026%2015.30%20Regulatory%20Sub%20Committee.pdf?T=10#page=32",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Alchemy Runcorn UK",
@@ -89413,6 +89798,12 @@
         "url": "https://www.reddeathmedia.co.uk/post/live-review-ogun-dam-g-the-revenants-inhuman-remains-alchemy-runcorn",
         "note": "2023 original punk and metal bill; current status unconfirmed.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://ratings.food.gov.uk/business/1000650",
+        "status": "room-or-programme-source-check",
+        "note": "Food standards record and primary seller support the Runcorn venue identity. Licence documentation is separate from a normal standing concert setup; no fresh official originals policy or booking route verified.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -89653,6 +90044,24 @@
           "url": "https://ravenbar.co.uk/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ravenbar.co.uk/about/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ravenbar.co.uk/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/raven-prestatyn-136444",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Raven Bar Prestatyn UK",
@@ -89661,6 +90070,12 @@
         "url": "https://ravenbar.co.uk/",
         "note": "Rock, indie and live bands advertised.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://ravenbar.co.uk/about/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator and CAMRA support the Prestatyn pub/music identity. General contact is available; current originals acceptance and normally usable standing floor remain unknown.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -89839,6 +90254,12 @@
           "url": "https://www.theatrclwyd.com/visit/hire",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theatrclwyd.com/casting-programming",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Theatr Clwyd Mold UK",
@@ -89852,7 +90273,37 @@
       "capacitySource": "https://www.theatrclwyd.com/visit/hire/foyle-room",
       "capacityNote": "Operator specifies up to 500 standing in Foyle Room fully open; split layouts are 300/200. This figure is for Foyle Room only, not Anthony Hopkins Theatre or an effective ticket allocation.",
       "capacityStatus": "confirmed-standing",
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "nationalBandResearch": {
+        "url": "https://www.theatrclwyd.com/visit/hire/foyle-room",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator confirms 500 standing when the Foyle Room is fully open; splits are 300 and 200. Theatre programming calls and hire are separate routes; do not assign this limit to Anthony Hopkins Theatre.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.theatrclwyd.com/visit/hire/foyle-room",
+          "conditions": "Use Foyle Room booking enquiry for hire; do not confuse it with calls for the theatre’s visiting programme."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theatrclwyd.com/visit/hire/foyle-room",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "kirkwall-rapture",
@@ -94870,6 +95321,24 @@
           "url": "https://laststopsounds.com/next-gig/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://salty-dog.co.uk/the-salty-dog",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visitnorthwich.co.uk/places/the-salty-dog/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/news/all/Independent-Venue-Week-Spotlight-The-Salty-Dog-Northwich/57153/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Salty Dog Northwich UK",
@@ -94905,7 +95374,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://salty-dog.co.uk/the-salty-dog",
+        "status": "room-or-programme-source-check",
+        "note": "Operator, local visitor listing and independent venue-week coverage identify the grassroots pub and originals programming. No comparable operator standing figure or standing open application published on the checked page.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "blackpool-underground-alt",
@@ -98796,6 +99271,24 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/liverpool/widnes/the-studio",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.halton.gov.uk/business-employer-support-funding/social-value-marketplace/browse-community-requests/studio",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Studio Widnes Widnes UK",
@@ -98809,8 +99302,39 @@
         }
       ],
       "capacity": 300,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary."
+      "capacitySource": "https://gigxchange.app/gigs/venues/liverpool/widnes/the-studio",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory gives approximately 300 standing; venue’s Fair Play profile gives 300 without specifying the layout. Confirm for the specific show.",
+      "nationalBandResearch": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+        "status": "operator-or-venue-booking-route",
+        "note": "Venue’s Fair Play profile explicitly requests responses to call-outs and welcomes general enquiries with audio or video. Separate specialist directory estimates 300 standing; the MU headline count does not specify that layout.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "call-out-or-direct-enquiry",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+          "conditions": "Use the published Studio contact for artist enquiries and include audio or video where possible. Respond to relevant call-outs."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "london-chandos-arms",
