@@ -32619,6 +32619,18 @@
           "kind": "venue",
           "url": "https://www.thesalutationdoncaster.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitdoncaster.com/whats-on/arts-and-culture/club-and-activity-guide-for-adults",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesalutationdoncaster.com/contact-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Salutation Doncaster UK",
@@ -32642,10 +32654,19 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-identity",
-        "url": "https://www.thesalutationdoncaster.com/",
-        "note": "Operator confirms the pub and restaurant. No suitable recorded standing configuration or current original-band intake verified.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.visitdoncaster.com/whats-on/arts-and-culture/club-and-activity-guide-for-adults",
+        "note": "Council destination guide confirms a live Irish/folk session. This is programme evidence for that session only, not original touring-band acceptance. Operator lists the general pub inbox rather than a live booking route.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thesalutationdoncaster.com/contact-us/"
+        ],
+        "previousResearch": {
+          "status": "operator-identity",
+          "url": "https://www.thesalutationdoncaster.com/",
+          "note": "Operator confirms the pub and restaurant. No suitable recorded standing configuration or current original-band intake verified.",
+          "checkedOn": "2026-12-13"
+        }
       }
     },
     {
@@ -33020,6 +33041,18 @@
           "url": "https://www.thekeyclubleeds.com/the-key-club-info",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thekeyclubleeds.com/local",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.merrioncentre.co.uk/units/the-key-club",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Key Club Leeds UK",
@@ -33106,10 +33139,44 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://www.thekeyclubleeds.com/the-key-club-info",
-        "status": "operator-programming",
-        "note": "FAQ distinguishes Key Club or Slam Dunk Music bookings from external promoters. Venue facilities can vary by promoter. The pop-punk club night is not a live booking route.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.thekeyclubleeds.com/local",
+        "note": "Official local artists signup offers a specific route for local acts, separate from hires or general venue contact. Centre site lists 300 for live shows; does not label standing on its own. Programme relationship with Slam Dunk Music does not imply an open national support intake.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.merrioncentre.co.uk/units/the-key-club",
+          "https://www.thekeyclubleeds.com/the-key-club-info"
+        ],
+        "previousResearch": {
+          "url": "https://www.thekeyclubleeds.com/the-key-club-info",
+          "status": "operator-programming",
+          "note": "FAQ distinguishes Key Club or Slam Dunk Music bookings from external promoters. Venue facilities can vary by promoter. The pop-punk club night is not a live booking route.",
+          "checkedOn": "2026-12-14"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://www.thekeyclubleeds.com/local",
+          "kind": "local-artist-signup",
+          "conditions": "Official local artists signup offers a specific route for local acts, separate from hires or general venue contact. Centre site lists 300 for live shows; does not label standing on its own. Programme relationship with Slam Dunk Music does not imply an open national support intake."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thekeyclubleeds.com/local",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -33142,6 +33209,12 @@
           "url": "https://www.hydeparkbookclub.co.uk/about-us",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hydeparkbookclub.co.uk/accessibility/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hyde Park Book Club Leeds UK",
@@ -33180,10 +33253,19 @@
       "capacitySource": "https://www.hydeparkbookclub.co.uk/about-us",
       "capacityNote": "Operator advertises 150 in the larger show space and 45 in the smaller space; do not add the figures or treat 150 as valid for the smaller room.",
       "nationalBandResearch": {
-        "url": "https://www.hydeparkbookclub.co.uk/about-us",
-        "status": "operator-room-identity",
-        "note": "Operator describes a multi-room music and arts venue; do not assume a single standing cap for the site. The Not a thing. form identifies a specific series at this venue, not a universal booking policy.",
-        "checkedOn": "2026-12-14"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.hydeparkbookclub.co.uk/accessibility/",
+        "note": "Operator's access page explicitly identifies The Snug as step-free via ramp; check route for the exact room. Operator advertises separate 150- and 45-capacity spaces, not a building-wide standing figure. Keep existing booking description and confirm stage and allocation for the chosen room.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.hydeparkbookclub.co.uk/about-us"
+        ],
+        "previousResearch": {
+          "url": "https://www.hydeparkbookclub.co.uk/about-us",
+          "status": "operator-room-identity",
+          "note": "Operator describes a multi-room music and arts venue; do not assume a single standing cap for the site. The Not a thing. form identifies a specific series at this venue, not a universal booking policy.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -33238,6 +33320,18 @@
           "url": "https://www.thewardrobe.co.uk/space/the-venue/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thewardrobe.co.uk/about/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thewardrobe.co.uk/about/find-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Wardrobe Leeds UK",
@@ -33265,10 +33359,20 @@
       "capacitySource": "https://www.thewardrobe.co.uk/space/the-venue/",
       "capacityNote": "Operator hire sheet explicitly gives 450 standing for The Venue, with private entrance, house PA, lighting and technical staff. Its separate about page advertises 500 without a layout; retain the comparable 450 standing figure.",
       "nationalBandResearch": {
-        "status": "operator-standing-rechecked",
-        "url": "https://www.thewardrobe.co.uk/space/the-venue/",
-        "note": "Operator hire sheet explicitly gives 450 standing for The Venue, with private entrance, house PA, lighting and technical staff. Its separate about page advertises 500 without a layout; retain the comparable 450 standing figure.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.thewardrobe.co.uk/about/contact/",
+        "note": "Operator now checked for a distinct artist/music route at bar@thewardrobe.co.uk, separate from reservations and venue hire. The downstairs live room is 450 standing with house PA and technical support; visitor page publishes a drop-off point at the entrance (not necessarily production load-in). No support availability inferred.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thewardrobe.co.uk/space/the-venue/",
+          "https://www.thewardrobe.co.uk/about/find-us/"
+        ],
+        "previousResearch": {
+          "status": "operator-standing-rechecked",
+          "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+          "note": "Operator hire sheet explicitly gives 450 standing for The Venue, with private entrance, house PA, lighting and technical staff. Its separate about page advertises 500 without a layout; retain the comparable 450 standing figure.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -33276,23 +33380,32 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://www.thewardrobe.co.uk/space/the-venue/",
-          "kind": "private-hire",
-          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+          "url": "https://www.thewardrobe.co.uk/about/contact/",
+          "kind": "artist-enquiry",
+          "conditions": "Operator now checked for a distinct artist/music route at bar@thewardrobe.co.uk, separate from reservations and venue hire. The downstairs live room is 450 standing with house PA and technical support; visitor page publishes a drop-off point at the entrance (not necessarily production load-in). No support availability inferred."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.thewardrobe.co.uk/space/the-venue/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.thewardrobe.co.uk/about/contact/",
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-17",
+        "alternateSubmissionRoute": {
+          "url": "https://www.thewardrobe.co.uk/space/the-venue/",
+          "kind": "private-hire",
+          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+        }
       },
       "capacityStatus": "confirmed-standing",
       "capacityReview": {
@@ -33332,6 +33445,18 @@
           "url": "https://www.belgravemusichall.com/venue/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.belgravemusichall.com/info/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.belgravemusichall.com/bookings/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Belgrave Music Hall Leeds UK",
@@ -33367,10 +33492,44 @@
       "capacitySource": "https://www.belgravemusichall.com/venue/",
       "capacityNote": "Operator's performance/event space figure, not the whole multi-floor site or roof terrace.",
       "nationalBandResearch": {
-        "url": "https://www.belgravemusichall.com/venue/",
-        "status": "operator-capacity-context",
-        "note": "The operator gives 300 for the event space, distinct from the other floors and roof. It does not label the configuration in this source; do not upgrade to confirmed standing.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.belgravemusichall.com/info/",
+        "note": "Operator now checked for public venue-hire contact via Super Friendz (shira@superfriendz.com); hire is enquiry only. The 300 event-space figure is distinct from the roof/bar and not explicitly standing in the operator source.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.belgravemusichall.com/bookings/",
+          "https://www.belgravemusichall.com/venue/"
+        ],
+        "previousResearch": {
+          "url": "https://www.belgravemusichall.com/venue/",
+          "status": "operator-capacity-context",
+          "note": "The operator gives 300 for the event space, distinct from the other floors and roof. It does not label the configuration in this source; do not upgrade to confirmed standing.",
+          "checkedOn": "2026-12-14"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.belgravemusichall.com/info/",
+          "kind": "private-hire",
+          "conditions": "Operator now checked for public venue-hire contact via Super Friendz (shira@superfriendz.com); hire is enquiry only. The 300 event-space figure is distinct from the roof/bar and not explicitly standing in the operator source."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.belgravemusichall.com/info/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -33403,6 +33562,18 @@
           "url": "https://headrowhouse.com/private-hire/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://headrowhouse.com/about/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://leedsgigguide.com/venues/headrow-house",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Headrow House Leeds UK",
@@ -33436,13 +33607,23 @@
         }
       ],
       "capacity": 150,
-      "capacitySource": "https://headrowhouse.com/about/",
-      "capacityNote": "Operator's purpose-built live event space figure, not the beer hall, restaurant or roof terraces.",
+      "capacitySource": "https://leedsgigguide.com/venues/headrow-house",
+      "capacityNote": "Unconfirmed standing estimate: 150 for the live event space. Local gig guide identifies 150 standing/80 seated; operator confirms the room and 150 without specifying layout.",
       "nationalBandResearch": {
-        "status": "venue-operation",
-        "url": "https://headrowhouse.com/private-hire/",
-        "note": "Operator publishes private hire for a multi-floor venue. Do not extend the existing event-space capacity to the beer hall and roof terraces or treat private hire as an open artist application.",
-        "checkedOn": "2026-12-13"
+        "status": "provisional-standing",
+        "url": "https://headrowhouse.com/about/",
+        "note": "Operator describes a purpose-built 150-person live event space, distinct from bars and terraces. Leeds Gig Guide explicitly reports 150 standing/80 seated; record only as an unconfirmed standing estimate since operator text does not label layout and private hire covers other rooms.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://leedsgigguide.com/venues/headrow-house",
+          "https://headrowhouse.com/private-hire/"
+        ],
+        "previousResearch": {
+          "status": "venue-operation",
+          "url": "https://headrowhouse.com/private-hire/",
+          "note": "Operator publishes private hire for a multi-floor venue. Do not extend the existing event-space capacity to the beer hall and roof terraces or treat private hire as an open artist application.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -33467,7 +33648,18 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "url": "https://leedsgigguide.com/venues/headrow-house",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Operator describes a purpose-built 150-person live event space, distinct from bars and terraces. Leeds Gig Guide explicitly reports 150 standing/80 seated; record only as an unconfirmed standing estimate since operator text does not label layout and private hire covers other rooms.",
+        "priorCapacity": 150,
+        "priorStatus": null,
+        "priorSource": "https://headrowhouse.com/about/",
+        "priorNote": "Operator's purpose-built live event space figure, not the beer hall, restaurant or roof terraces."
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "leeds-oporto",
@@ -33499,6 +33691,12 @@
           "url": "https://www.oportobar.co.uk/history/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oportobar.co.uk/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Oporto Leeds UK",
@@ -33533,10 +33731,43 @@
       "capacitySource": "https://www.oportobar.co.uk/history/",
       "capacityNote": "Operator's Call Lane live-room figure. Stage dimensions and full-band setup not verified.",
       "nationalBandResearch": {
-        "url": "https://www.oportobar.co.uk/history/",
-        "status": "operator-promoter-link",
-        "note": "Oporto names Dead Young Records and collaborators as regular gig curators. It has a stage and PA, with private hire distinct from programmed gigs. No open application or new standing cap on this page.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.oportobar.co.uk/contact/",
+        "note": "Operator distinguishes adjoining room hire from the main bar; private booking is by arrangement, not a published band-submission invitation. Its history names Dead Young Records and collaborators as weekly gig curators; no exclusive booking policy inferred. 120 remains a layout-unspecified live-space reference.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.oportobar.co.uk/history/"
+        ],
+        "previousResearch": {
+          "url": "https://www.oportobar.co.uk/history/",
+          "status": "operator-promoter-link",
+          "note": "Oporto names Dead Young Records and collaborators as regular gig curators. It has a stage and PA, with private hire distinct from programmed gigs. No open application or new standing cap on this page.",
+          "checkedOn": "2026-12-14"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.oportobar.co.uk/contact/",
+          "kind": "private-hire",
+          "conditions": "Operator distinguishes adjoining room hire from the main bar; private booking is by arrangement, not a published band-submission invitation. Its history names Dead Young Records and collaborators as weekly gig curators; no exclusive booking policy inferred. 120 remains a layout-unspecified live-space reference."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.oportobar.co.uk/contact/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -33593,6 +33824,12 @@
           "url": "https://wharfchambers.org/bookings/promoters-guide/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wharfchambers.org/membership/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wharf Chambers Leeds UK",
@@ -33655,10 +33892,19 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://wharfchambers.org/bookings/promoters-guide/",
-        "status": "operator-diy-proposal",
-        "note": "Wharf encourages first-time DIY organisers to propose shows. It is a self-promoted event route, not support placement; event attendance is for members and their guests.",
-        "checkedOn": "2026-12-14"
+        "status": "room-or-programme-source-check",
+        "url": "https://wharfchambers.org/bookings/",
+        "note": "Public booking page distinguishes the event room (around 180 standing, 40 seated) from the main bar, which is not available for private hire. Public membership page says event attendees must be members or guests of members. DIY event hire guidance only; do not infer direct support placement.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://wharfchambers.org/membership/"
+        ],
+        "previousResearch": {
+          "url": "https://wharfchambers.org/bookings/promoters-guide/",
+          "status": "operator-diy-proposal",
+          "note": "Wharf encourages first-time DIY organisers to propose shows. It is a self-promoted event route, not support placement; event attendance is for members and their guests.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -33926,10 +34172,19 @@
         }
       ],
       "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
         "url": "https://nightrain.co.uk/the-venue/",
-        "status": "operator-programming",
-        "note": "Operator positions this room for rock and alternative live music and publishes a dedicated bookings contact on the homepage. No new standing-room confirmation established by the venue page.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator names Keith for bookings and publishes step-free single-level access and a rear RADAR-key accessible WC. Existing 500 standing remains provisional: operator 500 capacity does not explicitly identify its standing layout, and other hire numbers are not directly comparable.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://nightrain.co.uk/contact/"
+        ],
+        "previousResearch": {
+          "url": "https://nightrain.co.uk/the-venue/",
+          "status": "operator-programming",
+          "note": "Operator positions this room for rock and alternative live music and publishes a dedicated bookings contact on the homepage. No new standing-room confirmation established by the venue page.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34448,6 +34703,24 @@
           "url": "https://www.parishpub.co.uk/event-details/the-skids-theatre-of-hate",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.parishpub.co.uk/post/gigs-in-huddersfield-december-2026-live-music-at-parish",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.parishpub.co.uk/event-details/adelaide-taylor-the-mess",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.parishpub.co.uk/old-access",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Parish Huddersfield UK",
@@ -34508,10 +34781,20 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://www.parishpub.co.uk/event-details/the-skids-theatre-of-hate",
-        "status": "operator-original-band-event",
-        "note": "The Skids and Theatre of Hate listing identifies The Old Courthouse, 18 Queen Street. Useful punk programming and location evidence; keep Amped separate and don't infer a standing figure or an open support offer.",
-        "checkedOn": "2026-12-14"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.parishpub.co.uk/post/gigs-in-huddersfield-december-2026-live-music-at-parish",
+        "note": "December venue operator calendar covers multiple distinct rooms. Its 17 Dec Adelaide Taylor & The Mess listing is at AMPED, Zetland Street, not the Parish Old Courthouse; do not use that original-band bill for the Parish room. Venue access page explicitly covers Old Courthouse.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.parishpub.co.uk/event-details/adelaide-taylor-the-mess",
+          "https://www.parishpub.co.uk/old-access"
+        ],
+        "previousResearch": {
+          "url": "https://www.parishpub.co.uk/event-details/the-skids-theatre-of-hate",
+          "status": "operator-original-band-event",
+          "note": "The Skids and Theatre of Hate listing identifies The Old Courthouse, 18 Queen Street. Useful punk programming and location evidence; keep Amped separate and don't infer a standing figure or an open support offer.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34577,6 +34860,18 @@
           "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=14",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegraystonunity.co.uk/access-statement-social-story/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grayston Unity Halifax UK",
@@ -34604,10 +34899,20 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-standing",
-        "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
-        "note": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=14",
+        "note": "Operator Horton Street pack provides 4 m × 2.6 m stage floor space and 25 cm rise. Earlier March 2023 venue pack predates the move; don't use its access layout. Current 110 music room distinct from 14 snug; check current technical/access requirements before booking.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://thegraystonunity.co.uk/",
+          "https://thegraystonunity.co.uk/access-statement-social-story/"
+        ],
+        "previousResearch": {
+          "status": "operator-standing",
+          "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
+          "note": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34720,6 +35025,24 @@
           "url": "https://www.punx.co.uk/venues/golden-lion-todmorden/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.goldenliontodmorden.com/what-s-on",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.goldenliontodmorden.com/about",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whirligig.live/venue/todmorden/the-golden-lion/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Golden Lion Todmorden UK",
@@ -34727,7 +35050,17 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Golden%20Lion%20Todmorden%20UK%20live%20music%20upcoming%20events",
       "county": "West Yorkshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.goldenliontodmorden.com/what-s-on",
+        "note": "Operator calendar separates Live from Club/DJ. December Anomalys listing is a show lead, not a published artist intake or invitation. Operator has not labelled the live-room standing size; do not promote secondary estimate as confirmed.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.goldenliontodmorden.com/about",
+          "https://whirligig.live/venue/todmorden/the-golden-lion/"
+        ]
+      }
     },
     {
       "id": "york-the-fulford-arms",
@@ -34783,6 +35116,18 @@
           "url": "https://www.thefulfordarms.com/contact/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-fulford-arms",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://workspaces.yorkcreatives.com/?venue-marker=the-fulford-arms",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fulford Arms York UK",
@@ -34846,10 +35191,21 @@
       "capacityNote": "Operator gives 150 capacity and says the majority of shows are standing room only; use the published venue number for its typical standing setup.",
       "capacityStatus": "confirmed-standing",
       "nationalBandResearch": {
-        "status": "direct-artist-enquiry",
+        "status": "room-or-programme-source-check",
         "url": "https://www.thefulfordarms.com/contact/",
-        "note": "Venue publishes a contact route and its own listing invites interested bands to submit a short pitch. Retain 150 standing for the mapped room, separate from the smaller seated layout.",
-        "checkedOn": "2026-12-13"
+        "note": "Current contact page provides role-specific band bookings at steph@thefulfordarms.com. Venue-supplied Fair Play profile separately invites self-promoted hire and artist pitches. About confirms the 150-capacity space mainly hosts standing gigs; local arts workspace records 150 standing/60 seated.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-fulford-arms",
+          "https://www.thefulfordarms.com/about/",
+          "https://workspaces.yorkcreatives.com/?venue-marker=the-fulford-arms"
+        ],
+        "previousResearch": {
+          "status": "direct-artist-enquiry",
+          "url": "https://www.thefulfordarms.com/contact/",
+          "note": "Venue publishes a contact route and its own listing invites interested bands to submit a short pitch. Retain 150 standing for the mapped room, separate from the smaller seated layout.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34998,12 +35354,45 @@
       "capacitySource": "https://gigxchange.app/gigs/venues/york/the-crescent",
       "capacityNote": "Unconfirmed standing estimate: 300 for the concert room. Operator confirms 300 total and normally standing concerts, but offers other layouts; no explicit numeric standing allocation found on operator pages.",
       "nationalBandResearch": {
-        "status": "unconfirmed-standing-estimate",
-        "url": "https://gigxchange.app/gigs/venues/york/the-crescent",
-        "note": "Unconfirmed standing estimate: 300 for the concert room. Operator confirms 300 total and normally standing concerts, but offers other layouts; no explicit numeric standing allocation found on operator pages.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://thecrescentyork.com/about/",
+        "note": "Venue gives 300 for concert room and identifies standing, seated and cabaret layouts alongside a distinct front bar. Accessibility page says concerts are normally standing but does not attach a numeric limit to that configuration. Keep 300 explicitly provisional for standing and ask commercial hire enquiries through the official route.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://thecrescentyork.com/about/accessibility/"
+        ],
+        "previousResearch": {
+          "status": "unconfirmed-standing-estimate",
+          "url": "https://gigxchange.app/gigs/venues/york/the-crescent",
+          "note": "Unconfirmed standing estimate: 300 for the concert room. Operator confirms 300 total and normally standing concerts, but offers other layouts; no explicit numeric standing allocation found on operator pages.",
+          "checkedOn": "2026-12-15"
+        }
       },
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://thecrescentyork.com/about/",
+          "kind": "promoter-hire",
+          "conditions": "Venue gives 300 for concert room and identifies standing, seated and cabaret layouts alongside a distinct front bar. Accessibility page says concerts are normally standing but does not attach a numeric limit to that configuration. Keep 300 explicitly provisional for standing and ask commercial hire enquiries through the official route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thecrescentyork.com/about/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "york-the-york-vaults",
@@ -35112,6 +35501,12 @@
           "url": "https://www.bluesbar.co.uk/food-and-bookings/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://yorkshiretapas.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Blues Bar Harrogate UK",
@@ -35121,10 +35516,19 @@
       "county": "North Yorkshire",
       "nation": "England",
       "nationalBandResearch": {
-        "status": "alias-check-and-original-programming",
+        "status": "room-or-programme-source-check",
         "url": "https://www.bluesbar.co.uk/",
-        "note": "Operator presents original blues-rock and local bands; Yorkshire Tapas is at the same Blues Bar address. Count the live bar once and leave records intact until pin/ID reconciliation.",
-        "checkedOn": "2026-12-15"
+        "note": "Operator live calendar lists blues bands; Yorkshire Tapas operator confirms it trades at the same 4 Montpellier address. Do not treat restaurant as an independent room lead without separate programme evidence. Stage, standing allocation and direct submissions remain unconfirmed.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://yorkshiretapas.co.uk/"
+        ],
+        "previousResearch": {
+          "status": "alias-check-and-original-programming",
+          "url": "https://www.bluesbar.co.uk/",
+          "note": "Operator presents original blues-rock and local bands; Yorkshire Tapas is at the same Blues Bar address. Count the live bar once and leave records intact until pin/ID reconciliation.",
+          "checkedOn": "2026-12-15"
+        }
       }
     },
     {
@@ -35263,6 +35667,12 @@
           "url": "https://gigvault.app/artists/random-hand",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theadelphi.com/events/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The New Adelphi Club Hull UK",
@@ -35311,10 +35721,19 @@
       "capacitySource": "https://www.theadelphi.com/book-a-gig/",
       "capacityNote": "Operator booking page lists 200 capacity. Confirm event allocation and stage fit separately.",
       "nationalBandResearch": {
-        "status": "operator-originals-only",
+        "status": "room-or-programme-source-check",
         "url": "https://www.theadelphi.com/book-a-gig/",
-        "note": "Operator explicitly champions originals and does not book cover bands; it publishes a booking route and works with local promoters. The 200 figure is labelled capacity but not explicitly standing.",
-        "checkedOn": "2026-12-15"
+        "note": "Venue booking page gives outline PA and desk (2.5k/16:2) and stage measurements as printed, with dimension order not independently labelled. Entry and exit are step-free, but no accessible toilet on site; the venue asks for advance access enquiries. Capacity 200 is not layout-labelled; retain separate originals-only policy.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.theadelphi.com/events/"
+        ],
+        "previousResearch": {
+          "status": "operator-originals-only",
+          "url": "https://www.theadelphi.com/book-a-gig/",
+          "note": "Operator explicitly champions originals and does not book cover bands; it publishes a booking route and works with local promoters. The 200 figure is labelled capacity but not explicitly standing.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "both",
@@ -35371,6 +35790,12 @@
           "url": "https://www.giveitsomewelly.com/contact/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.giveitsomewelly.com/about/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Welly Hull UK",
@@ -35398,10 +35823,20 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-two-room-booking",
-        "url": "https://www.tko-live.com/venues/the-welly/",
-        "note": "Venue's named diary partner lists Welly 1 at 600 and Welly 2 at 350, without stating equivalent standing layouts. Do not combine or substitute a conflicting venue-wide listing.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.giveitsomewelly.com/contact/",
+        "note": "Use operator’s dedicated diary and gigs route, ciaran@tko-live.com; older About copy shows another contact. TKO lists Welly 1 at 600 and Welly 2 at 350, without labelling comparable standing configurations. Do not add rooms or sum figures.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.giveitsomewelly.com/about/",
+          "https://www.tko-live.com/venues/the-welly/"
+        ],
+        "previousResearch": {
+          "status": "operator-two-room-booking",
+          "url": "https://www.tko-live.com/venues/the-welly/",
+          "note": "Venue's named diary partner lists Welly 1 at 600 and Welly 2 at 350, without stating equivalent standing layouts. Do not combine or substitute a conflicting venue-wide listing.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -35525,10 +35960,19 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-open-showcase-application",
-        "url": "https://www.polarbearmusicclub.co.uk/sesh",
-        "note": "Polar Bear links an application for its free Tuesday showcase. It describes regional, national and international emerging acts across genres; applications are not a confirmed booking or a weekend offer.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.polarbearmusicclub.co.uk/promoters",
+        "note": "Venue promoter sheet explicitly names Daniel Mawer for diary/promoter bookings and provides speaker, monitor and mic kit information; house crew availability is specified. 200 is stated as venue capacity but not explicitly standing; retain conditional Tuesday Sesh applications separately.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.polarbearmusicclub.co.uk/sesh"
+        ],
+        "previousResearch": {
+          "status": "operator-open-showcase-application",
+          "url": "https://www.polarbearmusicclub.co.uk/sesh",
+          "note": "Polar Bear links an application for its free Tuesday showcase. It describes regional, national and international emerging acts across genres; applications are not a confirmed booking or a weekend offer.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "both",
@@ -35663,10 +36107,19 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-promoter-hire-and-production",
-        "url": "https://socialhumberstreet.co.uk/venue-hire/",
-        "note": "Venue publishes a public-event promoter enquiry and a production pack, with house PA, stage, lighting and engineer. This is a hire enquiry rather than an offer of a support slot.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "url": "https://socialhumberstreet.co.uk/about/",
+        "note": "Venue About explicitly confirms 300 standing in the main event space, with stage, PA, lighting and projection. The event-hire page includes live shows; its private-party email is not a separate support intake. Keep 300 standing tied to this room, not the wider site.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://socialhumberstreet.co.uk/venue-hire/"
+        ],
+        "previousResearch": {
+          "status": "operator-promoter-hire-and-production",
+          "url": "https://socialhumberstreet.co.uk/venue-hire/",
+          "note": "Venue publishes a public-event promoter enquiry and a production pack, with house PA, stage, lighting and engineer. This is a hire enquiry rather than an offer of a support slot.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -39888,6 +40341,12 @@
           "url": "https://www.thestudiohartlepool.co.uk/venue-hire",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thestudiohartlepool.co.uk/contact",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Studio Hartlepool UK",
@@ -39935,6 +40394,16 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.thestudiohartlepool.co.uk/venue-hire",
+        "note": "Operator hire sheet: 6 m wide × 5 m deep stage (2.4 m labelled height), Behringer X32 and four monitor feeds. Public performance room is confirmed 200 standing with disabled access/toilets on About. Independent artist-promoters can enquire about self-promoted hire or split terms; not support placement.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.thestudiohartlepool.co.uk/about",
+          "https://www.thestudiohartlepool.co.uk/contact"
+        ]
       }
     },
     {
@@ -40525,6 +40994,18 @@
           "url": "https://www.thinktankncl.co.uk/hire-us/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tko-live.com/venues/think-tank/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yourfutureisdigital.com/events/think-tank/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Think Tank Underground Newcastle upon Tyne UK",
@@ -40553,6 +41034,15 @@
         "url": "https://www.thinktankncl.co.uk/hire-us/",
         "note": "Operator’s 250 figure is for Think Tank?; no current standing figure verified for the separately named Underground room.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.tko-live.com/venues/think-tank/",
+        "note": "Promoter confirms a 250-standing Think Tank? live room with corner stage and d&b sound; operator lists bookings on a dedicated Think Tank page. Neither source establishes that the separately indexed Underground label denotes the same physical room. Leave this stable record distinct and capacity blank pending primary room identity.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.yourfutureisdigital.com/events/think-tank/"
+        ]
       }
     },
     {
@@ -52620,6 +53110,18 @@
           "url": "https://www.bridspa.com/venue/conferences/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bridspa.com/venue/accessibility/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bridspa.com/venue/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bridlington Spa Centre Bridlington UK",
@@ -52652,10 +53154,20 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-confirmed-standing",
+        "status": "room-or-programme-source-check",
         "url": "https://www.bridspa.com/venue/conferences/",
-        "note": "Operator confirms 3,500 standing for the Royal Hall ballroom. The separate Spa Theatre holds 675 seated; do not treat this as a combined capacity.",
-        "checkedOn": "2026-12-15"
+        "note": "Operator confirms 3,500 standing specifically for the Royal Hall and 675 seats for the separate Spa Theatre. Its accessibility page also uses 3,800 for venue crowding guidance without matching to the primary room/configuration; don't replace 3,500. Venue contact includes separate seating plans.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.bridspa.com/venue/accessibility/",
+          "https://www.bridspa.com/venue/contact/"
+        ],
+        "previousResearch": {
+          "status": "operator-confirmed-standing",
+          "url": "https://www.bridspa.com/venue/conferences/",
+          "note": "Operator confirms 3,500 standing for the Royal Hall ballroom. The separate Spa Theatre holds 675 seated; do not treat this as a combined capacity.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "capacity": 3500,
       "capacityStatus": "confirmed-standing",
@@ -80377,6 +80889,18 @@
           "url": "https://www.scarboroughspa.co.uk/whats-on/back-to-the-seaside",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.scarboroughspa.co.uk/venue-hire",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845?tt_scene=anchor_view",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Scarborough Spa Scarborough UK",
@@ -80401,10 +80925,20 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "primary-ticketing-standing-layout",
-        "url": "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845",
-        "note": "Primary ticketing venue page separates a 2,000 standing Grand Hall from its seated layout and separate Spa Theatre. Operator bills Back to The Seaside with Bar Stool Preachers in the Grand Hall; operator numeric standing layout not independently confirmed.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.scarboroughspa.co.uk/venue-hire",
+        "note": "Venue operator distinguishes Grand Hall, Spa Theatre, Ocean Room, and Sun Court. Authorised ticketing shows a confirmed Scarborough Punk Festival day in April 2027 for Grand Hall; programme evidence only, no general policy or new standing confirmation.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845?tt_scene=anchor_view",
+          "https://www.scarboroughspa.co.uk/"
+        ],
+        "previousResearch": {
+          "status": "primary-ticketing-standing-layout",
+          "url": "https://www.ticketmaster.co.uk/scarborough-spa-grand-hall-tickets-scarborough/venue/452845",
+          "note": "Primary ticketing venue page separates a 2,000 standing Grand Hall from its seated layout and separate Spa Theatre. Operator bills Back to The Seaside with Bar Stool Preachers in the Grand Hall; operator numeric standing layout not independently confirmed.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "capacity": 2000,
       "capacityStatus": "unconfirmed-standing-estimate",
@@ -80484,6 +81018,18 @@
           "url": "https://selbytowncouncil.gov.uk/your-venue/room-booking/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://selbytowncouncil.gov.uk/updates/hiring-the-town-hall/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.selbytownhall.co.uk/about-the-venue/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Selby Town Hall Selby UK",
@@ -80504,11 +81050,35 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-seated-room-differentiation",
-        "url": "https://selbytowncouncil.gov.uk/your-venue/room-booking/",
-        "note": "Council room booking specifies 140 seated in the Main Hall with stage and tiered seats. Earlier 180 overall hiring guidance is not standing-only.",
-        "checkedOn": "2026-12-15"
-      }
+        "status": "provisional-standing",
+        "url": "https://selbytowncouncil.gov.uk/updates/hiring-the-town-hall/",
+        "note": "Council hire guidance explicitly distinguishes 180 standing-only and 140 seated theatre style, with adaptable staging and sound/lighting. Current room booking and fan venue pages confirm 140 seated but don't restate standing. Treat the older council's 180 standing as provisional pending current confirmation.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://selbytowncouncil.gov.uk/your-venue/room-booking/",
+          "https://www.selbytownhall.co.uk/about-the-venue/"
+        ],
+        "previousResearch": {
+          "status": "operator-seated-room-differentiation",
+          "url": "https://selbytowncouncil.gov.uk/your-venue/room-booking/",
+          "note": "Council room booking specifies 140 seated in the Main Hall with stage and tiered seats. Earlier 180 overall hiring guidance is not standing-only.",
+          "checkedOn": "2026-12-15"
+        }
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "url": "https://selbytowncouncil.gov.uk/updates/hiring-the-town-hall/",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Council hire guidance explicitly distinguishes 180 standing-only and 140 seated theatre style, with adaptable staging and sound/lighting. Current room booking and fan venue pages confirm 140 seated but don't restate standing. Treat the older council's 180 standing as provisional pending current confirmation.",
+        "priorCapacity": null,
+        "priorStatus": null,
+        "priorSource": null,
+        "priorNote": null
+      },
+      "capacity": 180,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://selbytowncouncil.gov.uk/updates/hiring-the-town-hall/",
+      "capacityNote": "Unconfirmed standing estimate: 180 for the Main Hall based on older council hire guidance. Current venue pages restate 140 seated, not the current standing inventory."
     },
     {
       "id": "sheffield-alder-bar-sheff",
@@ -87390,6 +87960,18 @@
           "url": "https://ncem.co.uk/concerts/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ncem.co.uk/wp-content/uploads/2026/08/NCEM-Hire-Pack-Concerts-Performances-1.pdf",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://workspaces.yorkcreatives.com/?venue-marker=national-centre-for-early-music",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "National Centre For Early Music York UK",
@@ -87411,10 +87993,19 @@
       "capacitySource": "https://ncem.co.uk/wp-content/uploads/2026/08/NCEM-Hire-Pack-Concerts-Performances-1.pdf",
       "capacityNote": "Operator hire pack caps amplified audiences at 172. The 200-person licence includes staff and performers. Flexible staging up to 6 m × 4 m; house PA is for background sound and announcements, with separate amplified PA hire available.",
       "nationalBandResearch": {
-        "status": "operator-concert-hire",
-        "url": "https://ncem.co.uk/concerts/",
-        "note": "Operator provides a public-performance hire route. Early music and compatible programming do not establish a pop-punk fit; retain the existing 172 as a layout-unspecified reference unless better evidence surfaces.",
-        "checkedOn": "2026-12-15"
+        "status": "room-or-programme-source-check",
+        "url": "https://ncem.co.uk/wp-content/uploads/2026/08/NCEM-Hire-Pack-Concerts-Performances-1.pdf",
+        "note": "Operator hire pack limits amplified audience to 172; local arts workspace reports 180 for generic configurations. Do not substitute that for the amplified event limit or present 172 as standing. House background PA is not automatically suitable for band size; operator offers separate amplified hire.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://workspaces.yorkcreatives.com/?venue-marker=national-centre-for-early-music"
+        ],
+        "previousResearch": {
+          "status": "operator-concert-hire",
+          "url": "https://ncem.co.uk/concerts/",
+          "note": "Operator provides a public-performance hire route. Early music and compatible programming do not establish a pop-punk fit; retain the existing 172 as a layout-unspecified reference unless better evidence surfaces.",
+          "checkedOn": "2026-12-15"
+        }
       }
     },
     {
@@ -92324,12 +92915,21 @@
       },
       "capacity": 300,
       "capacitySource": "https://gigxchange.app/gigs/venues/hull/orileys-live-music-venue",
-      "capacityNote": "Third-party approximate capacity.",
+      "capacityNote": "Unconfirmed standing estimate: 300 for the large rear room. Operator states 300–400 without specifying the layout.",
       "nationalBandResearch": {
-        "status": "operator-alternative-booking",
+        "status": "provisional-standing",
         "url": "https://www.orileyshull.uk/",
-        "note": "Venue describes alternative live music and accepts booking enquiries via its published route. Its 300–400 range does not specify standing or sellable allocations; retain existing 300 as a legacy reference only.",
-        "checkedOn": "2026-12-15"
+        "note": "Operator public site describes flexible production and accessible stage layout but gives a 300–400 range without configuration. Specific listing identifies up to 300 standing for large rear room; retain 300 as an explicitly provisional room figure, not a site-wide licensed maximum.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/hull/orileys-live-music-venue"
+        ],
+        "previousResearch": {
+          "status": "operator-alternative-booking",
+          "url": "https://www.orileyshull.uk/",
+          "note": "Venue describes alternative live music and accepts booking enquiries via its published route. Its 300–400 range does not specify standing or sellable allocations; retain existing 300 as a legacy reference only.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -92354,7 +92954,18 @@
           "checkedOn": "2026-12-15"
         },
         "checkedOn": "2026-12-15"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "url": "https://gigxchange.app/gigs/venues/hull/orileys-live-music-venue",
+        "status": "unconfirmed-standing-estimate",
+        "note": "Operator public site describes flexible production and accessible stage layout but gives a 300–400 range without configuration. Specific listing identifies up to 300 standing for large rear room; retain 300 as an explicitly provisional room figure, not a site-wide licensed maximum.",
+        "priorCapacity": 300,
+        "priorStatus": null,
+        "priorSource": "https://gigxchange.app/gigs/venues/hull/orileys-live-music-venue",
+        "priorNote": "Third-party approximate capacity."
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "wellingborough-the-castle-theatre",
@@ -97070,6 +97681,24 @@
           "url": "https://www.venuescanner.com/gb/venues/newcastle/book/digital/main-room",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yourfutureisdigital.com/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yourfutureisdigital.com/events/think-tank/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tko-live.com/venues/think-tank/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Digital Newcastle upon Tyne UK",
@@ -97112,6 +97741,40 @@
         "checkedOn": "2026-12-14",
         "status": "unconfirmed-standing-estimate",
         "note": "Unconfirmed standing estimate: hire listing quotes 1,200 for the main room. The separately quoted 2,100 is spread across four rooms. Confirm current saleable allocation and access with the operator."
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.yourfutureisdigital.com/contact/",
+        "note": "Operator provides a Digital venue-hire route. Separate Think Tank event page and TKO identify a nearby/associated compact live room. Do not use its 250 for the entire Digital club; existing older provisional club-capacity evidence is not replaced by the hire page.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://www.yourfutureisdigital.com/events/think-tank/",
+          "https://www.tko-live.com/venues/think-tank/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.yourfutureisdigital.com/contact/",
+          "kind": "private-hire",
+          "conditions": "Operator provides a Digital venue-hire route. Separate Think Tank event page and TKO identify a nearby/associated compact live room. Do not use its 250 for the entire Digital club; existing older provisional club-capacity evidence is not replaced by the hire page."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.yourfutureisdigital.com/contact/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -100188,6 +100851,24 @@
           "url": "https://oldwoollen.co.uk/hire",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldwoollen.co.uk/weddings",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldwoollen.co.uk/about",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldwoollen.co.uk/access",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Old Woollen Leeds UK",
@@ -100206,10 +100887,20 @@
       "capacitySource": "https://oldwoollen.co.uk/about",
       "capacityNote": "Operator's venue figure at Sunny Bank Mills, Farsley. Do not generalise to other spaces within the mills.",
       "nationalBandResearch": {
-        "url": "https://oldwoollen.co.uk/hire",
-        "status": "operator-hire",
-        "note": "Farsley operator offers a technically equipped space for cultural hire. Its About page gives 500 overall, not an explicit standing allocation on the hire page.",
-        "checkedOn": "2026-12-14"
+        "status": "room-or-programme-source-check",
+        "url": "https://oldwoollen.co.uk/weddings",
+        "note": "Operator explicitly publishes up to 500 standing or 225 seated for its wedding layout. Same venue About describes 500 overall for music, comedy and theatre; operator Access distinguishes standing and seated gig arrangements. Use 500 standing only as a documented hire configuration, not guaranteed standing inventory for a gig.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://oldwoollen.co.uk/about",
+          "https://oldwoollen.co.uk/access"
+        ],
+        "previousResearch": {
+          "url": "https://oldwoollen.co.uk/hire",
+          "status": "operator-hire",
+          "note": "Farsley operator offers a technically equipped space for cultural hire. Its About page gives 500 overall, not an explicit standing allocation on the hire page.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -100250,6 +100941,18 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://pocklingtonartscentre.co.uk/faq/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://pocklingtonartscentre.co.uk/accessibility/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pocklington Arts Centre Pocklington UK",
@@ -100263,7 +100966,16 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://pocklingtonartscentre.co.uk/faq/",
+        "note": "Venue FAQ confirms performance requests are considered, but it does not respond to every enquiry. Auditorium, Studio, Bar and Oak Room are individually available for private hire; access route varies by room. No standing room capacity or original pop-punk booking policy established.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://pocklingtonartscentre.co.uk/accessibility/"
+        ]
+      }
     },
     {
       "id": "margate-rosslyn-court",
@@ -101166,6 +101878,12 @@
           "url": "https://www.carolineclub.co.uk/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theliveroom.info/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Live Room Shipley UK",
@@ -101178,9 +101896,25 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 300,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU published capacity; layout may vary."
+      "nationalBandResearch": {
+        "status": "operator-layout-specific-no-full-standing",
+        "url": "https://theliveroom.info/about/",
+        "note": "Promoter/operator for Live Room at Caroline Social Club explicitly gives 180 all-seated or 250 part-standing. This does not establish full-standing or support the older generic 300 as current. Preserve legacy reference in capacity review, leave full-standing numeric capacity blank.",
+        "checkedOn": "2026-12-17",
+        "additionalSources": [
+          "https://theliveroom.info/contact/"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-17",
+        "url": "https://theliveroom.info/about/",
+        "status": "reviewed-no-standing-figure",
+        "note": "Promoter/operator for Live Room at Caroline Social Club explicitly gives 180 all-seated or 250 part-standing. This does not establish full-standing or support the older generic 300 as current. Preserve legacy reference in capacity review, leave full-standing numeric capacity blank.",
+        "priorCapacity": 300,
+        "priorStatus": null,
+        "priorSource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
+        "priorNote": "MU published capacity; layout may vary."
+      }
     },
     {
       "id": "cardiff-the-canopi",
