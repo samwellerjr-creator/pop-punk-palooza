@@ -1,5 +1,5 @@
 {
-  "version": 78,
+  "version": 79,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -25909,6 +25909,18 @@
           "url": "https://norwichartscentre.co.uk/about/supported-by-nac/support-for-artists/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norwichartscentre.co.uk/about/technical-venue-info/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norwichartscentre.co.uk/wp-content/uploads/2023/03/Venue-FAQs-2022-updated-10.03.23-64104fbd72bcf.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Norwich Arts Centre Norwich UK",
@@ -25972,10 +25984,34 @@
       "capacityNote": "Operator’s advancing pack lists 300 standing for music. The mixed layout of 120 seated and 90 standing is separate.",
       "capacityStatus": "confirmed-standing",
       "nationalBandResearch": {
-        "status": "operator-development",
-        "url": "https://norwichartscentre.co.uk/about/supported-by-nac/support-for-artists/",
-        "note": "Published artist-development information is a route to learn about support, not an offer of a gig. Technical page hit an access challenge; keep prior standing provenance.",
-        "checkedOn": "2026-12-13"
+        "url": "https://norwichartscentre.co.uk/about/technical-venue-info/",
+        "status": "operator-booking-route",
+        "note": "Technical page and advancing FAQ identify the head of music programming and 300 standing for music. The mixed seated/standing and café configurations are separate. Publication of a programming contact is not an open-call policy.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://norwichartscentre.co.uk/about/technical-venue-info/",
+          "conditions": "Music programming contact; unsolicited submission policy not published."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://norwichartscentre.co.uk/about/technical-venue-info/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -26007,15 +26043,27 @@
           "url": "https://epic-tv.com/events/liveevents",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://epic-tv.com/events/wp-content/uploads/sites/3/2023/08/Epic-Studios-Technical-Spec-Aug-23-2.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://epic-tv.com/broadcast/studios/studio-spaces",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Epic Studios Norwich UK",
       "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=Epic%20Studios%20Norwich%20UK%20live%20music%20upcoming%20events",
-      "capacity": 1000,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacity": 850,
+      "capacitySource": "https://epic-tv.com/events/wp-content/uploads/sites/3/2023/08/Epic-Studios-Technical-Spec-Aug-23-2.pdf#page=1",
+      "capacityNote": "Operator’s concert specification gives 850 sellable standing and 12 × 4.8 m standard stage with house Martin Audio PA. The operator’s 900 gross broadcast-studio figure and MU’s 1,000 are not interchangeable with ticket allocation.",
       "county": "Norfolk",
       "nation": "England",
       "promoterEvidence": [
@@ -26050,10 +26098,10 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://epic-tv.com/events/liveevents",
-        "note": "Studio advertises a live events hire enquiry. Existing and directory figures differ; no comparable standing layout was established in the source read.",
-        "checkedOn": "2026-12-13"
+        "url": "https://epic-tv.com/events/wp-content/uploads/sites/3/2023/08/Epic-Studios-Technical-Spec-Aug-23-2.pdf#page=1",
+        "status": "operator-booking-route",
+        "note": "Operator’s concert specification gives 850 sellable standing and 12 × 4.8 m standard stage with house Martin Audio PA. The operator’s 900 gross broadcast-studio figure and MU’s 1,000 are not interchangeable with ticket allocation.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -26064,21 +26112,22 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://epic-tv.com/events/liveevents",
           "kind": "private-hire",
-          "conditions": "Studio advertises a live events hire enquiry. Existing and directory figures differ; no comparable standing layout was established in the source read."
+          "url": "https://epic-tv.com/events/liveevents",
+          "conditions": "Live-event hire through the operator; not evidence of an open support-slot intake."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://epic-tv.com/events/liveevents",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-17"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "norwich-voodoo-daddy-s-showroom",
@@ -26110,6 +26159,24 @@
           "url": "https://www.voodoodaddysshowroom.co.uk/faqs/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.voodoodaddysshowroom.co.uk/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/voodoo-daddy-s-showroom",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/norwich/voodoo-daddys",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Voodoo Daddy's Showroom Norwich UK",
@@ -26150,14 +26217,39 @@
         }
       ],
       "capacity": 150,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
-      "capacityNote": "MU directory published capacity; room configuration may vary.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/norwich/voodoo-daddys",
+      "capacityNote": "Unconfirmed standing estimate. Current operator gives a Venue & Events contact and directs live-room hire there. Its MU profile describes broad genre booking, not automatic acceptance. Keep 150 provisional for the basement space; the official FAQ does not give a standing count. The similarly named row is a possible alias, not a second reviewed room.",
       "nationalBandResearch": {
-        "status": "operator-identity",
-        "url": "https://www.voodoodaddysshowroom.co.uk/faqs/",
-        "note": "Venue FAQ identifies Showroom operations. Leave separate Voodoo Daddy’s listing alone pending alias review; no standing figure or artist intake independently verified.",
-        "checkedOn": "2026-12-13"
-      }
+        "url": "https://www.voodoodaddysshowroom.co.uk/contact/",
+        "status": "operator-booking-route",
+        "note": "Current operator gives a Venue & Events contact and directs live-room hire there. Its MU profile describes broad genre booking, not automatic acceptance. Keep 150 provisional for the basement space; the official FAQ does not give a standing count. The similarly named row is a possible alias, not a second reviewed room.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.voodoodaddysshowroom.co.uk/contact/",
+          "conditions": "Use the published Venue & Events contact for live-room hire; unsolicited support applications are not confirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.voodoodaddysshowroom.co.uk/contact/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "king-s-lynn-the-rathskeller",
@@ -26165,13 +26257,32 @@
       "area": "King's Lynn",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.therathskeller.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://eastangliainsider.co.uk/norfolk/bars/kings-lynn/the-rathskeller",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Rathskeller King's Lynn UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Rathskeller%20King's%20Lynn%20UK%20live%20music%20upcoming%20events",
       "county": "Norfolk",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.therathskeller.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Venue advertises music and events and publishes a general address; no normal standing gig layout, application process or original-band bill established by these sources.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "cambridge-the-portland-arms",
@@ -54577,6 +54688,24 @@
           "kind": "venue",
           "url": "https://thebullcolchester.site/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitcolchester.com/listing/the-bull/217019101/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiclivecolchester.com/venues/the-bull-colchester",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Colchester/The-Bull-Colchester-2-4-Crouch-Street/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Bull Colchester UK",
@@ -54595,6 +54724,12 @@
         "lng": 0.895632,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.visitcolchester.com/listing/the-bull/217019101/",
+        "status": "room-or-programme-source-check",
+        "note": "Tourism listing and local live-music listings tie this record to Crouch Street. Programme evidence does not establish whether original bands can apply or normal full-band standing capacity.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -60656,6 +60791,18 @@
           "kind": "venue",
           "url": "https://stgeorgestheatre.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stgeorgestheatre.com/about/venue-hire/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stgeorgestheatre.com/about/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "St George's Theatre Great Yarmouth UK",
@@ -60674,6 +60821,36 @@
         "lng": 1.729396,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://stgeorgestheatre.com/about/venue-hire/",
+        "status": "operator-booking-route",
+        "note": "Official hire page lists the indoor theatre as licensed for entertainment and separately advertises the outdoor Plaza for concerts. Indoor gig standing capacity and in-house support intake remain unknown.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://stgeorgestheatre.com/about/venue-hire/",
+          "conditions": "Ask about indoor hire; the named Plaza concert setup is outdoors."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://stgeorgestheatre.com/about/venue-hire/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -62463,6 +62640,24 @@
           "kind": "venue",
           "url": "https://thethomaswolsey.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thethomaswolsey.co.uk/about-the-pub/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/thomas-wolsey-ipswich-183294",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thethomaswolsey.co.uk/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Thomas Wolsey Ipswich UK",
@@ -62479,6 +62674,12 @@
         "lng": 1.153283,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://thethomaswolsey.co.uk/about-the-pub/",
+        "status": "room-or-programme-source-check",
+        "note": "Pub and CAMRA corroborate premises and live music. General contact and evidence of a blues booking do not verify an original-pop-punk intake route or gig standing cap.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -62737,6 +62938,24 @@
           "kind": "venue",
           "url": "http://www.kingslynncornexchange.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://kingslynncornexchange.co.uk/about-us/promoters/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kingslynncornexchange.co.uk/technical",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://kingslynncornexchange.co.uk/about-us/facilities-for-hire/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Corn Exchange Kings Lynn King's Lynn UK",
@@ -62753,7 +62972,41 @@
         "lng": 0.393714,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://kingslynncornexchange.co.uk/about-us/promoters/",
+        "status": "operator-booking-route",
+        "note": "Operator’s promoter page specifies up to 1,200 standing when seats are cleared. The technical page gives a separate production contact.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://kingslynncornexchange.co.uk/about-us/facilities-for-hire/",
+          "conditions": "Venue Manager handles hire enquiries; support application policy not published."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://kingslynncornexchange.co.uk/about-us/facilities-for-hire/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      },
+      "capacity": 1200,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://kingslynncornexchange.co.uk/about-us/promoters/",
+      "capacityNote": "Operator’s promoter page specifies up to 1,200 standing when seats are cleared. The technical page gives a separate production contact."
     },
     {
       "id": "kinross-backstage-at-the-green-hotel",
@@ -74853,6 +75106,18 @@
           "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/gig-guide/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brickmakersnorwich.co.uk/home/b2/access-info-b2/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "B2 @ The Brickmakers Norwich UK",
@@ -74877,10 +75142,10 @@
       "capacitySource": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
       "capacityNote": "B2 explicitly offers weekday and weekend dates for originals; published 150 standing includes bands and staff, not 150 sellable tickets. The published model is room hire with the bands responsible for bringing an audience.",
       "nationalBandResearch": {
-        "status": "operator-standing",
         "url": "https://brickmakersnorwich.co.uk/home/b2/tech-specs-b2/",
-        "note": "B2 explicitly offers weekday and weekend dates for originals; published 150 standing includes bands and staff, not 150 sellable tickets. The published model is room hire with the bands responsible for bringing an audience.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "note": "Operator offers B2 for original bands and specifies 150 standing inclusive of band and staff; the separate B2 guide and access information distinguish it from the main pub stage. Keep existing hire route and gross count.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -74940,6 +75205,24 @@
           "url": "https://wegottickets.com/f/26667",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.deadwaxnorwich.pub/whats-on",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.deadwaxnorwich.pub/whats-on/punk-rock-stars-in-their-eyes",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norwichlanes.co.uk/food-and-drink/dead-wax-social/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Dead Wax Norwich Norwich UK",
@@ -74972,7 +75255,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-12"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.deadwaxnorwich.pub/whats-on",
+        "status": "room-or-programme-source-check",
+        "note": "Official programme confirms music events. Its Punk Rock Stars in Their Eyes listing is a covers-format event, not proof of original punk intake. Neither room standing capacity nor broad band submission policy confirmed.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "norwich-earlham-park",
@@ -74989,6 +75278,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://new.norwich.gov.uk/culture-and-events/bring-your-event-life-one-norwichs-parks-and-open-spaces",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.norwich.gov.uk/culture-and-events/guide-organising-outdoor-event-within-norwich-city-council-area",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Earlham Park Norwich UK",
@@ -75007,6 +75308,36 @@
         "lng": 1.234034,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://new.norwich.gov.uk/culture-and-events/bring-your-event-life-one-norwichs-parks-and-open-spaces",
+        "status": "operator-booking-route",
+        "note": "Council offers an outdoor events application route. Capacity and permissions are event-specific; no indoor room or band support contact inferred.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "event-organiser-enquiry",
+          "url": "https://new.norwich.gov.uk/culture-and-events/bring-your-event-life-one-norwichs-parks-and-open-spaces",
+          "conditions": "Contact the council’s culture and events team for an outdoor event; not a route to an individual festival bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://new.norwich.gov.uk/culture-and-events/bring-your-event-life-one-norwichs-parks-and-open-spaces",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75029,6 +75360,24 @@
           "kind": "venue",
           "url": "https://www.gonzostearoom.com",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gonzostearoom.com/private-parties",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gonzostearoom.squarespace.com/visit",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.norwichgigs.com/venues/gonzos-two-room/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Gonzo's Tea Room Norwich UK",
@@ -75047,6 +75396,12 @@
         "lng": 1.296926,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.gonzostearoom.com/private-parties",
+        "status": "room-or-programme-source-check",
+        "note": "Operator publishes private-party hire and treats Tea Room reservations separately from the Voodoo venue. Do not infer that Tea Room, Two Room and Voodoo share a room capacity or original-band intake.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75069,6 +75424,24 @@
           "kind": "venue",
           "url": "https://lpsnorwich.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/lastpubstanding",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/last-pub-standing-norwich-189599",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.norwichgigs.com/venues/last-pub-standing/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Last Pub Standing Norwich UK",
@@ -75089,10 +75462,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-identity",
-        "url": "https://lpsnorwich.co.uk/",
-        "note": "Operator identifies the King Street venue. Its pub information does not establish a standing gig limit or an original-band intake route.",
-        "checkedOn": "2026-12-13"
+        "url": "https://linktr.ee/lastpubstanding",
+        "status": "room-or-programme-source-check",
+        "note": "Venue’s public links identify pub, garden and events; CAMRA and local event listings corroborate live music. No supported room-rated standing capacity or full-band programming enquiry established.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -75139,6 +75512,18 @@
           "url": "https://www.ueasu.org/bookings/external/waterfront/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.uktw.co.uk/Norwich/Norwich-Waterfront/V1520946023/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketweb.uk/venue/the-adrian-flux-waterfront-norwich/437935",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Adrian Flux Waterfront Norwich UK",
@@ -75193,8 +75578,8 @@
         }
       ],
       "capacity": 700,
-      "capacitySource": "https://www.ueasu.org/bookings/external/waterfront/",
-      "capacityNote": "UEASU main room maximum, not the separate upstairs Studio.",
+      "capacitySource": "https://www.uktw.co.uk/Norwich/Norwich-Waterfront/V1520946023/",
+      "capacityNote": "Unconfirmed standing estimate. Operator lists 700 for the main room and gives a dedicated live-show booker for all three UEA spaces. The separate theatre listing describes the main room as all standing, but the operator does not label the 700 layout on this page; retain as provisional standing.",
       "tourEvidence": [
         {
           "artist": "The Meffs",
@@ -75219,10 +75604,10 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-hire",
         "url": "https://www.ueasu.org/bookings/external/waterfront/",
-        "note": "UEA Student Union distinguishes the Waterfront main room from Studio and publishes external venue hire; do not apply the Studio figure to the main room.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-booking-route",
+        "note": "Operator lists 700 for the main room and gives a dedicated live-show booker for all three UEA spaces. The separate theatre listing describes the main room as all standing, but the operator does not label the 700 layout on this page; retain as provisional standing.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -75233,21 +75618,22 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
+          "kind": "venue-booker",
           "url": "https://www.ueasu.org/bookings/external/waterfront/",
-          "kind": "private-hire",
-          "conditions": "UEA Student Union distinguishes the Waterfront main room from Studio and publishes external venue hire; do not apply the Studio figure to the main room."
+          "conditions": "UEA SU directs show proposals to boxoffice@uea.ac.uk; this is separate from private hire and does not confirm open support slots."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.ueasu.org/bookings/external/waterfront/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-17"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "norwich-the-nick-rayns-lcr-uea",
@@ -75275,6 +75661,24 @@
           "url": "https://gigspot.co.uk/norfolk/norwich/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/the-nick-rayns-lcr-uea-tickets-norwich/venue/255423?language=en-gb",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ueasu.org/bookings/external/lcr/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ueasu.org/union/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Nick Rayns LCR, UEA Norwich UK",
@@ -75308,8 +75712,39 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 1550,
-      "capacitySource": "https://www.ueasu.org/union/",
-      "capacityNote": "UEASU's published venue figure; private standing reception configuration is separately capped at 1,075."
+      "capacitySource": "https://www.ticketmaster.co.uk/the-nick-rayns-lcr-uea-tickets-norwich/venue/255423?language=en-gb",
+      "capacityNote": "UEA SU states the LCR holds 1,550; Ticketmaster identifies that as the all-standing gig layout. The separate 1,075 standing reception is not a gig cap. UEA SU gives a dedicated show booker.",
+      "nationalBandResearch": {
+        "url": "https://www.ticketmaster.co.uk/the-nick-rayns-lcr-uea-tickets-norwich/venue/255423?language=en-gb",
+        "status": "operator-booking-route",
+        "note": "UEA SU states the LCR holds 1,550; Ticketmaster identifies that as the all-standing gig layout. The separate 1,075 standing reception is not a gig cap. UEA SU gives a dedicated show booker.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-booker",
+          "url": "https://www.ueasu.org/bookings/external/lcr/",
+          "conditions": "UEA SU directs live show proposals to boxoffice@uea.ac.uk; private hire is separate."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.ueasu.org/bookings/external/lcr/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "norwich-the-reindeer",
@@ -75343,6 +75778,12 @@
           "url": "https://www.norwichgigs.com/venues/reindeer/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/reindeer-norwich-189698",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Reindeer Norwich UK",
@@ -75380,10 +75821,10 @@
       "capacityNote": "Unconfirmed standing estimate for the live room, from the specialist venue directory. Not verified by the operator.",
       "capacityStatus": "unconfirmed-standing-estimate",
       "nationalBandResearch": {
-        "status": "directory-lead",
-        "url": "https://www.norwichgigs.com/venues/reindeer/",
-        "note": "Recent local listing provides event leads, not operator-confirmed standing capacity or a public submissions policy.",
-        "checkedOn": "2026-12-13"
+        "url": "https://camra.org.uk/pubs/reindeer-norwich-189698",
+        "status": "room-or-programme-source-check",
+        "note": "CAMRA’s local branch confirms regular bands and folk sessions. The separate specialist estimate of 200 standing remains provisional; published gig activity is not stated genre or application policy.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -88194,6 +88635,24 @@
           "url": "https://www.bandsintown.com/e/108663088-keep-flying-at-edward%27s-bar-and-lounge?came_from=257",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/edwards-grantham-176501",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stayhappening.com/e/fire-flies-E2IT054W9C8",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://happeningnext.com/event/blues-boy-kings-at-edwards-bar-grantham-eid3a0ednjtqw",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Edward's Bar & Lounge Grantham UK",
@@ -88202,6 +88661,12 @@
         "url": "https://www.bandsintown.com/e/108663088-keep-flying-at-edward%27s-bar-and-lounge?came_from=257",
         "note": "Keep Flying original horn-driven pop-punk concert 31 October 2026.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/edwards-grantham-176501",
+        "status": "room-or-programme-source-check",
+        "note": "Pub identity corroborated by CAMRA. December 2026 live billing supports continued music use, without evidence of pop-punk intake, standing layout or promoter details.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -88218,6 +88683,18 @@
           "url": "https://uncovered.band/venues.php",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/castlegate-grantham-176470",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ingrantham.co.uk/category/food-and-drink/pubs-and-bars/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Castlegate Grantham UK",
@@ -88226,6 +88703,12 @@
         "url": "https://uncovered.band/venues.php",
         "note": "Listed by original music promoter as previous host; current bookings unconfirmed.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://camra.org.uk/pubs/castlegate-grantham-176470",
+        "status": "room-or-programme-source-check",
+        "note": "Pub identity and live-music facility are recorded by local CAMRA. The town directory is consistent about the premises; recent originals bills, standing layout and artist enquiry channel are still unverified.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -90642,6 +91125,18 @@
           "url": "https://cafeindiependent.org.uk/info-stuff/hire-us/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cafeindiependent.org.uk/info-stuff/about/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cafeindie.org.uk/contact-us/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cafe INDIEpendent Scunthorpe UK",
@@ -90654,10 +91149,10 @@
       },
       "notes": "Official site explicitly programmes original live music from local and touring artists.",
       "nationalBandResearch": {
-        "url": "https://cafeindiependent.org.uk/info-stuff/hire-us/",
-        "status": "operator-venue-hire",
-        "note": "Social enterprise invites event-hire proposals with event-specific terms; no fixed gigs capacity or explicit general artist intake from this page.",
-        "checkedOn": "2026-12-14"
+        "url": "https://cafeindie.org.uk/",
+        "status": "operator-booking-route",
+        "note": "Current operator confirms local live bands and venue hire. Its longer venue description notes working with external promoters as well as local acts, but there is no named support promoter for every show or confirmed standing count.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -90665,23 +91160,23 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "venue-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "venue-hire",
           "url": "https://cafeindiependent.org.uk/info-stuff/hire-us/",
-          "conditions": "Social enterprise invites event-hire proposals with event-specific terms; no fixed gigs capacity or explicit general artist intake from this page."
+          "conditions": "Venue hire via operator; original-band support availability is show-specific."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://cafeindiependent.org.uk/info-stuff/hire-us/",
-              "checkedOn": "2026-12-14"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -94092,6 +94587,12 @@
           "url": "https://www.ueasu.org/bookings/external/waterfront/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/norwich/the-adrian-flux-waterfront-studio",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Waterfront Studio Norwich UK",
@@ -94125,10 +94626,10 @@
       "capacitySource": "https://www.ueasu.org/bookings/external/waterfront/",
       "capacityNote": "UEA Student Union publishes up to 200 for the Studio standing reception. This is a configuration-specific upper limit, not the main room limit or guaranteed gig ticket allocation.",
       "nationalBandResearch": {
-        "status": "operator-standing",
         "url": "https://www.ueasu.org/bookings/external/waterfront/",
-        "note": "UEA Student Union publishes up to 200 for the Studio standing reception. This is a configuration-specific upper limit, not the main room limit or guaranteed gig ticket allocation.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-booking-route",
+        "note": "UEA SU separates the Studio’s up-to-200 standing reception from its 60 theatre seats and the main room. Identifies the same live-show booker; 200 is not guaranteed concert ticket allocation.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -94139,20 +94640,20 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
+          "kind": "venue-booker",
           "url": "https://www.ueasu.org/bookings/external/waterfront/",
-          "kind": "private-hire",
-          "conditions": "UEA Student Union publishes up to 200 for the Studio standing reception. This is a configuration-specific upper limit, not the main room limit or guaranteed gig ticket allocation."
+          "conditions": "UEA SU directs live show proposals to boxoffice@uea.ac.uk; private hire is separate."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.ueasu.org/bookings/external/waterfront/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-17"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-17"
       },
       "capacityStatus": "confirmed-standing",
       "capacityReview": {
@@ -95099,6 +95600,24 @@
           "url": "https://www.concertarchives.org/bands/making-friends",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.spacestudiosnorwich.com/about-7",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.spacestudiosnorwich.com/contact-9",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norwichartscentre.co.uk/venue/space-studios/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Space Studios Norwich UK",
@@ -95117,7 +95636,37 @@
         "note": "Making Friends listed at this venue (2026-07-18); listing is not assurance of occurrence or current availability.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "url": "https://www.spacestudiosnorwich.com/about-7",
+        "status": "operator-booking-route",
+        "note": "Operator publishes a separate live music enquiry section as well as off-peak private hire, and the Arts Centre has used the premises. No standing gig figure or specific acceptance policy established.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "live-music-enquiry",
+          "url": "https://www.spacestudiosnorwich.com/about-7",
+          "conditions": "Use the operator’s Live Music enquiries section rather than the private-party form."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.spacestudiosnorwich.com/about-7",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "worthing-charles-dickens",
