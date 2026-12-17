@@ -1,5 +1,5 @@
 {
-  "version": 77,
+  "version": 78,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -44083,6 +44083,12 @@
           "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/ChooseSeats.aspx?EventInstanceId=1484602&resize=true",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://aberdeen-performing-arts-assets.s3.amazonaws.com/uploads/2021/06/Conference-and-Events.pdf#page=20",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Lemon Tree Aberdeen UK",
@@ -44130,6 +44136,12 @@
         "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/ChooseSeats.aspx?EventInstanceId=1484602&resize=true",
         "note": "Original Americana band; Lemon Tree Lounge.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://aberdeen-performing-arts-assets.s3.amazonaws.com/uploads/2021/06/Conference-and-Events.pdf#page=20",
+        "status": "room-or-programme-source-check",
+        "note": "Operator events brochure covers The Lemon Tree; the Aberdeen box-office venue profile distinguishes 550 standing in the Lounge from seated configurations. Retain 550 for the Lounge, not the separate Studio.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -44167,6 +44179,12 @@
           "kind": "evidence",
           "url": "https://www.thetunnels.co.uk/",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thetunnels.co.uk/contact",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
         }
       ],
@@ -44218,7 +44236,37 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.thetunnels.co.uk/venue",
+        "status": "operator-booking-route",
+        "note": "Official site offers event hire and confirms two tunnels with live music and club programming. The hire page does not add the rooms together or newly re-certify each room’s 300 standing figure.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.thetunnels.co.uk/venue",
+          "conditions": "Public venue-hire route for organisers; not a direct artist application route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thetunnels.co.uk/venue",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "aberdeen-drummonds",
@@ -44244,6 +44292,18 @@
           "kind": "evidence",
           "url": "https://www.drummondsaberdeen.com/venue",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.drummondsaberdeen.com/contact",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.drummondsaberdeen.com/d2",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
         }
       ],
@@ -44285,6 +44345,36 @@
         "url": "https://www.drummondsaberdeen.com/",
         "note": "Operator lists the Punxmas local punk bill, distinct from its tribute nights.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.drummondsaberdeen.com/contact",
+        "status": "operator-booking-route",
+        "note": "Operator invites both bands and promoters to enquire, and its venue page offers a technical specification with 300 standing upstairs and 80 in D2. D2’s separate listing identifies emerging Scottish and touring underground acts.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "url": "https://www.drummondsaberdeen.com/contact",
+          "conditions": "Operator explicitly invites direct band enquiries and promoter hire."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.drummondsaberdeen.com/contact",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -44311,6 +44401,18 @@
           "kind": "directory",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://krakatoa.bar/concert-terms/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/krakatoa",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
         }
       ],
@@ -44342,10 +44444,42 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 200,
-      "capacitySource": "https://gigxchange.app/gigs/venues/aberdeen/krakatoa",
-      "capacityNote": "Unconfirmed standing estimate. Specialist source estimates 200 standing; the operator confirms a grassroots room, not a published limit.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacity": null,
+      "capacityNote": "Standing capacity unresolved. Operator’s grassroots concert terms set an overall limit of 174 without stating a layout; an older 200 standing estimate is incompatible and not used.",
+      "nationalBandResearch": {
+        "url": "https://krakatoa.bar/concert-terms/",
+        "status": "operator-booking-route",
+        "note": "Concert terms publish an overall capacity of 174 and explicitly describe both venue bookings and promoter hire for grassroots shows. The layout is not named; withdraw the incompatible 200 standing estimate. The venue’s Fair Play profile describes touring bills with local support.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "url": "https://krakatoa.bar/concert-terms/",
+          "conditions": "Venue-booked grassroots concerts and self-promoted hire have separate terms; venue approval is required."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://krakatoa.bar/concert-terms/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/krakatoa",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "dundee-beat-generator-live",
@@ -44371,6 +44505,18 @@
           "url": "https://www.beatgenerator.co.uk/venue-bglive-dundee",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dundeecity.gov.uk/events/event/35576",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.beatgenerator.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Beat Generator Live! Dundee UK",
@@ -44398,10 +44544,10 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "operator-booking",
-        "url": "https://www.beatgenerator.co.uk/venue-bglive-dundee",
-        "note": "Operator provides an event booking enquiry and publishes gig programme and production information. Do not infer a free support slot or artist preference from the general route.",
-        "checkedOn": "2026-12-13"
+        "url": "https://dundeecity.gov.uk/events/event/35576",
+        "status": "room-or-programme-source-check",
+        "note": "Council listings corroborate punk and post-punk programming. Artist, promoter hire and tech enquiries go to the venue booking contact listed on its homepage. No fresh room-rated capacity.",
+        "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -44464,6 +44610,12 @@
           "url": "https://www.thecourier.co.uk/fp/news/5259110/church-dundee-music-venue-bitter-row/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musichalldundee.com/faq/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Music Hall Dundee Dundee UK",
@@ -44507,10 +44659,34 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "operation-unresolved",
-        "url": "https://www.thecourier.co.uk/fp/news/5259110/church-dundee-music-venue-bitter-row/",
-        "note": "Reports show a dispute around the venue; older directory listings alone do not confirm present operation or a current booking route. No closure assumed.",
-        "checkedOn": "2026-12-13"
+        "url": "https://musichalldundee.com/faq/",
+        "status": "operator-booking-route",
+        "note": "Most bills are booked by outside promoters, and the operator directs support enquiries to the promoter on the event page. Hire page provides a house sound/light spec and lists 250 downstairs, 385 whole venue and 120 seated. Do not import these layouts into HIDDEN.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "promoter-referral",
+          "url": "https://musichalldundee.com/faq/",
+          "conditions": "Use the promoter named on the relevant event page for support requests. Separate venue hire is available."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musichalldundee.com/faq/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -44836,6 +45012,18 @@
           "url": "https://www.skiddle.com/whats-on/Dunfermline/PJ-Molloys/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://outwithfestival.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/p-j-molloys-tickets-dunfermline/venue/444669",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "PJ Molloys Dunfermline UK",
@@ -44878,10 +45066,10 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "ticketing-programme",
-        "url": "https://www.skiddle.com/whats-on/Dunfermline/PJ-Molloys/",
-        "note": "Venue ticket profile is a useful discovery source. Do not infer capacity or open applications from the ticketing venue record.",
-        "checkedOn": "2026-12-13"
+        "url": "https://outwithfestival.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Festival organiser confirms original-artist programming at PJ Molloy’s; the current primary seller lists NATI. Retain the provisional 350 pending operator layout and ordinary booking-route verification.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -44896,6 +45084,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonfife.co.uk/listings/the-windsor-hotel/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Windsor Hotel Kirkcaldy UK",
@@ -44903,7 +45097,13 @@
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Windsor%20Hotel%20Kirkcaldy%20UK%20live%20music%20upcoming%20events",
       "county": "Fife",
-      "nation": "Scotland"
+      "nation": "Scotland",
+      "nationalBandResearch": {
+        "url": "https://whatsonfife.co.uk/listings/the-windsor-hotel/",
+        "status": "room-or-programme-source-check",
+        "note": "The hotel advertises live music and karaoke; the listings partner’s named AC/DC tribute is not proof of original-band booking. No normal standing figure or application route verified.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "stirling-the-tolbooth",
@@ -48078,6 +48278,12 @@
           "url": "https://sites.aberdeencity.gov.uk/beach-ballroom/our-rooms",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/beach-ballroom-tickets-aberdeen/venue/443869?tt_scene=anchor_view",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Beach Ballroom Aberdeen UK",
@@ -48098,7 +48304,37 @@
       "capacity": 1000,
       "capacitySource": "https://www.ticketmaster.co.uk/beach-ballroom-tickets-aberdeen/venue/443869",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate. Ticket seller specifies 1,000 all standing versus 845 all seated. Council room documents use other event layouts; current operator confirmation of concert figure remains pending."
+      "capacityNote": "Unconfirmed standing estimate. Ticket seller specifies 1,000 all standing versus 845 all seated. Council room documents use other event layouts; current operator confirmation of concert figure remains pending.",
+      "nationalBandResearch": {
+        "url": "https://sites.aberdeencity.gov.uk/beach-ballroom/our-rooms",
+        "status": "operator-booking-route",
+        "note": "Council publishes room-hire and a venue enquiry route. Ticketmaster gives 1,000 all standing and 845 all seated for gigs; retain the standing figure as provisional because operator event layouts differ.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://sites.aberdeencity.gov.uk/beach-ballroom/our-rooms",
+          "conditions": "Public venue-hire route for organisers; not a direct artist application route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://sites.aberdeencity.gov.uk/beach-ballroom/our-rooms",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "aberdeen-cellar-35",
@@ -48127,6 +48363,18 @@
           "url": "https://www.skiddle.com/whats-on/Aberdeen/The-Cellar/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thenooseandmonkey.com/the-cellar",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thenooseandmonkey.com/images/downloads/2_Booking%20Information%20Buffet%20Cocktail.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cellar 35 Aberdeen UK",
@@ -48149,7 +48397,37 @@
       "capacity": 80,
       "capacitySource": "https://gigxchange.app/gigs/venues/aberdeen/cellar-35",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate. Basement beneath Noose & Monkey: specialist estimates 80 standing; ticket venue page corroborates room and numeric capacity without a layout."
+      "capacityNote": "Unconfirmed standing estimate. Basement beneath Noose & Monkey: specialist estimates 80 standing; ticket venue page corroborates room and numeric capacity without a layout.",
+      "nationalBandResearch": {
+        "url": "https://thenooseandmonkey.com/the-cellar",
+        "status": "operator-booking-route",
+        "note": "Operator identifies its separately entered Cellar and confirms an 80-person hire maximum, without naming a standing layout. Its gig-hire document has venue check-in and live curfew conditions, so leave 80 provisional for standing.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://thenooseandmonkey.com/the-cellar",
+          "conditions": "Public venue-hire route for organisers; not a direct artist application route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thenooseandmonkey.com/the-cellar",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "aberdeen-music-hall",
@@ -48183,6 +48461,12 @@
           "url": "https://eventsreview.co.uk/listing/aberdeen-performing-arts/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketweb.uk/venue/music-hall-aberdeen-aberdeen/469375",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Music Hall Aberdeen UK",
@@ -48201,7 +48485,17 @@
         "lng": -2.104737,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://gigxchange.app/gigs/venues/aberdeen/music-hall-aberdeen",
+        "status": "room-or-programme-source-check",
+        "note": "Specialist source identifies 1,018 standing. TicketWeb confirms that some concerts use standing stalls but not the corresponding count. Separate seated references are not comparable; figures vary by concert setup.",
+        "checkedOn": "2026-12-17"
+      },
+      "capacity": 1018,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/aberdeen/music-hall-aberdeen",
+      "capacityNote": "Unconfirmed standing estimate. Specialist directory states 1,018 and TicketWeb corroborates a concert configuration with standing stalls without giving a number. Confirm exact concert setup with the operator."
     },
     {
       "id": "abergavenny-abergavenny-borough-theatre",
@@ -55600,6 +55894,12 @@
           "url": "https://www.clarksonlindsaystreet.co.uk/whats-on",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.clarksonlindsaystreet.co.uk/parties",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Clark's On Lindsay Street Dundee UK",
@@ -55621,15 +55921,13 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 280,
-      "capacitySource": "https://gigxchange.app/gigs/venues/dundee/clark-s-on-lindsay-street",
-      "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 280 standing; do not treat as operator-confirmed or promote its historical artist example without the event source.",
-      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacity": null,
+      "capacityNote": "Standing capacity unresolved following a room change. Operator says the venue is now smaller and shares with Captain’s Cabin; historical 280 estimate is not used.",
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://www.clarksonlindsaystreet.co.uk/whats-on",
-        "note": "Operator has its own live programme. No room-specific operator standing certification or general artist intake established from calendar.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.clarksonlindsaystreet.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator says the venue is now smaller and shares the premises with Captain’s Cabin. Retain the historical 280 estimate in the note only; it is not reasonably attributable to the current live room. Party bookings are not a band-pitch route.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55653,6 +55951,18 @@
           "kind": "venue",
           "url": "http://www.dukescorner.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dukescorner.co.uk/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/dukes-corner-dundee-138482",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Duke's Corner Dundee UK",
@@ -55674,7 +55984,13 @@
       "capacity": 90,
       "capacitySource": "https://gigxchange.app/gigs/venues/dundee/dukes-corner",
       "capacityNote": "Unconfirmed standing estimate. Specialist lists about 90 standing at Brown Street. Current operator confirms live music, DJs and karaoke but not a room number.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "url": "https://www.dukescorner.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator maintains live music alongside DJs and karaoke. CAMRA corroborates the live room, but this does not establish a current open original-band intake or verify the provisional standing figure.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "dundee-fat-sam-s-live",
@@ -55708,6 +56024,12 @@
           "url": "https://www.nrsarchitects.com/fat-sams-live",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/fat-sams-live-tickets-dundee/venue/443642",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Fat Sam's Live Dundee UK",
@@ -55727,10 +56049,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "room-identity",
-        "url": "https://www.nrsarchitects.com/fat-sams-live",
-        "note": "Architect confirms the venue’s redevelopment context. Historic building specs do not establish present live operations, open bookings or a current standing limit.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.fatsams.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator currently promotes Saturday Live alongside parties. Architect supplies a 1,500 design load without a public standing layout or current saleable allocation; do not promote it to a capacity figure.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55759,6 +56081,18 @@
           "url": "https://tickets-scotland.com/whats-on/swim-school",
           "kind": "evidence",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hiddendundee.com/faq/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hiddendundee.com/venue-hire/",
+          "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
         }
       ],
@@ -55797,6 +56131,36 @@
         "url": "https://tickets-scotland.com/whats-on/swim-school",
         "note": "swim school listed for 2027-01-28; dated original-music programme evidence, not a guarantee of occurrence or availability.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://hiddendundee.com/faq/",
+        "status": "operator-booking-route",
+        "note": "Venue directs support requests to the outside promoter named on the individual show and separately offers space hire. Ticketed club nights and tribute shows do not establish a pop-punk acceptance policy.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "promoter-referral",
+          "url": "https://hiddendundee.com/faq/",
+          "conditions": "Use the promoter named on the relevant event page for support requests. Separate venue hire is available."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hiddendundee.com/faq/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55820,6 +56184,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/slessor_gardens_tc_2023.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "SLESSOR GARDENS Dundee UK",
@@ -55837,6 +56207,36 @@
         "lng": -2.966979,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/slessor_gardens_tc_2023.pdf#page=1",
+        "status": "operator-booking-route",
+        "note": "Council gives outdoor event organisers a formal proposal route, including evidence of delivery experience. Its strategy treats 10,000 as a potential site setup, not a standard gig standing limit.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/slessor_gardens_tc_2023.pdf#page=1",
+          "conditions": "Public venue-hire route for organisers; not a direct artist application route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.dundeecity.gov.uk/sites/default/files/publications/slessor_gardens_tc_2023.pdf#page=1",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55866,6 +56266,12 @@
           "url": "https://firestationcreative.co.uk/live-music-events-in-dunfermline/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://firestationcreative.co.uk/contact/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Fire Station Creative Dunfermline UK",
@@ -55890,10 +56296,10 @@
       "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 100 standing. Venue confirms regular music but accessible recent examples include covers; do not infer otherwise.",
       "capacityStatus": "unconfirmed-standing-estimate",
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://firestationcreative.co.uk/live-music-events-in-dunfermline/",
-        "note": "Operator documents Fire Station Creative’s live music offering. No standing configuration or unsolicited original-band policy established from the programme page.",
-        "checkedOn": "2026-12-13"
+        "url": "https://firestationcreative.co.uk/contact/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator publishes a general contact for the arts centre, with a regular live programme and occasional one-offs. No confirmed current pop-punk/originals intake, separate promoter route or standing plan found.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55922,6 +56328,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brucefestlive.co.uk/contact.html",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Pittencrieff Park Dunfermline UK",
@@ -55940,6 +56352,12 @@
         "lng": -3.466596,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.brucefestlive.co.uk/contact.html",
+        "status": "room-or-programme-source-check",
+        "note": "Bruce Festival organiser identifies Pittencrieff Park for its May 2026 event. This corroborates the festival use, not a year-round room, hire route or standing allocation.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -55974,6 +56392,18 @@
           "url": "https://alhambradunfermline.com/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alhambradunfermline.com/hire-the-alhambra/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alhambradunfermline.com/wp-content/uploads/2026/07/Promoter-Pack-Alhambra.pdf",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Alhambra Theatre Dunfermline UK",
@@ -56009,10 +56439,34 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "operator-programme",
-        "url": "https://alhambradunfermline.com/",
-        "note": "Operator provides theatre listings and direct event information. Theatre seat counts and standing layouts are not interchangeable; no standing limit added.",
-        "checkedOn": "2026-12-13"
+        "url": "https://alhambradunfermline.com/hire-the-alhambra/",
+        "status": "operator-booking-route",
+        "note": "Official promoter pack specifies 1,200 seated only, sound and lighting, easy load-in and technical specification on request. Existing flexible tourism figures are not grounds to publish a standing number.",
+        "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://alhambradunfermline.com/hire-the-alhambra/",
+          "conditions": "Public venue-hire route for organisers; not a direct artist application route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://alhambradunfermline.com/hire-the-alhambra/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "checkedOn": "2026-12-17"
+        },
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -62365,6 +62819,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kingstheatrekirkcaldy.com/about",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Kings Theatre Kirkcaldy UK",
@@ -62383,6 +62843,12 @@
         "lng": -3.155081,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.kingstheatrekirkcaldy.com/about",
+        "status": "room-or-programme-source-check",
+        "note": "Operator identifies an active intimate waterfront venue presenting local and national music and other performance. No room count or criteria for unsolicited submissions in the About page.",
+        "checkedOn": "2026-12-17"
       }
     },
     {
@@ -89393,6 +89859,18 @@
           "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.onthesesh.com/venue/unit-51/",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Unit 51 Aberdeen UK",
@@ -89412,7 +89890,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/",
+        "status": "room-or-programme-source-check",
+        "note": "Ticket seller has current club listings. Third-party descriptions associate Unit 51 with The Tunnels, but no operator source establishes their room relationship or permits a confident merge. Do not import the reported club capacities.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "glasgow-mcchuill-s",
@@ -92849,6 +93333,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.leisureandculturedundee.com/sites/default/files/Dundee%2C%20Caird%20Hall%20Specification%202020.pdf#page=1",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Caird Hall Dundee UK",
@@ -92880,7 +93370,13 @@
       "capacity": 2300,
       "capacitySource": "https://www.dundeecity.gov.uk/reports/reports/326-2023.pdf#page=40",
       "capacityNote": "Unconfirmed standing estimate. Council event strategy identifies potential standing 2,300; operator technical material gives different seated layouts. Record the potential standing figure provisionally, not as a guaranteed allocation.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "url": "https://www.leisureandculturedundee.com/sites/default/files/Dundee%2C%20Caird%20Hall%20Specification%202020.pdf#page=1",
+        "status": "room-or-programme-source-check",
+        "note": "Technical pack gives 2,100 seated; council strategy gives 2,300 potential standing. Preserve 2,300 as provisional, not the seated count or guaranteed ticket allocation.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "dumfries-easterbrook-hall",
@@ -97964,6 +98460,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ticketday.co.uk/venue/mcq-s-coadys-dunfermline",
+          "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "McQ's at Coadys Dunfermline UK",
@@ -97991,7 +98493,13 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
+        "status": "room-or-programme-source-check",
+        "note": "Primary ticket seller confirms an original folk-punk bill at McQ’s; the secondary feed reports a different date for Headsticks. Keep the room evidence, but do not add or date a gig based on this check.",
+        "checkedOn": "2026-12-17"
+      }
     },
     {
       "id": "eastbourne-pur-pulse",
