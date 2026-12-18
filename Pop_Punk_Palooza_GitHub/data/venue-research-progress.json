@@ -33105,6 +33105,271 @@
             ]
           }
         ]
+      },
+      {
+        "id": "national-wales-rooms-and-pin-audit-163",
+        "date": "2026-12-18",
+        "area": "Wales and cross-checks in Camden, Cumbernauld and Lanark",
+        "venuesReviewed": 25,
+        "sourceCounts": {
+          "distinctUrls": 44
+        },
+        "priorities": [
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1355,
+          "numericCapacity": 606,
+          "confirmedStandingExplicit": 180,
+          "provisionalStanding": 179,
+          "confirmedStanding": 197
+        },
+        "promotersAdded": 0,
+        "notes": "Reviewed 25 rooms and confirmed three room-specific standing configurations. Fixed three map-to-index mismatches: Barfly and The Parish reuse existing public profile paths; Acapela now has a profile and index entry. All 917 coordinate pairs preserved and matched to a result row. Seven other profile updates surface capacity, technical and booking evidence. No venue removals, gig edits or outreach.",
+        "reviews": [
+          {
+            "venueId": "london-camden-assembly",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.barflycamden.com/venuehire",
+            "note": "The operator-linked June 2026 technical brochure specifies 200 standing plus 20 guests for live shows; 400 is a whole-building club layout. Stage 6.21 m × 3.15 m. The directory already links to the stable /venues/london/camden-assembly/ path.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://cdn.prod.website-files.com/69aadbcbbef5616c09a87f5d/6a2827e13f88c9da1fef6688_Barfly%20Full%20Venue%20Brochure%20-%20June%202026.pdf"
+            ]
+          },
+          {
+            "venueId": "pentyrch-acapela-studio",
+            "status": "room-or-programme-source-check",
+            "url": "https://acapela.co.uk/venue-hire/venue-tech-spec/",
+            "note": "Operator publishes a roughly 4 m × 5 m performance area, Allen & Heath SQ5 and backline. 180 is seated; private-party cap of about 120 is not a standing gig limit. Hire is not an open support application.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://acapela.co.uk/venue-hire/"
+            ]
+          },
+          {
+            "venueId": "wrexham-the-parish-wrexham",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/Ugly-Ozo-at-The-Parish-Wrexham/43044544/",
+            "note": "Primary ticketing for Ugly Ozo on 31 January 2027 ties this record to 21 Town Hill and original programming. Keep 100 provisional; no artist intake established. Existing generated profile uses the shorter Parish path; alias ownership needs resolving before changing links.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://focuswales.com/fp_venue/the-parish/"
+            ]
+          },
+          {
+            "venueId": "cumbernauld-lanternhouse",
+            "status": "room-or-programme-source-check",
+            "url": "https://cumbernauldtheatre.co.uk/wp-content/uploads/2024/05/Main-Aud-Tech-Spec-rev-may24.pdf",
+            "note": "Currently linked May 2024 main auditorium pack confirms 335 standing, 272 seated and 144 cabaret. Behringer Wing and separate Studio are documented; do not apply the main limit to the Studio.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://lanternhousearts.org/your-visit/facilities/"
+            ]
+          },
+          {
+            "venueId": "lanark-lanark-memorial-hall",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.slleisureandculture.co.uk/SLLC/info/464/lanark_memorial_hall/1052/lanark_memorial_hall_venue_hire",
+            "note": "Council operator confirms 650 standing performance, 250 other standing, 538 theatre-style and 150 cabaret in the Main Hall. It offers technical packages on application; no open support-slot programme evidenced.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": []
+          },
+          {
+            "venueId": "wrexham-william-aston-hall",
+            "status": "room-or-programme-source-check",
+            "url": "https://williamastonwrexham.com/footer/visitingcompanies",
+            "note": "Operator links separate technical documentation and visiting-company contacts. Retain headline 1,200 standing, not the generic 880 seated figure; booking routes differ for professional and community productions.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://williamastonwrexham.com/about"
+            ]
+          },
+          {
+            "venueId": "mold-theatr-clwyd",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.theatrclwyd.com/news/professional-visiting-show-programme",
+            "note": "Operator invites professionally touring work from spring 2027, including music, paid at least Equity minimum. The 540-seat main house and 200-seat studio are separate from Foyle Room and its standing layout.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://www.theatrclwyd.com/visit/hire/foyle-room"
+            ]
+          },
+          {
+            "venueId": "wrexham-the-rockin-chair",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.therockinchair.co.uk/",
+            "note": "Operator identifies former Central Station at the same live concert venue. Retain existing identity; venue history does not establish a new artist intake or current standing layout.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://camra.org.uk/pubs/rocking-chair-wrexham-136860"
+            ]
+          },
+          {
+            "venueId": "wrexham-saith-seren",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.saithseren.org.uk/",
+            "note": "Operator describes Welsh-language community pub, live music and cultural events. Live music alone does not verify a public original-band submission route or standing capacity.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": []
+          },
+          {
+            "venueId": "wrexham-t-pawb",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.typawb.wales/about/",
+            "note": "Operator identifies an arts and markets complex, not a single live room. Retain 109 theatre-style only for Performance Space; the PA-equipped Flexible Space does not inherit that capacity.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://www.typawb.wales/venue-hire/"
+            ]
+          },
+          {
+            "venueId": "bangor-wales-pontio-arts-centre",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.pontio.co.uk/en/your-visit/the-centre",
+            "note": "Operator distinguishes flexible Theatr Bryn Terfel, a 450-seat proscenium configuration, and the studio. Do not use 450 seated as standing, or apply main theatre numbers to the whole centre.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": []
+          },
+          {
+            "venueId": "bangor-wales-neuadd-ogwen",
+            "status": "room-or-programme-source-check",
+            "url": "https://neuaddogwen.com/en/book-a-room/",
+            "note": "Operator room-hire page repeats the headline 400 standing and 200 seated. Detailed venue spec separately gives 350 standing and 168 seated for Main Theatre. Keep the existing 350 provisional until configuration is reconciled.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://neuaddogwen.com/en/venue-spec/"
+            ]
+          },
+          {
+            "venueId": "bangor-wales-blue-sky-cafe",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.blueskybangor.co.uk/contact-us/",
+            "note": "Operator confirms Ambassador Hall behind 236 High Street. Its homepage advertises seasonal live music October to April; no standing or general artist intake verified.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://www.blueskybangor.co.uk/"
+            ]
+          },
+          {
+            "venueId": "abergavenny-the-melville-centre",
+            "status": "room-or-programme-source-check",
+            "url": "https://melvillecentre.org.uk/music/",
+            "note": "Operator hires Theatre, Café Bar and Classroom 1 for music or rehearsal. Specify the room; no reliable standing number or guaranteed programmed booking.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://melvillecentre.org.uk/room-hire/"
+            ]
+          },
+          {
+            "venueId": "abergavenny-abergavenny-borough-theatre",
+            "status": "room-or-programme-source-check",
+            "url": "https://boroughtheatreabergavenny.co.uk/get-in-touch/",
+            "note": "Operator supplies the Borough Theatre contact route. This is distinct from Melville Centre hire; standing setup and an unsolicited band application policy remain unknown.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://boroughtheatreabergavenny.co.uk/about/"
+            ]
+          },
+          {
+            "venueId": "brecon-the-muse",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.themusebrecon.com/venue-hire",
+            "note": "Operator offers the downstairs flexible space at about 80 square metres. This describes floor area, not audience capacity; use venue hire for own events, not as an in-house gig offer.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": []
+          },
+          {
+            "venueId": "neath-the-gwyn-hall",
+            "status": "room-or-programme-source-check",
+            "url": "https://gwynhall.com/contact-us/",
+            "note": "Current operator accepts enquiries about hire and shows. Older facilities page distinguishes the cinema's 90 seated from performance spaces; no credible room-specific standing limit verified.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://gwynhall.studiosgweb.co.uk/facilities/"
+            ]
+          },
+          {
+            "venueId": "pontypridd-clwb-y-bont",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.clwbybont.cymru/en/",
+            "note": "Operator programme identifies a recurring Pontypridd folk club. Use that as programming evidence only; no confirmed standing limit or general pop-punk submission policy.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://linktr.ee/clwbybont"
+            ]
+          },
+          {
+            "venueId": "pontypridd-greenrooms-treforest",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.greenroomswales.co.uk/tgr18artistapplication",
+            "note": "Operator provides a specific TGR18 festival artist application requesting location, genre and performance video. Do not present it as a general booking form; staffed main-stage hire remains a separate route.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://www.greenroomswales.co.uk/booking"
+            ]
+          },
+          {
+            "venueId": "aberdare-jac-s-music-venue",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.tickettailor.com/events/jacsaberdare",
+            "note": "Venue ticket shop still shows the 1 January 2027 event. Closure reporting points to the scheduled end; keep a date-specific follow-up rather than marking it already closed.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://nation.cymru/culture/much-loved-welsh-music-venue-announces-it-is-to-close-2/"
+            ]
+          },
+          {
+            "venueId": "bridgend-black-cat-bridgend",
+            "status": "room-or-programme-source-check",
+            "url": "https://wildingpromotions.com/venues",
+            "note": "Promoter lists Black Cat Bridgend separately, and the operator describes original live music and alternative club nights. Named promoter is observed evidence, not an exclusive route or open artist intake.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://blackcatbridgend.co.uk/"
+            ]
+          },
+          {
+            "venueId": "newport-the-corn-exchange",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.cornexchangenewport.com/outline",
+            "note": "Operator Outline programme offers grassroots development and shows. The 500 operator number has no explicit standing configuration on the homepage; do not promote it to confirmed standing or imply a guaranteed slot.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://www.cornexchangenewport.com/"
+            ]
+          },
+          {
+            "venueId": "newport-le-pub",
+            "status": "room-or-programme-source-check",
+            "url": "https://www.lepublicspace.co.uk/info-for-promoters",
+            "note": "Operator confirms an Allen & Heath SQ6, 24 stage inputs and four monitor mixes. Support enquiries should include location, genre and recorded link; hire and touring packages use a separate inbox. 100 stays an unconfirmed standing estimate.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": []
+          },
+          {
+            "venueId": "newport-the-cab",
+            "status": "room-or-programme-source-check",
+            "url": "https://realitytheatre.org/the-cab/gigs-at-the-cab/",
+            "note": "Operator ties the current programme to international touring punk and hardcore, not an open booking policy. Capacity and band submission route remain unknown.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": []
+          },
+          {
+            "venueId": "newport-queen-s-academy",
+            "status": "room-or-programme-source-check",
+            "url": "https://queensacademynewport.co.uk/about",
+            "note": "Operator identifies the historic Queens Hotel at 19 Bridge Street. Its 500 headline count is not explicitly standing. The hire link was indexed but not independently readable; use published general contact without inferring acceptance.",
+            "checkedOn": "2026-12-18",
+            "additionalSources": [
+              "https://queensacademynewport.co.uk/contact"
+            ]
+          }
+        ]
       }
     ],
     "previousQueue": {

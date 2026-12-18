@@ -20910,6 +20910,12 @@
           "url": "https://hotvox.co.uk/event/103911/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cdn.prod.website-files.com/69aadbcbbef5616c09a87f5d/6a2827e13f88c9da1fef6688_Barfly%20Full%20Venue%20Brochure%20-%20June%202026.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Camden Assembly London UK",
@@ -20946,9 +20952,9 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 200,
-      "capacityStatus": "unconfirmed-standing-estimate",
-      "capacitySource": "https://www.barflycamden.com/venuehire",
-      "capacityNote": "Unconfirmed standing estimate. Current operator reports 200 upstairs and 200 downstairs. Treat 200 as provisional standing for the upstairs live room; 400 is the whole site.",
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://cdn.prod.website-files.com/69aadbcbbef5616c09a87f5d/6a2827e13f88c9da1fef6688_Barfly%20Full%20Venue%20Brochure%20-%20June%202026.pdf",
+      "capacityNote": "Operator technical brochure specifies 200 standing plus 20 guests for upstairs live shows; club and whole-building numbers are separate.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -20992,6 +20998,13 @@
           "capacityStatus": "unconfirmed-standing-estimate",
           "capacityNote": "Unconfirmed standing estimate: 220 for the first-floor stage room in that hire layout, not a whole building total. Show ticket limits may be lower.",
           "replacedOn": "2026-12-13"
+        },
+        {
+          "capacity": 200,
+          "capacitySource": "https://www.barflycamden.com/venuehire",
+          "capacityStatus": "unconfirmed-standing-estimate",
+          "capacityNote": "Unconfirmed standing estimate. Current operator reports 200 upstairs and 200 downstairs. Treat 200 as provisional standing for the upstairs live room; 400 is the whole site.",
+          "replacedOn": "2026-12-18"
         }
       ],
       "aliases": [
@@ -21004,10 +21017,13 @@
         "note": "Former Camden Assembly restored its Barfly name at the same Chalk Farm Road address; keep stable ID and path."
       },
       "nationalBandResearch": {
-        "url": "https://hotvox.co.uk/event/103911/",
-        "status": "promoter-bill",
-        "note": "HOT VOX’s original-music bill includes East London punk band The Neversheds. Historical Camden Assembly booking evidence, not proof of current branding or of an open slot.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.barflycamden.com/venuehire",
+        "note": "The operator-linked June 2026 technical brochure specifies 200 standing plus 20 guests for live shows; 400 is a whole-building club layout. Stage 6.21 m × 3.15 m. The directory already links to the stable /venues/london/camden-assembly/ path.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://cdn.prod.website-files.com/69aadbcbbef5616c09a87f5d/6a2827e13f88c9da1fef6688_Barfly%20Full%20Venue%20Brochure%20-%20June%202026.pdf"
+        ]
       }
     },
     {
@@ -44124,6 +44140,12 @@
           "url": "https://linktr.ee/therockinchairwrexham",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/rocking-chair-wrexham-136860",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Rockin' Chair Wrexham UK",
@@ -44357,6 +44379,18 @@
           "url": "https://camra.org.uk/pubs/blue-sky-bar-cafe-bangor-146423",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blueskybangor.co.uk/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blueskybangor.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Blue Sky Cafe Bangor (Wales) UK",
@@ -44820,13 +44854,35 @@
       "area": "Neath",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://gwynhall.com/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gwynhall.studiosgweb.co.uk/facilities/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
+        }
+      ],
       "ticketSearch": "The Gwyn Hall Neath UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Gwyn%20Hall%20Neath%20UK%20live%20music%20upcoming%20events",
       "county": "Neath Port Talbot",
-      "nation": "Wales"
+      "nation": "Wales",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://gwynhall.com/contact-us/",
+        "note": "Current operator accepts enquiries about hire and shows. Older facilities page distinguishes the cinema's 90 seated from performance spaces; no credible room-specific standing limit verified.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://gwynhall.studiosgweb.co.uk/facilities/"
+        ]
+      }
     },
     {
       "id": "pontypridd-clwb-y-bont",
@@ -44840,6 +44896,18 @@
           "url": "https://www.clwbybont.cymru/en/events/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.clwbybont.cymru/en/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/clwbybont",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Clwb Y Bont Pontypridd UK",
@@ -44867,6 +44935,18 @@
           "url": "https://uber-rock.co.uk/venue-profile-jacs-aberdare/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tickettailor.com/events/jacsaberdare",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nation.cymru/culture/much-loved-welsh-music-venue-announces-it-is-to-close-2/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Jac's Music Venue Aberdare UK",
@@ -44879,6 +44959,15 @@
         "url": "https://uber-rock.co.uk/venue-profile-jacs-aberdare/",
         "note": "2020 venue profile confirms original bands including Fireroad and stage accommodating two band setups; current programme needs checking.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.tickettailor.com/events/jacsaberdare",
+        "note": "Venue ticket shop still shows the 1 January 2027 event. Closure reporting points to the scheduled end; keep a date-specific follow-up rather than marking it already closed.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://nation.cymru/culture/much-loved-welsh-music-venue-announces-it-is-to-close-2/"
+        ]
       }
     },
     {
@@ -52208,6 +52297,12 @@
           "url": "https://boroughtheatreabergavenny.co.uk/contact/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://boroughtheatreabergavenny.co.uk/get-in-touch/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Abergavenny Borough Theatre Abergavenny UK",
@@ -52501,6 +52596,12 @@
           "url": "https://neuaddogwen.com/en/events/kelly-lee-owens-hometown-meltdown/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://neuaddogwen.com/en/book-a-room/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Neuadd Ogwen Bangor (Wales) UK",
@@ -52538,6 +52639,15 @@
         "url": "https://neuaddogwen.com/en/events/kelly-lee-owens-hometown-meltdown/",
         "note": "Osgled (Kelly Lee Owens’ Hometown Meltdown) listed on 2026-12-12; dated original music programme evidence.",
         "checkedOn": "2026-12-12"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://neuaddogwen.com/en/book-a-room/",
+        "note": "Operator room-hire page repeats the headline 400 standing and 200 seated. Detailed venue spec separately gives 350 standing and 168 seated for Main Theatre. Keep the existing 350 provisional until configuration is reconciled.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://neuaddogwen.com/en/venue-spec/"
+        ]
       }
     },
     {
@@ -80819,6 +80929,12 @@
           "url": "https://www.cornexchangenewport.com/about-us",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cornexchangenewport.com/outline",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Corn Exchange Newport UK",
@@ -84842,6 +84958,12 @@
           "url": "https://www.greenroomswales.co.uk/booking",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.greenroomswales.co.uk/tgr18artistapplication",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Greenrooms Treforest Pontypridd UK",
@@ -92581,6 +92703,12 @@
           "url": "https://focuswales.com/fp_venue/the-parish/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/Ugly-Ozo-at-The-Parish-Wrexham/43044544/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Parish Wrexham Wrexham UK",
@@ -92662,6 +92790,12 @@
           "url": "https://www.wrexfest.com/venues/ty-pawb/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.typawb.wales/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Tŷ Pawb Wrexham UK",
@@ -92755,6 +92889,18 @@
           "url": "https://wrexham.ac.uk/business/conferencing/wrexham/william-aston-hall/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://williamastonwrexham.com/footer/visitingcompanies",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://williamastonwrexham.com/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "William Aston Hall Wrexham UK",
@@ -97637,6 +97783,12 @@
           "url": "https://www.theatrclwyd.com/casting-programming",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theatrclwyd.com/news/professional-visiting-show-programme",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Theatr Clwyd Mold UK",
@@ -97792,6 +97944,12 @@
           "url": "https://lanternhousearts.org/about-us/about-lanternhouse/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cumbernauldtheatre.co.uk/wp-content/uploads/2024/05/Main-Aud-Tech-Spec-rev-may24.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Lanternhouse Cumbernauld UK",
@@ -97802,13 +97960,12 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "operator-or-venue-booking-route",
-        "url": "https://lanternhousearts.org/visiting-companies/",
-        "note": "Visiting-company programming goes to programme@cumbernauldtheatre.co.uk. Main Auditorium 272 seated, Studio up to 100 theatre-style/variable. Tech packs distinguish the rooms; no standing live-band layout or application eligibility stated.",
+        "status": "room-or-programme-source-check",
+        "url": "https://cumbernauldtheatre.co.uk/wp-content/uploads/2024/05/Main-Aud-Tech-Spec-rev-may24.pdf",
+        "note": "Currently linked May 2024 main auditorium pack confirms 335 standing, 272 seated and 144 cabaret. Behringer Wing and separate Studio are documented; do not apply the main limit to the Studio.",
         "checkedOn": "2026-12-18",
         "additionalSources": [
-          "https://lanternhousearts.org/your-visit/facilities/",
-          "https://lanternhousearts.org/about-us/about-lanternhouse/"
+          "https://lanternhousearts.org/your-visit/facilities/"
         ]
       },
       "bookingSuitability": {
@@ -97834,7 +97991,11 @@
           "checkedOn": "2026-12-18"
         },
         "checkedOn": "2026-12-18"
-      }
+      },
+      "capacity": 335,
+      "capacitySource": "https://cumbernauldtheatre.co.uk/wp-content/uploads/2024/05/Main-Aud-Tech-Spec-rev-may24.pdf",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Current operator technical pack: Main Auditorium 335 standing, 272 seated and 144 cabaret. Studio is separate."
     },
     {
       "id": "welshpool-welshpool-town-hall",
@@ -98396,6 +98557,12 @@
           "url": "https://www.whatsonlanarkshire.co.uk/events/music/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slleisureandculture.co.uk/SLLC/info/464/lanark_memorial_hall/1052/lanark_memorial_hall_venue_hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Lanark Memorial Hall Lanark UK",
@@ -98404,7 +98571,18 @@
         "url": "https://www.whatsonlanarkshire.co.uk/events/music/",
         "note": "Eddi Reader touring artist listed for April 2027; not a punk-specific venue.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.slleisureandculture.co.uk/SLLC/info/464/lanark_memorial_hall/1052/lanark_memorial_hall_venue_hire",
+        "note": "Council operator confirms 650 standing performance, 250 other standing, 538 theatre-style and 150 cabaret in the Main Hall. It offers technical packages on application; no open support-slot programme evidenced.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": []
+      },
+      "capacity": 650,
+      "capacitySource": "https://www.slleisureandculture.co.uk/SLLC/info/464/lanark_memorial_hall/1052/lanark_memorial_hall_venue_hire",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator confirms Main Hall at 650 standing for performances, 250 for other standing layouts, 538 theatre-style and 150 cabaret."
     },
     {
       "id": "romford-romford-united-services-social-club",
@@ -106377,6 +106555,12 @@
           "url": "https://queensacademynewport.co.uk/venue-hire",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://queensacademynewport.co.uk/contact",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Queen's Academy Newport UK",
@@ -109625,6 +109809,12 @@
           "url": "https://acapela.co.uk/events/rob-green-and-penbleth/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://acapela.co.uk/venue-hire/venue-tech-spec/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Acapela Studio Pentyrch UK",
@@ -109645,6 +109835,40 @@
         "lng": -3.29754,
         "source": "OpenStreetMap building centroid",
         "sourceUrl": "https://www.openstreetmap.org/way/872187210"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://acapela.co.uk/venue-hire/venue-tech-spec/",
+        "note": "Operator publishes a roughly 4 m × 5 m performance area, Allen & Heath SQ5 and backline. 180 is seated; private-party cap of about 120 is not a standing gig limit. Hire is not an open support application.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://acapela.co.uk/venue-hire/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Acapela venue hire",
+          "url": "https://acapela.co.uk/venue-hire/",
+          "conditions": "Private concert hire; not a general artist intake or confirmed support slot."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://acapela.co.uk/venue-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ]
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
