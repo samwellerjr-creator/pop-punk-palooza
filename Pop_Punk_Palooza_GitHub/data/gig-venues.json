@@ -5137,6 +5137,12 @@
           "url": "https://www.ppharts.co.uk/events-1?category=Bands",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ppharts.co.uk/theatre",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Printers Playhouse Eastbourne",
@@ -5176,24 +5182,23 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "yes",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
+          "kind": "programming-enquiry",
           "url": "https://www.ppharts.co.uk/contact",
-          "kind": "direct-band-enquiry",
-          "label": "Artist enquiries",
-          "conditions": "The operator’s contact page explicitly invites prospective performers to enquire by contact form, phone or email."
+          "conditions": "Operator explicitly welcomes performing and space-hire enquiries by form, phone or email. Ask about actual stage/room choice rather than assuming the upstairs theatre and public bar share a capacity or open-band policy."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.ppharts.co.uk/contact",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-18"
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -5235,6 +5240,16 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.ppharts.co.uk/contact",
+        "note": "Operator explicitly welcomes performing and space-hire enquiries by form, phone or email. Ask about actual stage/room choice rather than assuming the upstairs theatre and public bar share a capacity or open-band policy.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.ppharts.co.uk/theatre",
+          "https://www.ppharts.co.uk/"
+        ]
       }
     },
     {
@@ -5266,6 +5281,24 @@
           "url": "https://www.ticketmaster.co.uk/the-piper-tickets-hastings/venue/414471",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thepiper.club/contact-us",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hastingscomedyfestival.com/the-piper",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Tunbridge-Wells/The-Piper/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Piper Hastings",
@@ -5296,9 +5329,9 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence",
-      "capacity": 100,
-      "capacitySource": "https://www.hastingscomedyfestival.com/the-piper",
-      "capacityNote": "Upstairs room: 70–100 seated for Hastings Comedy Festival. Standing capacity is higher and unconfirmed.",
+      "capacity": null,
+      "capacitySource": "https://www.thepiper.club/contact-us",
+      "capacityNote": "70–100 seated upstairs in festival layout only. No credible standing limit found.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -5365,100 +5398,23 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
-    },
-    {
-      "id": "hastings-the-brass",
-      "name": "The Brass",
-      "area": "Hastings",
-      "type": "club",
-      "guide": "south-coast",
-      "sources": [
-        {
-          "kind": "venue",
-          "url": "https://thebrasshastings.co.uk/",
-          "initialAccess": "needs_follow_up"
-        }
-      ],
-      "ticketSearch": "The Brass Hastings",
-      "notes": "Initial URL check needs follow-up. Use venue-name matching and corroborate on an event-specific source.",
-      "location": {
-        "lat": 50.8561363,
-        "lng": 0.5785716,
-        "source": "OpenStreetMap via Photon"
       },
-      "county": "East Sussex",
-      "nation": "England",
-      "capacityReview": {
-        "status": "reviewed-no-standing-figure",
-        "url": "https://find-and-update.company-information.service.gov.uk/company/07525746",
-        "note": "Company record identifies the former venue business. Current live-room identity and standing capacity need corroboration; do not borrow Brass Monkey’s historic figure.",
-        "checkedOn": "2026-12-11"
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.thepiper.club/contact-us",
+        "note": "Operator contact at 1 Norman Road, St Leonards-on-Sea, is general; the independent festival's 70–100 seated upstairs allowance is not a standing capacity. Current live listings support active programme without confirming an open submissions policy.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.hastingscomedyfestival.com/the-piper",
+          "https://www.skiddle.com/whats-on/Tunbridge-Wells/The-Piper/"
+        ]
       },
-      "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
-        "preferredGenresOrTypes": [
-          "unknown"
-        ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
-        },
-        "observedProgramming": {
-          "note": "Historical owner account only for production details.",
-          "url": "https://www.sussexexpress.co.uk/news/people/popular-hastings-venue-reopens-for-the-first-time-in-16-months-3328148",
-          "checkedOn": "2026-12-13",
-          "notBookingPolicy": true
-        },
-        "checkedOn": "2026-12-13"
+      "capacityPrevious": {
+        "capacity": 100,
+        "capacitySource": "https://www.hastingscomedyfestival.com/the-piper",
+        "capacityNote": "Upstairs room: 70–100 seated for Hastings Comedy Festival. Standing capacity is higher and unconfirmed."
       },
-      "bandReadyResearch": {
-        "checkedOn": "2026-12-13",
-        "status": "reviewed-gaps-remain",
-        "sources": [
-          {
-            "url": "https://www.sussexexpress.co.uk/news/people/popular-hastings-venue-reopens-for-the-first-time-in-16-months-3328148",
-            "checkedOn": "2026-12-13"
-          },
-          {
-            "url": "https://thebrasshastings.co.uk/",
-            "checkedOn": "2026-12-13"
-          }
-        ],
-        "finding": "A 2021 interview with the operators documents a larger stage and replacement sound and lighting; current specs and booking policy were not recoverable and older kit is not assumed current.",
-        "publicRoute": null,
-        "technical": {
-          "stage": null,
-          "pa": null,
-          "backline": null,
-          "loadIn": null,
-          "accessibility": null,
-          "technicalSource": null
-        },
-        "verifiedPromoters": [],
-        "approvedPhoto": {
-          "status": "no approved photo verified on this pass"
-        },
-        "gaps": [
-          "artist-origin preference",
-          "originals/covers policy",
-          "stated genre preference",
-          "booking model",
-          "unsolicited band applications",
-          "stage",
-          "pa",
-          "backline",
-          "loadIn",
-          "accessibility",
-          "approved photo"
-        ],
-        "showAvailability": "unknown",
-        "stageFit": "unknown"
-      }
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "isle-of-wight-strings-bar-venue",
@@ -5763,6 +5719,18 @@
           "url": "https://www.lewesconclub.com/q-a/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ripplemusic.uk/lewes-con-club-4/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lewesconclub.com/function-room/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lewes Con Club Lewes",
@@ -5788,9 +5756,9 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence",
-      "capacity": 100,
-      "capacitySource": "https://www.lewesconclub.com/function-room/",
-      "capacityNote": "Function room: up to 100 seated. Stage, house PA and lighting available with an engineer. Standing limit unconfirmed.",
+      "capacity": 200,
+      "capacitySource": "https://ripplemusic.uk/lewes-con-club-4/",
+      "capacityNote": "Unconfirmed standing estimate: 200 for function/stage room per The Ripple; venue confirms that some events use standing-only stage room but does not supply a matching number. Accessible seating in adjacent bar is separate.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -5799,18 +5767,26 @@
         ],
         "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.lewesconclub.com/q-a/",
+          "conditions": "Operator confirms fully standing shows in the stage room with reserved accessible seating in the adjacent bar. Community music network estimates 200 standing in the function room; unconfirmed, no use of 100 seated as standing. Operator publishes function hire separately from programming."
+        },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.lewesconclub.com/function-room/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.lewesconclub.com/q-a/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "bookingModelBasis": "A published venue or operator profile describes the booking model checked here; this is not an availability statement.",
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-18"
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -5870,7 +5846,23 @@
           "artist": "Lewes Psychedelic Festival",
           "eventDate": "2027-01-22"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.lewesconclub.com/q-a/",
+        "note": "Operator confirms fully standing shows in the stage room with reserved accessible seating in the adjacent bar. Community music network estimates 200 standing in the function room; unconfirmed, no use of 100 seated as standing. Operator publishes function hire separately from programming.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://ripplemusic.uk/lewes-con-club-4/",
+          "https://www.lewesconclub.com/function-room/"
+        ]
+      },
+      "capacityPrevious": {
+        "capacity": 100,
+        "capacitySource": "https://www.lewesconclub.com/function-room/",
+        "capacityNote": "Function room: up to 100 seated. Stage, house PA and lighting available with an engineer. Standing limit unconfirmed."
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "winchester-the-railway-inn",
@@ -17159,6 +17151,24 @@
           "kind": "venue",
           "url": "https://carlislehastings.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://carlislehastings.com/pages/function-room",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://carlislehastings.com/pages/gig-list",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://carlislehastings.com/pages/contact",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Carlisle Hastings UK",
@@ -17180,9 +17190,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 200,
+      "capacity": null,
       "capacitySource": "https://carlislehastings.com/pages/function-room",
-      "capacityNote": "Venue’s function room maximum is 200. Standing/seated split and individual gig allocation not specified.",
+      "capacityNote": "200 is the published function-room maximum without a standing/seated split. No comparable standing gig number verified.",
       "originalMusicEvidence": {
         "url": "https://carlislehastings.com/pages/gig-list",
         "note": "The operator lists The Hot One Two / Aethoria for Friday 5 February 2027 and describes Aethoria’s recorded original music. The Coven Club punk/rock/metal bill is also listed for 23 April 2027.",
@@ -17195,17 +17205,25 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "in-house",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://carlislehastings.com/pages/function-room",
+          "conditions": "Operator publishes private function hire for the 200-maximum room and separately lists public gigs. Keep 200 as layout-unspecified reference, not a standing figure or ticket allocation for live music."
+        },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://carlislehastings.com/pages/gig-list",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://carlislehastings.com/pages/function-room",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "bookingModelBasis": "A published venue or operator profile describes the booking model checked here; this is not an availability statement.",
         "observedProgramming": {
@@ -17214,7 +17232,7 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-18"
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -17266,7 +17284,23 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://carlislehastings.com/pages/function-room",
+        "note": "Operator publishes private function hire for the 200-maximum room and separately lists public gigs. Keep 200 as layout-unspecified reference, not a standing figure or ticket allocation for live music.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://carlislehastings.com/pages/gig-list",
+          "https://carlislehastings.com/pages/contact"
+        ]
+      },
+      "capacityPrevious": {
+        "capacity": 200,
+        "capacitySource": "https://carlislehastings.com/pages/function-room",
+        "capacityNote": "Venue’s function room maximum is 200. Standing/seated split and individual gig allocation not specified."
+      },
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "hastings-the-crypt",
@@ -17304,6 +17338,12 @@
           "url": "https://thecrypt.uk/faq/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/11709",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Crypt Hastings UK",
@@ -17312,9 +17352,9 @@
       "discoveryUrl": "https://www.google.com/search?q=The%20Crypt%20Hastings%20UK%20live%20music%20upcoming%20events",
       "county": "East Sussex",
       "nation": "England",
-      "capacity": 450,
+      "capacity": null,
       "capacitySource": "https://thecrypt.uk/",
-      "capacityNote": "Venue's published figure; festival page quotes 600 (120 seated), so confirm event setup.",
+      "capacityNote": "450 is a headline venue total with layout unspecified. The historical festival's 600 is not comparable to a verified standing room.",
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
         "status": "reviewed-incomplete",
@@ -17373,7 +17413,23 @@
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://thecrypt.uk/",
+        "note": "Current venue site and live event sources confirm activity; older property or festival listings do not establish closure of this current operation. Existing 450 is a headline capacity, not verified pure standing; compare event configurations before quoting.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://thecrypt.uk/faq/",
+          "https://ra.co/clubs/11709"
+        ]
+      },
+      "capacityPrevious": {
+        "capacity": 450,
+        "capacitySource": "https://thecrypt.uk/",
+        "capacityNote": "Venue's published figure; festival page quotes 600 (120 seated), so confirm event setup."
+      },
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "hastings-the-pig",
@@ -17411,6 +17467,18 @@
           "url": "https://linktr.ee/thepigvenuehastings",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tagvenue.com/venues/hastings/64026/the-pig",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Hastings/The-Pig-Hastings/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Pig Hastings UK",
@@ -17441,8 +17509,8 @@
         "checkedOn": "2026-12-08"
       },
       "capacity": 150,
-      "capacitySource": "https://www.tagvenue.com/venues/hastings/64026/the-pig",
-      "capacityNote": "Main Bar: host lists 150 standing or 100 seated. Stage measures 2.5 m × 3.5 m; PA and lighting provided.",
+      "capacitySource": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+      "capacityNote": "Unconfirmed standing estimate from venue partner's Main Bar hire listing: 150 standing, up to 100 seated. Back Room is separate. Confirm operator advance and event allocation.",
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
         "status": "reviewed-incomplete",
@@ -17499,19 +17567,18 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Show and venue hire enquiries",
+          "kind": "venue-hire-enquiry",
           "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
-          "conditions": "Host advertises separate room hire; Grow Your Own ticket evidence shows a DIY bill. Hiring the room is not applying to the promoter for a set."
+          "conditions": "Venue partner's Main Bar offer specifies 150 standing and 100 seated, with stage, PA and lights. Separately marketed Back Room is a different layout. Published host offer supports provisional 150 standing pending direct operator technical confirmation; observed public shows separate from venue hire."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-18"
             },
             {
               "url": "https://wegottickets.com/event/687405/",
@@ -17522,92 +17589,26 @@
               "checkedOn": "2026-12-13"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
-      }
-    },
-    {
-      "id": "hastings-the-brass-monkey",
-      "name": "The Brass Monkey",
-      "area": "Hastings",
-      "type": "unclassified",
-      "guide": "south-coast",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://www.sussexexpress.co.uk/news/people/plans-to-turn-former-hastings-music-venue-into-cafe-drinking-establishment-and-retail-space-unveiled-8885834",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed-search-excerpt"
-        }
-      ],
-      "ticketSearch": "The Brass Monkey Hastings UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Brass%20Monkey%20Hastings%20UK%20live%20music%20upcoming%20events",
-      "county": "East Sussex",
-      "nation": "England",
-      "capacityReview": {
-        "status": "reviewed-no-standing-figure",
-        "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
-        "note": "Sale announcement mentions a historic 300 total, not a standing layout. Current operation should be checked separately before using historic figures.",
-        "checkedOn": "2026-12-11"
+        "checkedOn": "2026-12-18"
       },
-      "bandReadyResearch": {
-        "checkedOn": "2026-12-13",
-        "status": "reviewed-incomplete",
-        "sources": [
-          {
-            "url": "https://www.sussexexpress.co.uk/news/people/plans-to-turn-former-hastings-music-venue-into-cafe-drinking-establishment-and-retail-space-unveiled-8885834",
-            "checkedOn": "2026-12-13"
-          },
-          {
-            "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
-            "checkedOn": "2026-12-13"
-          }
-        ],
-        "finding": "A 2026 planning report describes the former Havelock Road venue and a redevelopment application; the proposal is not evidence of permission, reopening or a new gig venue. Treat as historical only pending a new operator.",
-        "technical": {
-          "stage": "unknown",
-          "pa": "unknown",
-          "backline": "unknown",
-          "loadIn": "unknown",
-          "accessibility": "unknown"
-        },
-        "verifiedPromoters": [],
-        "approvedPhoto": {
-          "status": "no newly approved photo verified"
-        },
-        "gaps": [
-          "stage",
-          "pa",
-          "backline",
-          "loadIn",
-          "accessibility",
-          "public open band application",
-          "booking preferences",
-          "approved photo"
-        ],
-        "showAvailability": "unknown",
-        "stageFit": "unknown"
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+        "note": "Venue partner's Main Bar offer specifies 150 standing and 100 seated, with stage, PA and lights. Separately marketed Back Room is a different layout. Published host offer supports provisional 150 standing pending direct operator technical confirmation; observed public shows separate from venue hire.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.tagvenue.com/venues/hastings/64026/the-pig",
+          "https://www.skiddle.com/whats-on/Hastings/The-Pig-Hastings/"
+        ]
       },
-      "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
-        "preferredGenresOrTypes": [
-          "unknown"
-        ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "checkedOn": "2026-12-13"
+      "capacityPrevious": {
+        "capacity": 150,
+        "capacitySource": "https://www.tagvenue.com/venues/hastings/64026/the-pig",
+        "capacityNote": "Main Bar: host lists 150 standing or 100 seated. Stage measures 2.5 m × 3.5 m; PA and lighting provided."
       },
-      "bookingTradingStatus": "historical-unconfirmed-current-operation"
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "eastbourne-the-grove-theatre",
@@ -17656,13 +17657,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Show hire enquiries",
-          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=2",
-          "conditions": "Ask about hourly hire or a 60/40 box office split. The Grove asks for publicity materials at least six weeks ahead."
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+          "conditions": "Current Eastbourne operator pack confirms Main House 180 standing/130 seated and a separate Box 80 standing/30 seated. Use the Eastbourne performer/hirer pack, not the similarly named Everyone Theatres Grove listing for Dunstable."
         },
         "statedPolicy": {
           "sources": [
@@ -17670,9 +17670,13 @@
               "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=2",
               "checkedOn": "2026-12-13",
               "sourceType": "venue-guide"
+            },
+            {
+              "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "The Main House hosted Chubstock 2026 with Chub, Moon Reaper and Hell Can Wait. Eastbourne Music Collective also lists smaller shows in The Box.",
@@ -17680,8 +17684,14 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements.",
+        "alternateSubmissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show hire enquiries",
+          "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=2",
+          "conditions": "Ask about hourly hire or a 60/40 box office split. The Grove asks for publicity materials at least six weeks ahead."
+        }
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -17730,7 +17740,16 @@
         "showAvailability": "unknown",
         "stageFit": "unknown"
       },
-      "capacityStatus": "operator-confirmed-standing"
+      "capacityStatus": "operator-confirmed-standing",
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=4",
+        "note": "Current Eastbourne operator pack confirms Main House 180 standing/130 seated and a separate Box 80 standing/30 seated. Use the Eastbourne performer/hirer pack, not the similarly named Everyone Theatres Grove listing for Dunstable.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.groveeastbourne.com/wp-content/uploads/2026/04/Performing-and-Holding-Events-at-the-Grove-A-Guide.pdf#page=6"
+        ]
+      }
     },
     {
       "id": "isle-of-wight-quay-arts",
@@ -24990,13 +25009,35 @@
       "area": "Medway",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/shipgillingham",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/ship-gillingham-167721",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Ship Inn (Gillingham) Medway UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Ship%20Inn%20(Gillingham)%20Medway%20UK%20live%20music%20upcoming%20events",
       "county": "Kent",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://wegottickets.com/shipgillingham",
+        "note": "Venue's primary ticket profile explicitly identifies the Gillingham, Kent pub and advertises live music. CAMRA corroborates the premises. Neither supplies a current original-band application route or standing figure.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/ship-gillingham-167721"
+        ]
+      }
     },
     {
       "id": "medway-the-oast-community-centre",
@@ -25004,13 +25045,66 @@
       "area": "Medway",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.theoastrainham.co.uk/rooms-for-hire",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theoastrainham.co.uk/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/the-oast",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
       "ticketSearch": "The Oast Community Centre Medway UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Oast%20Community%20Centre%20Medway%20UK%20live%20music%20upcoming%20events",
       "county": "Kent",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.theoastrainham.co.uk/rooms-for-hire",
+        "note": "Rainham centre offers several rooms for hire; use its booking page, not the similarly named Rainham and Wigmore Community Centre. Primary seller has a venue listings page, not evidence of a current originals policy or concert standing maximum.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.theoastrainham.co.uk/",
+          "https://www.ticketsource.com/the-oast"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.theoastrainham.co.uk/rooms-for-hire",
+          "conditions": "Rainham centre offers several rooms for hire; use its booking page, not the similarly named Rainham and Wigmore Community Centre. Primary seller has a venue listings page, not evidence of a current originals policy or concert standing maximum."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theoastrainham.co.uk/rooms-for-hire",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "colchester-coda",
@@ -50420,12 +50514,33 @@
           "kind": "venue",
           "url": "https://www.freedom-leisure.co.uk/centres/the-stour-centre/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.freedom-leisure.co.uk/centres/the-stour-centre/indoor-sports/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.freedom-leisure.co.uk/centres/the-stour-centre/contact-us/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Stour Centre Ashford UK",
       "verificationStatus": "research-lead",
       "notes": "Directory lists rock and indie; unverified venue lead",
-      "discoveryUrl": "https://www.google.com/search?q=Stour%20Centre%20Ashford%20live%20music%20events"
+      "discoveryUrl": "https://www.google.com/search?q=Stour%20Centre%20Ashford%20live%20music%20events",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.freedom-leisure.co.uk/centres/the-stour-centre/indoor-sports/",
+        "note": "Leisure operator identifies sports hall activity and generic venue contacts. One Christmas party does not establish a regularly programmed music room, standing gig capacity or public band application route.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.freedom-leisure.co.uk/centres/the-stour-centre/contact-us/"
+        ]
+      }
     },
     {
       "id": "ayr-ayr-pavilion",
@@ -56210,6 +56325,12 @@
           "url": "https://www.kentcricket.co.uk/news/tears-for-fears-faqs/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.prestigevenuesandevents.sodexo.com/venue/kent-cricket-club-canterbury-ground",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Spitfire Ground Canterbury UK",
@@ -56228,6 +56349,39 @@
         "lng": 1.091703,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.prestigevenuesandevents.sodexo.com/venue/kent-cricket-club-canterbury-ground",
+        "note": "Hospitality contractor publishes Kent Cricket ground event-space hire. Corporate and matchday-suite capacities are not transferable to the outdoor concert layout; no original-band application route identified.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.kentcricket.co.uk/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.prestigevenuesandevents.sodexo.com/venue/kent-cricket-club-canterbury-ground",
+          "conditions": "Hospitality contractor publishes Kent Cricket ground event-space hire. Corporate and matchday-suite capacities are not transferable to the outdoor concert layout; no original-band application route identified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.prestigevenuesandevents.sodexo.com/venue/kent-cricket-club-canterbury-ground",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -59550,6 +59704,12 @@
           "url": "https://www.eastbournebandstand.co.uk/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visiteastbourne.com/plan-your-visit/trade-and-press/latest-news/2026/11/18/christmas-day-concert-to-return-to-eastbourne-bandstand-a2939",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Eastbourne Bandstand Eastbourne UK",
@@ -59569,9 +59729,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 1400,
-      "capacitySource": "https://www.eastbournebandstand.co.uk/accessibility",
-      "capacityNote": "Licensed maximum across all levels; 500 seated in the main arena.",
+      "capacity": null,
+      "capacitySource": "https://www.eastbournebandstand.co.uk/",
+      "capacityNote": "Earlier 1,400 is the licensed overall multi-level maximum, 500 is main-arena seated. No layout-pure standing figure verified.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -59640,7 +59800,22 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.eastbournebandstand.co.uk/",
+        "note": "Operator and council tourism team announce Christmas and New Year concerts, including main arena/middle balcony restrictions. Existing licensed 1,400 across levels is not a standing concert capacity; main arena 500 is seated. Do not infer open original-band pitches or a general reopening scope from these events.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.visiteastbourne.com/plan-your-visit/trade-and-press/latest-news/2026/11/18/christmas-day-concert-to-return-to-eastbourne-bandstand-a2939"
+        ]
+      },
+      "capacityPrevious": {
+        "capacity": 1400,
+        "capacitySource": "https://www.eastbournebandstand.co.uk/accessibility",
+        "capacityNote": "Licensed maximum across all levels; 500 seated in the main arena."
+      },
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "edinburgh-b-bar-edinburgh",
@@ -61881,6 +62056,12 @@
           "url": "https://www.lemonrock.com/groundandsoundfolkestone",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://folkestonemusic.co.uk/places/ground-sound/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Old Cigar and Olive Folkestone UK",
@@ -61901,11 +62082,22 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "rename-lead-unresolved",
-        "url": "https://folkestonemusic.co.uk/location/",
-        "note": "Local music network now lists Ground & Sound, while a separate music directory identifies it as the former Old Cigar & Olive. Retain pin and name until operator identity and precise address are corroborated.",
-        "checkedOn": "2026-12-15"
-      }
+        "status": "room-or-programme-source-check",
+        "url": "https://folkestonemusic.co.uk/places/ground-sound/",
+        "note": "Local music partner lists Ground & Sound at the same 12–14 Rendezvous Street address; Lemonrock identifies it as formerly Old Cigar & Olive. The latter name is on the earlier premises licensing decision; hold as a likely trade-name succession and avoid duplicate records or old booking contacts pending direct operator confirmation.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.lemonrock.com/groundandsoundfolkestone",
+          "https://folkestone-hythe.moderngov.co.uk/documents/b14559/Decision%2BNotice%2B-%2BThe%2BOld%2BCigar%2Band%2BOlive%2B04th-Apr-2025%2B11.00%2BLicensing%2BAct%2BSub-Committee.pdf?T=9#page=1"
+        ],
+        "previousResearch": {
+          "status": "rename-lead-unresolved",
+          "url": "https://folkestonemusic.co.uk/location/",
+          "note": "Local music network now lists Ground & Sound, while a separate music directory identifies it as the former Old Cigar & Olive. Retain pin and name until operator identity and precise address are corroborated.",
+          "checkedOn": "2026-12-15"
+        }
+      },
+      "availabilityNote": "Ground & Sound reported as the current trade name at the same address, pending a direct operator or licensing confirmation. Avoid duplicate records or routing to the old name."
     },
     {
       "id": "forfar-forfar-reid-hall",
@@ -64105,6 +64297,18 @@
           "url": "https://www.hastings.gov.uk/news/latest/stade-hall-future/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hastings.gov.uk/event-planning/locations/stade/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hastings.moderngov.co.uk/documents/g5261/Public%20reports%20pack%2016th-Nov-2023%2018.00%20Charity%20Committee.pdf?T=10#page=15",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Stade Hall, Hastings Hastings UK",
@@ -64123,9 +64327,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 130,
-      "capacitySource": "https://hastings.moderngov.co.uk/documents/g5261/Public%20reports%20pack%2016th-Nov-2023%2018.00%20Charity%20Committee.pdf?T=10#page=15",
-      "capacityNote": "Indoor Stade Hall: council tender gives 130 people in total. Show layout and sellable tickets require confirmation.",
+      "capacity": null,
+      "capacitySource": "https://stadehall.com/about-us/venue/",
+      "capacityNote": "Council hall maximum 130 total, layout unspecified. Outdoor Stade Open Space is separate.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -64135,10 +64339,9 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Show hire enquiries",
-          "url": "https://stadehall.com/book-our-spaces/",
-          "conditions": "Include setup and pack-down in the times on the booking form. Check the linked hall charges before setting a ticket price."
+          "kind": "venue-hire-enquiry",
+          "url": "https://stadehall.com/about-us/venue/",
+          "conditions": "Spun Glass Theatre manages the indoor hall and offers bookings. Council gives 130 total, which is not specifically standing; the adjoining outdoor Stade Open Space has separate conditions and should not inherit the indoor maximum."
         },
         "statedPolicy": {
           "sources": [
@@ -64146,9 +64349,13 @@
               "url": "https://stadehall.com/book-our-spaces/",
               "checkedOn": "2026-12-13",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://stadehall.com/about-us/venue/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "Songwriter Maddie Morris was billed here in October 2026. Composer and piper Malin Lewis also brought Oyster to the hall in March. Full-band bookings are still unconfirmed.",
@@ -64156,8 +64363,14 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements.",
+        "alternateSubmissionRoute": {
+          "kind": "venue-hire",
+          "label": "Show hire enquiries",
+          "url": "https://stadehall.com/book-our-spaces/",
+          "conditions": "Include setup and pack-down in the times on the booking form. Check the linked hall charges before setting a ticket price."
+        }
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -64198,7 +64411,23 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://stadehall.com/about-us/venue/",
+        "note": "Spun Glass Theatre manages the indoor hall and offers bookings. Council gives 130 total, which is not specifically standing; the adjoining outdoor Stade Open Space has separate conditions and should not inherit the indoor maximum.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.hastings.gov.uk/event-planning/locations/stade/",
+          "https://hastings.moderngov.co.uk/documents/g5261/Public%20reports%20pack%2016th-Nov-2023%2018.00%20Charity%20Committee.pdf?T=10#page=15"
+        ]
+      },
+      "capacityPrevious": {
+        "capacity": 130,
+        "capacitySource": "https://hastings.moderngov.co.uk/documents/g5261/Public%20reports%20pack%2016th-Nov-2023%2018.00%20Charity%20Committee.pdf?T=10#page=15",
+        "capacityNote": "Indoor Stade Hall: council tender gives 130 people in total. Show layout and sellable tickets require confirmation."
+      },
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "hatfield-hatfield-park",
@@ -75537,6 +75766,24 @@
           "url": "https://maidofstonefestival.com/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://maidstone.gov.uk/home/other-services/events/events-in-mote-park",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://maidstone.gov.uk/home/other-services/events/hire-a-park",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://maidstone.gov.uk/home/primary-services/council-and-democracy/information-and-data/council-performance-reports/policies/festivals-and-events-site-hire-policy",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Mote Park Maidstone UK",
@@ -75556,6 +75803,40 @@
         "lng": 0.539969,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://maidstone.gov.uk/home/other-services/events/events-in-mote-park",
+        "note": "Council identifies Mote Park organiser permission for outdoor events and festival-specific event plans; there is no one indoor-style standing maximum. Park hire is not a route for a band to join another organiser's bill.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://maidstone.gov.uk/home/other-services/events/hire-a-park",
+          "https://maidstone.gov.uk/home/primary-services/council-and-democracy/information-and-data/council-performance-reports/policies/festivals-and-events-site-hire-policy"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://maidstone.gov.uk/home/other-services/events/events-in-mote-park",
+          "conditions": "Council identifies Mote Park organiser permission for outdoor events and festival-specific event plans; there is no one indoor-style standing maximum. Park hire is not a route for a band to join another organiser's bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://maidstone.gov.uk/home/other-services/events/events-in-mote-park",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -78219,6 +78500,24 @@
           "kind": "venue",
           "url": "http://www.theovalbandstand.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theovalbandstand.co.uk/production-policy",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theovalbandstand.co.uk/venue-hire",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theovalbandstand.co.uk/perform-at-the-oval",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Oval Bandstand & Lawns Margate UK",
@@ -78237,6 +78536,40 @@
         "lng": 1.397666,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.theovalbandstand.co.uk/production-policy",
+        "note": "Operator policy specifies 499 standard audience occupancy and up to 999 with supplementary toilets, plus a barrier condition for all-standing events over 499. Do not present 999 as an unconditional room capacity. Promoter production/hire enquiry is separate; the 2027 summer performer form still displays a selection-by date of 1 November 2026, so it is not an active opportunity without confirmation.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.theovalbandstand.co.uk/venue-hire",
+          "https://www.theovalbandstand.co.uk/perform-at-the-oval"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.theovalbandstand.co.uk/production-policy",
+          "conditions": "Operator policy specifies 499 standard audience occupancy and up to 999 with supplementary toilets, plus a barrier condition for all-standing events over 499. Do not present 999 as an unconditional room capacity. Promoter production/hire enquiry is separate; the 2027 summer performer form still displays a selection-by date of 1 November 2026, so it is not an active opportunity without confirmation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theovalbandstand.co.uk/production-policy",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -90995,6 +91328,18 @@
           "url": "https://www.dlwp.com/visit-us/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dlwp.com/were-improving-so-even-more-great-things-can-happen-at-the-de-la-warr-pavilion/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rother.gov.uk/corporate-projects/de-la-warr-pavillion-regeneration/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "De La Warr Pavilion Bexhill UK",
@@ -91015,9 +91360,9 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": 1000,
-      "capacitySource": "https://www.dlwp.com/hire-us/",
-      "capacityNote": "Main auditorium theatre-style seating; 330 cabaret. Standing limit not given.",
+      "capacity": null,
+      "capacitySource": "https://www.dlwp.com/were-improving-so-even-more-great-things-can-happen-at-the-de-la-warr-pavilion/",
+      "capacityNote": "Main Auditorium: 1,000 theatre-style seats or 330 cabaret; no comparable standing figure on operator hire page. First-floor 400 standing is a separate exclusive evening hire layout, not the auditorium.",
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
         "status": "reviewed-incomplete",
@@ -91069,19 +91414,18 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "label": "Venue hire enquiry",
+          "kind": "venue-hire-enquiry",
           "url": "https://dlwp.com/hire-us/",
-          "conditions": "Operator has a hire route and confirms current programming through building works. Confirm the auditorium configuration and access for the planned date; current capacity and open band application not established by the works notice."
+          "conditions": "Operator says final live auditorium date 27 December 2026, cinema use in January, then temporary works closure. Café Bar & Kitchen gigs continue from late January and must not inherit auditorium capacity. Hire page says 1,000 theatre-style seated in auditorium, not standing; 400 standing is first-floor hire, not auditorium."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://dlwp.com/hire-us/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-18"
             },
             {
               "url": "https://www.dlwp.com/our-capital-project/",
@@ -91090,12 +91434,33 @@
             {
               "url": "https://www.dlwp.com/visit-us/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.dlwp.com/were-improving-so-even-more-great-things-can-happen-at-the-de-la-warr-pavilion/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-18"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.dlwp.com/were-improving-so-even-more-great-things-can-happen-at-the-de-la-warr-pavilion/",
+        "note": "Operator says final live auditorium date 27 December 2026, cinema use in January, then temporary works closure. Café Bar & Kitchen gigs continue from late January and must not inherit auditorium capacity. Hire page says 1,000 theatre-style seated in auditorium, not standing; 400 standing is first-floor hire, not auditorium.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://dlwp.com/hire-us/",
+          "https://www.rother.gov.uk/corporate-projects/de-la-warr-pavillion-regeneration/"
+        ]
+      },
+      "capacityPrevious": {
+        "capacity": 1000,
+        "capacitySource": "https://www.dlwp.com/hire-us/",
+        "capacityNote": "Main auditorium theatre-style seating; 330 cabaret. Standing limit not given."
+      },
+      "capacityStatus": "standing-not-confirmed",
+      "availabilityNote": "Operator announces last 2026 live auditorium performance on 27 December. January 2027 cinema phase precedes temporary auditorium closure; Café Bar & Kitchen retains separate live gigs."
     },
     {
       "id": "new-milton-forest-arts-centre",
@@ -102596,6 +102961,18 @@
           "url": "https://stayhappening.com/e/barbee-bare-poets-metanoia-E2IT05WTX07",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/event/632816/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/24173/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Poco Loco Chatham UK",
@@ -102615,10 +102992,20 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "nationalBandResearch": {
-        "status": "same-premises-verified",
+        "status": "room-or-programme-source-check",
         "url": "https://pocoloco.live/",
-        "note": "Operator and Visit Medway describe the same grassroots venue at 58–60 High Street, Chatham. Keep the more specific Chatham ID; Medway record is a borough-level duplicate.",
-        "checkedOn": "2026-12-15"
+        "note": "Operator's current site identifies Poco Loco as a live-music bar; promoter's primary seller listing confirms a particular Post Plague show, not blanket promoter exclusivity. General contact only; standing limit not specified.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://wegottickets.com/event/632816/",
+          "https://wegottickets.com/f/24173/"
+        ],
+        "previousResearch": {
+          "status": "same-premises-verified",
+          "url": "https://pocoloco.live/",
+          "note": "Operator and Visit Medway describe the same grassroots venue at 58–60 High Street, Chatham. Keep the more specific Chatham ID; Medway record is a borough-level duplicate.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "aliases": [
         "Poco Loco, Medway"
@@ -104210,6 +104597,12 @@
           "url": "https://faithinstrangers.co.uk/events",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://faithinstrangers.co.uk/venuehire",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Faith In Strangers Margate UK",
@@ -104224,16 +104617,49 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacity": null,
-      "capacitySource": "https://faithinstrangers.co.uk/events",
-      "capacityNote": "Operator publishes a total of 300 but does not specify the standing layout. No standing capacity confirmed.",
+      "capacity": 300,
+      "capacitySource": "https://faithinstrangers.co.uk/venuehire",
+      "capacityNote": "Operator specifies 300 standing or 150 seated on full exclusive venue hire. Not a single-room number or a guaranteed public ticket allocation.",
       "nationalBandResearch": {
-        "status": "operator-capacity-layout-unresolved",
-        "url": "https://faithinstrangers.co.uk/events",
-        "note": "Operator calendar quotes 300 capacity without a layout. Live and DJ programming are both represented; no reliable standing allocation or open band route confirmed.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://faithinstrangers.co.uk/venuehire",
+        "note": "Operator now explicitly offers up to 300 standing or 150 seated for full exclusive hire, not a general public-concert allocation or individual room figure. Technical site identifies Poseidon system and rider procedures. Independent artist intake not established by private hire.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://faithinstrangers.co.uk/fisvenueinfo"
+        ],
+        "previousResearch": {
+          "status": "operator-capacity-layout-unresolved",
+          "url": "https://faithinstrangers.co.uk/events",
+          "note": "Operator calendar quotes 300 capacity without a layout. Live and DJ programming are both represented; no reliable standing allocation or open band route confirmed.",
+          "checkedOn": "2026-12-15"
+        }
       },
-      "capacityStatus": "standing-not-confirmed"
+      "capacityStatus": "confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://faithinstrangers.co.uk/venuehire",
+          "conditions": "Operator now explicitly offers up to 300 standing or 150 seated for full exclusive hire, not a general public-concert allocation or individual room figure. Technical site identifies Poseidon system and rider procedures. Independent artist intake not established by private hire."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://faithinstrangers.co.uk/venuehire",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "liverpool-handyman-bar-and-brewery",
@@ -104542,6 +104968,12 @@
           "url": "https://www.rosslyncourt.com/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/rosslyn-court",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rosslyn Court Margate UK",
@@ -104562,23 +104994,43 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "acoustic-programme",
-        "url": "https://www.rosslyncourt.com/",
-        "note": "Operator describes the ground-floor room specifically as an intimate acoustic venue; don't infer suitability for amplified full-band punk.",
-        "checkedOn": "2026-12-15"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.rosslyncourt.com/studio",
+        "note": "Operator specifies no loud amplified electric acts; applicable route is for acoustic music, not typical loud full-band pop punk. Musicians' Union Fair Play listing asks for a representative acoustic video and gig/audience history; 35 is seated.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/rosslyn-court",
+          "https://www.rosslyncourt.com/"
+        ],
+        "previousResearch": {
+          "status": "acoustic-programme",
+          "url": "https://www.rosslyncourt.com/",
+          "note": "Operator describes the ground-floor room specifically as an intimate acoustic venue; don't infer suitability for amplified full-band punk.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
-          "unknown"
+          "acoustic",
+          "folk"
         ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://www.rosslyncourt.com/studio",
+          "conditions": "Operator specifies no loud amplified electric acts; applicable route is for acoustic music, not typical loud full-band pop punk. Musicians' Union Fair Play listing asks for a representative acoustic video and gig/audience history; 35 is seated."
+        },
         "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-15"
+          "sources": [
+            {
+              "url": "https://www.rosslyncourt.com/studio",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "Operator describes this room as an intimate ground-floor acoustic venue.",
@@ -104586,7 +105038,7 @@
           "checkedOn": "2026-12-15",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -105542,6 +105994,12 @@
           "url": "https://theanchoratwingham.com/events",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theanchoratwingham.com/contact",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Anchor Wingham UK",
@@ -105562,10 +106020,20 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "nationalBandResearch": {
-        "status": "punk-programme-evidence",
+        "status": "room-or-programme-source-check",
         "url": "https://theanchoratwingham.com/events",
-        "note": "Operator records a 11 December 2026 punk bill from Curly Mohawk and The Anchor with The Varukers, The Warriors and PCF. Historical programming, not an open booking offer.",
-        "checkedOn": "2026-12-15"
+        "note": "Venue publishes live event schedule and general contact. External ticket listing supports observed live programming; no standing venue capacity or evidence the dining/pub inbox is a dedicated artist submissions route.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://theanchoratwingham.com/contact",
+          "https://wegottickets.com/f/30889"
+        ],
+        "previousResearch": {
+          "status": "punk-programme-evidence",
+          "url": "https://theanchoratwingham.com/events",
+          "note": "Operator records a 11 December 2026 punk bill from Curly Mohawk and The Anchor with The Varukers, The Warriors and PCF. Historical programming, not an open booking offer.",
+          "checkedOn": "2026-12-15"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -105738,6 +106206,24 @@
           "url": "https://www.eastbournemusic.co.uk/gigs/1559",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://eastbournemusic.co.uk/gigs/1621",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/33830",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/23350",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pur-Pulse Eastbourne UK",
@@ -105839,6 +106325,16 @@
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://eastbournemusic.co.uk/gigs/1621",
+        "note": "Dated Eastbourne Music Collective listing advertises April Again at Pur-Pulse in January 2027 and primary seller records Fathoms Deep shows. Keep promoter evidence as observed programming, not capacity or venue-wide pitch policy.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://wegottickets.com/f/33830",
+          "https://wegottickets.com/f/23350"
+        ]
       }
     },
     {
@@ -115758,6 +116254,236 @@
       "archiveEvidence": {
         "url": "https://www.northlanarkshire.gov.uk/your-council/reinforced-aerated-autoclaved-concrete-raac",
         "note": "Council material confirms long-term closure due to RAAC. Later reporting and planning reference 26/00574/FUL cover the theatre/concert hall removal, not the neighbouring council offices. Preserve historical IDs and don't imply the public theatre is bookable.",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "hastings-the-brass",
+      "name": "The Brass",
+      "area": "Hastings",
+      "type": "club",
+      "guide": "south-coast",
+      "sources": [
+        {
+          "kind": "venue",
+          "url": "https://thebrasshastings.co.uk/",
+          "initialAccess": "needs_follow_up"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sussexexpress.co.uk/business/bid-to-develop-former-hastings-pub-rejected-8960390",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Brass Hastings",
+      "notes": "Initial URL check needs follow-up. Use venue-name matching and corroborate on an event-specific source.",
+      "location": {
+        "lat": 50.8561363,
+        "lng": 0.5785716,
+        "source": "OpenStreetMap via Photon"
+      },
+      "county": "East Sussex",
+      "nation": "England",
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/07525746",
+        "note": "Company record identifies the former venue business. Current live-room identity and standing capacity need corroboration; do not borrow Brass Monkey’s historic figure.",
+        "checkedOn": "2026-12-11"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "observedProgramming": {
+          "note": "Historical owner account only for production details.",
+          "url": "https://www.sussexexpress.co.uk/news/people/popular-hastings-venue-reopens-for-the-first-time-in-16-months-3328148",
+          "checkedOn": "2026-12-13",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.sussexexpress.co.uk/news/people/popular-hastings-venue-reopens-for-the-first-time-in-16-months-3328148",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://thebrasshastings.co.uk/",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "A 2021 interview with the operators documents a larger stage and replacement sound and lighting; current specs and booking policy were not recoverable and older kit is not assumed current.",
+        "publicRoute": null,
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": null
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no approved photo verified on this pass"
+        },
+        "gaps": [
+          "artist-origin preference",
+          "originals/covers policy",
+          "stated genre preference",
+          "booking model",
+          "unsolicited band applications",
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "nationalBandResearch": {
+        "status": "closed-former-venue-alias",
+        "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
+        "note": "Commercial agent identifies The Brass and Brass Monkey as names for the same former trading premises at 18 Havelock Road. Planning coverage identifies a former venue; archive this historical alias without merging or removing the stable ID. Marketing capacity 300 is not standing.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.sussexexpress.co.uk/business/bid-to-develop-former-hastings-pub-rejected-8960390"
+        ]
+      },
+      "tradingStatus": "closed-former-venue-alias",
+      "archiveEvidence": {
+        "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
+        "note": "Commercial agent identifies The Brass and Brass Monkey as names for the same former trading premises at 18 Havelock Road. Planning coverage identifies a former venue; archive this historical alias without merging or removing the stable ID. Marketing capacity 300 is not standing.",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "hastings-the-brass-monkey",
+      "name": "The Brass Monkey",
+      "area": "Hastings",
+      "type": "unclassified",
+      "guide": "south-coast",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.sussexexpress.co.uk/news/people/plans-to-turn-former-hastings-music-venue-into-cafe-drinking-establishment-and-retail-space-unveiled-8885834",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sussexexpress.co.uk/business/bid-to-develop-former-hastings-pub-rejected-8960390",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Brass Monkey Hastings UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "research-lead",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Brass%20Monkey%20Hastings%20UK%20live%20music%20upcoming%20events",
+      "county": "East Sussex",
+      "nation": "England",
+      "capacityReview": {
+        "status": "reviewed-no-standing-figure",
+        "url": "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
+        "note": "Sale announcement mentions a historic 300 total, not a standing layout. Current operation should be checked separately before using historic figures.",
+        "checkedOn": "2026-12-11"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-13",
+        "status": "reviewed-incomplete",
+        "sources": [
+          {
+            "url": "https://www.sussexexpress.co.uk/news/people/plans-to-turn-former-hastings-music-venue-into-cafe-drinking-establishment-and-retail-space-unveiled-8885834",
+            "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
+            "checkedOn": "2026-12-13"
+          }
+        ],
+        "finding": "A 2026 planning report describes the former Havelock Road venue and a redevelopment application; the proposal is not evidence of permission, reopening or a new gig venue. Treat as historical only pending a new operator.",
+        "technical": {
+          "stage": "unknown",
+          "pa": "unknown",
+          "backline": "unknown",
+          "loadIn": "unknown",
+          "accessibility": "unknown"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "no newly approved photo verified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "public open band application",
+          "booking preferences",
+          "approved photo"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-13"
+      },
+      "bookingTradingStatus": "historical-unconfirmed-current-operation",
+      "nationalBandResearch": {
+        "status": "closed-former-venue",
+        "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
+        "note": "Planning material and property agent independently identify the former Havelock Road venue. Refusal of redevelopment does not reopen the pub. Archive the stable historical record; separately retain The Brass alias rather than combining IDs.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.sidneyphillips.co.uk/articles/substantial-hastings-town-centre-property-sold",
+          "https://www.sussexexpress.co.uk/business/bid-to-develop-former-hastings-pub-rejected-8960390"
+        ]
+      },
+      "tradingStatus": "closed-former-venue",
+      "archiveEvidence": {
+        "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
+        "note": "Planning material and property agent independently identify the former Havelock Road venue. Refusal of redevelopment does not reopen the pub. Archive the stable historical record; separately retain The Brass alias rather than combining IDs.",
         "checkedOn": "2026-12-18"
       }
     }
