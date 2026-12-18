@@ -30901,6 +30901,12 @@
           "url": "https://www.imnotfromlondon.com/venue",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Old Bus Depot Nottingham UK",
@@ -30919,10 +30925,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.imnotfromlondon.com/venue",
-        "status": "room-or-programme-source-check",
-        "note": "Promoter identifies the Old Bus Depot as the venue inside Fisher Gate Point, with arts and music programming. No room-specific standing limit or band intake conditions on this page.",
-        "checkedOn": "2026-12-17"
+        "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+        "status": "operator-or-venue-booking-route",
+        "note": "Host's hire page explicitly identifies Old Bus Depot as a live-music room within FGP and accessible only via stairs, unlike the Gallery. Promoter's Ruby Tuesday is at Billy Bootleggers, not a current depot listing. No room-specific standing number verified.",
+        "checkedOn": "2026-12-18"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -30932,18 +30938,28 @@
         ],
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+          "kind": "venue-hire-enquiry",
+          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
         },
-        "checkedOn": "2026-12-13",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
         "observedProgramming": {
           "url": "https://www.imnotfromlondon.com/post/i-m-not-from-london-interviews-dense-ahead-of-their-headlining-gig-at-the-old-bus-depot",
           "note": "Promoter explicitly identifies DENSE in the room. Current promoter hub also lists events at other venues; do not assume new posts or enquiry routes refer to the original depot or Fisher Gate Point interchangeably.",
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
-        }
+        },
+        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
       }
     },
     {
@@ -31131,6 +31147,18 @@
           "url": "https://camra.org.uk/pubs/soundhouse-leicester-173844",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/thesoundhouseleicester",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketweb.uk/venue/the-soundhouse-leicester/442775",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Soundhouse Leicester UK",
@@ -31158,10 +31186,10 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://visitleicester.info/point-of-interest/the-soundhouse-leicester/",
-        "status": "room-or-programme-source-check",
-        "note": "Tourism partner identifies a dedicated live music venue; CAMRA confirms it has operated mainly for live music since 2010. Room layout and direct pop-punk submissions remain unverified.",
-        "checkedOn": "2026-12-17"
+        "url": "https://linktr.ee/thesoundhouseleicester",
+        "status": "operator-or-venue-booking-route",
+        "note": "Venue lists a dedicated Band/Artist Interest Form and separately credits promoter-led shows (e.g. Wake Up Promotions). Mixed originals programme observed, not a genre admission policy. Existing 200 remains provisional; do not assume an offer or the form's internal conditions.",
+        "checkedOn": "2026-12-18"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -31170,13 +31198,23 @@
           "unknown"
         ],
         "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://linktr.ee/thesoundhouseleicester",
+          "kind": "artist-interest-form-via-venue-link-hub",
+          "conditions": "Use the advertised Band/Artist Interest Form. Check terms in the form; submission is not a booking."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://linktr.ee/thesoundhouseleicester",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Operator publishes a band interest form and lists promoter-led events. No claim about its overall booking mix."
       }
     },
     {
@@ -31423,6 +31461,12 @@
           "kind": "venue",
           "url": "https://bluemonkeybrewery.com/organ-grinder-pubs/loughborough/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yell.com/biz/the-organ-grinder-loughborough-9898059/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Organ Grinder Loughborough UK",
@@ -31442,6 +31486,12 @@
         "lng": -1.204617,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://bluemonkeybrewery.com/organ-grinder-pubs/loughborough/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator confirms regular live music at its Loughborough pub. The separate Hayloft listing is a lead, not proof of room capacity or acceptance of unsolicited originals. No standing limit found.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -58427,6 +58477,12 @@
           "url": "https://www.derby.gov.uk/news/2026/august/the-darley-park-weekender-delivered-three-nights-of-unforgettable-live-music/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.derbylive.co.uk/whats-on/the-darley-park-concert-2027/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Darley Park Derby UK",
@@ -58445,6 +58501,12 @@
         "lng": -1.47865,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.derbylive.co.uk/whats-on/the-darley-park-concert-2027/",
+        "status": "room-or-programme-source-check",
+        "note": "Derby LIVE advertises a specific Derby Parks outdoor concert, not a year-round bookable live room. Council's Weekender covers separate bills; verify future artist and route individually. No permanent standing number.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -58473,6 +58535,18 @@
           "url": "https://downloadfestival.co.uk/info",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://downloadfestival.co.uk/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://downloadfestival.co.uk/info-category/the-essentials/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Donington Park Derby UK",
@@ -58489,6 +58563,12 @@
         "lng": -1.381512,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://downloadfestival.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Download official lineup and date confirm original rock festival use, not a permanent room cap or general support route. Any festival-wide capacity is event-specific, not used.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -68729,6 +68809,18 @@
           "url": "https://www.skiddle.com/whats-on/Leicester/Duffy%27s-Bar/Lost-Cherrees---Ginkgo-Cloud--TBC/43238741/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://everards.co.uk/news/duffysandeverards",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/event/687691/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Duffys Bar, Leicester Leicester UK",
@@ -68749,10 +68841,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.punx.co.uk/venues/duffys-bar/",
+        "url": "https://everards.co.uk/news/duffysandeverards",
         "status": "room-or-programme-source-check",
-        "note": "Scene listings show independent punk-related live programming at Duffy's. No readable venue-origin seating plan, technical spec or open submission policy was established.",
-        "checkedOn": "2026-12-17"
+        "note": "Brewery partner announces planned 2027 move to the former Knight & Garter, with separate planned rooms for 240 and 100 people and new sound/lighting. The opening date, room allocation and standing layouts are not stated. Keep the old Pocklingtons Walk pin and historical bills separate; confirm address per show and do not use either future number for the old site.",
+        "checkedOn": "2026-12-18"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -68945,10 +69037,10 @@
         "The International"
       ],
       "nationalBandResearch": {
-        "url": "https://visitleicester.info/point-of-interest/the-international/",
+        "url": "https://www.the-international.co.uk/",
         "status": "room-or-programme-source-check",
-        "note": "Tourism partner specifies 320 standing inclusive of guests and multiple seated layouts. Retain the conservative 300 as provisional audience standing; do not swap in the inclusive headcount or merge it with the historic Musician site.",
-        "checkedOn": "2026-12-17"
+        "note": "Operator domain returned a verification interstitial; new check did not resolve capacity or contact. Keep conservative 300 provisional based on festival's explicit standing layout rather than 320 including guests. Neither is a confirmed sellable allocation.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -75632,6 +75724,18 @@
           "kind": "venue",
           "url": "https://www.loughboroughtownhall.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.loughboroughtownhall.co.uk/wp-content/uploads/2026/05/LTH-Main-Hall-Tech-Spec-Feb-2026.pdf#page=4",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.loughboroughtownhall.co.uk/wp-content/uploads/2026/05/LTH-Main-Hall-Tech-Spec-Feb-2026.pdf#page=3",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Loughborough Town Hall Loughborough UK",
@@ -75651,7 +75755,17 @@
         "lng": -1.206072,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://www.loughboroughtownhall.co.uk/wp-content/uploads/2026/05/LTH-Main-Hall-Tech-Spec-Feb-2026.pdf#page=4",
+        "status": "room-or-programme-source-check",
+        "note": "Council operator tech pack confirms 650 standing in the Main Hall, separate from 520 seated and 220 cabaret. 7.1 m proscenium opening and 7.7 m depth from stage front, apron excluded. Load-in uses Sital House Car Park; no verified open band intake.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacity": 650,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.loughboroughtownhall.co.uk/wp-content/uploads/2026/05/LTH-Main-Hall-Tech-Spec-Feb-2026.pdf#page=4",
+      "capacityNote": "Operator's February 2026 Main Hall specification: 650 standing, separate from 520 seated and 220 cabaret. Show limits can vary."
     },
     {
       "id": "loughborough-mmc-venue",
@@ -75673,6 +75787,18 @@
           "kind": "venue",
           "url": "https://www.mmcvenue.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mmcvenue.co.uk/the-auditorium",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mmcvenue.co.uk/enquiries",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "MMC Venue Loughborough UK",
@@ -75691,6 +75817,37 @@
         "lng": -1.136678,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.mmcvenue.co.uk/the-auditorium",
+        "status": "operator-or-venue-booking-route",
+        "note": "Mountsorrel auditorium hires for live music with resizable stage, flying speakers and lighting. 204 theatre and 160 table seats are not standing. Use operator's hire enquiry; do not infer curated slots.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.mmcvenue.co.uk/the-auditorium",
+          "kind": "venue-hire-enquiry",
+          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
+        },
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "checkedOn": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.mmcvenue.co.uk/the-auditorium",
+              "checkedOn": "2026-12-18"
+            }
+          ]
+        },
+        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
       }
     },
     {
@@ -80967,6 +81124,12 @@
           "url": "https://www.reddogsaloon.co.uk/venues/nottingham",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Nottingham/Red-Dog-Saloon-Nottingham/Nashville-Nights-Nottingham/41979576/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Red Dog Saloon Nottingham Nottingham UK",
@@ -80984,6 +81147,12 @@
         "lng": -1.145629,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.reddogsaloon.co.uk/venues/nottingham",
+        "status": "room-or-programme-source-check",
+        "note": "Operator's Nashville Nights are country-oriented; event promoter describes covers. General event hospitality/hire with live music is not an artist slot. Keep separate from Liverpool listings; no standing figure.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -81012,6 +81181,12 @@
           "url": "https://www.trch.co.uk/venue-hire-rsy7",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://d2igo9sfit4k1n.cloudfront.net/uploads/2022/06/24142514/Nottingham-RCH-Tech-Specs-220620.pdf#page=3",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Royal Concert Hall Nottingham Nottingham UK",
@@ -81029,9 +81204,48 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 2294,
-      "capacitySource": "https://d2igo9sfit4k1n.cloudfront.net/uploads/2022/06/24142514/Nottingham-RCH-Tech-Specs-220620.pdf#page=3",
-      "capacityNote": "Technical pack total across stalls and two tiers; excludes separately listed choir seats. Current hire page quotes up to 2,200 for hires; actual saleable capacity depends on layout."
+      "capacitySource": "https://www.trch.co.uk/venue-hire-rsy7",
+      "capacityNote": "About 2,200 seated in operator's hire layout; old 2,294 technical-pack seating total is not a standing capacity. No verified standing layout.",
+      "nationalBandResearch": {
+        "url": "https://www.trch.co.uk/venue-hire-rsy7",
+        "status": "operator-or-venue-booking-route",
+        "note": "Official hire gives about 2,200 seated across three tiers, distinct from the 2,294 previously stored from a seating specification. Do not use either for standing. Formal auditorium hire exists, not an open support-slot route.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.trch.co.uk/venue-hire-rsy7",
+          "kind": "venue-hire-enquiry",
+          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
+        },
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "checkedOn": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.trch.co.uk/venue-hire-rsy7",
+              "checkedOn": "2026-12-18"
+            }
+          ]
+        },
+        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
+      },
+      "capacityHistory": [
+        {
+          "capacity": 2294,
+          "capacitySource": "https://d2igo9sfit4k1n.cloudfront.net/uploads/2022/06/24142514/Nottingham-RCH-Tech-Specs-220620.pdf#page=3",
+          "capacityNote": "Technical pack total across stalls and two tiers; excludes separately listed choir seats. Current hire page quotes up to 2,200 for hires; actual saleable capacity depends on layout.",
+          "recordedLayout": "seated technical specification; not standing",
+          "checkedOn": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "nottingham-saltbox-live-music-bar-kitchen",
@@ -81391,6 +81605,18 @@
           "url": "https://www.castlerockbrewery.co.uk/pubs/embankment/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.castlerockbrewery.co.uk/embankment-functions/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.castlerockbrewery.co.uk/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Embankment Nottingham UK",
@@ -81410,6 +81636,37 @@
         "lng": -1.138681,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.castlerockbrewery.co.uk/embankment-functions/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator explicitly gives Lord Trent Room 140 standing/90 seated as a separate function layout. Do not transfer 140 to the pub's public music nights with unspecified room. Operator lists folk/open mic and a set advertised as indie punk classics, not proof of a regular originals remit.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.castlerockbrewery.co.uk/embankment-functions/",
+          "kind": "venue-hire-enquiry",
+          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
+        },
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "checkedOn": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.castlerockbrewery.co.uk/embankment-functions/",
+              "checkedOn": "2026-12-18"
+            }
+          ]
+        },
+        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
       }
     },
     {
@@ -81452,6 +81709,12 @@
         "lng": -1.151426,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.castlerockbrewery.co.uk/pubs/lincolnshire-poacher/",
+        "status": "room-or-programme-source-check",
+        "note": "Mansfield Road operator page advertises locally curated live music; repertoire, route and audience limit are not established. Same-named Lincoln pub is unrelated.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -81851,6 +82114,12 @@
         "lng": -1.151496,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.southbankcity.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator identifies Friar Lane venue and says it books local and touring bands as well as tributes. Named upcoming Noasis is tribute proof only. No dedicated band submissions or standing number established.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -82009,6 +82278,24 @@
           "url": "https://www.splendourfestival.com/about/faqs/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.splendourfestival.com/news/join-us-in-july-for-the-final-splendour/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.splendourfestival.com/contact-us/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.splendourfestival.com/history/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Wollaton Park Nottingham UK",
@@ -82027,6 +82314,12 @@
         "lng": -1.207937,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.splendourfestival.com/news/join-us-in-july-for-the-final-splendour/",
+        "status": "room-or-programme-source-check",
+        "note": "Organiser confirms July 2026 was the final Splendour and explicitly no longer accepts applications. Historic festival use stays recorded; the park is not closed and this does not rule out unrelated future events.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -99705,6 +99998,18 @@
           "url": "https://wegottickets.com/event/678657/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/30957",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/29335",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "JT Soar Nottingham UK",
@@ -99726,19 +100031,10 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
+        "url": "https://wegottickets.com/f/30957",
         "status": "room-or-programme-source-check",
-        "url": "https://wegottickets.com/location/10969",
-        "note": "Ticket venue and album-release event confirm 2 Aberdeen Street and recent original-band use. The promoter's event information describes a single-level floor with no raised stage; access correspondence is not general band intake.",
-        "checkedOn": "2026-12-17",
-        "additionalSources": [
-          "https://bandfinder.uk/gigguide/onegigWGT.php?entry=15885972"
-        ],
-        "priorEvidence": {
-          "status": "original-band-event",
-          "url": "https://wegottickets.com/event/678657/",
-          "note": "Promoter lists Fortitude Valley and describes a standing, single-level gig room without a raised stage; step at entrance, portable ramp on request. Source does not establish a numerical room limit or suitability for seven performers.",
-          "checkedOn": "2026-12-13"
-        }
+        "note": "JT Soar Collective's 12 Dec listing explicitly describes floor-level performance without a raised stage, primarily standing, and two steps with portable ramps available. Accessibility mailbox is not a booking channel. No numeric limit supplied.",
+        "checkedOn": "2026-12-18"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -99788,6 +100084,18 @@
           "url": "https://www.fishergatepoint.com/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.nottinghamcity.gov.uk/information-for-business/business-information-and-support/procurement/uk-shared-prosperity-fund-ukspf/community-venues-and-spaces-grant/offshoots-east-midlands-cic/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Fisher Gate Point Nottingham UK",
@@ -99802,7 +100110,38 @@
           "eventDate": "2026-10-25",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator identifies wheelchair-accessible FGP Gallery for live music and separates the upstairs Old Bus Depot. Shows can be organiser-hired; equipment, staging and technical support can be add-ons. No room-wide standing number assigned to the building.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+          "kind": "venue-hire-enquiry",
+          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
+        },
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "checkedOn": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+              "checkedOn": "2026-12-18"
+            }
+          ]
+        },
+        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
+      }
     },
     {
       "id": "nottingham-fox-grapes",
@@ -99824,6 +100163,18 @@
           "url": "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/fox-grapes-nottingham-central-163062",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.castlerockbrewery.co.uk/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Fox & Grapes Nottingham UK",
@@ -99838,7 +100189,13 @@
           "eventDate": "2026-10-25",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator and Sneinton site identify the pub at the market. CAMRA cites occasional historical live music; brewer calendar's poetry bill does not establish a regular originals-band night or a standing layout.",
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "nottingham-rough-trade-nottingham",
@@ -99955,6 +100312,12 @@
           "url": "https://sixbarreldrafthouse.co.uk/hockley/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sixbarreldrafthouse.co.uk/victoria/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Six Barrel Drafthouse Nottingham UK",
@@ -99969,7 +100332,13 @@
           "eventDate": "2026-10-25",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://sixbarreldrafthouse.co.uk/hockley/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator identifies the Hockley Carlton Street branch with weekly open mic; festival's named original artists are event-specific. Victoria branch is distinct and its gig information does not transfer; regular original-band booking and room cap unresolved.",
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "nottingham-the-kilpin-beer-cafe",
@@ -100005,7 +100374,13 @@
           "eventDate": "2026-10-25",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://thekilpin.co.uk/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator confirms Nottingham pub; current operator page does not verify ongoing original-band nights or a dedicated band intake. Leave capacity and policy unknown.",
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "nottingham-the-king-billy",
@@ -101746,6 +102121,12 @@
           "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.vicbikerspub.co.uk/venue",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Victoria Bikers Pub Coalville UK",
@@ -101764,6 +102145,12 @@
         "url": "https://www.concertarchives.org/bands/slackrr?year=2026",
         "note": "Slackrr listed in tour history at this venue (2026-08-28); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.vicbikerspub.co.uk/venue",
+        "status": "room-or-programme-source-check",
+        "note": "Operator describes live rock and periodic live bands; advertised rally hire is not an intake route for original touring bands. No verified standing cap.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
