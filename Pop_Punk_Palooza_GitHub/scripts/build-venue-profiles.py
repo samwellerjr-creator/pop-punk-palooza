@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
 SITE = 'https://www.poppunkpalooza.co.uk'
 profiles = json.loads((ROOT / 'data/venue-profiles.json').read_text())
-venues = {v['id']: v for v in json.loads((ROOT / 'data/gig-venues.json').read_text())['venues']}
+database = json.loads((ROOT / 'data/gig-venues.json').read_text())
+venues = {v['id']: v for v in database['venues']}
 import unicodedata
 
 def slug(name):
@@ -104,6 +105,12 @@ for key in seen.values():
     if key not in profiles:
         profiles[key]=national(venues[key])
 updates = json.loads((ROOT / 'data/venue-research-updates.json').read_text())
+# Preserve closed profile URLs after records move out of the active venue list.
+for archived in database.get('archivedVenues', []):
+    key = archived['id']
+    if key not in venues and updates.get(key, {}).get('closed'):
+        venues[key] = archived
+        profiles.setdefault(key, national(archived))
 for key, update in updates.items():
     profiles[key].update(update)
 paths = {key: '/venues/' + slug(info['city']) + '/' + info['slug'] + '/'
