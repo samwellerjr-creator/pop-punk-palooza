@@ -46557,48 +46557,6 @@
       ]
     },
     {
-      "id": "perth-the-green-room",
-      "name": "The Green Room",
-      "area": "Perth",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/dundee/perth/the-green-room-perth",
-          "initialAccess": "reviewed",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange",
-          "checkedOn": "2026-12-13"
-        },
-        {
-          "kind": "venue",
-          "url": "https://thegreenroomperth.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "The Green Room Perth UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Green%20Room%20Perth%20UK%20live%20music%20upcoming%20events",
-      "county": "Perth and Kinross",
-      "nation": "Scotland",
-      "postcode": "PH2 8HX",
-      "discoveryGenres": [
-        "rock",
-        "acoustic",
-        "folk",
-        "covers"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 56.394393,
-        "lng": -3.432704,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "perth-perth-theatre",
       "name": "Perth Theatre",
       "area": "Perth",
@@ -46622,6 +46580,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Perth Theatre Perth UK",
@@ -46647,7 +46611,37 @@
       "capacity": 200,
       "capacitySource": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire",
       "capacityNote": "Operator specifies up to 200 seated or standing in Joan Knight Studio. Do not assign to Main Auditorium or Perth Concert Hall.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+        "note": "Operator's performance-hire route covers the theatre; Joan Knight Studio is the 200 flexible room, not the Main Auditorium. No direct support-slot intake or general genre preference stated.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+          "conditions": "Operator's performance-hire route covers the theatre; Joan Knight Studio is the 200 flexible room, not the Main Auditorium. No direct support-slot intake or general genre preference stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "dunfermline-pj-molloys",
@@ -46815,6 +46809,12 @@
           "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=5",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stirlingevents.org/hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Tolbooth Stirling UK",
@@ -46863,10 +46863,20 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "operator-hire",
-        "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=5",
-        "note": "Operator hire brochure is a direct reference for Tolbooth layouts. Do not assume one room capacity applies to all layouts or that venue hire is an open support slot.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://stirlingevents.org/hire/",
+        "note": "Operator venue hire sits alongside an in-house programme of touring and local acts. Published Auditorium 200 standing/268 with balcony; separate Attic 100 standing. No general artist-submission route verified from these pages.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://stirlingevents.org/tolbooth/",
+          "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=15"
+        ],
+        "previousResearch": {
+          "status": "operator-hire",
+          "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=5",
+          "note": "Operator hire brochure is a direct reference for Tolbooth layouts. Do not assume one room capacity applies to all layouts or that venue hire is an open support slot.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -46874,23 +46884,27 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=5",
-          "kind": "private-hire",
-          "conditions": "Operator hire brochure is a direct reference for Tolbooth layouts. Do not assume one room capacity applies to all layouts or that venue hire is an open support slot."
+          "kind": "venue-hire-enquiry",
+          "url": "https://stirlingevents.org/hire/",
+          "conditions": "Operator venue hire sits alongside an in-house programme of touring and local acts. Published Auditorium 200 standing/268 with balcony; separate Attic 100 standing. No general artist-submission route verified from these pages."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=5",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://stirlingevents.org/hire/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -46912,6 +46926,18 @@
           "kind": "venue",
           "url": "https://www.behindthewall.co.uk",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://behindthewall.co.uk/about/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://behindthewall.co.uk/contact/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Behind the Wall Falkirk UK",
@@ -46938,7 +46964,16 @@
       "capacity": 120,
       "capacitySource": "https://gigxchange.app/gigs/venues/glasgow/falkirk/behind-the-wall",
       "capacityNote": "Unconfirmed standing estimate. Specialist estimates about 120 standing; operator gig pages do not confirm count or specify equivalent room setup. Tribute listing not counted as originals.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://behindthewall.co.uk/about/",
+        "note": "Operator describes a multi-space restaurant and entertainment venue; main contact is general rather than a dedicated original-band inbox. Keep 120 standing provisional for the live layout, not a combined building allocation.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://behindthewall.co.uk/contact/"
+        ]
+      }
     },
     {
       "id": "bathgate-dreadnoughtrock",
@@ -47327,6 +47362,12 @@
           "url": "https://www.venue38.co.uk/faq-s",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.venue38.co.uk/backstage",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Venue38 Ayr UK",
@@ -47369,16 +47410,50 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "operator-standing",
+        "status": "operator-or-venue-booking-route",
         "url": "https://www.venue38.co.uk/faq-s",
-        "note": "Operator states 550 standing or 300 seated for the Main Hall. Separate rear Lounge is up to 80, mostly seated; do not combine them.",
-        "checkedOn": "2026-12-13"
+        "note": "Operator explicitly welcomes band and grassroots pitches at info@venue38.co.uk, also used for own-show enquiries. Main Hall figure 550 standing or 300 seated; advertised 800 hire maximum is not equivalent to Main Hall standing.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.venue38.co.uk/venuehire",
+          "https://www.venue38.co.uk/backstage"
+        ],
+        "previousResearch": {
+          "status": "operator-standing",
+          "url": "https://www.venue38.co.uk/faq-s",
+          "note": "Operator states 550 standing or 300 seated for the Main Hall. Separate rear Lounge is up to 80, mostly seated; do not combine them.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "capacityReview": {
         "url": "https://www.venue38.co.uk/faq-s",
         "status": "confirmed-standing",
         "note": "Operator states 550 standing or 300 seated for the Main Hall. Separate rear Lounge is up to 80, mostly seated; do not combine them.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://www.venue38.co.uk/faq-s",
+          "conditions": "Operator explicitly welcomes band and grassroots pitches at info@venue38.co.uk, also used for own-show enquiries. Main Hall figure 550 standing or 300 seated; advertised 800 hire maximum is not equivalent to Main Hall standing."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.venue38.co.uk/faq-s",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -47405,6 +47480,12 @@
           "url": "https://www.theirisayr.com/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theirisayr.com/about-4",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Iris Ayr UK",
@@ -47426,7 +47507,16 @@
         "folk",
         "comedy"
       ],
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.theirisayr.com/about-4",
+        "note": "Operator describes converting the former Darlington Church into a community theatre, cinema and live music space. The advertised 160 is seated/project scope, not a verified standing capacity or current programming invitation.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.theirisayr.com/"
+        ]
+      }
     },
     {
       "id": "ayr-printhouse-ayr",
@@ -47459,6 +47549,12 @@
           "url": "https://www.printhouseayr.co.uk/hire",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.printhouseayr.co.uk/contact",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Printhouse Ayr Ayr UK",
@@ -47500,10 +47596,20 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "operator-hire",
+        "status": "operator-or-venue-booking-route",
         "url": "https://www.printhouseayr.co.uk/hire",
-        "note": "Operator offers events hire for up to 350 guests. Layout is not labelled standing, and hire is not a slot on a programmed bill.",
-        "checkedOn": "2026-12-13"
+        "note": "Operator invites event-hire enquiries and describes a live music and club space. The hire page's 350 maximum has no standing label; preserve the independent indicative standing figure as provisional only.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.printhouseayr.co.uk/",
+          "https://www.printhouseayr.co.uk/contact"
+        ],
+        "previousResearch": {
+          "status": "operator-hire",
+          "url": "https://www.printhouseayr.co.uk/hire",
+          "note": "Operator offers events hire for up to 350 guests. Layout is not labelled standing, and hire is not a slot on a programmed bill.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -47514,20 +47620,20 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
+          "kind": "venue-hire-enquiry",
           "url": "https://www.printhouseayr.co.uk/hire",
-          "kind": "private-hire",
-          "conditions": "Hire, not artist placement."
+          "conditions": "Operator invites event-hire enquiries and describes a live music and club space. The hire page's 350 maximum has no standing label; preserve the independent indicative standing figure as provisional only."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.printhouseayr.co.uk/hire",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -47560,6 +47666,18 @@
           "url": "https://gigs.bungalowpaisley.co.uk/contact-us/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigs.bungalowpaisley.co.uk/about-us/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bungalow",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bungalow Paisley UK",
@@ -47594,10 +47712,44 @@
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
       "capacityNote": "MU published capacity; layout may vary.",
       "nationalBandResearch": {
-        "status": "general-route-only",
+        "status": "operator-or-venue-booking-route",
         "url": "https://gigs.bungalowpaisley.co.uk/contact-us/",
-        "note": "Venue’s gig site publishes contact details. No evidence there of general unsolicited band intake or a new room-specific standing number.",
-        "checkedOn": "2026-12-13"
+        "note": "Venue gig site's contact page explicitly handles band-booking enquiries at the current Shuttle Street site. Operator describes a remit supporting up-and-coming acts alongside established artists. No clear submission conditions or room standing layout verified; keep 290 as previously qualified general capacity.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://gigs.bungalowpaisley.co.uk/about-us/",
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-bungalow"
+        ],
+        "previousResearch": {
+          "status": "general-route-only",
+          "url": "https://gigs.bungalowpaisley.co.uk/contact-us/",
+          "note": "Venue’s gig site publishes contact details. No evidence there of general unsolicited band intake or a new room-specific standing number.",
+          "checkedOn": "2026-12-13"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://gigs.bungalowpaisley.co.uk/contact-us/",
+          "conditions": "Venue gig site's contact page explicitly handles band-booking enquiries at the current Shuttle Street site. Operator describes a remit supporting up-and-coming acts alongside established artists. No clear submission conditions or room standing layout verified; keep 290 as previously qualified general capacity."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://gigs.bungalowpaisley.co.uk/contact-us/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -47618,6 +47770,24 @@
           "kind": "venue",
           "url": "https://www.beaconartscentre.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/beacon-arts-centre-tech-spec-studio-2022_.pdf#page=1",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/main-stage-2022.pdf#page=1",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Beacon Arts Centre Greenock UK",
@@ -47640,7 +47810,45 @@
         "lng": -4.75001,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
+        "note": "Operator confirms black-box Studio at 200 standing or 120 theatre-style seats. Separate Main Theatre seats 500; neither figure should be applied across the whole site. Studio has its own technical spec and organiser hire contact.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/beacon-arts-centre-tech-spec-studio-2022_.pdf#page=1",
+          "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/main-stage-2022.pdf#page=1"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
+          "conditions": "Operator confirms black-box Studio at 200 standing or 120 theatre-style seats. Separate Main Theatre seats 500; neither figure should be applied across the whole site. Studio has its own technical spec and organiser hire contact."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      },
+      "capacity": 200,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
+      "capacityNote": "Beacon Arts Centre black-box Studio only: 200 standing or 120 theatre-style seats. Separate Main Theatre has 500 seats; no standing total assigned to the Main Theatre."
     },
     {
       "id": "banchory-the-barn",
@@ -50019,7 +50227,40 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
+        "note": "Programming partner invites agents, tour managers and promoters for club-scale shows, including originals and tributes. Existing 650 standing / 250 seated evidence is partner-sourced; preserve provisional standing pending venue/operator layout confirmation.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://ayrpavilion.com/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
+          "conditions": "Programming partner invites agents, tour managers and promoters for club-scale shows, including originals and tributes. Existing 650 standing / 250 seated evidence is partner-sourced; preserve provisional standing pending venue/operator layout confirmation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "bangor-northern-ireland-hop-house",
@@ -50422,6 +50663,18 @@
           "url": "https://south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://south-ayrshire.gov.uk/hall-bookings",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://destinationsouthayrshire.co.uk/things-to-do/ayr-town-hall/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ayr Town Hall Ayr UK",
@@ -50439,6 +50692,40 @@
         "lng": -4.632017,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
+        "note": "Council public lets form provides a route for event organisers. Council's destination site depicts live concerts; no comparable performance standing number or unsolicited artist policy verified.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://south-ayrshire.gov.uk/hall-bookings",
+          "https://destinationsouthayrshire.co.uk/things-to-do/ayr-town-hall/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
+          "conditions": "Council public lets form provides a route for event organisers. Council's destination site depicts live concerts; no comparable performance standing number or unsolicited artist policy verified."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -60773,6 +61060,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therockbottom.co.uk/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=38",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/amurderofcrows",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Rock Bottom Falkirk UK",
@@ -60805,7 +61110,19 @@
         "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
         "note": "Slackrr, Ratistas and Tequila Molotov listed for 2026-12-18; dated original-music programme evidence, not a guarantee of occurrence or availability.",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "closure-announced",
+        "url": "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
+        "note": "Outlet quotes operator's final public opening date of Saturday 19 December 2026, with possible private functions afterwards. Promoter billing for Slackrr on 18 December is consistent with continuing live activity before closure. Do not archive early or change the gig guide; check after final opening.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://therockbottom.co.uk/",
+          "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=38",
+          "https://www.ticketsource.com/amurderofcrows"
+        ]
+      },
+      "tradingStatus": "closure-announced"
     },
     {
       "id": "falmouth-chintz",
@@ -65390,6 +65707,18 @@
           "url": "https://ayrshire360.com/venue/the-grand-hall/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://engagementea.east-ayrshire.gov.uk/heritage-leisure-and-public-realm/news_feed/palace-theatre-and-grand-hall",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.centrestagemt.org.uk/venue-hire-the-theatre",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grand Hall Kilmarnock Kilmarnock UK",
@@ -65409,7 +65738,17 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "availabilityNote": "Operator confirms renovation is underway; historical originals are not proof of current booking. Maintain redevelopment carryover and leave post-works capacity unverified."
+      "availabilityNote": "Operator confirms renovation is underway; historical originals are not proof of current booking. Maintain redevelopment carryover and leave post-works capacity unverified.",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://ayrshire360.com/venue/the-grand-hall/",
+        "note": "Operator and council identify current Grand Hall and Palace Theatre redevelopment. No reopening date or post-works layout verified; the separate CentreStage standing capacity is not transferable.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://engagementea.east-ayrshire.gov.uk/heritage-leisure-and-public-realm/news_feed/palace-theatre-and-grand-hall",
+          "https://www.centrestagemt.org.uk/venue-hire-the-theatre"
+        ]
+      }
     },
     {
       "id": "king-s-lynn-corn-exchange-kings-lynn",
@@ -77619,46 +77958,6 @@
       }
     },
     {
-      "id": "motherwell-civic-centre-theatre",
-      "name": "Civic Centre Theatre",
-      "area": "Motherwell",
-      "county": "North Lanarkshire",
-      "nation": "Scotland",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/glasgow/motherwell/civic-centre",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://culturenl.co.uk/entertainment/motherwell-concert-hall-and-theatre/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "Civic Centre Theatre Motherwell UK",
-      "verificationStatus": "research-lead",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "ML1 1AB",
-      "discoveryGenres": [
-        "rock",
-        "indie",
-        "folk",
-        "comedy"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 55.78385,
-        "lng": -3.982602,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
-    },
-    {
       "id": "newark-newark-town-hall",
       "name": "Newark Town Hall",
       "area": "Newark",
@@ -81162,6 +81461,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.perththeatreandconcerthall.com/your-visit/perth-concert-hall",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Perth Concert Hall Perth UK",
@@ -81209,7 +81520,40 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+        "note": "Operator offers concert performance hire; Gannochy Auditorium is 1,600 standing or 1,200 seated under the published layouts. Separate seating plans available. Do not mix this with Perth Theatre or Perth in Australia.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.perththeatreandconcerthall.com/your-visit/perth-concert-hall"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+          "conditions": "Operator offers concert performance hire; Gannochy Auditorium is 1,600 standing or 1,200 seated under the published layouts. Separate seating plans available. Do not mix this with Perth Theatre or Perth in Australia."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.perththeatreandconcerthall.com/venue-hire/performance-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "peterborough-new-theatre-peterborough",
@@ -86123,6 +86467,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stirlingevents.org/hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stirlingevents.org/albert-halls/faq/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Albert Halls Stirling Stirling UK",
@@ -86159,6 +86515,40 @@
         "url": "https://stirlingevents.org/event/manran-kinnaris-q-454610/",
         "note": "Mànran and Kinnaris Q listed for 2025-12-28; historical original-music programme evidence, not a guarantee of occurrence or availability.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://stirlingevents.org/hire/",
+        "note": "Managed performance/private hire and theatre programme are separate from a band pitch. 620 standing Main Hall, 850 standing plus balcony, 120 standing Lesser Hall. Do not treat all capacities as the same room layout.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://stirlingevents.org/wp-content/uploads/2026/02/Venue-Hire-Brochure.pdf#page=15",
+          "https://stirlingevents.org/albert-halls/faq/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://stirlingevents.org/hire/",
+          "conditions": "Managed performance/private hire and theatre programme are separate from a band pitch. 620 standing Main Hall, 850 standing plus balcony, 120 standing Lesser Hall. Do not treat all capacities as the same room layout."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://stirlingevents.org/hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -93440,6 +93830,18 @@
           "url": "https://www.50rpm.co.uk/artist-and-agent-info",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.50rpm.co.uk/contact-us",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/intimategigs",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Listening Room at the Georgian Hotel Coatbridge UK",
@@ -93450,7 +93852,41 @@
         "checkedOn": "2026-12-08"
       },
       "seatedCapacity": 75,
-      "seatedCapacitySource": "https://www.50rpm.co.uk/artist-and-agent-info"
+      "seatedCapacitySource": "https://www.50rpm.co.uk/artist-and-agent-info",
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.50rpm.co.uk/artist-and-agent-info",
+        "note": "Independent promoter publishes specific artist/agent rules: original work, no covers/tributes or backing tracks, and read its full criteria before approaching. Listening Room is 75 seated, larger room up to 180 seated; neither is a standing figure. Promoter provides PA, sound engineer and lights but no backline; the upstairs Listening Room is not step-free.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.50rpm.co.uk/contact-us",
+          "https://wegottickets.com/intimategigs"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "originals",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://www.50rpm.co.uk/artist-and-agent-info",
+          "conditions": "Independent promoter publishes specific artist/agent rules: original work, no covers/tributes or backing tracks, and read its full criteria before approaching. Listening Room is 75 seated, larger room up to 180 seated; neither is a standing figure. Promoter provides PA, sound engineer and lights but no backline; the upstairs Listening Room is not step-free."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.50rpm.co.uk/artist-and-agent-info",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "east-kilbride-upstairs-at-the-village-inn",
@@ -93466,6 +93902,12 @@
           "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.useyourlocal.com/pubs/village-inn-glasgow-83170/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Upstairs at The Village Inn East Kilbride UK",
@@ -93474,6 +93916,15 @@
         "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
         "note": "Supports emerging local bands; original repertoire unverified.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
+        "note": "Local club's sponsor profile describes Upstairs as a function/live-music room supportive of emerging local bands. Separate pub profile corroborates upstairs event use, but gives no current direct booking route or standing layout and does not establish original repertoire.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.useyourlocal.com/pubs/village-inn-glasgow-83170/"
+        ]
       }
     },
     {
@@ -94017,6 +94468,24 @@
           "url": "https://www.whatsonlanarkshire.co.uk/listings/lanternhouse/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lanternhousearts.org/visiting-companies/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lanternhousearts.org/your-visit/facilities/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lanternhousearts.org/about-us/about-lanternhouse/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lanternhouse Cumbernauld UK",
@@ -94025,6 +94494,40 @@
         "url": "https://www.whatsonlanarkshire.co.uk/listings/lanternhouse/",
         "note": "300-seat auditorium; original-band evidence pending.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://lanternhousearts.org/visiting-companies/",
+        "note": "Visiting-company programming goes to programme@cumbernauldtheatre.co.uk. Main Auditorium 272 seated, Studio up to 100 theatre-style/variable. Tech packs distinguish the rooms; no standing live-band layout or application eligibility stated.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://lanternhousearts.org/your-visit/facilities/",
+          "https://lanternhousearts.org/about-us/about-lanternhouse/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://lanternhousearts.org/visiting-companies/",
+          "conditions": "Visiting-company programming goes to programme@cumbernauldtheatre.co.uk. Main Auditorium 272 seated, Studio up to 100 theatre-style/variable. Tech packs distinguish the rooms; no standing live-band layout or application eligibility stated."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://lanternhousearts.org/visiting-companies/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -94843,6 +95346,18 @@
           "url": "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.happycow.net/reviews/inn-defence-dumbarton-417132",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://carerswd.org/project/inn-defence/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Inn Defence Dumbarton UK",
@@ -94851,7 +95366,18 @@
         "url": "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/",
         "note": "2024 reporting documents intimate independent gigs and alternative music links; current operation needs checking.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "status": "closure-reported-unconfirmed",
+        "url": "https://www.happycow.net/reviews/inn-defence-dumbarton-417132",
+        "note": "Public directory reports closure in June 2025, while older local partner/editorial pages still describe the music café. Treat as a closure lead pending reliable operator, successor or premises confirmation. No current music booking or standing number verified.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://carerswd.org/project/inn-defence/",
+          "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/"
+        ]
+      },
+      "tradingStatus": "closure-reported-unconfirmed"
     },
     {
       "id": "dumbarton-denny-civic-theatre",
@@ -94867,6 +95393,24 @@
           "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/whats-on/rocktoberfest",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bestacts.com/contact?enquiry=bring-a-show",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bestacts.com/denny-civic-theatre",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Denny Civic Theatre Dumbarton UK",
@@ -94875,6 +95419,40 @@
         "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/whats-on/rocktoberfest",
         "note": "Council listed local band festival for October 2026; original repertoire not yet verified.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://bestacts.com/contact?enquiry=bring-a-show",
+        "note": "Best Acts offers a bring-a-show enquiry and separate venue hire. Council identifies fixed raked theatre seating, 330 on its public page; no standing live-band capacity. No assumption that private venue hire places a support band.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://bestacts.com/denny-civic-theatre",
+          "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://bestacts.com/contact?enquiry=bring-a-show",
+          "conditions": "Best Acts offers a bring-a-show enquiry and separate venue hire. Council identifies fixed raked theatre seating, 330 on its public page; no standing live-band capacity. No assumption that private venue hire places a support band."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bestacts.com/contact?enquiry=bring-a-show",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -105380,7 +105958,7 @@
       }
     }
   ],
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "coverage": [
     {
       "nation": "England",
@@ -114156,6 +114734,156 @@
         "url": "https://www.westmorlandandfurness.gov.uk/westmorland-and-furness-council-news/2026/hoardings-go-around-forum-and-market-buildings",
         "note": "Council strip-out and the operator's touring programme corroborate that the original venue is not bookable. Town Hall is a separate hire and event location; use the individual host address and never transfer the former Forum capacity.",
         "checkedOn": "2026-12-17"
+      }
+    },
+    {
+      "id": "perth-the-green-room",
+      "name": "The Green Room",
+      "area": "Perth",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/dundee/perth/the-green-room-perth",
+          "initialAccess": "reviewed",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange",
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "venue",
+          "url": "https://thegreenroomperth.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecourier.co.uk/fp/news/perth-kinross/980018/perth-bar-the-green-room-closes-for-good-but-owners-say-alternative-music-venue-has-been-found/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecourier.co.uk/fp/business-environment/5339549/muckys-pub-perth-going-to-auction/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CLB51363",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Green Room Perth UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Green%20Room%20Perth%20UK%20live%20music%20upcoming%20events",
+      "county": "Perth and Kinross",
+      "nation": "Scotland",
+      "postcode": "PH2 8HX",
+      "discoveryGenres": [
+        "rock",
+        "acoustic",
+        "folk",
+        "covers"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 56.394393,
+        "lng": -3.432704,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "closed-permanently",
+        "url": "https://www.thecourier.co.uk/fp/news/perth-kinross/980018/perth-bar-the-green-room-closes-for-good-but-owners-say-alternative-music-venue-has-been-found/",
+        "note": "Operator's shareholders confirmed permanent closure. The 97 Canal Street premises subsequently traded as Mucky's; Historic Environment Scotland and the later auction coverage identify the same address. Do not direct bands to The Green Room or treat a successor as the same venue.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.thecourier.co.uk/fp/business-environment/5339549/muckys-pub-perth-going-to-auction/",
+          "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CLB51363"
+        ]
+      },
+      "tradingStatus": "closed-permanently",
+      "archiveEvidence": {
+        "url": "https://www.thecourier.co.uk/fp/news/perth-kinross/980018/perth-bar-the-green-room-closes-for-good-but-owners-say-alternative-music-venue-has-been-found/",
+        "note": "Operator's shareholders confirmed permanent closure. The 97 Canal Street premises subsequently traded as Mucky's; Historic Environment Scotland and the later auction coverage identify the same address. Do not direct bands to The Green Room or treat a successor as the same venue.",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "motherwell-civic-centre-theatre",
+      "name": "Civic Centre Theatre",
+      "area": "Motherwell",
+      "county": "North Lanarkshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/glasgow/motherwell/civic-centre",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://culturenl.co.uk/entertainment/motherwell-concert-hall-and-theatre/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.northlanarkshire.gov.uk/your-council/reinforced-aerated-autoclaved-concrete-raac",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.northlanarkshire.gov.uk/your-community/equalities/equality-and-fairer-scotland-duty-impact-assessments/enterprise-and-communities-eqia/future-motherwell-concert-hall-and-civic-theatre",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.scottishconstructionnow.com/articles/plans-approved-to-replace-motherwell-concert-hall-with-new-car-park",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Civic Centre Theatre Motherwell UK",
+      "verificationStatus": "research-lead",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "ML1 1AB",
+      "discoveryGenres": [
+        "rock",
+        "indie",
+        "folk",
+        "comedy"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 55.78385,
+        "lng": -3.982602,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "closed-demolition-approved",
+        "url": "https://www.northlanarkshire.gov.uk/your-council/reinforced-aerated-autoclaved-concrete-raac",
+        "note": "Council material confirms long-term closure due to RAAC. Later reporting and planning reference 26/00574/FUL cover the theatre/concert hall removal, not the neighbouring council offices. Preserve historical IDs and don't imply the public theatre is bookable.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.northlanarkshire.gov.uk/your-community/equalities/equality-and-fairer-scotland-duty-impact-assessments/enterprise-and-communities-eqia/future-motherwell-concert-hall-and-civic-theatre",
+          "https://www.scottishconstructionnow.com/articles/plans-approved-to-replace-motherwell-concert-hall-with-new-car-park"
+        ]
+      },
+      "tradingStatus": "closed-demolition-approved",
+      "archiveEvidence": {
+        "url": "https://www.northlanarkshire.gov.uk/your-council/reinforced-aerated-autoclaved-concrete-raac",
+        "note": "Council material confirms long-term closure due to RAAC. Later reporting and planning reference 26/00574/FUL cover the theatre/concert hall removal, not the neighbouring council offices. Preserve historical IDs and don't imply the public theatre is bookable.",
+        "checkedOn": "2026-12-18"
       }
     }
   ]
