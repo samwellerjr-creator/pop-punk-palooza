@@ -30381,6 +30381,12 @@
           "url": "https://wegottickets.com/rawpromo/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rawpromo.co.uk/gig_guide.html",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Flowerpot Derby UK",
@@ -30421,6 +30427,35 @@
         "status": "room-or-programme-source-check",
         "note": "RAW Promotions names The Flowerpot as a venue and publishes a ticketing contact; the promoter’s direct roster confirms the relationship. The public ticket enquiry is not a musician application policy. No standing layout specified.",
         "checkedOn": "2026-12-17"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "unsolicitedApplications": "unknown",
+        "bookingModel": "independent-promoters",
+        "submissionRoute": {
+          "kind": "promoter-enquiry",
+          "url": "https://wegottickets.com/rawpromo/",
+          "conditions": "RAW Promo publishes the concert programme; no stated unsolicited submission policy."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.rawpromo.co.uk/gig_guide.html",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://wegottickets.com/rawpromo/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "RAW publishes the live-room programme and confirms a standing, over-18 room by default. Promoter route rather than treating the pub counter as an artist inbox."
       }
     },
     {
@@ -31367,6 +31402,12 @@
           "url": "https://hirespace.com/Spaces/Nottingham/255988/The-Angel-Microbrewery/The-Chapel/Events",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theangelmicrobrewery.co.uk/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Angel Microbrewery Nottingham UK",
@@ -57097,6 +57138,12 @@
           "url": "https://buxtonoperahouse.org.uk/about-us/our-venues/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://buxtonoperahouse.org.uk/for-visiting-companies/programming-producing/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Buxton Opera House Buxton UK",
@@ -57122,6 +57169,35 @@
         "status": "operator-room-identity",
         "note": "Opera House and Pavilion Arts Centre are separate spaces. Programming/touring proposals are not open local band support slots.",
         "checkedOn": "2026-12-14"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "unsolicitedApplications": "yes",
+        "bookingModel": "in-house",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://buxtonoperahouse.org.uk/for-visiting-companies/programming-producing/",
+          "conditions": "Send visiting-production details to the published programming contact; the operator generally plans at least 12 months ahead. Do not infer a local-band slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://buxtonoperahouse.org.uk/for-visiting-companies/programming-producing/",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://buxtonoperahouse.org.uk/about-us/our-venues/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Operator invites programming submissions for visiting productions, generally programming at least 12 months ahead. The separate Pavilion Arts Centre's 355 is seating, not Opera House standing."
       }
     },
     {
@@ -57145,6 +57221,12 @@
           "url": "https://underthefringe.com/about/clubhouse/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tickettailor.com/events/buxtonjazz",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Old Clubhouse Buxton UK",
@@ -59621,6 +59703,12 @@
           "url": "https://www.visitderby.co.uk/listings/dubrek-studios",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dubrek.co.uk/events/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Dubrek Studios Derby UK",
@@ -59655,14 +59743,28 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://dubrek.co.uk/",
+          "conditions": "Technical support, PA and lighting are listed for hire; direct support slots are not implied."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://dubrek.co.uk/events/",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://dubrek.co.uk/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Current operator calendar verifies active original live acts; venue hire includes PA, lighting and technical support. Keep up-to-100 performance room separate from rehearsal spaces and retain no confirmed standing allocation."
       }
     },
     {
@@ -59990,6 +60092,12 @@
           "url": "https://www.musicglue.com/the-lord-of-the-dance-ltd/about",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/thevictoriainnde1/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Vic Inn Derby UK",
@@ -80291,6 +80399,12 @@
           "url": "https://thegrandpavilion.co.uk/gigs-events/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegrandpavilion.co.uk/facilities/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Matlock Bath Pavilion Matlock UK",
@@ -80309,6 +80423,35 @@
         "lng": -1.562775,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://thegrandpavilion.co.uk/facilities/",
+          "conditions": "Touring artists and bands can enquire about producing their own show via door split or straight hire."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thegrandpavilion.co.uk/facilities/",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://thegrandpavilion.co.uk/room-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Operator offers touring artists and bands door-split or straight hire by arrangement. Grand Hall's 320 has flexible seating and no distinct standing allocation; room has proscenium stage and integrated bar."
       }
     },
     {
@@ -82301,8 +82444,8 @@
       },
       "capacity": 1200,
       "capacityStatus": "confirmed-standing",
-      "capacitySource": "https://www.thelevelnottingham.co.uk/venue",
-      "capacityNote": "Operator lists 1,200 standing for The Level main live room. Higher advertised figures include other spaces; the union media pack quotes 1,000, so confirm the actual show layout if booking.",
+      "capacitySource": "https://www.trentstudents.org/resources/ntsu-media-pack-2026/open_attachment#page=20",
+      "capacityNote": "The 2026 operator media pack labels 1,200 standing, 300 seated and 170 banquet. The same pack’s 1,000-capacity headline does not provide a layout; confirm show-specific allocation.",
       "tourEvidence": [
         {
           "artist": "The View",
@@ -82329,14 +82472,28 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.trentstudents.org/resources/freshers-media-pack-2026-compressed/open_attachment#page=9",
+          "conditions": "Use the Union’s events-team enquiry shown in the current Freshers pack; hire is distinct from an in-house support slot."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.trentstudents.org/resources/ntsu-media-pack-2026/open_attachment#page=20",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://www.trentstudents.org/resources/freshers-media-pack-2026-compressed/open_attachment#page=9",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The 2026 union pack labels 1,200 standing, 300 seated and 170 banquet, while its introductory copy says 1,000 without a layout. The current Freshers pack identifies a hire enquiry route; not an open band application."
       }
     },
     {
@@ -82459,24 +82616,28 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
+          "kind": "venue-hire",
           "url": "https://www.trch.co.uk/venue-hire-rsy7",
-          "kind": "venue-hire-enquiry",
-          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
+          "conditions": "Auditorium hire enquiry; foyer arrangements are separate."
         },
         "checkedOn": "2026-12-18",
         "statedPolicy": {
-          "checkedOn": "2026-12-18",
           "sources": [
+            {
+              "url": "https://d2igo9sfit4k1n.cloudfront.net/uploads/2022/06/24142514/Nottingham-RCH-Tech-Specs-220620.pdf#page=3",
+              "checkedOn": "2026-12-18"
+            },
             {
               "url": "https://www.trch.co.uk/venue-hire-rsy7",
               "checkedOn": "2026-12-18"
             }
-          ]
+          ],
+          "checkedOn": "2026-12-18"
         },
-        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
+        "bookingModelBasis": "Technical pack references seated allocations. Commercial venue hire quotes up to 2,200, with separate foyer hire; do not treat this as standing."
       },
       "capacityHistory": [
         {
@@ -82731,6 +82892,12 @@
           "url": "https://www.hockleyhustle.co.uk/venues/the-angel-microbrewery-chapel",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theangelmicrobrewery.co.uk/contact/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Chapel, The Angel Microbrewery Nottingham UK",
@@ -82800,24 +82967,25 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "private-hire",
-          "url": "https://theangelmicrobrewery.co.uk/thechapel/",
-          "conditions": "Public venue hire option only; no open artist application verified."
+          "kind": "venue-hire",
+          "url": "https://theangelmicrobrewery.co.uk/contact/",
+          "conditions": "Use the dedicated Chapel listing under Contact, not the general pub enquiry."
         },
         "statedPolicy": {
           "sources": [
             {
-              "url": "https://theangelmicrobrewery.co.uk/thechapel/",
-              "checkedOn": "2026-12-17"
+              "url": "https://theangelmicrobrewery.co.uk/contact/",
+              "checkedOn": "2026-12-18"
             },
             {
-              "url": "https://hirespace.com/Spaces/Nottingham/255988/The-Angel-Microbrewery/The-Chapel/Events",
-              "checkedOn": "2026-12-17"
+              "url": "https://theangelmicrobrewery.co.uk/thechapel/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Operator separates Chapel bookings from general pub enquiries. Current programme mixes gigs, club nights and comedy; 110 standing stays provisional."
       }
     },
     {
@@ -83242,6 +83410,12 @@
           "url": "https://www.thepalais.co.uk/hire",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dottodotfestival.co.uk/venues/the-palais/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Palais Nottingham UK",
@@ -83389,6 +83563,12 @@
           "url": "https://gigxchange.app/gigs/venues/nottingham/the-tap-tumbler",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cornerstonepubs.co.uk/pubs/nottinghamshire/tap-and-tumbler",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "The Tap & Tumbler Nottingham UK",
@@ -83491,6 +83671,35 @@
         "additionalSources": [
           "https://www.castlerockbrewery.co.uk/function-rooms/vat-fiddle/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "unsolicitedApplications": "unknown",
+        "bookingModel": "self-promoted-hire",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.castlerockbrewery.co.uk/function-rooms/vat-fiddle/",
+          "conditions": "Use the operator’s function enquiry and specify room. Hire is not an open support route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.castlerockbrewery.co.uk/pubs/vat-and-fiddle/",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://www.castlerockbrewery.co.uk/function-rooms/vat-fiddle/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Operator distinguishes the pub from the Old Cold Store located between pub and brewery. Golding’s Room and Visitors’ Centre are other hire spaces; no whole-pub standing number."
       }
     },
     {
@@ -93857,6 +94066,12 @@
           "url": "https://camra.org.uk/index.php/pubs/dukeries-brewery-tap-worksop-167066",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dukerieslive.co.uk/contact",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Dukeries Brewery Tap Worksop UK",
@@ -93866,7 +94081,36 @@
         "note": "Dedicated live music venue; fundraiser and local band programming documented in 2026. Confirm current operating status after fundraiser.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Dedicated live music venue; fundraiser and local band programming documented in 2026. Confirm current operating status after fundraiser."
+      "notes": "Dedicated live music venue; fundraiser and local band programming documented in 2026. Confirm current operating status after fundraiser.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "unsolicitedApplications": "unknown",
+        "bookingModel": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://www.dukerieslive.co.uk/contact",
+          "conditions": "Follow official guidance to Facebook or WhatsApp; the contact form is no longer monitored."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.dukerieslive.co.uk/contact",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://wegottickets.com/f/27678",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Official page says its old contact page is not monitored and directs enquiries instead to its linked Facebook or published WhatsApp. It is a current route, not a confirmed date after the fundraiser."
+      }
     },
     {
       "id": "dunbar-the-eagle-inn",
@@ -101513,6 +101757,12 @@
           "url": "https://www.nottinghamcity.gov.uk/information-for-business/business-information-and-support/procurement/uk-shared-prosperity-fund-ukspf/community-venues-and-spaces-grant/offshoots-east-midlands-cic/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fishergatepoint.com/bookings",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
         }
       ],
       "ticketSearch": "Fisher Gate Point Nottingham UK",
@@ -101540,24 +101790,28 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
           "kind": "venue-hire-enquiry",
-          "conditions": "Hire is distinct from a slot on an in-house or promoter bill."
+          "url": "https://www.fishergatepoint.com/bookings",
+          "conditions": "Specify the Gallery or Old Bus Depot; they have different accessibility."
         },
         "checkedOn": "2026-12-18",
         "statedPolicy": {
-          "checkedOn": "2026-12-18",
           "sources": [
             {
-              "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+              "url": "https://www.fishergatepoint.com/bookings",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://www.fishergatepoint.com/about-us",
               "checkedOn": "2026-12-18"
             }
-          ]
+          ],
+          "checkedOn": "2026-12-18"
         },
-        "bookingModelBasis": "Operator explicitly offers space hire. This does not establish an application route for an in-house bill."
+        "bookingModelBasis": "Operator hire enquiry is for the complex and multiple spaces. Specify wheelchair-accessible Gallery or separately listed upstairs Old Bus Depot; no combined audience allocation."
       }
     },
     {
@@ -103567,6 +103821,12 @@
         {
           "kind": "evidence",
           "url": "https://www.vicbikerspub.co.uk/venue",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.vicbikerspub.co.uk/artist-area",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-18"
         }
