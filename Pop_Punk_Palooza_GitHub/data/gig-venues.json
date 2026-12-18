@@ -34321,6 +34321,24 @@
           "url": "https://nightrain.co.uk/the-venue/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nightrain.co.uk/upcoming-events/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nightrain.co.uk/tm-event/thomas-nicholas-band/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nightrain.co.uk/tm-event/tower-of-fire-festival-2027-featuring-chez-kane/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Nightrain Bradford UK",
@@ -34377,43 +34395,55 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "room-or-programme-source-check",
-        "url": "https://nightrain.co.uk/the-venue/",
-        "note": "Operator names Keith for bookings and publishes step-free single-level access and a rear RADAR-key accessible WC. Existing 500 standing remains provisional: operator 500 capacity does not explicitly identify its standing layout, and other hire numbers are not directly comparable.",
-        "checkedOn": "2026-12-17",
+        "status": "operator-or-venue-booking-route",
+        "url": "https://nightrain.co.uk/contact/",
+        "note": "Operator separates band/agent/promoter enquiries from customer enquiries and advertises local original supports and an emerging-band night. Current operator calendar carries both covers/tributes and originals; the 500 figure in the Thomas Nicholas Band event copy is not expressly standing-only.",
+        "checkedOn": "2026-12-18",
         "additionalSources": [
-          "https://nightrain.co.uk/contact/"
+          "https://nightrain.co.uk/upcoming-events/",
+          "https://nightrain.co.uk/tm-event/thomas-nicholas-band/",
+          "https://nightrain.co.uk/tm-event/tower-of-fire-festival-2027-featuring-chez-kane/"
         ],
         "previousResearch": {
+          "status": "room-or-programme-source-check",
           "url": "https://nightrain.co.uk/the-venue/",
-          "status": "operator-programming",
-          "note": "Operator positions this room for rock and alternative live music and publishes a dedicated bookings contact on the homepage. No new standing-room confirmation established by the venue page.",
-          "checkedOn": "2026-12-14"
+          "note": "Operator names Keith for bookings and publishes step-free single-level access and a rear RADAR-key accessible WC. Existing 500 standing remains provisional: operator 500 capacity does not explicitly identify its standing layout, and other hire numbers are not directly comparable.",
+          "checkedOn": "2026-12-17",
+          "additionalSources": [
+            "https://nightrain.co.uk/contact/"
+          ],
+          "previousResearch": {
+            "url": "https://nightrain.co.uk/the-venue/",
+            "status": "operator-programming",
+            "note": "Operator positions this room for rock and alternative live music and publishes a dedicated bookings contact on the homepage. No new standing-room confirmation established by the venue page.",
+            "checkedOn": "2026-12-14"
+          }
         }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "originals",
         "preferredGenresOrTypes": [
-          "unknown"
+          "rock",
+          "alternative"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "in-house-booking",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
+          "kind": "artist-application",
           "url": "https://nightrain.co.uk/contact/",
-          "kind": "direct-band-enquiry",
-          "conditions": "Operator invites live original artists to contact its booker; local support and new-band nights are distinct from touring slots."
+          "conditions": "Operator separates band/agent/promoter enquiries from customer enquiries and advertises local original supports and an emerging-band night. Current operator calendar carries both covers/tributes and originals; the 500 figure in the Thomas Nicholas Band event copy is not expressly standing-only."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://nightrain.co.uk/contact/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-18"
       },
       "nationalBandResearchHistory": [
         {
@@ -34460,6 +34490,12 @@
           "url": "https://www.undergroundbradford.co.uk/rehearsal-space-and-room-hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.undergroundbradford.co.uk/angel-of-the-odd/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Underground Bradford UK",
@@ -34509,10 +34545,20 @@
         }
       ],
       "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
         "url": "https://www.undergroundbradford.co.uk/rehearsal-space-and-room-hire/",
-        "status": "operator-space-use",
-        "note": "Operator distinguishes rehearsal bookings from other room use. Rehearsal offer lacks full PA and is neither a programmed band slot nor confirmation of a standing gig limit.",
-        "checkedOn": "2026-12-14"
+        "note": "Official form is room and rehearsal/technical hire at 9 Duke Street, not a documented open slot on a programmed concert. The sister jazz and blues bar at 15 Duke Street is not the same show room. Keep 350 standing provisional.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.undergroundbradford.co.uk/",
+          "https://www.undergroundbradford.co.uk/angel-of-the-odd/"
+        ],
+        "previousResearch": {
+          "url": "https://www.undergroundbradford.co.uk/rehearsal-space-and-room-hire/",
+          "status": "operator-space-use",
+          "note": "Operator distinguishes rehearsal bookings from other room use. Rehearsal offer lacks full PA and is neither a programmed band slot nor confirmation of a standing gig limit.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34520,14 +34566,23 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.undergroundbradford.co.uk/rehearsal-space-and-room-hire/",
+          "conditions": "Official form is room and rehearsal/technical hire at 9 Duke Street, not a documented open slot on a programmed concert. The sister jazz and blues bar at 15 Duke Street is not the same show room. Keep 350 standing provisional."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.undergroundbradford.co.uk/rehearsal-space-and-room-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       },
       "capacity": 350,
       "capacitySource": "https://gigxchange.app/gigs/venues/bradford/the-underground",
@@ -34602,6 +34657,18 @@
           "url": "https://1in12club.co.uk/whats-on/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://1in12club.co.uk/membership/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://1in12club.co.uk/events/jamettone-hip-hop-improv-2/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The 1 in 12 Club Bradford UK",
@@ -34657,10 +34724,21 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://1in12club.co.uk/whats-on/",
-        "status": "operator-programme",
-        "note": "Member-run collective’s calendar confirms activity and is a discovery source. Open mic or meetings do not establish broader unsolicited gigs, room capacity or an open-entry policy.",
-        "checkedOn": "2026-12-14"
+        "status": "room-or-programme-source-check",
+        "url": "https://1in12club.co.uk/about/the-club/",
+        "note": "Operator places the gig room on the first floor with PA suitable for hardcore as well as other styles. Membership/guest rules and event-specific public exceptions must be checked; do not treat an event calendar contact as a guaranteed band application. Keep 90 provisional and room-specific.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://1in12club.co.uk/membership/",
+          "https://1in12club.co.uk/whats-on/",
+          "https://1in12club.co.uk/events/jamettone-hip-hop-improv-2/"
+        ],
+        "previousResearch": {
+          "url": "https://1in12club.co.uk/whats-on/",
+          "status": "operator-programme",
+          "note": "Member-run collective’s calendar confirms activity and is a discovery source. Open mic or meetings do not establish broader unsolicited gigs, room capacity or an open-entry policy.",
+          "checkedOn": "2026-12-14"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34710,6 +34788,24 @@
           "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-11"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tapestryarts.co.uk/tech-spec/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tapestryarts.co.uk/contact-us/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://tapestryarts.co.uk/live-music-venue-hire-bradford/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Tapestry Arts Bradford UK",
@@ -34740,10 +34836,20 @@
       "capacitySource": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
       "capacityNote": "Operator lists up to 300 standing or 100 seated for the main event room. Not the Bunker Room; original-band fit remains unverified.",
       "nationalBandResearch": {
-        "status": "operator-standing-rechecked",
-        "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
-        "note": "Operator publishes up to 300 standing, 100 seated and an in-house Meyer Sound system for its performance room. The public link is venue hire, not an open artist slot.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://tapestryarts.co.uk/tech-spec/",
+        "note": "Operator's new technical page explicitly publishes a programming inbox distinct from private hire, and gives separate PA and capacity sections for Main and Bunker. Existing main-room 300 standing is not the smaller Bunker 100 total/50 seated; Bunker listing does not specify 100 standing.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://tapestryarts.co.uk/contact-us/",
+          "https://tapestryarts.co.uk/live-music-venue-hire-bradford/"
+        ],
+        "previousResearch": {
+          "status": "operator-standing-rechecked",
+          "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
+          "note": "Operator publishes up to 300 standing, 100 seated and an in-house Meyer Sound system for its performance room. The public link is venue hire, not an open artist slot.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34751,71 +34857,32 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
-          "kind": "private-hire",
-          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+          "kind": "programming-enquiry",
+          "url": "https://tapestryarts.co.uk/tech-spec/",
+          "conditions": "Operator's new technical page explicitly publishes a programming inbox distinct from private hire, and gives separate PA and capacity sections for Main and Bunker. Existing main-room 300 standing is not the smaller Bunker 100 total/50 seated; Bunker listing does not specify 100 standing."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://tapestryarts.co.uk/tech-spec/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
-      }
-    },
-    {
-      "id": "wakefield-the-establishment",
-      "name": "The Establishment",
-      "area": "Wakefield",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed"
+        "checkedOn": "2026-12-18",
+        "alternateSubmissionRoute": {
+          "url": "https://tapestryarts.co.uk/venue-hire-function-room-bradford/",
+          "kind": "private-hire",
+          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
         }
-      ],
-      "ticketSearch": "The Establishment Wakefield UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Establishment%20Wakefield%20UK%20live%20music%20upcoming%20events",
-      "county": "West Yorkshire",
-      "nation": "England",
-      "nationalBandResearch": {
-        "status": "closure-announced-recheck",
-        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
-        "note": "Local reporting reproduces the venue’s June 2026 closure announcement; a premises licence and older events are not evidence of reopening. Flag inactive pending reliable current trading evidence; don't use as a booking lead.",
-        "checkedOn": "2026-12-13"
-      },
-      "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
-        "preferredGenresOrTypes": [
-          "unknown"
-        ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
-        },
-        "checkedOn": "2026-12-13"
-      },
-      "tradingStatus": "closed-reopening-unconfirmed",
-      "closureEvidence": {
-        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
-        "checkedOn": "2026-12-13",
-        "note": "Closure announced in June 2026 with farewell weekend 10–11 July; no verified reopening. Preserve record pending stronger evidence of permanent closure or replacement."
       }
     },
     {
@@ -34830,6 +34897,18 @@
           "url": "https://linktr.ee/redshed",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/wakefield-labour-club-wakefield-134987",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/venues/the-red-shed/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Red Shed Wakefield UK",
@@ -34839,10 +34918,20 @@
       "county": "West Yorkshire",
       "nation": "England",
       "nationalBandResearch": {
-        "status": "venue-operation",
-        "url": "https://linktr.ee/redshed",
-        "note": "Venue’s official links establish current identity as the Red Shed/Wakefield Labour Club, not a generic Wakefield pub. Older press estimates lack a standing layout; no original-band application verified.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://camra.org.uk/pubs/wakefield-labour-club-wakefield-134987",
+        "note": "CAMRA identifies Wakefield Labour Club, also the Red Shed, at 18 Vicarage Street. The club's public link hub and punk listing confirm event-related sources but not a standing maximum or dedicated booker accepting unsolicited original-band pitches.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://linktr.ee/redshed",
+          "https://www.punx.co.uk/venues/the-red-shed/"
+        ],
+        "previousResearch": {
+          "status": "venue-operation",
+          "url": "https://linktr.ee/redshed",
+          "note": "Venue’s official links establish current identity as the Red Shed/Wakefield Labour Club, not a generic Wakefield pub. Older press estimates lack a standing layout; no original-band application verified.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34926,6 +35015,24 @@
           "url": "https://www.parishpub.co.uk/old-access",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.musicglue.com/the-parish-1/about",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.parishpub.co.uk/event-details/knuckle-fuzz-xmas-party-free-entry",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketweb.uk/venue/the-parish-huddersfield/466085",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Parish Huddersfield UK",
@@ -34986,19 +35093,29 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "room-or-programme-source-check",
-        "url": "https://www.parishpub.co.uk/post/gigs-in-huddersfield-december-2026-live-music-at-parish",
-        "note": "December venue operator calendar covers multiple distinct rooms. Its 17 Dec Adelaide Taylor & The Mess listing is at AMPED, Zetland Street, not the Parish Old Courthouse; do not use that original-band bill for the Parish room. Venue access page explicitly covers Old Courthouse.",
-        "checkedOn": "2026-12-17",
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.musicglue.com/the-parish-1/about",
+        "note": "Venue-authored Music Glue page has a Perform at The Parish form. Official current calendar confirms Old Courthouse as the venue, but do not depend on an older named contact or treat the accessibility inbox as a booking route. Existing 200 standing remains provisional and separate from AMPED.",
+        "checkedOn": "2026-12-18",
         "additionalSources": [
-          "https://www.parishpub.co.uk/event-details/adelaide-taylor-the-mess",
-          "https://www.parishpub.co.uk/old-access"
+          "https://www.parishpub.co.uk/event-details/knuckle-fuzz-xmas-party-free-entry",
+          "https://www.ticketweb.uk/venue/the-parish-huddersfield/466085"
         ],
         "previousResearch": {
-          "url": "https://www.parishpub.co.uk/event-details/the-skids-theatre-of-hate",
-          "status": "operator-original-band-event",
-          "note": "The Skids and Theatre of Hate listing identifies The Old Courthouse, 18 Queen Street. Useful punk programming and location evidence; keep Amped separate and don't infer a standing figure or an open support offer.",
-          "checkedOn": "2026-12-14"
+          "status": "room-or-programme-source-check",
+          "url": "https://www.parishpub.co.uk/post/gigs-in-huddersfield-december-2026-live-music-at-parish",
+          "note": "December venue operator calendar covers multiple distinct rooms. Its 17 Dec Adelaide Taylor & The Mess listing is at AMPED, Zetland Street, not the Parish Old Courthouse; do not use that original-band bill for the Parish room. Venue access page explicitly covers Old Courthouse.",
+          "checkedOn": "2026-12-17",
+          "additionalSources": [
+            "https://www.parishpub.co.uk/event-details/adelaide-taylor-the-mess",
+            "https://www.parishpub.co.uk/old-access"
+          ],
+          "previousResearch": {
+            "url": "https://www.parishpub.co.uk/event-details/the-skids-theatre-of-hate",
+            "status": "operator-original-band-event",
+            "note": "The Skids and Theatre of Hate listing identifies The Old Courthouse, 18 Queen Street. Useful punk programming and location evidence; keep Amped separate and don't infer a standing figure or an open support offer.",
+            "checkedOn": "2026-12-14"
+          }
         }
       },
       "bookingSuitability": {
@@ -35007,14 +35124,23 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://www.musicglue.com/the-parish-1/about",
+          "conditions": "Venue-authored Music Glue page has a Perform at The Parish form. Official current calendar confirms Old Courthouse as the venue, but do not depend on an older named contact or treat the accessibility inbox as a booking route. Existing 200 standing remains provisional and separate from AMPED."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.musicglue.com/the-parish-1/about",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       },
       "capacity": 200,
       "capacitySource": "https://gigxchange.app/gigs/venues/bradford/huddersfield/the-parish-huddersfield",
@@ -35077,6 +35203,12 @@
           "url": "https://thegraystonunity.co.uk/access-statement-social-story/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thegraystonunity.co.uk/bar-halifax/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grayston Unity Halifax UK",
@@ -35105,18 +35237,28 @@
       ],
       "nationalBandResearch": {
         "status": "room-or-programme-source-check",
-        "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=14",
-        "note": "Operator Horton Street pack provides 4 m × 2.6 m stage floor space and 25 cm rise. Earlier March 2023 venue pack predates the move; don't use its access layout. Current 110 music room distinct from 14 snug; check current technical/access requirements before booking.",
-        "checkedOn": "2026-12-17",
+        "url": "https://thegraystonunity.co.uk/access-statement-social-story/",
+        "note": "Current access statement distinguishes Horton Street basement stage, snug and bar. Existing operator layout 110 applies to basement, not a separate ticket capacity across other areas. Public operator calendar is suitable for show information; no new artist-submit form confirmed.",
+        "checkedOn": "2026-12-18",
         "additionalSources": [
-          "https://thegraystonunity.co.uk/",
-          "https://thegraystonunity.co.uk/access-statement-social-story/"
+          "https://thegraystonunity.co.uk/bar-halifax/",
+          "https://thegraystonunity.co.uk/"
         ],
         "previousResearch": {
-          "status": "operator-standing",
-          "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
-          "note": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
-          "checkedOn": "2026-12-13"
+          "status": "room-or-programme-source-check",
+          "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=14",
+          "note": "Operator Horton Street pack provides 4 m × 2.6 m stage floor space and 25 cm rise. Earlier March 2023 venue pack predates the move; don't use its access layout. Current 110 music room distinct from 14 snug; check current technical/access requirements before booking.",
+          "checkedOn": "2026-12-17",
+          "additionalSources": [
+            "https://thegraystonunity.co.uk/",
+            "https://thegraystonunity.co.uk/access-statement-social-story/"
+          ],
+          "previousResearch": {
+            "status": "operator-standing",
+            "url": "https://thegraystonunity.co.uk/wp-content/uploads/2025/01/THE-GRAYSTON-UNITY-VENUE-PACK.pdf#page=2",
+            "note": "Horton Street basement music room is 110; current operator site and access statement corroborate and distinguish the room from the smaller snug and former Wesley Court address. Standing configuration is documented in operator’s venue pack; show-specific access spaces may affect ticket sales.",
+            "checkedOn": "2026-12-13"
+          }
         }
       },
       "bookingSuitability": {
@@ -35169,6 +35311,24 @@
           "url": "https://www.thepiecehall.co.uk/bastille-close-record-breaking-tk-maxx-presents-live-at-the-piece-hall-2026/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thepiecehall.co.uk/private-hire/the-courtyard/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thepiecehall.co.uk/private-hire/the-caygill-rooms/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/40757859888541-Six-The-Musical-The-Piece-Hall",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Piece Hall Halifax UK",
@@ -35191,10 +35351,20 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "seasonal-outdoor-stage",
-        "url": "https://www.thepiecehall.co.uk/bastille-close-record-breaking-tk-maxx-presents-live-at-the-piece-hall-2026/",
-        "note": "Operator confirms Cuffe and Taylor and Piece Hall Trust co-promote the live series, returning for 2027. This is an outdoor show configuration, not an open grassroots artist application or an indoor room.",
-        "checkedOn": "2026-12-13"
+        "status": "operator-or-venue-booking-route",
+        "url": "https://www.thepiecehall.co.uk/private-hire/the-courtyard/",
+        "note": "Trust offers Courtyard hire as a large outdoor event space. Cuffe & Taylor provides event-specific plans; do not use the 120-person Caygill Rooms drinks-reception figure or assign a single festival capacity to all courtyard shows.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.thepiecehall.co.uk/private-hire/the-caygill-rooms/",
+          "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/40757859888541-Six-The-Musical-The-Piece-Hall"
+        ],
+        "previousResearch": {
+          "status": "seasonal-outdoor-stage",
+          "url": "https://www.thepiecehall.co.uk/bastille-close-record-breaking-tk-maxx-presents-live-at-the-piece-hall-2026/",
+          "note": "Operator confirms Cuffe and Taylor and Piece Hall Trust co-promote the live series, returning for 2027. This is an outdoor show configuration, not an open grassroots artist application or an indoor room.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -35202,14 +35372,23 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.thepiecehall.co.uk/private-hire/the-courtyard/",
+          "conditions": "Trust offers Courtyard hire as a large outdoor event space. Cuffe & Taylor provides event-specific plans; do not use the 120-person Caygill Rooms drinks-reception figure or assign a single festival capacity to all courtyard shows."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thepiecehall.co.uk/private-hire/the-courtyard/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -35248,6 +35427,18 @@
           "url": "https://whirligig.live/venue/todmorden/the-golden-lion/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.goldenliontodmorden.com/events/pdt-presents-dark-fidelity-hifi-mark-pilkington-red-tin-dave-tom-orchison-xr-dregs-band",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Oldham/The-Golden-Lion/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Golden Lion Todmorden UK",
@@ -35258,13 +35449,23 @@
       "nation": "England",
       "nationalBandResearch": {
         "status": "room-or-programme-source-check",
-        "url": "https://www.goldenliontodmorden.com/what-s-on",
-        "note": "Operator calendar separates Live from Club/DJ. December Anomalys listing is a show lead, not a published artist intake or invitation. Operator has not labelled the live-room standing size; do not promote secondary estimate as confirmed.",
-        "checkedOn": "2026-12-17",
+        "url": "https://www.goldenliontodmorden.com/events/pdt-presents-dark-fidelity-hifi-mark-pilkington-red-tin-dave-tom-orchison-xr-dregs-band",
+        "note": "Operator identifies third-party live bill in the upstairs live room. General pub contact and historic musician interviews are not current formal submissions policy. No standing figure verified; exclude accommodation or pub seating from gig room.",
+        "checkedOn": "2026-12-18",
         "additionalSources": [
           "https://www.goldenliontodmorden.com/about",
-          "https://whirligig.live/venue/todmorden/the-golden-lion/"
-        ]
+          "https://www.skiddle.com/whats-on/Oldham/The-Golden-Lion/"
+        ],
+        "previousResearch": {
+          "status": "room-or-programme-source-check",
+          "url": "https://www.goldenliontodmorden.com/what-s-on",
+          "note": "Operator calendar separates Live from Club/DJ. December Anomalys listing is a show lead, not a published artist intake or invitation. Operator has not labelled the live-room standing size; do not promote secondary estimate as confirmed.",
+          "checkedOn": "2026-12-17",
+          "additionalSources": [
+            "https://www.goldenliontodmorden.com/about",
+            "https://whirligig.live/venue/todmorden/the-golden-lion/"
+          ]
+        }
       }
     },
     {
@@ -65273,6 +65474,24 @@
           "url": "https://realaletrail.uk/huddersfield-the-kings-head/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.realaletrail.net/huddersfield/info/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/kings-head-huddersfield-178743",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.monkeygigslist.co.uk/kingshead",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Kings Head Huddersfield UK",
@@ -65292,10 +65511,20 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "venue-operation",
-        "url": "https://realaletrail.uk/huddersfield-the-kings-head/",
-        "note": "Station pub identified on the Transpennine Real Ale Trail. Music leads exist but no room-specific original-band policy or standing figure was established.",
-        "checkedOn": "2026-12-13"
+        "status": "room-or-programme-source-check",
+        "url": "https://www.realaletrail.net/huddersfield/info/",
+        "note": "Rail Ale Trail and CAMRA identify the station pub; local gig calendar shows occasional bands. This is evidence of music programming, not eligibility for touring originals, a standing figure or access to a current booker.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/kings-head-huddersfield-178743",
+          "https://www.monkeygigslist.co.uk/kingshead"
+        ],
+        "previousResearch": {
+          "status": "venue-operation",
+          "url": "https://realaletrail.uk/huddersfield-the-kings-head/",
+          "note": "Station pub identified on the Transpennine Real Ale Trail. Music leads exist but no room-specific original-band policy or standing figure was established.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -65345,6 +65574,18 @@
           "url": "https://nqhudds.org.uk/get-involved/promoters",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nqhudds.org.uk/visit",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://nqhudds.org.uk/ticket-terms",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Northern Quarter, Huddersfield Huddersfield UK",
@@ -65379,10 +65620,20 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-standing",
+        "status": "operator-or-venue-booking-route",
         "url": "https://nqhudds.org.uk/get-involved/promoters",
-        "note": "Operator specifies 120 standing or 60 seated; ticket cap is 100, not physical room capacity. Publishes promoter hire, house PA and engineer. Do not imply guaranteed placement on an existing headline bill.",
-        "checkedOn": "2026-12-13"
+        "note": "Current operator form explicitly lets bands run their own gigs without a promoter. Hire includes sound engineer and door staff; keep 120 standing physical limit, 100 ticket cap and 60 seated separate. No implication of placement on another act's bill.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://nqhudds.org.uk/visit",
+          "https://nqhudds.org.uk/ticket-terms"
+        ],
+        "previousResearch": {
+          "status": "operator-standing",
+          "url": "https://nqhudds.org.uk/get-involved/promoters",
+          "note": "Operator specifies 120 standing or 60 seated; ticket cap is 100, not physical room capacity. Publishes promoter hire, house PA and engineer. Do not imply guaranteed placement on an existing headline bill.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -65391,22 +65642,22 @@
           "unknown"
         ],
         "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
+          "kind": "venue-hire-enquiry",
           "url": "https://nqhudds.org.uk/get-involved/promoters",
-          "kind": "private-hire",
-          "conditions": "Venue hire; does not imply artist placement or an invitation to pitch as support."
+          "conditions": "Current operator form explicitly lets bands run their own gigs without a promoter. Hire includes sound engineer and door staff; keep 120 standing physical limit, 100 ticket cap and 60 seated separate. No implication of placement on another act's bill."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://nqhudds.org.uk/get-involved/promoters",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-18"
       },
       "capacity": 120,
       "capacitySource": "https://nqhudds.org.uk/get-involved/promoters",
@@ -96957,6 +97208,30 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trades-club",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thetradesclub.com/about",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thetradesclub.com/band-information",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketweb.uk/venue/the-trades-club-hebden-bridge/433195",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hebden Bridge Trades Club Hebden Bridge UK",
@@ -96970,7 +97245,7 @@
       "notes": "October 2026 original electronic punk duo Silverwingkiller.",
       "capacity": 200,
       "capacitySource": "https://gigxchange.app/gigs/venues/bradford/hebden-bridge/trades-club",
-      "capacityNote": "Published standing capacity, third-party directory.",
+      "capacityNote": "Unconfirmed standing estimate: 200 per specialist directory. Operator independently gives live-room total 200 without a standing-only label; capacity available for a given show may vary.",
       "tourEvidence": [
         {
           "artist": "Millie Manders and The Shutup",
@@ -96993,7 +97268,43 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trades-club",
+        "note": "Venue-supplied Fair Play profile invites artists to share a listening link/site and evidence of following; the operator confirms a 200-capacity live room but does not explicitly label the number as pure standing on its scope page. Keep 200 provisional, separate from accessible seating arrangements. Use MU profile for route.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://thetradesclub.com/about",
+          "https://thetradesclub.com/band-information",
+          "https://www.ticketweb.uk/venue/the-trades-club-hebden-bridge/433195"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trades-club",
+          "conditions": "Venue-supplied Fair Play profile invites artists to share a listening link/site and evidence of following; the operator confirms a 200-capacity live room but does not explicitly label the number as pure standing on its scope page. Keep 200 provisional, separate from accessible seating arrangements. Use MU profile for route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trades-club",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      },
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "huddersfield-amped",
@@ -97021,6 +97332,24 @@
           "url": "https://ampedhudd.co.uk/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.seetickets.com/event/tommy-ashby/amped/3735294",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://adoddle.org/app/projects/7165/amped-huddersfield",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://huddersfieldhub.co.uk/introducing-huddersfields-latest-live-music-venue-amped-from-the-team-behind-the-parish/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Amped Huddersfield UK",
@@ -97057,6 +97386,17 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.seetickets.com/event/tommy-ashby/amped/3735294",
+        "note": "Primary seller advertises an AMPED date as its own venue. CIC/project sources distinguish the community room from Parish Old Courthouse; local report's approximate 200 does not state standing. Existing operator artist route preserved rather than replaced based on ticketing.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://ampedhudd.co.uk/",
+          "https://adoddle.org/app/projects/7165/amped-huddersfield",
+          "https://huddersfieldhub.co.uk/introducing-huddersfields-latest-live-music-venue-amped-from-the-team-behind-the-parish/"
+        ]
       }
     },
     {
@@ -98545,6 +98885,18 @@
           "url": "https://www.goldencabinet.co.uk/about-us.html",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://kirkgatecentre.org.uk/contact.html",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.punx.co.uk/bands/queer-of-hearts/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Kirkgate Community Centre Shipley UK",
@@ -98565,6 +98917,16 @@
         "url": "https://www.punx.co.uk/gigs/",
         "note": "Rupcha Farms / Vazon / Queer of Hearts listed at this venue (2026-12-05).",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://kirkgatecentre.org.uk/kcc-live/upcoming-events/",
+        "note": "Operator has KCC Live calendar/newsletter; artist-linked Queer of Hearts record corroborates an originals lead, not a booking guarantee. Use site contact for general enquiries only; standing capacity unresolved.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://kirkgatecentre.org.uk/contact.html",
+          "https://www.punx.co.uk/bands/queer-of-hearts/"
+        ]
       }
     },
     {
@@ -98599,6 +98961,12 @@
           "url": "https://www.punx.co.uk/venues/beehive/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Bradford/The-Beehive/MTW-Presents-Punkmas-Weekend-2026/42794574/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Beehive Shipley UK",
@@ -98628,7 +98996,17 @@
           "status": "advertised-listing",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.skiddle.com/whats-on/Bradford/The-Beehive/MTW-Presents-Punkmas-Weekend-2026/42794574/",
+        "note": "Primary ticket seller verifies punk/ska bill promoted by MTW at 1 Saltaire Road. This is observed programming and a promoter lead, not an exclusive booking arrangement, standing number or new-band applications invitation.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.punx.co.uk/venues/beehive/",
+          "https://camra.org.uk/pubs/beehive-shipley-126416"
+        ]
+      }
     },
     {
       "id": "oldham-the-bank-top-tavern",
@@ -103479,52 +103857,6 @@
       }
     },
     {
-      "id": "pontefract-northern-social",
-      "name": "Northern Social",
-      "area": "Pontefract",
-      "county": "West Yorkshire",
-      "nation": "England",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
-          "checkedOn": "2026-12-08",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://publicnoticeportal.uk/notice/alcohol-and-licensing/69a8d86855b193da5c1170be",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-16"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://wydirectory.launchpad-music.com/Venues?entry=69c011bbf1e64fa59c35aaad",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-16"
-        }
-      ],
-      "ticketSearch": "Northern Social Pontefract UK",
-      "notes": "Historical or advertised event evidence; verify current operation and booking suitability.",
-      "tourEvidence": [
-        {
-          "artist": "The Chisel",
-          "eventDate": "2025-03-01",
-          "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
-          "kind": "tour-history",
-          "checkedOn": "2026-12-08"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
-        "note": "The Chisel listed at venue (2025-03-01); current operation unverified.",
-        "checkedOn": "2026-12-08"
-      },
-      "verificationStatus": "original-band-event-evidence"
-    },
-    {
       "id": "london-colour-factory",
       "name": "Colour Factory",
       "area": "London",
@@ -103680,6 +104012,12 @@
           "url": "https://itsoninbradford.co.uk/events/blues-rock-at-angel-of-the-odd-w-hipper-street-west/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://itsoninbradford.co.uk/venues/angel-of-the-odd/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Angel of the Odd Bradford UK",
@@ -103698,7 +104036,16 @@
         "note": "Wonk Unit listed at venue (2026-10-11); current operation unverified.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://www.undergroundbradford.co.uk/angel-of-the-odd/",
+        "note": "Operator explicitly positions 15 Duke Street as its jazz and blues sister bar; lists skiffle and a Dick Valentine date. Do not move Underground's hire/PA/standing figure from 9 Duke Street or infer a pop-punk programming policy.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://itsoninbradford.co.uk/venues/angel-of-the-odd/"
+        ]
+      }
     },
     {
       "id": "pewsey-barge-inn-honeystreet",
@@ -104015,6 +104362,24 @@
           "url": "https://trafalgar.events/venues/bradford-live-venue-hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.trafalgarentertainment.com/2025/02/17/trafalgar-entertainment-named-as-operator-for-bradford-live/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tagvenue.com/rooms/bradford/98781/bradford-live/main-auditorium",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://itsoninbradford.co.uk/venues/bradford-live/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bradford Live Bradford UK",
@@ -104035,10 +104400,45 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
         "url": "https://trafalgar.events/venues/bradford-live-venue-hire/",
-        "status": "operator-multiple-layouts",
-        "note": "Trafalgar lists the main auditorium as 3,600 mixed standing/seated and the separate Ballroom as 500 standing. Do not substitute either for the main room’s all-standing capacity.",
-        "checkedOn": "2026-12-14"
+        "note": "Current operator sheet lists 3,600 as seating and standing, or 3,000 seated for full Main Auditorium. Older 3,500+ standing marketing and 3,800 hire listing do not identify a comparable current all-standing allocation. Leave number blank and keep the separate 500-standing Ballroom out of Main Auditorium.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://www.trafalgarentertainment.com/2025/02/17/trafalgar-entertainment-named-as-operator-for-bradford-live/",
+          "https://www.tagvenue.com/rooms/bradford/98781/bradford-live/main-auditorium",
+          "https://itsoninbradford.co.uk/venues/bradford-live/"
+        ],
+        "previousResearch": {
+          "url": "https://trafalgar.events/venues/bradford-live-venue-hire/",
+          "status": "operator-multiple-layouts",
+          "note": "Trafalgar lists the main auditorium as 3,600 mixed standing/seated and the separate Ballroom as 500 standing. Do not substitute either for the main room’s all-standing capacity.",
+          "checkedOn": "2026-12-14"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://trafalgar.events/venues/bradford-live-venue-hire/",
+          "conditions": "Current operator sheet lists 3,600 as seating and standing, or 3,000 seated for full Main Auditorium. Older 3,500+ standing marketing and 3,800 hire listing do not identify a comparable current all-standing allocation. Leave number blank and keep the separate 500-standing Ballroom out of Main Auditorium."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://trafalgar.events/venues/bradford-live-venue-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -104433,6 +104833,18 @@
           "url": "https://www.bgrevents.co.uk/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wadsworthcommunityassociation.org.uk/venue-hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wadsworthcommunityassociation.org.uk/wca-centre-booking-enquiry/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wadsworth Community Centre Hebden Bridge UK",
@@ -104446,7 +104858,41 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "operator-or-venue-booking-route",
+        "url": "https://wadsworthcommunityassociation.org.uk/venue-hire/",
+        "note": "Community association has a dedicated hire request and separately lists centre groups/events. Music reputation is not confirmation of an open band pitch or room standing allocation for an amplified show.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://wadsworthcommunityassociation.org.uk/wca-centre-booking-enquiry/",
+          "https://wadsworthcommunityassociation.org.uk/centre-management/activities/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://wadsworthcommunityassociation.org.uk/venue-hire/",
+          "conditions": "Community association has a dedicated hire request and separately lists centre groups/events. Music reputation is not confirmation of an open band pitch or room standing allocation for an amplified show."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://wadsworthcommunityassociation.org.uk/venue-hire/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "north-shields-alfie-and-fin-s",
@@ -105170,6 +105616,18 @@
           "url": "https://shipleytriangle.com/pages/about-the-triangle",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://shipleytriangle.com/products/joose-keskitalo-and-kadonnut-manner-friday-14-april-upstairs-at-the-triangle-7pm",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://shipleytriangle.com/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Triangle Shipley UK",
@@ -105183,7 +105641,17 @@
           "url": "https://independentvenueweek.com/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025/",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "room-or-programme-source-check",
+        "url": "https://shipleytriangle.com/products/joose-keskitalo-and-kadonnut-manner-friday-14-april-upstairs-at-the-triangle-7pm",
+        "note": "Venue's own past gig page confirms Upstairs at The Triangle for original folk acts. Current site contact is general and latest show frequency, band policy and standing capacity remain unverified.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://shipleytriangle.com/pages/about-the-triangle",
+          "https://shipleytriangle.com/"
+        ]
+      }
     },
     {
       "id": "bournemouth-wight-bear",
@@ -105869,6 +106337,18 @@
           "url": "https://theliveroom.info/contact/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-live-room",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://purchase.seetickets.com/event/a-winter-union/the-live-room-caroline-social-club/3668712",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Live Room Shipley UK",
@@ -105882,13 +106362,24 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-layout-specific-no-full-standing",
-        "url": "https://theliveroom.info/about/",
-        "note": "Promoter/operator for Live Room at Caroline Social Club explicitly gives 180 all-seated or 250 part-standing. This does not establish full-standing or support the older generic 300 as current. Preserve legacy reference in capacity review, leave full-standing numeric capacity blank.",
-        "checkedOn": "2026-12-17",
+        "status": "operator-or-venue-booking-route",
+        "url": "https://theliveroom.info/contact/",
+        "note": "Promoter names a distinct gig-booking contact at Caroline Social Club; Fair Play profile specifies roots-focused programming. Available layouts are 180 seated or 250 part-standing, not all-standing. Seated folk/roots booking is not presumed suitable for a loud full-band show.",
+        "checkedOn": "2026-12-18",
         "additionalSources": [
-          "https://theliveroom.info/contact/"
-        ]
+          "https://theliveroom.info/about/",
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-live-room",
+          "https://purchase.seetickets.com/event/a-winter-union/the-live-room-caroline-social-club/3668712"
+        ],
+        "previousResearch": {
+          "status": "operator-layout-specific-no-full-standing",
+          "url": "https://theliveroom.info/about/",
+          "note": "Promoter/operator for Live Room at Caroline Social Club explicitly gives 180 all-seated or 250 part-standing. This does not establish full-standing or support the older generic 300 as current. Preserve legacy reference in capacity review, leave full-standing numeric capacity blank.",
+          "checkedOn": "2026-12-17",
+          "additionalSources": [
+            "https://theliveroom.info/contact/"
+          ]
+        }
       },
       "capacityReview": {
         "checkedOn": "2026-12-17",
@@ -105899,6 +106390,32 @@
         "priorStatus": null,
         "priorSource": "https://musiciansunion.org.uk/fair-play-music-venues?page=2",
         "priorNote": "MU published capacity; layout may vary."
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "folk",
+          "roots",
+          "Americana"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "url": "https://theliveroom.info/contact/",
+          "conditions": "Promoter names a distinct gig-booking contact at Caroline Social Club; Fair Play profile specifies roots-focused programming. Available layouts are 180 seated or 250 part-standing, not all-standing. Seated folk/roots booking is not presumed suitable for a loud full-band show."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theliveroom.info/contact/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -116484,6 +117001,139 @@
       "archiveEvidence": {
         "url": "https://hastings.moderngov.co.uk/documents/g5818/Public%20reports%20pack%2016th-Sep-2026%2018.00%20Planning%20Committee.pdf?T=10#page=1",
         "note": "Planning material and property agent independently identify the former Havelock Road venue. Refusal of redevelopment does not reopen the pub. Archive the stable historical record; separately retain The Brass alias rather than combining IDs.",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "wakefield-the-establishment",
+      "name": "The Establishment",
+      "area": "Wakefield",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Establishment Wakefield UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Establishment%20Wakefield%20UK%20live%20music%20upcoming%20events",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "closed-reopening-unconfirmed",
+        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+        "note": "Local report reproduces the operator's final closure statement from June 2026. No reopening or current originals venue under that name established; archive the historical record rather than treating the previous licence as trading proof.",
+        "checkedOn": "2026-12-18",
+        "previousResearch": {
+          "status": "closure-announced-recheck",
+          "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+          "note": "Local reporting reproduces the venue’s June 2026 closure announcement; a premises licence and older events are not evidence of reopening. Flag inactive pending reliable current trading evidence; don't use as a booking lead.",
+          "checkedOn": "2026-12-13"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [],
+          "checkedOn": "2026-12-13"
+        },
+        "checkedOn": "2026-12-13"
+      },
+      "tradingStatus": "closed-reopening-unconfirmed",
+      "closureEvidence": {
+        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+        "checkedOn": "2026-12-13",
+        "note": "Closure announced in June 2026 with farewell weekend 10–11 July; no verified reopening. Preserve record pending stronger evidence of permanent closure or replacement."
+      },
+      "archiveEvidence": {
+        "url": "https://www.wakefieldexpress.co.uk/business/its-been-an-absolute-pleasure-popular-wakefield-bar-announces-closure-8768972",
+        "note": "Local report reproduces the operator's final closure statement from June 2026. No reopening or current originals venue under that name established; archive the historical record rather than treating the previous licence as trading proof.",
+        "checkedOn": "2026-12-18"
+      }
+    },
+    {
+      "id": "pontefract-northern-social",
+      "name": "Northern Social",
+      "area": "Pontefract",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
+          "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://publicnoticeportal.uk/notice/alcohol-and-licensing/69a8d86855b193da5c1170be",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wydirectory.launchpad-music.com/Venues?entry=69c011bbf1e64fa59c35aaad",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://find-and-update.company-information.service.gov.uk/company/14764331",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.wakefieldexpress.co.uk/news/people/plans-lodged-to-convert-former-pontefract-sports-bar-into-hmo-9178734",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Northern Social Pontefract UK",
+      "notes": "Historical or advertised event evidence; verify current operation and booking suitability.",
+      "tourEvidence": [
+        {
+          "artist": "The Chisel",
+          "eventDate": "2025-03-01",
+          "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
+          "kind": "tour-history",
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.ents24.com/uk/tour-dates/the-chisel",
+        "note": "The Chisel listed at venue (2025-03-01); current operation unverified.",
+        "checkedOn": "2026-12-08"
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "status": "closed-former-venue",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/14764331",
+        "note": "The Northern Social Venue Ltd dissolved June 2026; licensing and later planning coverage describe the Sessions House Yard site as former Northern Social. Archive historical venue ID. Desire Nightclub appearance is not evidence of current trading, original programming or a confirmed successor for the directory.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://publicnoticeportal.uk/notice/alcohol-and-licensing/69a8d86855b193da5c1170be",
+          "https://www.wakefieldexpress.co.uk/news/people/plans-lodged-to-convert-former-pontefract-sports-bar-into-hmo-9178734"
+        ]
+      },
+      "tradingStatus": "closed-former-venue",
+      "archiveEvidence": {
+        "url": "https://find-and-update.company-information.service.gov.uk/company/14764331",
+        "note": "The Northern Social Venue Ltd dissolved June 2026; licensing and later planning coverage describe the Sessions House Yard site as former Northern Social. Archive historical venue ID. Desire Nightclub appearance is not evidence of current trading, original programming or a confirmed successor for the directory.",
         "checkedOn": "2026-12-18"
       }
     }
