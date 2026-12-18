@@ -6599,6 +6599,18 @@
           "url": "https://www.theklabristol.co.uk/performatthekla/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theklabristol.co.uk/hire/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theklabristol.co.uk/accessibility/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Thekla Bristol",
@@ -6658,7 +6670,7 @@
       ],
       "capacity": 400,
       "capacitySource": "https://www.theklabristol.co.uk/hire/",
-      "capacityNote": "Main room for public live gigs; Top Deck and whole-boat club hire are separate.",
+      "capacityNote": "400 Main Room; operator accessibility calls the venue fully standing. Whole-boat 600 club capacity is separate.",
       "bookingSuitability": {
         "preferredArtistOrigin": "local",
         "preferredActType": "originals",
@@ -6668,10 +6680,9 @@
         "bookingModel": "in-house-booking",
         "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "kind": "direct-band-enquiry",
-          "label": "Perform at Thekla",
+          "kind": "artist-enquiry",
           "url": "https://www.theklabristol.co.uk/performatthekla/",
-          "conditions": "Thekla’s form accepts gig enquiries. For support, suggest an appropriate touring act and include music links and recent shows. This route excludes tribute acts."
+          "conditions": "Use the operator’s published artist route. No slot or genre eligibility assumed."
         },
         "statedPolicy": {
           "sources": [
@@ -6680,7 +6691,7 @@
               "checkedOn": "2026-12-13"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "Thekla’s main listings feature touring acts; its artist guidance specifically invites new local artists.",
@@ -6688,8 +6699,8 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator explicitly invites artist enquiries. This is not proof only the venue books all bills."
       },
       "promoterEvidence": [
         {
@@ -6710,7 +6721,23 @@
           "artist": "BDRMM",
           "eventDate": "2027-04-26"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.theklabristol.co.uk/hire/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator gives 400 Main Room for public gigs, with fully standing format stated on accessibility page. Whole-boat 600 club maximum is distinct. Dedicated artist intake page is separate from promoter hire.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 400,
+          "capacityStatus": null,
+          "capacitySource": "https://www.theklabristol.co.uk/hire/",
+          "capacityNote": "Main room for public live gigs; Top Deck and whole-boat club hire are separate.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "bristol-the-louisiana",
@@ -6783,12 +6810,18 @@
           "url": "https://www.thelouisiana.net/about",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thelouisiana.net/contact",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Louisiana Bristol",
       "capacity": 140,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://www.thelouisiana.net/contact",
+      "capacityNote": "Operator’s About page gives 140; its Contact page says the venue is standing-only. Up one floor, no wheelchair access per operator.",
       "county": "Bristol",
       "nation": "England",
       "postcode": "BS1 6UA",
@@ -6866,19 +6899,22 @@
         "bookingModel": "mixed",
         "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "kind": "direct-band-enquiry",
-          "label": "Artist enquiries",
-          "url": "https://www.thelouisiana.net/about",
-          "conditions": "The venue lists a contact for both bands looking to play and people putting on their own gig. Say which you’re asking about."
+          "kind": "artist-enquiry",
+          "url": "https://www.thelouisiana.net/contact",
+          "conditions": "Use the operator’s published artist route. No slot or genre eligibility assumed."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.thelouisiana.net/about",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.thelouisiana.net/contact",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "The Louisiana Presents listings identify venue-promoted shows.",
@@ -6886,9 +6922,25 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
-      }
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator explicitly invites artist enquiries. This is not proof only the venue books all bills."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thelouisiana.net/contact",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator confirms standing-only audience and first-floor room without wheelchair access. Venue About gives 140. Contact page has a band enquiry route; confirm ticket holds separately.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 140,
+          "capacityStatus": null,
+          "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "bristol-the-croft",
@@ -6950,6 +7002,18 @@
           "url": "https://www.thecroftbristol.co.uk/contact",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thecroftbristol.co.uk/about-us",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/the-croft",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Croft Bristol",
@@ -6993,8 +7057,8 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "capacity": 140,
-      "capacitySource": "https://www.musicvenueproperties.com/thecroft",
-      "capacityNote": "Live room at the reopened Croft, formerly Crofters Rights. Do not count the former name as a separate room.",
+      "capacitySource": "https://www.thecroftbristol.co.uk/faqs",
+      "capacityNote": "Unconfirmed standing estimate for the reopened 140-capacity back room, supported by operator and Headfirst’s live listing. Show layout unconfirmed.",
       "aliases": [
         "Crofters Rights"
       ],
@@ -7051,10 +7115,9 @@
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "information-only",
-          "label": "Booking contact",
-          "url": "https://www.thecroftbristol.co.uk/faqs",
-          "conditions": "Use the live-gig address, not the club-night address. The contact page frames it as a promoter enquiry; an artist demo policy is not published."
+          "url": "https://www.thecroftbristol.co.uk/contact",
+          "kind": "live-gig-enquiry",
+          "conditions": "Use the live-gig inbox, not the club-night address. This is an enquiries route, not a stated policy welcoming unsolicited artist pitches."
         },
         "statedPolicy": {
           "sources": [
@@ -7067,7 +7130,7 @@
               "checkedOn": "2026-12-13"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "The venue describes a mixed programme including punk, metal and indie.",
@@ -7075,8 +7138,25 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Operator offers distinct live and club enquiry routes; current artist demo policy is not stated."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thecroftbristol.co.uk/contact",
+        "status": "operator-or-venue-booking-route",
+        "note": "Reopened operator distinguishes direct live enquiries from club bookings. Operator FAQ lists a 140-capacity back room and Headfirst describes 140 for gigs, but no venue source states a standing-only layout. Record 140 provisionally for that room, not as a historic former-site or combined-building size.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 140,
+          "capacityStatus": null,
+          "capacitySource": "https://www.musicvenueproperties.com/thecroft",
+          "capacityNote": "Live room at the reopened Croft, formerly Crofters Rights. Do not count the former name as a separate room.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "bristol-the-lanes",
@@ -7101,6 +7181,12 @@
           "kind": "booking",
           "url": "https://www.thelanesbristol.com/groups",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/the-lanes",
+          "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -7157,6 +7243,12 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thelanesbristol.com/",
+        "status": "room-or-programme-source-check",
+        "note": "Operator advertises live shows and social leisure activity; group-booking is not direct band intake. Headfirst supports event-level sources; keep the 400 Cvent standing estimate explicitly provisional, not operator confirmed.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -7182,6 +7274,24 @@
           "kind": "venue",
           "url": "https://swxbristol.com/",
           "initialAccess": "needs_follow_up"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://electricbristol.com/faqs/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/electric-bristol",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://electric-group.co.uk/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Electric Bristol Bristol",
@@ -7204,7 +7314,38 @@
       "capacity": 1050,
       "capacitySource": "https://hirespace.com/Spaces/Bristol/308961/Electric-Bristol/Entire-Venue/Events",
       "capacityNote": "Unconfirmed standing estimate: 1,050 in the cited hire configuration. Do not use the higher multi-room building figure for a gig.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "url": "https://electricbristol.com/faqs/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Owner FAQ confirms current Electric live venue and hire route and event-dependent accessible viewing. Ticketing directories variously quote building totals; keep 1,050 main-stage standing provisional and no venue-wide saleable estimate.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://electricbristol.com/faqs/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://electricbristol.com/faqs/",
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
+        },
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      }
     },
     {
       "id": "bristol-o2-academy-bristol",
@@ -7235,6 +7376,18 @@
           "url": "https://go.crosstownconcerts.com/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academybristol/faqs",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academybristol/contact-us",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Academy Bristol Bristol",
@@ -7271,7 +7424,23 @@
       "verificationStatus": "original-band-event-evidence",
       "capacity": 1600,
       "capacitySource": "https://www.ticketmaster.co.uk/o2-academy-bristol-tickets-bristol/venue/509558?language=en-gb",
-      "capacityNote": "Main room for live gigs per the venue’s official ticketing partner. Club events and Academy2 use separate limits."
+      "capacityNote": "Unconfirmed standing estimate from ticketing; operator FAQ confirms all-standing free-flow, not the current saleable number. Academy2 and club formats are separate.",
+      "nationalBandResearch": {
+        "url": "https://www.academymusicgroup.com/o2academybristol/faqs",
+        "status": "room-or-programme-source-check",
+        "note": "Operator explicitly describes an all-standing free-flow venue and accessible dropoff. Existing 1,600 comes from ticketing, not a recent operator layout count; treat as provisional, not as Academy2 or club allocation.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 1600,
+          "capacityStatus": null,
+          "capacitySource": "https://www.ticketmaster.co.uk/o2-academy-bristol-tickets-bristol/venue/509558?language=en-gb",
+          "capacityNote": "Main room for live gigs per the venue’s official ticketing partner. Club events and Academy2 use separate limits.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "bristol-bristol-beacon",
@@ -7302,12 +7471,23 @@
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bristolbeacon.org/venue-specification/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bristolbeacon.org/venue-hire/hire-beacon-hall/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bristol Beacon Bristol",
-      "capacity": 2124,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacitySource": "https://bristolbeacon.org/venue-specification/",
+      "capacityNote": "2,124 in the standing-with-seats-in-tiers configuration; 1,866 seated. Not a wholly standing capacity. Use operator layout for the show.",
       "county": "Bristol",
       "nation": "England",
       "postcode": "BS1 5AR",
@@ -7327,6 +7507,46 @@
           "network": "Musicians Union Fair Play",
           "url": "https://musiciansunion.org.uk/fair-play-music-venues",
           "checkedOn": "2026-12-08"
+        }
+      ],
+      "nationalBandResearch": {
+        "url": "https://bristolbeacon.org/venue-specification/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator technical page gives 2,124 standing with seats in tiers, not full standing. Set no all-standing capacity until specified; seated 1,866. Main stage 18.1 × 8.9 m with extension options and step-free load-in. Lantern Hall is separate.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bristolbeacon.org/venue-hire/hire-beacon-hall/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://bristolbeacon.org/venue-hire/hire-beacon-hall/",
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
+        },
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      },
+      "capacityHistory": [
+        {
+          "capacity": 2124,
+          "capacityStatus": null,
+          "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+          "replacedOn": "2026-12-18"
         }
       ]
     },
@@ -7365,12 +7585,30 @@
           "url": "https://komediabath.co.uk/about/contact-us/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://komediabath.co.uk/venue-hire/hire-the-main-auditorium/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://komediabath.co.uk/venue-hire/hire-the-electric-bar/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://komediabath.co.uk/wp-content/uploads/2024/01/Komedia-Venue-Spec-Nov-23-Edit.docx.pdf",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Komedia Bath Bath",
-      "capacity": 783,
-      "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacity": 615,
+      "capacitySource": "https://komediabath.co.uk/venue-hire/hire-the-main-auditorium/",
+      "capacityNote": "Operator Main Auditorium 615 standing. Separate Electric Bar 100 standing.",
       "county": "Somerset",
       "nation": "England",
       "networkEvidence": [
@@ -7401,9 +7639,13 @@
             {
               "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-bath",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://komediabath.co.uk/venue-hire/hire-the-main-auditorium/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "Komedia has an intimate bar stage separate from its main auditorium.",
@@ -7411,7 +7653,7 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-18",
         "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
       },
       "address": "22–23 Westgate Street, Bath",
@@ -7425,7 +7667,23 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/94822980",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "nationalBandResearch": {
+        "url": "https://komediabath.co.uk/venue-hire/hire-the-main-auditorium/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Current operator explicitly 615 standing Main Auditorium; Electric Bar 100 standing is separate. Supersedes the ambiguous 783 figure. Operator technical pack identifies main stage 8 × 4.5 m; pack edition 2023, confirm with technical team before booking.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 783,
+          "capacityStatus": null,
+          "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues",
+          "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "bath-the-bell-inn",
@@ -18793,6 +19051,18 @@
           "url": "https://camra.org.uk/pubs/gryphon-bristol-113992",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://good-show.co.uk/events/narcotic-gryphon",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://good-show.co.uk/promoter/15121",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Gryphon Bristol UK",
@@ -18816,10 +19086,10 @@
       "capacitySource": "https://www.fatsoma.com/p/the-gryphon-bristol",
       "capacityNote": "Venue’s ticketing profile lists its upstairs live room at 50. Heavy music programming; layout unspecified.",
       "nationalBandResearch": {
-        "url": "https://www.fatsoma.com/p/the-gryphon-bristol",
+        "url": "https://good-show.co.uk/events/narcotic-gryphon",
         "status": "room-or-programme-source-check",
-        "note": "Operator ticketing profile identifies a 50-capacity upstairs room focused on heavy metal; layout and unsolicited pitch policy unspecified.",
-        "checkedOn": "2026-12-16"
+        "note": "Promoter listing confirms original heavy touring bill in the correct room. Does not prove a general music preference or an operator standing limit; 50 remains a venue reference with layout unresolved.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -18852,6 +19122,24 @@
           "url": "https://www.thethunderbolt.net/locationandcontact",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thethunderbolt.net/hire",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thethunderbolt.net/hidden-events-source/2026/6/2/polygaze-presents-thunderfest-day-1-punk-rock",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirespace.com/Spaces/Bristol/267641/The-Thunderbolt/Main-Venue/Events",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Thunderbolt Bristol UK",
@@ -18873,8 +19161,8 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 150,
-      "capacitySource": "https://www.thethunderbolt.net/hire",
-      "capacityNote": "Operator lists 150 and provides a stage, house PA and lights. Confirm sellable capacity for a specific gig.",
+      "capacitySource": "https://hirespace.com/Spaces/Bristol/267641/The-Thunderbolt/Main-Venue/Events",
+      "capacityNote": "Unconfirmed standing estimate. Hire listing labels 150 standing, while operator’s 150 venue maximum does not specify normal standing layout.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -18883,15 +19171,23 @@
         ],
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.thethunderbolt.net/hire",
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
+        },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.thethunderbolt.net/locationandcontact",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.thethunderbolt.net/hire",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "The venue’s listings include original Bristol bands and touring acts.",
@@ -18899,8 +19195,25 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thethunderbolt.net/hire",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator publishes 150 and house PA, stage, lighting and hire contact. A partner hire listing explicitly labels 150 standing in its show setup, but retain as provisional for regular gigs. Polygaze’s dated punk festival distinguishes main and garden bandstand.",
+        "checkedOn": "2026-12-18"
+      },
+      "capacityHistory": [
+        {
+          "capacity": 150,
+          "capacityStatus": null,
+          "capacitySource": "https://www.thethunderbolt.net/hire",
+          "capacityNote": "Operator lists 150 and provides a stage, house PA and lights. Confirm sellable capacity for a specific gig.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "bristol-the-crown",
@@ -18965,6 +19278,18 @@
           "url": "https://evenitto.com/gb/en/live-music/gigs/easton-punk-festival-2642bfa1",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/chelsea-inn/sat-19-dec-queens-of-noise-168203",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/chelsea-inn/fri-13-sep-anti-system-anarcho-punk-more-at-the-chelsea-114949",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Chelsea Inn Bristol UK",
@@ -19003,10 +19328,10 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "url": "https://evenitto.com/gb/en/live-music/gigs/easton-punk-festival-2642bfa1",
-        "status": "provisional-festival-lead",
-        "note": "Easton Punk Festival listing names the Chelsea Inn across the 2027 multi-venue event. This remains a festival lead pending direct organiser confirmation of act and room allocations; do not infer year-round booking.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.headfirstbristol.co.uk/whats-on/chelsea-inn/sat-19-dec-queens-of-noise-168203",
+        "status": "room-or-programme-source-check",
+        "note": "New programme check shows Queens of Noise listing for the Easton room. Anti-System is historical punk evidence, not general band application rules. No room tech, standing limit, or open direct intake evidenced.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -19197,6 +19522,18 @@
           "url": "https://fmbristol.co.uk/events/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirespace.com/Spaces/Bristol/279850/Attic-Bar/Main-Room/Events",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://fmbristol.co.uk/christmas/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Full Moon & Attic Bar Bristol UK",
@@ -19206,13 +19543,13 @@
       "county": "Bristol",
       "nation": "England",
       "capacity": 240,
-      "capacitySource": "https://fmbristol.co.uk/private-hire/",
-      "capacityNote": "Attic Bar music room; the venue advertises Thursday hire. This is not the wider Full Moon site capacity.",
+      "capacitySource": "https://hirespace.com/Spaces/Bristol/279850/Attic-Bar/Main-Room/Events",
+      "capacityNote": "Unconfirmed standing estimate. 240 applies to Attic Bar Main Room; operator confirms room limit, specialist labels it standing. Not the wider Full Moon and Attic footprint.",
       "nationalBandResearch": {
-        "url": "https://fmbristol.co.uk/private-hire/",
-        "status": "operator-booking-route",
-        "note": "The 750 hire figure relates to the wider site; keep the separate Attic Bar room figure and do not treat the site maximum as gig capacity.",
-        "checkedOn": "2026-12-16"
+        "url": "https://hirespace.com/Spaces/Bristol/279850/Attic-Bar/Main-Room/Events",
+        "status": "operator-or-venue-booking-route",
+        "note": "Specialist labels 240 specifically standing in Attic Main Room; operator gives same room count without explicitly labelling standing. Treat as provisional until standing configuration directly confirmed. Whole venue 700 is a different footprint.",
+        "checkedOn": "2026-12-18"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -19223,9 +19560,9 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
+          "kind": "venue-hire-enquiry",
           "url": "https://fmbristol.co.uk/private-hire/",
-          "conditions": "Private hire enquiry; check the Attic Bar room and Thursday availability separately."
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
         },
         "statedPolicy": {
           "sources": [
@@ -19234,10 +19571,21 @@
               "checkedOn": "2026-12-16"
             }
           ],
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-16"
-      }
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      },
+      "capacityHistory": [
+        {
+          "capacity": 240,
+          "capacityStatus": null,
+          "capacitySource": "https://fmbristol.co.uk/private-hire/",
+          "capacityNote": "Attic Bar music room; the venue advertises Thursday hire. This is not the wider Full Moon site capacity.",
+          "replacedOn": "2026-12-18"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "bristol-the-jam-jar",
@@ -29056,6 +29404,12 @@
           "url": "https://www.herefordcitylife.co.uk/experience/whats-on/jam-factory",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thejam-factory.com/faqs",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Jam Factory Hereford UK",
@@ -29079,20 +29433,35 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "room-or-programme-source-check",
-        "url": "https://www.thejam-factory.com/event-details/cutting-teeth-up-and-coming-live-music",
-        "note": "Official Cutting Teeth listing supports emerging live acts and the official calendar verifies address; public contact is general. No standing count or guarantee of open submissions from an event listing.",
-        "checkedOn": "2026-12-18",
-        "additionalSources": [
-          "https://www.thejam-factory.com/",
-          "https://www.herefordcitylife.co.uk/experience/whats-on/jam-factory"
+        "url": "https://www.thejam-factory.com/faqs",
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator explicitly invites bands to email its event inbox, distinct from the general contact. Cutting Teeth is observed emerging-artist programming, not blanket pop-punk preference. Standing and stage unverified.",
+        "checkedOn": "2026-12-18"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
         ],
-        "previousResearch": {
-          "url": "https://www.thejam-factory.com/event-details/high-dive-apparel-xmas-bash-snake-eyes-guillotine-buds-live-the-jam-factory",
-          "status": "operator-original-band-evidence",
-          "note": "Venue’s own bill credits High Dive Apparel and shows snake eyes, Guillotine and Buds. A strong comparable UK alt-punk bill, not an open slot or capacity verification.",
-          "checkedOn": "2026-12-14"
-        }
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thejam-factory.com/faqs",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://www.thejam-factory.com/faqs",
+          "conditions": "Use the operator’s published artist route. No slot or genre eligibility assumed."
+        },
+        "bookingModelBasis": "The operator explicitly invites artist enquiries. This is not proof only the venue books all bills."
       }
     },
     {
@@ -54839,6 +55208,18 @@
           "url": "https://canteenbristol.com/about-the-canteen-bristol/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.forwardspace.co.uk/app/uploads/2026/03/Hamilton-House-Event-Space-Brochure-2026.pdf#page=1",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bristoltransformed.co.uk/venues/hamilton-house-events-space/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hamilton House Bristol UK",
@@ -54860,10 +55241,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://canteenbristol.com/about-the-canteen-bristol/",
-        "status": "distinct-room-unverified",
-        "note": "The Canteen identifies itself as the live music operator inside Hamilton House. Do not count the building as a distinct band room or merge it automatically until a separate event room can be established.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.forwardspace.co.uk/app/uploads/2026/03/Hamilton-House-Event-Space-Brochure-2026.pdf#page=1",
+        "status": "room-or-programme-source-check",
+        "note": "New operator event-space brochure distinguishes its hire suites from the Canteen music room. No interchangeable artist route or building-wide standing count.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -54898,6 +55279,12 @@
           "url": "https://www.henandchicken.com/the-chicken-shed-event-hire/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.henandchicken.com/venue-hire/hen-chicken-studio/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hen & Chicken Bristol UK",
@@ -54916,14 +55303,14 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 275,
-      "capacitySource": "https://www.henandchicken.com/the-studio-events/",
-      "capacityNote": "Main Studio 275 standing with a 3 m-deep stage; in-house sound and lighting, separate engineer charge. Self-promoted hire; the promoter runs tickets.",
+      "capacity": 250,
+      "capacitySource": "https://www.henandchicken.com/venue-hire/hen-chicken-studio/",
+      "capacityNote": "Studio dedicated hire table: 250 live-band standing with a 6 × 3 m stage. 300 is disco standing only; other figures reflect other layouts.",
       "nationalBandResearch": {
-        "url": "https://www.henandchicken.com/the-studio-events/",
-        "status": "operator-booking-route",
-        "note": "Main Studio 275 standing with a 3 m-deep stage; in-house sound and lighting, separate engineer charge. Self-promoted hire; the promoter runs tickets.",
-        "checkedOn": "2026-12-16"
+        "url": "https://www.henandchicken.com/venue-hire/hen-chicken-studio/",
+        "status": "operator-or-venue-booking-route",
+        "note": "New dedicated Studio capacity table gives 250 for live bands standing, on a 6 × 3 m stage, while 300 is disco-only and the other operator listing's 275 is not specifically this setup. Stage and engineer are room-specific.",
+        "checkedOn": "2026-12-18"
       },
       "capacityStatus": "confirmed-standing",
       "bookingSuitability": {
@@ -54935,21 +55322,35 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "url": "https://www.henandchicken.com/the-studio-events/",
-          "conditions": "Request a Studio Events quote; promoters handle their own ticket sales."
+          "kind": "venue-hire-enquiry",
+          "url": "https://www.henandchicken.com/venue-hire/hen-chicken-studio/",
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.henandchicken.com/the-studio-events/",
               "checkedOn": "2026-12-16"
+            },
+            {
+              "url": "https://www.henandchicken.com/venue-hire/hen-chicken-studio/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-16"
-      }
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      },
+      "capacityHistory": [
+        {
+          "capacity": 275,
+          "capacityStatus": "confirmed-standing",
+          "capacitySource": "https://www.henandchicken.com/the-studio-events/",
+          "capacityNote": "Main Studio 275 standing with a 3 m-deep stage; in-house sound and lighting, separate engineer charge. Self-promoted hire; the promoter runs tickets.",
+          "replacedOn": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "bristol-loco-klub",
@@ -55068,6 +55469,12 @@
           "url": "https://www.mothersruinbristol.co.uk/rathouse",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.mothersruinbristol.co.uk/contact",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Mother's Ruin Bristol UK",
@@ -55126,6 +55533,12 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.mothersruinbristol.co.uk/rathouse",
+        "status": "room-or-programme-source-check",
+        "note": "Operator distinguishes Rathouse basement from main bar and lists club nights. Do not transfer 80 provisional across spaces or infer original-band intake from DJ programming.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -55159,6 +55572,12 @@
           "kind": "booking",
           "url": "https://mrwolfs.com/faq/",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://mrwolfs.com/contact/",
+          "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -55200,19 +55619,22 @@
         "bookingModel": "in-house-booking",
         "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "kind": "direct-band-enquiry",
-          "label": "Artist enquiries",
-          "url": "https://mrwolfs.com/faq/",
-          "conditions": "Email the dedicated music bookings address with your band details, where you’re based and links to your music."
+          "kind": "artist-enquiry",
+          "url": "https://mrwolfs.com/contact/",
+          "conditions": "Use the operator’s published artist route. No slot or genre eligibility assumed."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://mrwolfs.com/faq/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://mrwolfs.com/contact/",
+              "checkedOn": "2026-12-18"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-18"
         },
         "observedProgramming": {
           "note": "The venue highlights homegrown and up-and-coming acts.",
@@ -55220,8 +55642,14 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
-        "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator explicitly invites artist enquiries. This is not proof only the venue books all bills."
+      },
+      "nationalBandResearch": {
+        "url": "https://mrwolfs.com/contact/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Fresh venue-owned contact explicitly invites band submissions as a link to music. Keep historical 250 provisional until room standing is verified; operator programme separate from bookings intake.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -55446,6 +55874,18 @@
           "url": "https://guestpectacular.com/artists/riskee-and-the-ridicule",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.axs.com/venues/128090/rough-trade-bristol-bristol-tickets",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.roughtrade.com/about/hire-rough-trade-event-space",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rough Trade Bristol Bristol UK",
@@ -55480,7 +55920,13 @@
       },
       "capacity": 200,
       "capacitySource": "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space",
-      "capacityNote": "Bristol live room for hire. Venue technical spec lists a stage 5.15 m wide × 2.7 m deep."
+      "capacityNote": "Bristol live room for hire. Venue technical spec lists a stage 5.15 m wide × 2.7 m deep.",
+      "nationalBandResearch": {
+        "url": "https://www.axs.com/venues/128090/rough-trade-bristol-bristol-tickets",
+        "status": "room-or-programme-source-check",
+        "note": "Authorised seller confirms Bristol live shop room. Retailer's general hire page doesn't specify Bristol standing allocation, so no new 200 standing verification or general intake policy.",
+        "checkedOn": "2026-12-18"
+      }
     },
     {
       "id": "bristol-shredenhams",
@@ -88040,6 +88486,18 @@
           "url": "https://www.skiddle.com/whats-on/Stockport/Bask/Ben-Ottewell-Gomez/42828635/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Stockport/Bask-Stockport/Dave-McCabe-The-Zutons--James-Jay-Lewis/43255180/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stockport.nub.news/news/local-news/popular-stockport-town-centre-bar-to-return-294096",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bask Stockport UK",
@@ -88058,10 +88516,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "programme-evidence",
-        "url": "https://www.skiddle.com/whats-on/Stockport/Bask/Ben-Ottewell-Gomez/42828635/",
-        "note": "Organiser’s 29 November 2026 listing confirms a live Ben Ottewell show at 20 Railway Road. Other listings include discos; no original-band preference or standing capacity inferred.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.skiddle.com/whats-on/Stockport/Bask-Stockport/Dave-McCabe-The-Zutons--James-Jay-Lewis/43255180/",
+        "status": "room-or-programme-source-check",
+        "note": "Dated February 2027 original acoustic show at the Stockport Exchange site corroborates current programming after May 2026 relaunch. Do not use club residency as evidence of live originals or guess current operator contact and capacity.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -88666,6 +89124,12 @@
           "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theprincealbertstroud.co.uk/whats-on",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Prince Albert Inn Stroud UK",
@@ -88716,22 +89180,22 @@
       ],
       "nationalBandResearch": {
         "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
-        "status": "direct-artist-application",
-        "note": "Artist form or email asks for music and useful live clips. Ticketed shows are normally Sunday/Monday, Saturday is free with a collection and locals preferred; covers and tributes rarely booked.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-or-venue-booking-route",
+        "note": "Operator explicitly wants originals, prefers local bands for free Saturdays and is selective for Sunday/Monday ticketed shows. Says most rock, metal, blues or duplicate Stroud-area bookings are unlikely; this is not a strong generic pop-punk route. Apply by form/email with music and clips, not phone.",
+        "checkedOn": "2026-12-18"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "mixed",
+        "preferredArtistOrigin": "local",
         "preferredActType": "originals",
         "preferredGenresOrTypes": [
-          "unknown"
+          "Usually not rock, metal or blues; check programmed nights"
         ],
         "bookingModel": "mixed",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "artist-application",
+          "kind": "artist-enquiry",
           "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
-          "conditions": "Artist form or email asks for music and useful live clips. Ticketed shows are normally Sunday/Monday, Saturday is free with a collection and locals preferred; covers and tributes rarely booked."
+          "conditions": "Originals only; Saturday preference local, programme fit applies. Send links/live clips via venue form or email."
         },
         "statedPolicy": {
           "sources": [
@@ -88740,9 +89204,10 @@
               "checkedOn": "2026-12-14"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "Local preference is for free Saturdays only, not general Sunday/Monday ticketed bookings."
       }
     },
     {
@@ -89540,6 +90005,12 @@
           "url": "https://www.rosestheatre.org/venue-hire",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rosestheatre.org/venue-hire/technical-information",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Roses Theatre Tewkesbury UK",
@@ -89560,14 +90031,13 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 367,
       "capacitySource": "https://www.rosestheatre.org/venue-hire/technical-information",
-      "capacityNote": "367 theatre seats; not a standing capacity.",
+      "capacityNote": "Operator's 367 is seated, not standing. No verified standing layout.",
       "nationalBandResearch": {
-        "url": "https://www.rosestheatre.org/venue-hire",
-        "status": "operator-seated-capacity",
-        "note": "Main auditorium figure of 367 refers to seats, not standing. Separate studio and upstairs bar figures not interchangeable.",
-        "checkedOn": "2026-12-14"
+        "url": "https://www.rosestheatre.org/venue-hire/technical-information",
+        "status": "operator-or-venue-booking-route",
+        "note": "Current receiving house spec verifies 367 is seated, not a standing limit. Raised stage 90 m² and direct scene-dock load-in; no all-standing layout verified. Technical email distinct from theatre programming.",
+        "checkedOn": "2026-12-18"
       },
       "capacityReview": {
         "url": "https://www.rosestheatre.org/venue-hire",
@@ -89584,9 +90054,9 @@
         "bookingModel": "venue-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "kind": "venue-hire",
+          "kind": "venue-hire-enquiry",
           "url": "https://www.rosestheatre.org/venue-hire",
-          "conditions": "Main auditorium figure of 367 refers to seats, not standing. Separate studio and upstairs bar figures not interchangeable."
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
         },
         "statedPolicy": {
           "sources": [
@@ -89595,10 +90065,20 @@
               "checkedOn": "2026-12-14"
             }
           ],
-          "checkedOn": "2026-12-14"
+          "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-14"
-      }
+        "checkedOn": "2026-12-18",
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      },
+      "capacityHistory": [
+        {
+          "capacity": 367,
+          "capacityStatus": null,
+          "capacitySource": "https://www.rosestheatre.org/venue-hire/technical-information",
+          "capacityNote": "367 theatre seats; not a standing capacity.",
+          "replacedOn": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "torquay-babbacombe-theatre",
@@ -90712,6 +91192,18 @@
           "kind": "venue",
           "url": "https://m.facebook.com/100063570973705/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.worcestermusicfestival.co.uk/venues/oil-basin-brewhouse/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/oil-basin-brewhouse-worcester-111471",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Oil Basin Brewhouse Worcester UK",
@@ -90729,6 +91221,12 @@
         "lng": -2.220913,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.worcestermusicfestival.co.uk/venues/oil-basin-brewhouse/",
+        "status": "room-or-programme-source-check",
+        "note": "Festival promoter confirms original punk and separates downstairs accessible stage from stairs-only upstairs stage. Doesn't establish first-pitch route, routine guest allocation or general acceptances. CAMRA reports regular live music.",
+        "checkedOn": "2026-12-18"
       }
     },
     {
@@ -99630,12 +100128,37 @@
       "capacitySource": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
       "capacityNote": "Operator standard hire lists 450 standing, 270 seated, 150 cabaret. Earlier 500 production context is not the standard hire allocation. Do not apply the main Beacon Hall figure.",
       "nationalBandResearch": {
-        "status": "operator-confirmed-standing",
-        "url": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
-        "note": "Operator standard hire lists 450 standing, 270 seated, 150 cabaret. Earlier 500 production context is not the standard hire allocation. Do not apply the main Beacon Hall figure.",
-        "checkedOn": "2026-12-14"
+        "url": "https://bristolbeacon.org/venue-specification/",
+        "status": "operator-or-venue-booking-route",
+        "note": "Rechecked new technical detail: flexible 8 × 5 m stage, dedicated house PA and step-free load-in. Technical 500 versus hire 450 standing; retain standard hire 450 pending show allocation. Checked index still used 500 and needs bounded correction.",
+        "checkedOn": "2026-12-18"
       },
-      "capacityStatus": "operator-confirmed-standing"
+      "capacityStatus": "operator-confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "checkedOn": "2026-12-18",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "checkedOn": "2026-12-18"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire-enquiry",
+          "url": "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
+          "conditions": "Room or promoter hire, not an application for an in-house or independent promoter slot."
+        },
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+      }
     },
     {
       "id": "manchester-yes-pink-room",
