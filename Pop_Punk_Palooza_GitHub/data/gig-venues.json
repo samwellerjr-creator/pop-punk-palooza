@@ -32016,6 +32016,18 @@
           "url": "https://realtimelive.co.uk/venue-information/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://realtimelive.co.uk/venue-hire/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://realtimelive.co.uk/event-listings/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Real Time Live Chesterfield UK",
@@ -32074,6 +32086,23 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-band-splits-and-production",
+        "url": "https://realtimelive.co.uk/venue-information/",
+        "note": "Operator considers artist/promoter bookings case by case, offering venue hire or ticket splits, not guarantees. It lists house PA, sound and lighting engineers, monitors, and backline options. The operator’s 200 is a general room capacity, not expressly standing.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://realtimelive.co.uk/venue-hire/",
+          "https://realtimelive.co.uk/event-listings/"
+        ]
+      },
+      "productionResearch": {
+        "pa": "House PA, monitors, sound and lighting engineers",
+        "backline": "Operator lists instruments/amps in venue information; advance requirements",
+        "capacityLayout": "200 overall; standing is not specified",
+        "source": "https://realtimelive.co.uk/venue-information/",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -33986,6 +34015,18 @@
           "url": "https://www.corporation.org.uk/about/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.corporation.org.uk/production-hire/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.corporation.org.uk/accessibility/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Corporation Sheffield UK",
@@ -34047,6 +34088,15 @@
         "url": "https://www.corporation.org.uk/about/",
         "note": "The operator lists three rooms of 180, 300, and 700 and describes touring rock and metal programmes. Do not assign 700 to every event or confirm a standing layout from this page.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "production-hire-not-house-spec",
+        "url": "https://www.corporation.org.uk/production-hire/",
+        "note": "Operator advertises separate PA, lighting and staging hire services. This does not verify what is installed in each live room or what is included in a band booking.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.corporation.org.uk/accessibility/"
+        ]
       }
     },
     {
@@ -34114,6 +34164,12 @@
           "url": "https://www.fatsoma.com/e/upfnlex7/jarred-up-festival-2027",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sidneyandmatilda.com/events/holly-head-1",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Sidney & Matilda Sheffield UK",
@@ -34226,6 +34282,12 @@
         "url": "https://www.fatsoma.com/e/upfnlex7/jarred-up-festival-2027",
         "note": "Jarred Up's October 2027 festival listing identifies Sidney & Matilda. Festival use does not resolve the exact individual room or competing capacity figures.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "named-promoter-original-bill",
+        "url": "https://www.sidneyandmatilda.com/events/holly-head-1",
+        "note": "The venue’s own listing credits aA as the promoter for Holly Head with Getner; this confirms an exact independent-promoter originals bill, not venue-wide unsolicited intake.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -34263,6 +34325,30 @@
           "url": "https://www.yellowarch.com/promoters/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yellowarch.com/applytoplay/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.yellowarch.com/hire/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://drive.google.com/file/d/1XQvhqDe7RqGgfnkcdRYIAcgp-V7wp9TC/view?usp=drive_link",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "readable-title-only"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/yellow-arch",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Yellow Arch Sheffield UK",
@@ -34316,29 +34402,79 @@
         "checkedOn": "2026-12-13"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
+        "preferredArtistOrigin": "both",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
-          "unknown"
+          "no stated genre preference"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "url": "https://www.yellowarch.com/promoters/",
-          "kind": "private-hire",
-          "conditions": "Hire or space request, not artist placement."
+          "url": "https://www.yellowarch.com/applytoplay/",
+          "kind": "artist-application",
+          "conditions": "Send music and an EPK. Local headline applicants should be able to draw 100+; local support and touring bills also documented. Promoter room hire is separate."
         },
         "statedPolicy": {
           "sources": [
             {
+              "url": "https://www.yellowarch.com/applytoplay/",
+              "checkedOn": "2026-12-19"
+            },
+            {
+              "url": "https://www.yellowarch.com/hire/",
+              "checkedOn": "2026-12-19"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/yellow-arch",
+              "checkedOn": "2026-12-19"
+            },
+            {
               "url": "https://www.yellowarch.com/promoters/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-19"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-19"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-19"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-direct-artist-form-and-separate-hire",
+        "url": "https://www.yellowarch.com/applytoplay/",
+        "note": "Operator directly accepts band, solo artist and DJ submissions, with links to music and EPK. Its Fair Play entry describes local support and headline opportunities for local acts drawing 100+, as well as touring bookings. The 180 venue figure is not explicitly standing. Gig hire and its October 2026 pack are separate; pack contents not verified.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.yellowarch.com/hire/",
+          "https://drive.google.com/file/d/1XQvhqDe7RqGgfnkcdRYIAcgp-V7wp9TC/view?usp=drive_link",
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/yellow-arch",
+          "https://www.yellowarch.com/promoters/"
+        ]
+      },
+      "bookingSuitabilityHistory": [
+        {
+          "preferredArtistOrigin": "unknown",
+          "preferredActType": "unknown",
+          "preferredGenresOrTypes": [
+            "unknown"
+          ],
+          "bookingModel": "self-promoted-hire",
+          "unsolicitedApplications": "unknown",
+          "submissionRoute": {
+            "url": "https://www.yellowarch.com/promoters/",
+            "kind": "private-hire",
+            "conditions": "Hire or space request, not artist placement."
+          },
+          "statedPolicy": {
+            "sources": [
+              {
+                "url": "https://www.yellowarch.com/promoters/",
+                "checkedOn": "2026-12-13"
+              }
+            ],
+            "checkedOn": "2026-12-13"
+          },
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "sheffield-the-washington",
@@ -34411,6 +34547,36 @@
         "url": "https://thewashington.pub/events",
         "note": "Operator maintains an events calendar for the pub. Verify exact bill and promoter on event-specific links; this page alone does not establish standing capacity or band intake.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-direct-band-enquiries",
+        "url": "https://thewashington.pub/events",
+        "note": "Operator expressly publishes bookings@thewashington.pub for band/DJ enquiries, separate from the general address. No origin restriction, declared genres or standing limit verified.",
+        "checkedOn": "2026-12-19"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://thewashington.pub/events",
+          "kind": "direct-band-enquiry",
+          "conditions": "Band and DJ enquiries go to bookings@thewashington.pub. No policy on band origin, style or standing capacity confirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thewashington.pub/events",
+              "checkedOn": "2026-12-19"
+            }
+          ],
+          "checkedOn": "2026-12-19"
+        },
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -34491,6 +34657,12 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-named-promoter-route",
+        "url": "https://www.mygreystones.co.uk/info/",
+        "note": "Operator explicitly does not book gigs directly and asks performers to approach its listed local promoters. Daytime Backroom and Lounge hire enquiries are not artist pitches.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -34511,6 +34683,18 @@
           "url": "https://hallamshirehotel.pub/info",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hallamshirehotel.pub/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZTZQqtI2ov8IrB7TtODUBUao-8gbdzvS3wv-ZMOwWYz08AA/viewform",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Hallamshire Hotel Sheffield UK",
@@ -34538,29 +34722,79 @@
         "checkedOn": "2026-12-13"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
+        "preferredArtistOrigin": "both",
+        "preferredActType": "both",
         "preferredGenresOrTypes": [
-          "unknown"
+          "alternative",
+          "rock",
+          "indie",
+          "punk",
+          "emo",
+          "metal",
+          "ska"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "url": "https://hallamshirehotel.pub/info",
-          "kind": "private-hire",
-          "conditions": "Hire or space request, not artist placement."
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZTZQqtI2ov8IrB7TtODUBUao-8gbdzvS3wv-ZMOwWYz08AA/viewform",
+          "kind": "artist-application",
+          "conditions": "The separate Apply To Perform form accepts Sheffield and touring acts. The venue matches acts to shows; there is no booking guarantee. The 18+ entry rule also applies to performers."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://hallamshirehotel.pub/info",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-19"
+            },
+            {
+              "url": "https://hallamshirehotel.pub/",
+              "checkedOn": "2026-12-19"
+            },
+            {
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZTZQqtI2ov8IrB7TtODUBUao-8gbdzvS3wv-ZMOwWYz08AA/viewform",
+              "checkedOn": "2026-12-19"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-19"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-19"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-artist-form-private-hire-separated",
+        "url": "https://hallamshirehotel.pub/info",
+        "note": "Operator’s form explicitly welcomes local and touring bands, with punk and emo among the options. Private hire is separate. Upstairs hall's published 100 does not specify audience-only standing; 18+ rule also applies to artists.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://hallamshirehotel.pub/",
+          "https://docs.google.com/forms/d/e/1FAIpQLSfZTZQqtI2ov8IrB7TtODUBUao-8gbdzvS3wv-ZMOwWYz08AA/viewform"
+        ]
+      },
+      "bookingSuitabilityHistory": [
+        {
+          "preferredArtistOrigin": "unknown",
+          "preferredActType": "unknown",
+          "preferredGenresOrTypes": [
+            "unknown"
+          ],
+          "bookingModel": "self-promoted-hire",
+          "unsolicitedApplications": "unknown",
+          "submissionRoute": {
+            "url": "https://hallamshirehotel.pub/info",
+            "kind": "private-hire",
+            "conditions": "Hire or space request, not artist placement."
+          },
+          "statedPolicy": {
+            "sources": [
+              {
+                "url": "https://hallamshirehotel.pub/info",
+                "checkedOn": "2026-12-13"
+              }
+            ],
+            "checkedOn": "2026-12-13"
+          },
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "sheffield-network",
@@ -34599,6 +34833,12 @@
           "url": "https://www.networksheffield.co.uk/contact/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.networksheffield.co.uk/event/still-in-love-network-3/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Network Sheffield UK",
@@ -34648,6 +34888,12 @@
         "url": "https://www.networksheffield.co.uk/contact/",
         "note": "Operator has a general contact page. Main spaces and smaller rooms must be identified from the relevant listing or technical source; no general artist route established.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "exact-room-original-heavy-bill",
+        "url": "https://www.networksheffield.co.uk/event/still-in-love-network-3/",
+        "note": "Operator’s Still In Love bill identifies Network 3, with multiple bands. This supports observed original heavy programming in that room only, not a whole-site standing figure or a policy.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -34674,6 +34920,18 @@
           "url": "https://leopard-doncaster.co.uk/perform-at-the-leopard/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://leopard-doncaster.co.uk/venue-information/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dclt.co.uk/venues/the-leopard/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Leopard Doncaster UK",
@@ -34726,6 +34984,15 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-current-and-direct-venue-route",
+        "url": "https://leopard-doncaster.co.uk/venue-information/",
+        "note": "Trust-backed venue site is the exact official information and enquiry route. Upcoming event widgets were empty on the venue-information page checked; no permanent closure, open artist route or current standing figure inferred.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.dclt.co.uk/venues/the-leopard/"
+        ]
       }
     },
     {
@@ -34808,6 +35075,12 @@
           "url": "https://www.skiddle.com/whats-on/Rotherham/The-Trades/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thetradeslive.blogspot.com/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Trades Rotherham UK",
@@ -34821,6 +35094,15 @@
         "url": "https://www.skiddle.com/whats-on/Rotherham/The-Trades/",
         "note": "Ticketing page establishes historical venue identity; no verified contemporary originals programme, booking route or standing capacity in this source. Do not infer either active status or permanent closure.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "historical-site-status-hold",
+        "url": "https://thetradeslive.blogspot.com/",
+        "note": "Historical organiser archive and ticket venue cannot prove that the old Trades site still hosts gigs. The exact historic site demolition and later operator closure reports warrant a status hold, not a transfer to another address.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Rotherham/The-Trades/"
+        ]
       }
     },
     {
@@ -60431,6 +60713,18 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "council-room-layout-and-production",
+        "url": "https://chesterfieldtheatres.co.uk/hire/winding-wheel-theatre/",
+        "note": "Council-run operator distinguishes Auditorium/Circle, Ballroom and Function Room. 546 auditorium-only and 856 with Circle are theatre layouts, not standing; removable auditorium seats allow standing but the hire table gives no corresponding cap. Ballroom has integrated PA.",
+        "checkedOn": "2026-12-19"
+      },
+      "productionResearch": {
+        "pa": "Main Auditorium and Ballroom have house sound; Ballroom integrated PA and desk",
+        "capacityLayout": "546 Auditorium seated; 856 Auditorium and Circle seated without extension; Ballroom 150 theatre style. Standing offered in Auditorium but no count published.",
+        "source": "https://chesterfieldtheatres.co.uk/hire/winding-wheel-theatre/",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -61468,6 +61762,12 @@
           "url": "https://dubrek.co.uk/events/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.derby.ac.uk/industry-partnerships/dubrek-studios/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Dubrek Studios Derby UK",
@@ -61524,6 +61824,15 @@
         },
         "checkedOn": "2026-12-18",
         "bookingModelBasis": "Current operator calendar verifies active original live acts; venue hire includes PA, lighting and technical support. Keep up-to-100 performance room separate from rehearsal spaces and retain no confirmed standing allocation."
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "venue-calendar-live-originals",
+        "url": "https://dubrek.co.uk/events/",
+        "note": "The studio’s current event calendar is the independent listing route for the Derby performance room. Dubrek also promotes shows elsewhere; filter each venue field before attributing an event.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.derby.ac.uk/industry-partnerships/dubrek-studios/"
+        ]
       }
     },
     {
@@ -61563,6 +61872,12 @@
           "kind": "evidence",
           "url": "https://www.electricdaisy.org/",
           "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dubrek.co.uk/event/dubrek-down-to-earth-present-a-vibrant-sound-x-electric-daisy-at-electric-daisy-bold-lane-derby/",
+          "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
         }
       ],
@@ -61611,6 +61926,15 @@
           "checkedOn": "2026-12-17"
         },
         "checkedOn": "2026-12-17"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "named-partner-outdoor-bill",
+        "url": "https://dubrek.co.uk/event/dubrek-down-to-earth-present-a-vibrant-sound-x-electric-daisy-at-electric-daisy-bold-lane-derby/",
+        "note": "Dubrek and Down to Earth are named presenters of A Vibrant Sound at Electric Daisy on Bold Lane. Treat the garden as an event-specific configuration, not the 100-capacity indoor Dubrek studio.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.electricdaisy.org/"
+        ]
       }
     },
     {
@@ -62064,6 +62388,12 @@
         "status": "rock-programme-and-address",
         "note": "CAMRA confirms Vintage Rock Bar at 64–66 Silver Street, with rock and live music. Listings and licence reference corroborate the site; no confirmed standing layout or artist enquiry policy.",
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "exact-ticket-profile-no-booking-policy",
+        "url": "https://www.skiddle.com/whats-on/Doncaster/VINTAGE-ROCK-BAR/",
+        "note": "The exact Silver Street ticket profile identifies Vintage Rock Bar. This does not establish active touring-artist intake, room specifications or standing.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -87996,6 +88326,18 @@
           "url": "https://wegottickets.com/location/25289",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/alderbar",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.welcometosheffield.co.uk/content/events/alders-jazzy-xmas-wit-steve-black/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Alder Bar Sheff Sheffield UK",
@@ -88041,6 +88383,15 @@
         "url": "https://wegottickets.com/location/25289",
         "note": "Ticketing venue record confirms Alder Bar as a separate location. Do not infer original-band intake or independently verified standing capacity from venue metadata.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-social-route-and-date",
+        "url": "https://linktr.ee/alderbar",
+        "note": "The venue’s official link hub routes to current listings and socials; the destination authority documents a live jazz event and a wider live programme. Do not infer open artist intake.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.welcometosheffield.co.uk/content/events/alders-jazzy-xmas-wit-steve-black/"
+        ]
       }
     },
     {
@@ -88082,6 +88433,12 @@
           "url": "https://www.eventbrite.co.uk/e/steel-city-americana-fest-tickets-2003735247063",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ticket247.co.uk/Venue/25379",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Arundel Emporium Sheffield UK",
@@ -88111,7 +88468,13 @@
         "note": "Council and tourism sources identify first-floor Matilda Street space, distinct from Network. Promoter Eventbrite listed a dated 12 December artists’ bill. Specialist directory estimates 140 standing; exact live-room capacity, booking contact and technical spec unverified.",
         "checkedOn": "2026-12-16"
       },
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearchFollowUp": {
+        "status": "room-identity-ticketing",
+        "url": "https://ticket247.co.uk/Venue/25379",
+        "note": "Ticket24/7 resolves Arundel Emporium as a distinct listing identity; the checked venue profile does not independently confirm its live-room standing figure or who books bands.",
+        "checkedOn": "2026-12-19"
+      }
     },
     {
       "id": "sheffield-delicious-clam",
@@ -88200,6 +88563,12 @@
         "url": "https://www.deliciousclam.co.uk/events",
         "note": "Operator runs an events page for the DIY space. This gives a usable programming source, not a general promoter application or a standing certification.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-event-programme",
+        "url": "https://www.deliciousclam.co.uk/events",
+        "note": "Operator’s event calendar is the first fan route to check; named promoters and room layout are event specific. The existing estimate is not a venue guarantee.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -88306,6 +88675,12 @@
           "url": "https://ra.co/events/2607773",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.factoryfloor.bar/audio/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Factory Floor Sheffield UK",
@@ -88328,6 +88703,15 @@
         "status": "operator-mixed-programme",
         "note": "Operator site has Burton Road events and Area 1 information; dated promoter listings corroborate the electronic programme. Independent live band intake and numeric standing layout not verified.",
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-audio-and-programme",
+        "url": "https://www.factoryfloor.bar/audio/",
+        "note": "Operator describes a quadraphonic Danley system and a soul, disco and jazz-led mix of DJs and artists. No evidence that this is a band stage package; distinguish the adjacent Peddler event space.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.factoryfloor.bar/events/"
+        ]
       }
     },
     {
@@ -88399,6 +88783,36 @@
         "status": "education-venue-programme",
         "note": "WaterBear confirms it operates the Sheffield Green Room for performances and educational use. Published licence evidence describes mixed seating, and no venue-stated standing or external band intake verified.",
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-external-gig-hire",
+        "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+        "note": "WaterBear describes a refurbished Sheffield grassroots room and explicitly accepts external hire enquiries for gigs and tours. Distinguish from its Brighton rooms and from unsolicited support placement.",
+        "checkedOn": "2026-12-19"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+          "kind": "private-hire",
+          "conditions": "External organisers can enquire about hiring it for a gig or tour; separate from support slots."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+              "checkedOn": "2026-12-19"
+            }
+          ],
+          "checkedOn": "2026-12-19"
+        },
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -88522,6 +88936,12 @@
           "url": "https://hagglerscorner.co.uk/contact-us/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hagglerscorner.co.uk/venues/the-attik/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hagglers Corner Sheffield UK",
@@ -88568,6 +88988,36 @@
         "url": "https://hagglerscorner.co.uk/contact-us/",
         "note": "Operator provides general events and venue contact. No confirmed standing figure or published support application policy from that page.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-collaboration-form",
+        "url": "https://hagglerscorner.co.uk/venues/the-attik/",
+        "note": "Operator provides a proposal form for collaboration at the upstairs Attikk distinct from private venue hire. Promoter is a selectable enquiry type; published club dates do not prove general pop-punk suitability.",
+        "checkedOn": "2026-12-19"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://hagglerscorner.co.uk/venues/the-attik/",
+          "kind": "event-collaboration",
+          "conditions": "Propose an event through The Attikk’s collaboration form; private hires use the separate hire route. Existing bills and available dates are not guaranteed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://hagglerscorner.co.uk/venues/the-attik/",
+              "checkedOn": "2026-12-19"
+            }
+          ],
+          "checkedOn": "2026-12-19"
+        },
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -88603,6 +89053,12 @@
           "url": "https://crescat.io/venues/hatch",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hatchsheffield.bandcamp.com/album/rats-in-the-meter-new-music-from-hatch-friends-vol-3",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hatch Sheffield UK",
@@ -88631,7 +89087,16 @@
       "capacity": 60,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/sheffield/hatch",
-      "capacityNote": "Unconfirmed standing estimate from a specialist directory, corroborated by 60 headline capacity on Skiddle. Verify current operation and layout before pitching."
+      "capacityNote": "Unconfirmed standing estimate from a specialist directory, corroborated by 60 headline capacity on Skiddle. Verify current operation and layout before pitching.",
+      "nationalBandResearchFollowUp": {
+        "status": "collective-activity-not-booking-policy",
+        "url": "https://hatchsheffield.bandcamp.com/album/rats-in-the-meter-new-music-from-hatch-friends-vol-3",
+        "note": "The Hatch collective’s own release documents a current underground originals community; the separate exact ticket venue does not provide a verified band approach or authoritative standing figure.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Sheffield/Hatch/"
+        ]
+      }
     },
     {
       "id": "sheffield-milestone",
@@ -88718,6 +89183,12 @@
           "url": "https://camra.org.uk/pubs/new-barrack-tavern-sheffield-north-147618",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.sheffieldfolksessionsfestival.co.uk/the-pubs",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "New Barrack Tavern Sheffield UK",
@@ -88737,6 +89208,15 @@
         "status": "operator-pub-programme",
         "note": "Brewery confirms Hillsborough live music and comedy and lists a general venue contact. No operator statement on policy for unsolicited original bands or credible standing figure.",
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-pub-programme",
+        "url": "https://www.castlerockbrewery.co.uk/pubs/new-barrack-tavern/",
+        "note": "Brewery publishes an exact pub listing; no standard standing figure, technical pack or route for touring originals was established. Keep folk/community appearances distinct from pop-punk policy.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.sheffieldfolksessionsfestival.co.uk/the-pubs"
+        ]
       }
     },
     {
@@ -88886,6 +89366,24 @@
           "url": "https://ra.co/clubs/192841",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/p/plot-22",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/events/2587129",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.crowdfunder.co.uk/p/plot-22-relaunch",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Plot 22 Sheffield UK",
@@ -88913,6 +89411,16 @@
         "url": "https://ra.co/clubs/192841",
         "note": "RA venue programme helps track events at Plot 22 but is not original guitar-band booking evidence. Preserve existing provenance rather than treating listings as standing verification.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-led-club-programme",
+        "url": "https://www.fatsoma.com/p/plot-22",
+        "note": "Venue/collective ticket route and RiteTrax Open Decks document electronic programming. The collective’s relaunch history also records diverse creative use; neither verifies a current guitar-band pitch route.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://ra.co/events/2587129",
+          "https://www.crowdfunder.co.uk/p/plot-22-relaunch"
+        ]
       }
     },
     {
@@ -89234,6 +89742,12 @@
         "status": "operator-band-programme",
         "note": "Greene King confirms Division Street pub and dedicated Live at Your Local programme; neither the operator listing nor city profile establishes a normal full-band standing cap or unsolicited policy.",
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-music-surface",
+        "url": "https://www.greeneking.co.uk/pubs/south-yorkshire/frog-and-parrot/live-at-your-local",
+        "note": "Operator publishes a branch-specific live music page. The wider pub-chain competition and campaign are not evidence of a permanent open original-band policy at this branch.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -89383,6 +89897,12 @@
           "url": "https://www.lughole.org/eventbooking",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lughole.org/",
+          "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Lughole Sheffield UK",
@@ -89454,6 +89974,22 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "current-venue-versus-historic-spec",
+        "url": "https://www.lughole.org/diy-or-die",
+        "note": "Operator chronology assigns the detailed 100-capacity room, rehearsal rooms and house backline to its original industrial unit before the July 2022 reopening in Kelham Island. Do not reuse those old production facts for the current site without fresh corroboration. Current booking page states 220 overall members-club capacity and own PA, with booking limited to members and requiring a subcommittee sponsor. Standard standing is unverified.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.lughole.org/",
+          "https://www.lughole.org/eventbooking"
+        ]
+      },
+      "productionResearch": {
+        "pa": "Own PA according to current operator; model and backline unverified",
+        "capacityLayout": "220 overall members-club capacity; standing not specified. 100 relates to prior site.",
+        "source": "https://www.lughole.org/eventbooking",
+        "checkedOn": "2026-12-19"
       }
     },
     {
