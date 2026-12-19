@@ -8069,6 +8069,18 @@
           "url": "https://www.academymusicgroup.com/o2academyoxford/getting-here",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.adlib.co.uk/case-studies/audio-installation-for-o2-academy-oxford",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.academymusicgroup.com/o2academyoxford/contact-us",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "O2 Academy Oxford Oxford",
@@ -8105,6 +8117,15 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/node/175707022",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "status": "installation-and-capacity-conflict",
+        "url": "https://www.adlib.co.uk/case-studies/audio-installation-for-o2-academy-oxford",
+        "note": "Installer identifies main auditorium PA as Coda Audio LA12/SC8 and describes 1,020 capacity without explicit configuration. Existing 1,026 is provisional, not the building total.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.academymusicgroup.com/o2academyoxford/contact-us"
+        ]
       }
     },
     {
@@ -8311,6 +8332,15 @@
           ]
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "grassroots-programming",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/jericho-tavern",
+        "note": "The MU venue profile describes 150 capacity and a live programme, but not the standing layout. Use venue or the named promoter for the particular bill, not private hire as evidence of open submissions.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.thejerichooxford.co.uk/"
+        ]
       }
     },
     {
@@ -8366,6 +8396,18 @@
           "url": "https://www.dailyinfo.co.uk/places/food-and-drink/pubs/t4-p1763/the-library-pub",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/22275/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/22566/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Library Oxford",
@@ -8402,10 +8444,13 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://wegottickets.com/location/9546",
-        "status": "room-or-programme-source-check",
-        "note": "Ticket seller ties the room to 182 Cowley Road. Local CAMRA identifies basement gigs; no room-rated standing number, current open intake or permissioned image established.",
-        "checkedOn": "2026-12-17"
+        "status": "promoter-led-original-bill",
+        "url": "https://wegottickets.com/f/22275/",
+        "note": "Divine Schism organiser ticket copy identifies the Library basement and Firestations, Patsy Delve and Nothing Dreams on the bill. Distinct from the private room called The Library at the Rickety Press. Standing and technical setup not verified.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://wegottickets.com/f/22566/"
+        ]
       }
     },
     {
@@ -8600,15 +8645,25 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "venue-hire",
-          "label": "Face Bar Red Room hire",
-          "url": "https://www.hirethefacebar.com/red-room/",
-          "conditions": "Operator has named Red and Blue rooms; Red hire page verified. Third-party 250/150 maxima are not standing-only figures and are not entered as such."
+          "label": "Official venue hire",
+          "url": "https://www.hirethefacebar.com/",
+          "conditions": "Promoter hire is advertised; for in-house bills the application policy is not confirmed."
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-19"
+      },
+      "nationalBandResearch": {
+        "status": "operator-room-capacities-layout-unknown",
+        "url": "https://www.hirethefacebar.com/red-room/",
+        "note": "Operator hire pages distinguish Red Room 300 and Blue Room 120, neither explicitly an all-standing gig allocation. Use hire contact for own event; do not infer independent in-house openings.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.hirethefacebar.com/blue-room/",
+          "https://www.hirethefacebar.com/"
+        ]
       }
     },
     {
@@ -8666,7 +8721,16 @@
       "capacity": 600,
       "capacitySource": "https://gigxchange.app/gigs/venues/reading/sub89",
       "capacityNote": "Unconfirmed standing estimate. Operator confirms live music and lists public enquiry contact. Existing approximately 600 standing has third-party specialist support but no operator layout; mark as provisional.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearch": {
+        "status": "operator-live-calendar",
+        "url": "https://www.sub89.com/",
+        "note": "Operator identifies venue as club and live music site and publishes an enquiries page. No standing figure on pages reviewed or separate band pitches policy; retain 600 provisional.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.sub89.com/contact"
+        ]
+      }
     },
     {
       "id": "aldershot-west-end-centre",
@@ -8816,6 +8880,24 @@
           "url": "https://www.theboileroom.net/contact",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theboileroom.net/hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://boileroom.squarespace.com/our-story",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hirespace.com/Spaces/London/167247/The-Boileroom/Main-Room/Events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Boileroom Guildford",
@@ -8866,6 +8948,16 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/69891505",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "status": "grassroots-hire-and-programming",
+        "url": "https://www.theboileroom.net/hire",
+        "note": "Operator programme includes emerging, local and national acts; built-in PA and flexible layouts. Operator 275 capacity is unqualified, standing explicitly given by a hire listing only. Hire route not an automatic support application.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://boileroom.squarespace.com/our-story",
+          "https://hirespace.com/Spaces/London/167247/The-Boileroom/Main-Room/Events"
+        ]
       }
     },
     {
@@ -15263,10 +15355,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.purpleturtlebar.com/",
-        "status": "room-or-programme-source-check",
-        "note": "Operator describes support for emerging local bands and names Readipop among collaborators. That is a stated programming emphasis, not a restriction against touring acts or an open intake policy. Keep 250 standing explicitly provisional.",
-        "checkedOn": "2026-12-17"
+        "status": "room-configuration-unverified",
+        "url": "https://www.purpleturtlebar.com/about",
+        "note": "Operator page identifies the Reading bar; the venue website is the fan route. No explicit standing live-room capacity or unsolicited applications policy on checked pages.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.purpleturtlebar.com/"
+        ]
       },
       "capacity": 250,
       "capacitySource": "https://gigxchange.app/gigs/venues/reading/purple-turtle",
@@ -15309,6 +15404,12 @@
           "url": "https://risingsunartscentre.org/contact",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.risingsunartscentre.org/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Rising Sun Arts Centre Reading UK",
@@ -15373,6 +15474,15 @@
           ]
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "community-centre-route",
+        "url": "https://www.risingsunartscentre.org/about",
+        "note": "Operator describes the community arts centre; use published contact route for a specific proposal. Existing 50 does not have a newly verified standing allocation, tech or promoter confirmation.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://risingsunartscentre.org/contact"
+        ]
       }
     },
     {
@@ -15447,6 +15557,15 @@
           "conditions": "Existing South Street Main Theatre: 210 standing, 140 seated with a 4 m stage, 110 seated with a 6 m stage; separate technical spec. Council proposes programme move to Hexagon Studio; its planned 300 standing is not South Street’s capacity and transfer is not yet assumed."
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "operator-production-and-hire-route",
+        "url": "https://whatsonreading.com/venues/south-street/venue-hire/technical-information",
+        "note": "Reading Arts venue pages separate technical and hire routes; retain already sourced 210 standing for the larger room, not the studio or theatre seating. No unsolicited band support policy inferred.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://whatsonreading.com/venues/south-street/venue-hire"
+        ]
       }
     },
     {
@@ -15479,6 +15598,18 @@
           "url": "https://norden.farm/pages/technical",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norden.farm/pages/artistic-hires",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://norden.farm/pages/venue",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Norden Farm Centre for the Arts Maidenhead UK",
@@ -15505,7 +15636,16 @@
       "capacity": null,
       "capacitySource": null,
       "capacityNote": "238 is explicitly maximum seats in the Courtyard Theatre on this operator page. Studio is separate. Technical documents and artistic hire exist but no current comparable main-room standing figure was established.",
-      "capacityStatus": "unknown"
+      "capacityStatus": "unknown",
+      "nationalBandResearch": {
+        "status": "artistic-hire-room-split",
+        "url": "https://norden.farm/pages/artistic-hires",
+        "note": "Operator distinguishes Courtyard Theatre 238 and Studio Theatre 86, with sound, lighting and technician for artistic hires. No comparable standing figure on the artistic hire page.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://norden.farm/pages/venue"
+        ]
+      }
     },
     {
       "id": "newbury-arlington-arts-centre",
@@ -15525,6 +15665,18 @@
           "url": "https://arlington-arts.com/venue-hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://arlington-arts.com/theatre-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://arlington-arts.com/wp-content/uploads/2025/03/AAC-Technical-Specifications-2025.pdf#page=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Arlington Arts Centre Newbury UK",
@@ -15552,6 +15704,15 @@
           "conditions": "Operator confirms 380 standing with seats removed, and 250 seated. Private/performance hire is distinct from artist selection."
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "technical-and-promoter-hire",
+        "url": "https://arlington-arts.com/theatre-hire/",
+        "note": "Dedicated theatre-hire and January 2025 pack verified; retain legacy 380 standing from operator. Theatre hire route is not evidence of direct unsolicited support acceptance.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://arlington-arts.com/wp-content/uploads/2025/03/AAC-Technical-Specifications-2025.pdf#page=1"
+        ]
       }
     },
     {
@@ -15578,6 +15739,18 @@
           "url": "https://www.southhillpark.org.uk/hire-us/community-hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.southhillpark.org.uk/wp-content/uploads/2026/04/Wilde-Theatre-TECH-SPEC-2026.pdf#page=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.southhillpark.org.uk/hire-us/technical-info/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "South Hill Park Arts Centre Bracknell UK",
@@ -15616,6 +15789,15 @@
           "conditions": "Named performance-area hire includes Studio Theatre and McAllister’s; do not apply their capacities to the Wilde Theatre or treat 325 as verified standing."
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "separate-wilde-technical-pack",
+        "url": "https://www.southhillpark.org.uk/wp-content/uploads/2026/04/Wilde-Theatre-TECH-SPEC-2026.pdf#page=1",
+        "note": "Newer Wilde Theatre production specification is available; do not treat inherited 325 as a verified standing layout or apply it to the venue’s other spaces.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.southhillpark.org.uk/hire-us/technical-info/"
+        ]
       }
     },
     {
@@ -15683,6 +15865,12 @@
           "url": "https://www.starinnguildford.co.uk/back-room",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guildfordfringefestival.com/venue-info-for-acts/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Star Inn Guildford UK",
@@ -15695,40 +15883,13 @@
       "capacitySource": "https://www.starinnguildford.co.uk/back-room",
       "capacityNote": "Operator lists up to 100 in the dedicated Back Room; not whole pub capacity or guaranteed gig allocation.",
       "nationalBandResearch": {
-        "status": "operator-live-room",
+        "status": "operator-back-room-and-promoter-use",
         "url": "https://www.starinnguildford.co.uk/back-room",
-        "note": "Operator’s Back Room page confirms live music venue; do not apply a whole-pub number to it. Capacity, equipment, standing layout and direct original-band route unverified.",
-        "checkedOn": "2026-12-16"
-      }
-    },
-    {
-      "id": "guildford-electric-theatre",
-      "name": "Electric Theatre",
-      "area": "Guildford",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://electric.theatre/bookings/",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-16"
-        }
-      ],
-      "ticketSearch": "Electric Theatre Guildford UK",
-      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
-      "discoveryUrl": "https://www.google.com/search?q=Electric%20Theatre%20Guildford%20UK%20live%20music%20upcoming%20events",
-      "county": "Surrey",
-      "nation": "England",
-      "capacity": 250,
-      "capacitySource": "https://electric.theatre/bookings/",
-      "capacityNote": "Main auditorium: 250 standing or up to 210 theatre-style; Farley Room separate.",
-      "nationalBandResearch": {
-        "status": "operator-technical-pack",
-        "url": "https://electric.theatre/bookings/",
-        "note": "ACM-managed venue with a published 2025 hire and tech pack linked from official bookings. Current performance fit and specific standing layout require confirmation; don't infer from seated theatre capacity. Use operator booking link.",
-        "checkedOn": "2026-12-16"
+        "note": "Operator confirms the Back Room identity; programming source lists it separately. Operator page does not verify standing allocation, PA or who accepts unsolicited original-band pitches.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://guildfordfringefestival.com/venue-info-for-acts/"
+        ]
       }
     },
     {
@@ -15761,6 +15922,24 @@
           "url": "https://www.fierybirdvenue.org.uk/front/live-music/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fierybirdvenue.org.uk/front/event/grassroots-music-showcase-181226/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fierybirdvenue.org.uk/front/about-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.phoenixculturalcentre.org.uk/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Fiery Bird Woking UK",
@@ -15788,10 +15967,30 @@
       "capacitySource": "https://www.fierybirdvenue.org.uk/front/venue/",
       "capacityNote": "Operator gives 200 at 32 Goldsworth Road. Later operator calendar shows activity through 2027 despite an earlier closure announcement.",
       "nationalBandResearch": {
-        "status": "operator-original-music-programme",
-        "url": "https://www.fierybirdvenue.org.uk/front/venue/",
-        "note": "Phoenix Cultural Centre CIC, 32 Goldsworth Road, GU21 6JT. Operator advertises 200 without a standing label; 2026–27 calendar confirms originals, rock and an open mic. Confirm standing layout and artist route before pitch.",
-        "checkedOn": "2026-12-16"
+        "status": "current-original-artist-showcase",
+        "url": "https://www.fierybirdvenue.org.uk/front/event/grassroots-music-showcase-181226/",
+        "note": "Operator-dated 18 December 2026 showcase is newer than the 2025 closure announcement. Operator actively supports original music and local and touring acts; 200 venue capacity is not expressly standing.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.fierybirdvenue.org.uk/front/about-us/",
+          "https://www.phoenixculturalcentre.org.uk/venue-hire"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "originals",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Official venue hire",
+          "url": "https://www.phoenixculturalcentre.org.uk/venue-hire",
+          "conditions": "Operator runs original music showcases and touring events; hire available separately. Unsolicited support application route not confirmed."
+        },
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -15818,6 +16017,18 @@
           "url": "https://farnhammaltings.com/about/hire-us/great-hall",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://farnhammaltings.com/about/hire-us/performances-and-gigs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://audiotek.com/portfolio/farnham-maltings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Farnham Maltings Farnham UK",
@@ -15841,14 +16052,34 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 410,
       "capacitySource": "https://farnhammaltings.com/about/hire-us/great-hall",
-      "capacityNote": "Great Hall seats up to 410 in raked and flat layout, or 234 with flat seating; standing concert capacity not confirmed.",
+      "capacityNote": "Great Hall: up to 410 seated (raked and flat seating), or 234 in flat-seating layout. No standing concert capacity confirmed.",
       "nationalBandResearch": {
-        "status": "operator-seated-layout",
+        "status": "seated-layout-not-standing",
         "url": "https://farnhammaltings.com/about/hire-us/great-hall",
-        "note": "Great Hall operator layouts up to 410 combined raked/flat seats or 234 reduced flat seats. Stage remains in reduced configuration; dressing rooms adjacent. Do not use 410 as standing. Operator programming/hire separate; no DIY pitch guarantee.",
-        "checkedOn": "2026-12-16"
+        "note": "Great Hall operator confirms 410 with raked and flat seating, 234 with flat seating, plus installed sound and lighting. Take 410 out of the standing slot; preserve both seated formats and distinguish hire from programming.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://farnhammaltings.com/about/hire-us/performances-and-gigs",
+          "https://audiotek.com/portfolio/farnham-maltings/"
+        ]
+      },
+      "capacityStatus": "unknown",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Official venue hire",
+          "url": "https://farnhammaltings.com/about/hire-us/performances-and-gigs",
+          "conditions": "Performance hire is available; separate theatre programming guidance is not a band support slot."
+        },
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -20865,6 +21096,18 @@
           "url": "https://www.fatlils.co.uk/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatlils.co.uk/about-us",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatlils.co.uk/contact",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Fat Lil's Witney UK",
@@ -20872,7 +21115,16 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=Fat%20Lil's%20Witney%20UK%20live%20music%20upcoming%20events",
       "county": "Oxfordshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "status": "operator-entertainment-and-enquiries",
+        "url": "https://www.fatlils.co.uk/about-us",
+        "note": "Venue operator describes restaurant and entertainment functions and publishes direct contact. No explicit live room standing or separate publicly stated unsolicited bookings route verified from these pages.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.fatlils.co.uk/contact"
+        ]
+      }
     },
     {
       "id": "milton-keynes-the-craufurd-arms",
@@ -52274,6 +52526,12 @@
           "url": "https://www.dorkinghalls.co.uk/compare-seating/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.dorkinghalls.co.uk/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Dorking Halls Dorking UK",
@@ -52297,10 +52555,10 @@
       "capacitySource": "https://www.dorkinghalls.co.uk/compare-seating/",
       "capacityNote": "Operator’s 791 is Grand Hall theatre seating, not a standing gig limit. 900 is a drinks-reception layout; a saleable standing gig layout is unverified.",
       "nationalBandResearch": {
-        "status": "operator-seated-and-reception-layout",
-        "url": "https://www.dorkinghalls.co.uk/compare-seating/",
-        "note": "Official Grand Hall lists 791 theatre seats and 900 drinks reception (not a verified standing gig allocation). Martineau and Masonic Hall are separate capacities. Obtain production layout and stage plan for a gig. Venue hire rather than an established DIY artist route.",
-        "checkedOn": "2026-12-16"
+        "status": "reception-not-gig-standing",
+        "url": "https://www.dorkinghalls.co.uk/venue-hire/",
+        "note": "Operator lists Grand Hall 813 theatre / 900 drinks reception and Martineau Hall 192 theatre / 200 drinks reception. Neither reception number proves ticketed gig standing. Grand Hall has ground-level load-in and a dock lift to stage level.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -52335,6 +52593,12 @@
           "url": "https://www.fairportconvention.com/festival-information/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebrasenose.co.uk/bespoke-events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Brasenose Arms Banbury UK",
@@ -52358,10 +52622,13 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.thebrasenose.co.uk/",
-        "status": "room-or-programme-source-check",
-        "note": "Operator and CAMRA establish the Cropredy pub; Fairport’s festival information provides separate local festival context. Do not attribute festival field capacity or festival bookings to the pub room.",
-        "checkedOn": "2026-12-17"
+        "status": "hire-and-seasonal-location",
+        "url": "https://www.thebrasenose.co.uk/bespoke-events",
+        "note": "Cropredy pub offers bespoke events; separate festival programming evidence is not standing capacity or a regular tour-booking policy. No new comparable standing figure.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.fairportconvention.com/festival-information/"
+        ]
       }
     },
     {
@@ -66470,10 +66737,10 @@
       "capacitySource": "https://trafalgar.events/venues/g-live-guildford-venue-hire/",
       "capacityNote": "Trafalgar publishes Main Hall 1,273 standing for its hire layout; other room figures are separate.",
       "nationalBandResearch": {
-        "status": "operator-confirmed-standing",
+        "status": "official-room-layout-and-production",
         "url": "https://trafalgar.events/venues/g-live-guildford-venue-hire/",
-        "note": "Official Trafalgar hire page lists Main Hall 1,273 standing. Bellerby Studio separate. Use operator hire form for technical/layout confirmation; current listings on Trafalgar Tickets. No verified unsolicited booking.",
-        "checkedOn": "2026-12-16"
+        "note": "Operator confirms 1,273 standing and 1,031 theatre layout in the main room, and in-house technical staff. Do not apply to Bellerby Studio or infer a DIY band submission route.",
+        "checkedOn": "2026-12-19"
       },
       "capacityStatus": "confirmed-standing"
     },
@@ -95497,6 +95764,12 @@
           "url": "https://www.paulrobinspromotions.com/post/mobility-assistance",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.paulrobinspromotions.com/northcourt-live-events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Northcourt LIVE Abingdon UK",
@@ -95542,6 +95815,15 @@
           ]
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "named-external-promoter",
+        "url": "https://www.paulrobinspromotions.com/northcourt-live-events",
+        "note": "Venue and promoter publish the same fan route for Northcourt Live at Abingdon United. No evidence all bands are booked by one promoter for all events or that the inherited 200 is explicit standing.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.thenorthcourt.com/whats-on"
+        ]
       }
     },
     {
@@ -99133,6 +99415,12 @@
           "url": "https://www.cornerstone-arts.org/sites/default/files/downloads/Cornerstone%20Tech%20Specs%202015%20V1.pdf#page=1",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cornerstone-arts.org/sites/default/files/downloads/Hires%20pack%202023.pdf#page=2",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Cornerstone Arts Centre Didcot UK",
@@ -99157,6 +99445,16 @@
           "conditions": "Current operator page says 208 standard seats or 225 with extra row. Old tech spec described up to 250 with seats retracted, newer hire material differs for seated layouts and does not validate a current 250 standing allocation. Keep standing unknown."
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearch": {
+        "status": "historic-standing-layout-current-check-needed",
+        "url": "https://cornerstone-arts.org/room-hires/",
+        "note": "Operator hire site describes auditorium and in-house production. 2015 PDF includes up to 250 with seating retracted and standing space, while a later hire pack describes 234 seated; retain past configuration as evidence and confirm present standing before publishing.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.cornerstone-arts.org/sites/default/files/downloads/Cornerstone%20Tech%20Specs%202015%20V1.pdf#page=1",
+          "https://www.cornerstone-arts.org/sites/default/files/downloads/Hires%20pack%202023.pdf#page=2"
+        ]
       }
     },
     {
@@ -101842,6 +102140,12 @@
           "url": "https://ocmevents.org/venue/o2-academy-oxford/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://purchase.seetickets.com/venue/o2-academy-2-oxford/1801",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "O2 Academy2 Oxford Oxford UK",
@@ -101889,7 +102193,13 @@
       "capacity": 436,
       "capacitySource": "https://ocmevents.org/venue/o2-academy-oxford/",
       "capacityStatus": "unconfirmed-standing-estimate",
-      "capacityNote": "Unconfirmed standing estimate for the upstairs Academy2 room from promoter Oxford Contemporary Music’s non-seated room figures; not operator-verified."
+      "capacityNote": "Unconfirmed standing estimate for the upstairs Academy2 room from promoter Oxford Contemporary Music’s non-seated room figures; not operator-verified.",
+      "nationalBandResearch": {
+        "status": "separate-ticketed-room",
+        "url": "https://purchase.seetickets.com/venue/o2-academy-2-oxford/1801",
+        "note": "Ticket agent distinguishes Academy2; 436 remains a provisional estimate and must not be combined with main floor or whole venue. No room-specific production or performer route verified.",
+        "checkedOn": "2026-12-19"
+      }
     },
     {
       "id": "margate-dreamland-ballroom",
@@ -110352,6 +110662,12 @@
           "url": "https://truckmusic.gigantic.com/stornoway-tickets/oxford-truck/2026-10-18-13-00",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://truckmusic.gigantic.com/gans-tickets/oxford-truck/2027-03-02-18-00",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Truck Store Oxford UK",
@@ -110372,10 +110688,13 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "nationalBandResearch": {
-        "url": "https://truckmusic.store/pages/events",
-        "status": "room-or-programme-source-check",
-        "note": "Official programme and primary ticket seller establish Oxford record-shop in-stores, including Stornoway. Treat as an in-store performance lead, not a dedicated full-band touring venue. No normal standing cap or open submissions confirmed.",
-        "checkedOn": "2026-12-17"
+        "status": "record-shop-live-instore",
+        "url": "https://truckmusic.gigantic.com/gans-tickets/oxford-truck/2027-03-02-18-00",
+        "note": "Retailer ticket portal lists GANS playing and signing on 2 March 2027, supporting specialist in-store release programming rather than a general band-room booking pitch.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://truckmusic.store/pages/event-faqs"
+        ]
       }
     },
     {
@@ -120723,6 +121042,57 @@
       "mergeEvidence": {
         "url": "https://www.bedfordesquires.co.uk/",
         "note": "Both names and sources describe Bedford Esquires on Bromham Road. The public directory already had one shared profile and pin; retained them and the duplicate’s historical record.",
+        "checkedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "guildford-electric-theatre",
+      "name": "Electric Theatre",
+      "area": "Guildford",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://electric.theatre/bookings/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.guildford.gov.uk/TheElectricTheatre?ccp=true",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://guildford.gov.uk/article/27842/Search-begins-for-new-operator-of-The-Electric-Theatre?ccp=true",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        }
+      ],
+      "ticketSearch": "Electric Theatre Guildford UK",
+      "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
+      "verificationStatus": "research-lead",
+      "discoveryUrl": "https://www.google.com/search?q=Electric%20Theatre%20Guildford%20UK%20live%20music%20upcoming%20events",
+      "county": "Surrey",
+      "nation": "England",
+      "capacity": 250,
+      "capacitySource": "https://electric.theatre/bookings/",
+      "capacityNote": "Main auditorium: 250 standing or up to 210 theatre-style; Farley Room separate.",
+      "nationalBandResearch": {
+        "status": "closed-operator-archive",
+        "url": "https://www.guildford.gov.uk/TheElectricTheatre?ccp=true",
+        "note": "Council says the previous lease was surrendered in August 2025 and building is vacant. Current procurement is not a reopening. Preserve 250 as historical only; remove from active venue directory and retain old page as an archive notice.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://guildford.gov.uk/article/27842/Search-begins-for-new-operator-of-The-Electric-Theatre?ccp=true"
+        ]
+      },
+      "archiveReason": "vacant-pending-operator",
+      "archiveEvidence": {
+        "url": "https://www.guildford.gov.uk/TheElectricTheatre?ccp=true",
+        "note": "Council confirms vacant after the previous lease ended in August 2025; operator selection ongoing, with no reopening confirmed.",
         "checkedOn": "2026-12-19"
       }
     }
