@@ -33507,10 +33507,10 @@
       "capacityStatus": "confirmed-standing",
       "capacityNote": "Operator specifies 100 for the upstairs gig room and its venue-managed GigXchange profile specifies standing; older 140 tech pack and 200 bar directory figure are not used.",
       "nationalBandResearch": {
-        "url": "https://firebugbar.net/venue-hire/",
-        "status": "operator-booking-route",
-        "note": "Venue publishes a direct private hire route for event organisers. Do not infer an open call for bands or recast the existing 100 as confirmed standing.",
-        "checkedOn": "2026-12-17"
+        "url": "https://firebugbar.net/contact/",
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator accepts performer emails but prioritises known or Leicester-area acts for its limited in-house shows. Most artists and promoters hire the upstairs room independently.",
+        "checkedOn": "2026-12-20"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -33518,23 +33518,28 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "url": "https://firebugbar.net/venue-hire/",
-          "conditions": "Promoter or event hire enquiry. Artist submissions and support-slot availability are not implied."
+          "kind": "artist-enquiry-or-venue-hire",
+          "url": "https://firebugbar.net/contact/",
+          "conditions": "Operator accepts performance emails but prioritises known or Leicester-area acts; hire is a separate route."
         },
         "statedPolicy": {
           "sources": [
             {
+              "url": "https://firebugbar.net/contact/",
+              "checkedOn": "2026-12-20"
+            },
+            {
               "url": "https://firebugbar.net/venue-hire/",
-              "checkedOn": "2026-12-17"
+              "checkedOn": "2026-12-20"
             }
           ],
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-20"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-20",
+        "bookingModelBasis": "Most bands and promoters hire independently; operator promotes a limited programme."
       }
     },
     {
@@ -33830,9 +33835,9 @@
       ],
       "nationalBandResearch": {
         "url": "https://www.lincolndrill.co.uk/venue-information",
-        "status": "operator-layout-context",
-        "note": "Event configuration and access vary. Council separately lists auditorium seating of up to 360 for ceremonies; not a standing figure or substitute for existing concert data.",
-        "checkedOn": "2026-12-14"
+        "status": "public-venue-or-promoter-check",
+        "note": "Official FAQ specifies music and social links for band/support enquiries. Council’s 400-standing auditorium layout is already in the dataset; public profile still showed a generic 500.",
+        "checkedOn": "2026-12-20"
       },
       "capacityStatus": "confirmed-standing",
       "bookingSuitability": {
@@ -34228,19 +34233,19 @@
       },
       "nationalBandResearch": {
         "url": "https://docksacademy.com/promoters/",
-        "status": "operator-free-flow-capacity",
-        "note": "Main room lists 350 free-flow and 200 theatre seated, with published PA, stair load-in and stage specs. Free-flow kept as its own label; promoter hire does not imply artist support.",
-        "checkedOn": "2026-12-14"
+        "status": "public-venue-or-promoter-check",
+        "note": "Current promoter page lists 300 free-flow and 196 theatre seats, replacing the stored 350/200 snapshot. Stage 8.3 m × 4.5 m, Meyer PA/SQ6, stairs to stage-left load-in and backline by arrangement. Venue asks for at least half of saleable inventory to go through its channel; confirm the deal for the show.",
+        "checkedOn": "2026-12-20"
       },
-      "capacity": 350,
+      "capacity": 300,
       "capacitySource": "https://docksacademy.com/promoters/",
-      "capacityNote": "Main room lists 350 free-flow and 200 theatre seated, with published PA, stair load-in and stage specs. Free-flow kept as its own label; promoter hire does not imply artist support.",
+      "capacityNote": "Current operator promoter page lists 300 free-flow and 196 theatre seats. The 14 December snapshot recorded 350 free-flow and 200 theatre seats. Free-flow is not an explicitly standing-only or saleable total; confirm the allocation for each show.",
       "capacityStatus": "operator-free-flow",
       "capacityReview": {
         "url": "https://docksacademy.com/promoters/",
         "status": "operator-free-flow",
-        "note": "Main room lists 350 free-flow and 200 theatre seated, with published PA, stair load-in and stage specs. Free-flow kept as its own label; promoter hire does not imply artist support.",
-        "checkedOn": "2026-12-14"
+        "note": "Current operator promoter page lists 300 free-flow and 196 theatre seats. The 14 December snapshot recorded 350 free-flow and 200 theatre seats. Free-flow is not an explicitly standing-only or saleable total; confirm the allocation for each show.",
+        "checkedOn": "2026-12-20"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -34253,7 +34258,7 @@
         "submissionRoute": {
           "kind": "promoter-event-enquiry",
           "url": "https://docksacademy.com/promoters/",
-          "conditions": "Main room lists 350 free-flow and 200 theatre seated, with published PA, stair load-in and stage specs. Free-flow kept as its own label; promoter hire does not imply artist support."
+          "conditions": "Promoter page sets production and ticketing requirements, with a minimum 50% saleable allocation to the venue. This does not imply open support applications."
         },
         "statedPolicy": {
           "sources": [
@@ -68088,10 +68093,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://grimsbyauditorium.org.uk/about-grimsby-auditorium/",
-        "status": "operator-standing",
-        "note": "Venue confirms 2,053 in standing concert configuration and 1,215 seated.",
-        "checkedOn": "2026-12-14"
+        "url": "https://grimsbyauditorium.org.uk/venue-hire/technical-specifications/",
+        "status": "public-venue-or-promoter-check",
+        "note": "Official promoter/producer technical route and separate concert layouts. Operator’s standing layout is 2,053, distinct from 1,215 seated; the linked pack was not used to assert equipment details.",
+        "checkedOn": "2026-12-20"
       },
       "capacity": 2053,
       "capacitySource": "https://grimsbyauditorium.org.uk/about-grimsby-auditorium/",
@@ -92316,14 +92321,9 @@
       },
       "nationalBandResearch": {
         "url": "https://mamaliz.co.uk/whats-on/",
-        "status": "operator-or-venue-booking-route",
-        "note": "Dedicated Voodoo Lounge, not generic upstairs restaurant or bar. Operator explicitly programmes up-and-coming original acts across genres and offers a band-booking contact form. Operator lists Voodoo Lounge Live and Brainache Promotions on distinct events. Wonk Unit archived tour date supports punk relevance; no current slot or standing figure inferred.",
-        "checkedOn": "2026-12-17",
-        "additionalSources": [
-          "https://mamaliz.co.uk/contact-us/",
-          "https://mamaliz.co.uk/product-category/whatson/",
-          "https://wonkunit.com/wonk-gigs/"
-        ]
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator assigns Voodoo Lounge Live to the Mark Morriss and Foxpalmer bill on 11 February 2027. The venue is the downstairs cellar, and listings do not establish open submissions.",
+        "checkedOn": "2026-12-20"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "both",
@@ -103248,9 +103248,9 @@
       "notes": "Official site explicitly programmes original live music from local and touring artists.",
       "nationalBandResearch": {
         "url": "https://cafeindie.org.uk/",
-        "status": "operator-booking-route",
-        "note": "Current operator confirms local live bands and venue hire. Its longer venue description notes working with external promoters as well as local acts, but there is no named support promoter for every show or confirmed standing count.",
-        "checkedOn": "2026-12-17"
+        "status": "public-venue-or-promoter-check",
+        "note": "Venue identifies a space hire route and says it presents local bands. A co-operative and independent promoter model is described, but no public unsolicited-band policy is stated.",
+        "checkedOn": "2026-12-20"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
