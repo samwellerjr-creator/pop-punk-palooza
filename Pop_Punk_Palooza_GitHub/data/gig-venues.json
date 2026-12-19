@@ -24482,10 +24482,11 @@
         }
       ],
       "nationalBandResearch": {
+        "status": "operator-programming",
         "url": "https://thecornishbank.co.uk/about-us/",
-        "status": "operator-booking-contact",
-        "note": "Grassroots operator lists a dedicated gigs booking email and arrival/load-in approach. It does not give a standing figure or promise acceptance for any genre.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator describes independent music and community arts programming. No standing configuration for existing 260 confirmed on the About page; separate late/night and live bills should not be conflated.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -24515,7 +24516,7 @@
     {
       "id": "falmouth-the-fish-factory",
       "name": "The Fish Factory",
-      "area": "Falmouth",
+      "area": "Penryn",
       "type": "unclassified",
       "guide": "national",
       "sources": [
@@ -24530,19 +24531,35 @@
           "url": "https://www.fishfactoryarts.com/aboutus",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fishfactoryarts.com/contact/visiting",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Truro/The-Fish-Factory/LSgD-Birthday-bashhh/43246769/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
-      "ticketSearch": "The Fish Factory Falmouth UK",
+      "ticketSearch": "The Fish Factory Art Space Penryn Cornwall",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Fish%20Factory%20Falmouth%20UK%20live%20music%20upcoming%20events",
       "county": "Cornwall",
       "nation": "England",
       "nationalBandResearch": {
-        "url": "https://www.fishfactoryarts.com/events",
-        "status": "operator-venue-hire",
-        "note": "Operator invites enquiries to host events, including gigs, and identifies the current arts-space location as Penryn in its About page, not Falmouth. Keep existing ID and flag town for reconciliation; no standing figure.",
-        "checkedOn": "2026-12-14"
+        "status": "corrected-operator-public-site",
+        "url": "https://www.fishfactoryarts.com/contact/visiting",
+        "note": "Operator public event space is the ground floor of the Sail Loft, Commercial Road, Penryn TR10 8AG, not Falmouth or its private Seaways studios. Keep legacy URL and ID. December ticket provider listing is at Penryn; no standing figure established.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Truro/The-Fish-Factory/LSgD-Birthday-bashhh/43246769/"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -24555,7 +24572,7 @@
         "submissionRoute": {
           "kind": "venue-hire-enquiry",
           "url": "https://www.fishfactoryarts.com/events",
-          "conditions": "Operator invites enquiries to host events, including gigs, and identifies the current arts-space location as Penryn in its About page, not Falmouth. Keep existing ID and flag town for reconciliation; no standing figure."
+          "conditions": "Operator invites event hire enquiries; public event site is the Sail Loft on Commercial Road, Penryn. A standard original-band support application policy is not stated."
         },
         "statedPolicy": {
           "sources": [
@@ -24567,7 +24584,9 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
-      }
+      },
+      "postcode": "TR10 8AG",
+      "address": "The Sail Loft, Commercial Road, Penryn TR10 8AG"
     },
     {
       "id": "truro-old-bakery-studios",
@@ -24641,10 +24660,11 @@
       "capacityNote": "Operator specifies 250 standing or 120 seated in the ground-floor Event Space, with stage, lighting and sound; River Room is separate.",
       "capacityStatus": "confirmed-standing",
       "nationalBandResearch": {
+        "status": "confirmed-standing-seated-split",
         "url": "https://www.oldbakerystudios.co.uk/eventspace",
-        "status": "operator-venue-hire",
-        "note": "Current Event Space hire page specifies 250 standing and 120 seated with stage, sound and lighting. Another introduction mentions up to 300 with a different seating figure; retain the named-room 250.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator states main event space 250 standing and 120 seated with existing stage, lights and sound. Other meeting space is separate; technical plot and preferred band applications remain unconfirmed.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -24707,6 +24727,18 @@
           "url": "https://www.whiskersnewquay.co.uk/events/?category=Gigs+%26+Events",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whiskersnewquay.co.uk/events/2026/12/19",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whiskersnewquay.co.uk/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Whiskers Newquay UK",
@@ -24752,10 +24784,14 @@
       "capacitySource": "https://gigxchange.app/gigs/venues/newquay/whiskers-plymouth",
       "capacityNote": "Unconfirmed standing estimate. Specialist directory explicitly estimates 200 standing. Venue listings confirm recent surf punk/originals; operator does not state room maximum.",
       "nationalBandResearch": {
-        "url": "https://www.whiskersnewquay.co.uk/events/?category=Gigs+%26+Events",
-        "status": "operator-programme",
-        "note": "Operator calendar advertises a dated original folk bill for 19 December 2026; recent trading evidence weighs against archiving from older closure talk. No confirmed standing limit or unsolicited pop-punk booking policy.",
-        "checkedOn": "2026-12-14"
+        "status": "current-original-event",
+        "url": "https://www.whiskersnewquay.co.uk/events/2026/12/19",
+        "note": "Operator lists Scarlet Reading, Louis O’Hara and Gem Stark at this Newquay room on 19 December. This rebuts relying on older closure reporting alone; the provisional 200 is not operator-confirmed.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.whiskersnewquay.co.uk/events"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -24939,10 +24975,11 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://exetercavern.net/contact/",
-        "status": "operator-general-contact",
-        "note": "Venue gives a direct general email and links its ticket programme. The venue-presented Dead Pony bill confirms touring alternative/pop-punk programming, not an open band application. Existing 220 not confirmed as standing.",
-        "checkedOn": "2026-12-14"
+        "status": "active-programme-route",
+        "url": "https://exetercavern.net/",
+        "note": "Operator's current live programme is the public fan route. Existing 220 is not newly verified as all standing; the calendar does not establish a general support application policy.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -24967,67 +25004,6 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
-      }
-    },
-    {
-      "id": "exeter-the-phoenix",
-      "name": "The Phoenix",
-      "area": "Exeter",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "evidence",
-          "url": "https://exeterphoenix.org.uk/space-hire/",
-          "checkedOn": "2026-12-16",
-          "initialAccess": "reviewed"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://exeterphoenix.org.uk/your-visit/access/",
-          "checkedOn": "2026-12-16",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "The Phoenix Exeter UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Phoenix%20Exeter%20UK%20live%20music%20upcoming%20events",
-      "county": "Devon",
-      "nation": "England",
-      "nationalBandResearch": {
-        "url": "https://exeterphoenix.org.uk/space-hire/",
-        "status": "operator-booking-route",
-        "note": "Operator confirms 450 standing in the Auditorium; 510 includes balcony seating. Technical charges and the spec can be discussed via space hire.",
-        "checkedOn": "2026-12-16"
-      },
-      "capacity": 450,
-      "capacityStatus": "confirmed-standing",
-      "capacitySource": "https://exeterphoenix.org.uk/space-hire/",
-      "capacityNote": "Operator confirms 450 standing in the Auditorium; 510 includes balcony seating. Technical charges and the spec can be discussed via space hire.",
-      "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
-        "preferredGenresOrTypes": [
-          "unknown"
-        ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": {
-          "kind": "venue-hire",
-          "url": "https://exeterphoenix.org.uk/space-hire/",
-          "conditions": "Auditorium space-hire enquiry; ask for the technical pack and layout for the bill."
-        },
-        "statedPolicy": {
-          "sources": [
-            {
-              "url": "https://exeterphoenix.org.uk/space-hire/",
-              "checkedOn": "2026-12-16"
-            }
-          ],
-          "checkedOn": "2026-12-16"
-        },
-        "checkedOn": "2026-12-16"
       }
     },
     {
@@ -25254,10 +25230,11 @@
       "capacitySource": "https://www.plymouthculture.co.uk/venues/the-depo-venue",
       "capacityNote": "Plymouth Culture lists 750 for the venue at Union Street. Verify configuration and room allocation with operator.",
       "nationalBandResearch": {
+        "status": "operator-live-room-route",
         "url": "https://www.thedepovenue.com/about",
-        "status": "operator-venue-identity",
-        "note": "Operator confirms the Union Street venue, developed from dance promotion. Existing 750 is not a verified standing figure for an identified show layout; Level 33 has separate rooftop material.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator current brand is The Depo. Music and club events share the building; operator About does not confirm the 750 reference as standing or state open band submissions.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -25330,10 +25307,11 @@
         }
       ],
       "nationalBandResearch": {
-        "url": "https://www.plymouthculture.co.uk/creative-community/in-conversation-/rich-pearce",
-        "status": "operator-interview",
-        "note": "Operator interview confirms established independent programme, separate from The Junction. Cultural directory gives 175 and a 7k in-house PA; no standing layout or unsolicited intake documented in that evidence.",
-        "checkedOn": "2026-12-14"
+        "status": "grassroots-room-programming",
+        "url": "https://www.plymouthculture.co.uk/venues/underground",
+        "note": "Plymouth Culture names the exact Mutley venue separately from The Junction. Existing 175 not corroborated as standing by this source; use the bill's promoter for support enquiries when named.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -25482,6 +25460,18 @@
           "url": "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf#page=3",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.arenatorquay.com/venue",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rivieracentre.co.uk/rooms/arena/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Arena Torquay UK",
@@ -25516,7 +25506,16 @@
       "capacity": 1200,
       "capacitySource": "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf#page=3",
       "capacityNote": "Operator hire pack gives 1,200 standing for Torwood Street.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "status": "confirmed-layouts-separate-venue",
+        "url": "https://www.arenatorquay.com/venue",
+        "note": "Operator confirms 1,200 standing and up to 450 seated, for Arena Torquay. Not the similarly named event room at Riviera International Centre or The Foundry.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.rivieracentre.co.uk/rooms/arena/"
+        ]
+      }
     },
     {
       "id": "barnstaple-the-factory",
@@ -25590,6 +25589,18 @@
           "url": "https://www.musicvenueproperties.com/_files/ugd/ff28ee_2697217b78c74f4cbc39eb5e7b9f7816.pdf#page=7",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://palladiumclub.uk/about",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://palladiumclub.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Palladium Club Bideford UK",
@@ -25628,10 +25639,14 @@
       "capacitySource": "https://www.palladiumclub.uk/about",
       "capacityNote": "Operator gives 250 for the independent live room. Confirm sellable limit for the show.",
       "nationalBandResearch": {
-        "url": "https://www.palladiumclub.uk/about",
-        "status": "operator-programme",
-        "note": "Operator gives 250 after describing room changes; older Music Venue Properties document gives 150. Outlet does not label 250 standing; confirm current layout and artist intake.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-general-capacity",
+        "url": "https://palladiumclub.uk/about",
+        "note": "Operator states 250 and notes relocation of the bar in 2023. Does not label 250 an all-standing saleable gig allocation. Operator listings handle band and tribute events.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://palladiumclub.uk/"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -25664,6 +25679,18 @@
           "url": "https://barrelhousetotnes.co.uk/wild-oceans-3-days-of-wonder/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://barrelhousetotnes.co.uk/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://barrelhousetotnes.co.uk/plan-your-visit/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Barrel House Ballroom Totnes UK",
@@ -25690,8 +25717,8 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "capacity": 150,
-      "capacitySource": "https://barrelhousetotnes.co.uk/about-us/",
-      "capacityNote": "Operator gives 150 for the Ballroom. Show layout and stage footprint not verified.",
+      "capacitySource": "https://barrelhousetotnes.co.uk/venue-hire/",
+      "capacityNote": "Ballroom: 150 standing, confirmed by the operator. Full venue hire and production details are linked.",
       "originalMusicEvidence": {
         "url": "https://barrelhousetotnes.co.uk/wild-oceans-3-days-of-wonder/",
         "note": "Operator lists 150-capacity Ballroom and original rock showcase for Independent Venue Week. Existing capacity kept; official about page does not specify standing layout.",
@@ -25713,10 +25740,31 @@
         "license": "https://creativecommons.org/licenses/by-sa/2.0/"
       },
       "nationalBandResearch": {
-        "url": "https://barrelhousetotnes.co.uk/about-us/",
-        "status": "operator-programme",
-        "note": "Operator documents local, national and international bands in the upstairs ballroom and says 150 capacity without explicit layout. This does not establish acceptance of unsolicited applications.",
-        "checkedOn": "2026-12-14"
+        "status": "confirmed-standing-operator-layout",
+        "url": "https://barrelhousetotnes.co.uk/venue-hire/",
+        "note": "Operator confirms 150 standing and supplies technical inventory and usual timing. The Ballroom is distinct from the downstairs pub; its event hire route is not an unsolicited support slot.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://barrelhousetotnes.co.uk/plan-your-visit/"
+        ],
+        "previousEvidenceDate": "2026-12-14"
+      },
+      "capacityStatus": "operator-confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://barrelhousetotnes.co.uk/venue-hire/",
+          "label": "Ballroom hire and technical details",
+          "conditions": "Operator lists an event hire route. Unsolicited applications for support slots or the in-house programme are not confirmed."
+        },
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -63749,6 +63797,12 @@
           "url": "https://bombaexeter.com/venue-hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bombaexeter.com/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Bomba Exeter Exeter UK",
@@ -63786,10 +63840,14 @@
         }
       ],
       "nationalBandResearch": {
+        "status": "operator-hire-route",
         "url": "https://bombaexeter.com/venue-hire/",
-        "status": "operator-venue-hire",
-        "note": "Operator accepts private hire enquiries. No standing number on the hire page; retain 250 only as an existing provisional estimate, not a ticket limit.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator has a separate venue hire page; no explicit 250 concert-standing layout on that page. Keep its existing standing estimate provisional, and keep hire apart from being booked.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://bombaexeter.com/about/"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -63854,6 +63912,12 @@
           "url": "https://exeterphoenix.org.uk/space-hire/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://exeterphoenix.org.uk/your-visit/access/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Exeter Phoenix Exeter UK",
@@ -63907,10 +63971,11 @@
         "license": "https://creativecommons.org/licenses/by-sa/2.0/"
       },
       "nationalBandResearch": {
+        "status": "same-site-alias-and-layout",
         "url": "https://exeterphoenix.org.uk/space-hire/",
-        "status": "operator-venue-hire",
-        "note": "Auditorium 450 standing, or 510 with balcony seating mixed in; sound, lighting and technician can cost extra. Hire is distinct from being booked.",
-        "checkedOn": "2026-12-14"
+        "note": "Operator details Auditorium and smaller spaces at one Exeter Phoenix venue. Keep 450 standing and distinguish 510 with balcony seating; merge the second Exeter Phoenix data alias into the already mapped canonical record.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -63963,6 +64028,12 @@
           "url": "https://www.oldfirehouseexeter.co.uk/whats-on",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oldfirehouseexeter.co.uk/parties-events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Old Fire House Exeter UK",
@@ -63991,10 +64062,14 @@
       "capacitySource": "https://gigxchange.app/gigs/venues/exeter/old-fire-house",
       "capacityNote": "Unconfirmed standing estimate from GigXchange. Venue operator has not confirmed the room layout.",
       "nationalBandResearch": {
-        "url": "https://www.oldfirehouseexeter.co.uk/whats-on",
-        "status": "operator-programme",
-        "note": "Venue advertises live entertainment. No published pop-punk booking policy or room-specific standing figure; keep existing 90 provisional.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-live-and-event-route",
+        "url": "https://www.oldfirehouseexeter.co.uk/",
+        "note": "Operator advertises live music and separately accepts private event enquiries. Existing 90 not independently confirmed as all-standing concert layout.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.oldfirehouseexeter.co.uk/parties-events"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -64131,6 +64206,12 @@
           "url": "https://topshambrewery.co.uk/private-hire/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.exeterquay.org/businesses/topsham-brewery",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Topsham Brewery & Taproom Exeter UK",
@@ -64155,10 +64236,14 @@
       "capacitySource": "https://www.exeterquay.org/businesses/topsham-brewery",
       "capacityNote": "Brewery’s Exeter Quayside profile gives 160 inside the ground-floor taproom, excluding outside seating. This is not the separately hired upstairs live room’s ticket capacity.",
       "nationalBandResearch": {
+        "status": "location-and-private-hire",
         "url": "https://topshambrewery.co.uk/private-hire/",
-        "status": "operator-venue-hire",
-        "note": "Hire page covers the upstairs venue, with live-music setup; the existing 160 refers to the taproom, not necessarily upstairs. Do not use it as the upstairs standing capacity.",
-        "checkedOn": "2026-12-14"
+        "note": "This is the Exeter Quay taproom, not a venue in Topsham town. Operator has separate private hire; the 160 reference is not confirmed for an all-standing gig.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.exeterquay.org/businesses/topsham-brewery"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -64307,6 +64392,18 @@
           "url": "https://www.thechintzbar.com/gigs",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thechintzbar.com/hire-the-chintz",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thechintzbar.com/events/falmouth-jazz-club-2026-09-02-20-30",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Chintz Falmouth UK",
@@ -64327,10 +64424,14 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.thechintzbar.com/gigs",
-        "status": "operator-booking-contact",
-        "note": "Operator lists a separate Underland bookings email; Chintz bar and Underland room should not be assumed to share capacity. No confirmed standing figure or published open-application terms.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-collocated-room-check",
+        "url": "https://www.thechintzbar.com/hire-the-chintz",
+        "note": "Operator's venue group offers spaces for hire; use the exact Underland music room for an event naming it, not the Chintz bar's maximum or a larger whole-site guess.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.thechintzbar.com/events/falmouth-jazz-club-2026-09-02-20-30"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -64395,6 +64496,12 @@
           "url": "https://www.falmouthtowncouncil.co.uk/princesspavilion/princess-pavilion-venue-hire",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.falmouthtowncouncil.co.uk/princesspavilion/princess-pavilion-venue-hire/princess-pavilion-booking-price-list",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Princess Pavilion Falmouth UK",
@@ -64421,10 +64528,14 @@
       "capacityNote": "Town council hire pack confirms 600 standing in the Theatre; 2,000 across the site is not comparable.",
       "capacityStatus": "confirmed-standing",
       "nationalBandResearch": {
-        "url": "https://www.falmouthtowncouncil.co.uk/wp-content/uploads/2025/01/Live-Music-Venue-Pack-2025.pdf#page=9",
-        "status": "operator-technical-pack",
-        "note": "Council production pack confirms 600 standing and 350 seated in the theatre. Outdoor or full-site capacities are different; house technical use subject to hire agreement.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-concert-production-pack",
+        "url": "https://www.falmouthtowncouncil.co.uk/princesspavilion/princess-pavilion-venue-hire",
+        "note": "Town Council separates the live music pack, private hire and booking prices. Keep existing 600 standing for the live configuration only; confirm lighting, production staffing and other charges against proposed show.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.falmouthtowncouncil.co.uk/princesspavilion/princess-pavilion-venue-hire/princess-pavilion-booking-price-list"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -69506,6 +69617,12 @@
           "kind": "venue",
           "url": "https://firebrandbrewing.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://firebrandbrewing.co.uk/pages/our-story",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Firebrand Brewing Co Launceston UK",
@@ -69523,6 +69640,12 @@
         "lng": -4.373234,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "status": "brewery-not-established-band-room",
+        "url": "https://firebrandbrewing.co.uk/pages/our-story",
+        "note": "Operator describes Firebrand as a Cornish brewery. No operator evidence here of a dedicated regular original-band room, technical specification or standing layout. Retain as lead only.",
+        "checkedOn": "2026-12-19"
       }
     },
     {
@@ -69551,6 +69674,12 @@
           "url": "https://launceston-tc.gov.uk/venues-for-hire/town-hall/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://launceston-tc.gov.uk/venues-for-hire/launceston-guildhall/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Launceston Town Hall Launceston UK",
@@ -69572,7 +69701,16 @@
       "capacity": 450,
       "capacitySource": "https://launceston-tc.gov.uk/venues-for-hire/town-hall/",
       "capacityNote": "Council confirms 450 standing, 300 theatre-style or 180 dining in the main hall.",
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "status": "operator-stage-and-layouts",
+        "url": "https://launceston-tc.gov.uk/venues-for-hire/town-hall/",
+        "note": "Council Main Hall: 450 standing, 300 theatre, 180 dining, stage 4.2 by 8 metres with backstage area and available AV. Not the separate Guildhall hire room; no unsolicited band policy claimed.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://launceston-tc.gov.uk/venues-for-hire/launceston-guildhall/"
+        ]
+      }
     },
     {
       "id": "leeds-boom",
@@ -85968,6 +86106,18 @@
           "url": "https://breadandrosesplymouth.co.uk/whats-on/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://breadandrosesplymouth.co.uk/events/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://breadandrosesplymouth.co.uk/contact/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The Bread and Roses Free House Plymouth UK",
@@ -85991,10 +86141,14 @@
       "capacitySource": "https://www.plymouthculture.co.uk/whats-on/news/2023/09/13/louise-parker-bread-roses",
       "capacityNote": "Venue director estimated about 100 in a Plymouth Culture interview. Indicative only; confirm current layout and ticket allocation.",
       "nationalBandResearch": {
-        "url": "https://breadandrosesplymouth.co.uk/whats-on/",
-        "status": "operator-programme",
-        "note": "Current venue calendar includes live music as well as DJs and community events. General contact is not an artist intake policy; standing room figure unconfirmed.",
-        "checkedOn": "2026-12-14"
+        "status": "operator-live-programme",
+        "url": "https://breadandrosesplymouth.co.uk/events/",
+        "note": "Operator current public listings show live and DJ formats; its contact page is the directly verified general route. No evidence there for 100 as an all-standing room.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://breadandrosesplymouth.co.uk/contact/"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -92525,7 +92679,13 @@
       ],
       "capacity": 1000,
       "capacitySource": "https://www.thefoundrytorquay.com/about/",
-      "capacityNote": "Operator lists 1,000 for the Foundry. Not Arena Torquay, which has a different address; confirm sale configuration."
+      "capacityNote": "Operator lists 1,000 for the Foundry. Not Arena Torquay, which has a different address; confirm sale configuration.",
+      "nationalBandResearch": {
+        "status": "separate-operator-programme",
+        "url": "https://www.thefoundrytorquay.com/about/",
+        "note": "Operator identifies the Foundry club/live venue; not the Arena's 1,200-standing room. Do not treat the inherited 1,000 as standing without room-layout evidence.",
+        "checkedOn": "2026-12-19"
+      }
     },
     {
       "id": "truro-hall-for-cornwall",
@@ -92573,15 +92733,16 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 1254,
       "capacitySource": "https://www.hallforcornwall.co.uk/technical-hire/",
-      "capacityNote": "Cinema/theatre-style seating: operator lists 1,254 seats. Standing/hybrid configurations are separate.",
+      "capacityNote": "Main auditorium: 1,254 seated. No standing gig allocation verified.",
       "nationalBandResearch": {
+        "status": "seating-not-standing",
         "url": "https://www.hallforcornwall.co.uk/technical-hire/",
-        "status": "operator-technical-pack",
-        "note": "Cornwall Playhouse technical page specifies 1,254 seated; this is not the standing capacity. Separate event suites and auditorium standing positions must not be added together.",
-        "checkedOn": "2026-12-14"
-      }
+        "note": "Operator explicitly describes 1,254 as seating and provides stage and auditorium plans. Remove misleading generic standing slot; no comparable live-standing figure verified.",
+        "checkedOn": "2026-12-19",
+        "previousEvidenceDate": "2026-12-14"
+      },
+      "capacityStatus": "unknown"
     },
     {
       "id": "warrington-the-old-market-square-warrington",
@@ -98482,6 +98643,12 @@
           "url": "https://www.thebeatbodmin.co.uk/facilities",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thebeatbodmin.co.uk/venue",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "The BEAT Bodmin UK",
@@ -98495,7 +98662,16 @@
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://www.thebeatbodmin.co.uk/facilities",
       "capacityNote": "Operator gives main auditorium 200 standing or 160 seated; Lounge Bar separately holds 50 standing. Battle of the Bands proposal explicitly seeks originals but no dated bill confirmed via that page.",
-      "sourceVerification": "verified"
+      "sourceVerification": "verified",
+      "nationalBandResearch": {
+        "status": "room-layout-and-moveable-stage",
+        "url": "https://www.thebeatbodmin.co.uk/facilities",
+        "note": "Operator publishes 200 standing for main facility, with movable house stage. Separate smaller space is 50 standing. Hire does not imply bookings or a fixed useful stage footprint.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://www.thebeatbodmin.co.uk/venue"
+        ]
+      }
     },
     {
       "id": "runcorn-alchemy",
@@ -107510,6 +107686,12 @@
           "url": "https://fivescyderhouse.co.uk/events/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://fivescyderhouse.co.uk/book/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Fives Cyderhouse Falmouth UK",
@@ -107530,10 +107712,14 @@
       },
       "verificationStatus": "original-band-event-evidence",
       "nationalBandResearch": {
+        "status": "operator-shows-vs-private-hire",
         "url": "https://fivescyderhouse.co.uk/events/",
-        "status": "operator-programme",
-        "note": "Operator has a live-music events page alongside other pub activity. No established original pop-punk booking policy or room standing limit.",
-        "checkedOn": "2026-12-14"
+        "note": "Pub has its own entertainment calendar and private booking route. Neither verified as a dedicated band room or as a route for unsolicited original pop-punk support; no standing capacity inferred.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://fivescyderhouse.co.uk/book/"
+        ],
+        "previousEvidenceDate": "2026-12-14"
       }
     },
     {
@@ -110324,6 +110510,12 @@
           "url": "https://thingshappenhere.co.uk/wp-content/uploads/2025/10/Things-Happen-Here-tech-spec.pdf",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thingshappenhere.co.uk/contact-us/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-19"
         }
       ],
       "ticketSearch": "Things Happen Here Dartington UK",
@@ -110347,10 +110539,14 @@
       "capacitySource": "https://thingshappenhere.co.uk/wp-content/uploads/2025/10/Things-Happen-Here-tech-spec.pdf",
       "capacityNote": "Operator tech pack: 220 standing or 100 seated at main Meadowbrook taproom, not CLASH. Stage 4 × 3 m, 24-input digital stage box, four wedges and house engineer; seven-piece fit is not confirmed.",
       "nationalBandResearch": {
-        "url": "https://thingshappenhere.co.uk/",
-        "status": "room-or-programme-source-check",
-        "note": "Operator distinguishes Things Happen Here at Meadowbrook, which hosts local and touring acts, from CLASH. Existing operator tech pack is for the 220 standing Meadowbrook room, not CLASH.",
-        "checkedOn": "2026-12-16"
+        "status": "operator-programme-and-contact",
+        "url": "https://thingshappenhere.co.uk/whats-the-story/",
+        "note": "Operator explains its grassroots music model in Dartington. Current programme/contact pages are available; no inferred guaranteed support intake, and prior 220 standing evidence remains separate.",
+        "checkedOn": "2026-12-19",
+        "additionalSources": [
+          "https://thingshappenhere.co.uk/contact-us/"
+        ],
+        "previousEvidenceDate": "2026-12-16"
       },
       "capacityStatus": "confirmed-standing"
     },
@@ -121093,6 +121289,74 @@
       "archiveEvidence": {
         "url": "https://www.guildford.gov.uk/TheElectricTheatre?ccp=true",
         "note": "Council confirms vacant after the previous lease ended in August 2025; operator selection ongoing, with no reopening confirmed.",
+        "checkedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "exeter-the-phoenix",
+      "name": "The Phoenix",
+      "area": "Exeter",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://exeterphoenix.org.uk/space-hire/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://exeterphoenix.org.uk/your-visit/access/",
+          "checkedOn": "2026-12-16",
+          "initialAccess": "reviewed"
+        }
+      ],
+      "ticketSearch": "The Phoenix Exeter UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Phoenix%20Exeter%20UK%20live%20music%20upcoming%20events",
+      "county": "Devon",
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://exeterphoenix.org.uk/space-hire/",
+        "status": "operator-booking-route",
+        "note": "Operator confirms 450 standing in the Auditorium; 510 includes balcony seating. Technical charges and the spec can be discussed via space hire.",
+        "checkedOn": "2026-12-16"
+      },
+      "capacity": 450,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://exeterphoenix.org.uk/space-hire/",
+      "capacityNote": "Operator confirms 450 standing in the Auditorium; 510 includes balcony seating. Technical charges and the spec can be discussed via space hire.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://exeterphoenix.org.uk/space-hire/",
+          "conditions": "Auditorium space-hire enquiry; ask for the technical pack and layout for the bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://exeterphoenix.org.uk/space-hire/",
+              "checkedOn": "2026-12-16"
+            }
+          ],
+          "checkedOn": "2026-12-16"
+        },
+        "checkedOn": "2026-12-16"
+      },
+      "archiveReason": "merged-duplicate",
+      "canonicalVenueId": "exeter-exeter-phoenix",
+      "mergeEvidence": {
+        "url": "https://exeterphoenix.org.uk/space-hire/",
+        "note": "Both records represent Exeter Phoenix on Gandy Street. The existing canonical profile and pin are retained; the second data ID is archived.",
         "checkedOn": "2026-12-19"
       }
     }
