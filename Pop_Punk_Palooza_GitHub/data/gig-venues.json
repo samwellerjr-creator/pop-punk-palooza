@@ -26337,9 +26337,19 @@
       "capacityNote": "Unconfirmed standing estimate: specialist listing labels 350 as standing; operator hire form reports 350 total including balcony and its tech pack lists 400 standing/seated without a like-for-like layout.",
       "nationalBandResearch": {
         "status": "standing-estimate-and-hire",
-        "url": "https://gigxchange.app/gigs/venues/maidstone/ashford/revelation",
-        "note": "Specialist listing labels 350 standing, while operator hire form gives 350 total including balcony and technical pack quotes 400 standing/seated. Treat 350 as a provisional estimate, not confirmed standing; enquiries through Space Hire.",
-        "checkedOn": "2026-12-15"
+        "url": "https://revelationashford.co.uk/wp-content/uploads/2025/12/REVELATION-TECHNICAL-INFO-PACK-Current-August-25.pdf",
+        "note": "Operator welcomes artist and promoter enquiries via manager; its August 2025 rider gives a modular dais and zoned Bose PA, including MA12 arrays and MB24 subs in the nave. Figures are setup-specific; the rider’s 400 is mixed standing/seated incl. guests, not a confirmed standing layout. Existing 350 standing estimate remains provisional.",
+        "checkedOn": "2026-12-19",
+        "reviewType": "operator-current-rider",
+        "additionalSources": [
+          "https://revelationashford.co.uk/your-visit/how-to-book/",
+          "https://gigxchange.app/gigs/venues/maidstone/ashford/revelation"
+        ],
+        "technical": {
+          "stage": "Permanent 200 mm dais with portable staging; verify working footprint",
+          "pa": "Zoned Bose system with MA12 arrays and MB24 subs in the nave",
+          "source": "https://revelationashford.co.uk/wp-content/uploads/2025/12/REVELATION-TECHNICAL-INFO-PACK-Current-August-25.pdf"
+        }
       },
       "capacityStatus": "unconfirmed-standing-estimate",
       "bookingSuitability": {
@@ -26491,9 +26501,13 @@
       "capacityStatus": "confirmed-standing",
       "nationalBandResearch": {
         "status": "direct-band-application",
-        "url": "https://www.twforum.co.uk/info",
-        "note": "Operator explicitly invites contact from bands. Stable separately targets Kent/East Sussex artists playing mainly originals; do not apply its locality restriction to the general route.",
-        "checkedOn": "2026-12-15"
+        "url": "https://www.twforum.co.uk/posts/event-hire",
+        "note": "Official band enquiry stays separate from hire and Stable, its mainly original Kent/East Sussex showcase. Operator hire confirms main room 250 standing or 90 seated and PA and lighting with a venue engineer. Do not use the separate 50-standing room figure for the main room.",
+        "checkedOn": "2026-12-19",
+        "reviewType": "operator-layout-and-programming",
+        "additionalSources": [
+          "https://www.twforum.co.uk/info"
+        ]
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -26591,12 +26605,19 @@
       "nationalBandResearch": {
         "status": "operator-or-venue-booking-route",
         "url": "https://www.theoastrainham.co.uk/rooms-for-hire",
-        "note": "Rainham centre offers several rooms for hire; use its booking page, not the similarly named Rainham and Wigmore Community Centre. Primary seller has a venue listings page, not evidence of a current originals policy or concert standing maximum.",
-        "checkedOn": "2026-12-18",
+        "note": "Operator names the first-floor Granary Bar as its primary music room, 80 seated, and Oast Hall as a separate room, 175 seated. Its hire page/form and TicketSource roster are distinct. Neither number is standing; no booking or access assumptions.",
+        "checkedOn": "2026-12-19",
         "additionalSources": [
           "https://www.theoastrainham.co.uk/",
           "https://www.ticketsource.com/the-oast"
-        ]
+        ],
+        "reviewType": "operator-room-scope",
+        "roomLayouts": {
+          "granaryBarSeated": 80,
+          "oastHallSeated": 175,
+          "standing": null,
+          "source": "https://www.theoastrainham.co.uk/rooms-for-hire"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -62715,8 +62736,19 @@
       "nationalBandResearch": {
         "status": "tech-pack-and-layout-conflict",
         "url": "https://www.thebookinghall.com/technical",
-        "note": "Current tech and hire pages agree on 330 standing and hire gives 170 seated; separate access page quotes 300 standing, so confirm sellable numbers per event.",
-        "checkedOn": "2026-12-15"
+        "note": "Operator technical pack lists 330 standing, stage area 3.6 × 7 m, stage height 1.2 m, an Allen & Heath SQ7 and RCF PA. Street level get-in with one small step. Hire quotes 170 seated separately; older access page quotes 300 standing. Confirm the saleable allocation.",
+        "checkedOn": "2026-12-19",
+        "reviewType": "operator-stage-and-pa",
+        "additionalSources": [
+          "https://www.thebookinghall.com/venue-hire",
+          "https://www.thebookinghall.com/venue-accessdisabled-visitors"
+        ],
+        "technical": {
+          "stage": "3.6 × 7 m; 1.2 m high",
+          "pa": "Allen & Heath SQ7 and RCF PA",
+          "loadIn": "Street level with one small step",
+          "source": "https://www.thebookinghall.com/technical"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -108822,17 +108854,24 @@
       "nationalBandResearch": {
         "status": "room-or-programme-source-check",
         "url": "https://pocoloco.live/",
-        "note": "Operator's current site identifies Poco Loco as a live-music bar; promoter's primary seller listing confirms a particular Post Plague show, not blanket promoter exclusivity. General contact only; standing limit not specified.",
-        "checkedOn": "2026-12-18",
+        "note": "Operator describes an independent Chatham live-music bar for local and touring acts, publishes pocolocogigs@gmail.com and links its TicketSource listings. Named Post Plague shows are event-specific; do not infer exclusivity. Stage and saleable standing remain unknown.",
+        "checkedOn": "2026-12-19",
         "additionalSources": [
           "https://wegottickets.com/event/632816/",
-          "https://wegottickets.com/f/24173/"
+          "https://wegottickets.com/f/24173/",
+          "https://www.ticketsource.com/livemusicevent"
         ],
         "previousResearch": {
           "status": "same-premises-verified",
           "url": "https://pocoloco.live/",
           "note": "Operator and Visit Medway describe the same grassroots venue at 58–60 High Street, Chatham. Keep the more specific Chatham ID; Medway record is a borough-level duplicate.",
           "checkedOn": "2026-12-15"
+        },
+        "reviewType": "operator-gigs-contact-and-tickets",
+        "bookingContact": {
+          "email": "pocolocogigs@gmail.com",
+          "url": "https://pocoloco.live/",
+          "kind": "public-gig-enquiry"
         }
       },
       "aliases": [
