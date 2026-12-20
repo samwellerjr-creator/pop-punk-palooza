@@ -32789,6 +32789,18 @@
           "url": "https://www.bodeganottingham.com/accessibility/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bodeganottingham.com/faqs/",
+          "initialAccess": "reviewed-search-excerpt",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/bodega",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "The Bodega Nottingham UK",
@@ -32846,10 +32858,10 @@
       "capacitySource": "https://www.bodeganottingham.com/blog/venue-hire/",
       "capacityNote": "Operator lists 220 for the main room and explicitly describes the upstairs music room as fully standing. Not a downstairs or garden capacity.",
       "nationalBandResearch": {
-        "url": "https://www.bodeganottingham.com/blog/venue-hire/",
-        "status": "operator-booking-route",
-        "note": "Operator gives 220 for the main room and confirms upstairs general admission is fully standing on its access page. Concert hire is open to local and national promoters; downstairs is separate.",
-        "checkedOn": "2026-12-17"
+        "url": "https://www.bodeganottingham.com/faqs/",
+        "status": "public-venue-or-promoter-check",
+        "note": "Indexed operator FAQ invites artists to send music and band information, reviewed by in-house promoters for suitable shows. MU venue profile gives the unsigned intake email; hire is separate.",
+        "checkedOn": "2026-12-20"
       },
       "capacityStatus": "confirmed-standing",
       "bookingSuitability": {
@@ -32858,23 +32870,28 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "url": "https://www.bodeganottingham.com/blog/venue-hire/",
-          "conditions": "Promoter or event hire enquiry. Artist submissions and support-slot availability are not implied."
+          "kind": "artist-enquiry",
+          "url": "https://www.bodeganottingham.com/faqs/",
+          "conditions": "Send music links and band information. The in-house team replies when there is a suitable bill. Hire is separate."
         },
         "statedPolicy": {
           "sources": [
             {
-              "url": "https://www.bodeganottingham.com/blog/venue-hire/",
-              "checkedOn": "2026-12-17"
+              "url": "https://www.bodeganottingham.com/faqs/",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/bodega",
+              "checkedOn": "2026-12-20"
             }
           ],
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-20"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-20",
+        "bookingModelBasis": "Operator FAQ has an in-house artist submissions route, and venue hire is separate."
       }
     },
     {
@@ -82803,6 +82820,12 @@
           "checkedOn": "2026-12-15"
         },
         "checkedOn": "2026-12-15"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.inspireculture.org.uk/reading-information/roomhire/old-library/room-hire/",
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator describes a 100-seat black-box theatre with retractable seating and house sound, light and projection. Recording studio and its backline are separate; no standing figure.",
+        "checkedOn": "2026-12-20"
       }
     },
     {
@@ -85551,10 +85574,10 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 150,
+      "capacity": 100,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://www.thecarousel.uk/hire-our-space",
-      "capacityNote": "Operator lists up to 150 standing audience, excluding performers. External listings report higher figures, so use the operator limit.",
+      "capacityNote": "Operator hire page quotes 100 standing audience, 50 seated audience or 30 seated at tables. Earlier provider-page snapshot cited 150 standing; do not promise the higher number. Confirm layout for an individual show.",
       "tourEvidence": [
         {
           "artist": "Luna and the Lime Slices",
@@ -85571,9 +85594,9 @@
       },
       "nationalBandResearch": {
         "url": "https://www.thecarousel.uk/hire-our-space",
-        "status": "operator-booking-route",
-        "note": "Community venue offers space hire for live music and separately lists Willow Bay’s original EP launch. Direct submissions, standing layout and house production are unstated.",
-        "checkedOn": "2026-12-17"
+        "status": "public-venue-or-promoter-check",
+        "note": "Current hire text gives 100 standing audience, 50 seated audience and 30 seated at tables. It identifies live-music sound equipment; previous 150-standing snapshot conflicts and should not be promised.",
+        "checkedOn": "2026-12-20"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -85598,6 +85621,12 @@
           "checkedOn": "2026-12-17"
         },
         "checkedOn": "2026-12-17"
+      },
+      "capacityReview": {
+        "url": "https://www.thecarousel.uk/hire-our-space",
+        "status": "operator-standing",
+        "note": "Operator hire page quotes 100 standing audience, 50 seated audience or 30 seated at tables. Earlier provider-page snapshot cited 150 standing; do not promise the higher number. Confirm layout for an individual show.",
+        "checkedOn": "2026-12-20"
       }
     },
     {
@@ -86081,19 +86110,10 @@
       "capacitySource": "https://hirespace.com/Spaces/Nottingham/255527/The-Vat-Fiddle/The-Old-Cold-Store/Events",
       "capacityNote": "Unconfirmed standing estimate for the Old Cold Store room. Hire Space lists 250 standing; Castle Rock confirms the room and stage but does not state a standing figure. Not the whole Vat & Fiddle.",
       "nationalBandResearch": {
-        "status": "operator-or-venue-booking-route",
         "url": "https://www.castlerockbrewery.co.uk/function-rooms/old-cold-store/",
-        "note": "Dedicated Castle Rock room hire page supplies the room enquiry and stage context. Existing 250 remains an unconfirmed standing estimate, not a combined Vat & Fiddle licence or operator-confirmed figure.",
-        "checkedOn": "2026-12-17",
-        "additionalSources": [
-          "https://www.castlerockbrewery.co.uk/pubs/vat-and-fiddle/"
-        ],
-        "priorEvidence": {
-          "status": "original-band-event",
-          "url": "https://www.castlerockbrewery.co.uk/events/uk-subs-at-old-cold-store/",
-          "note": "Operator lists UK Subs in The Old Cold Store, separate from the Vat & Fiddle taproom and other function rooms. Hire availability is not a guaranteed artist slot.",
-          "checkedOn": "2026-12-13"
-        }
+        "status": "public-venue-or-promoter-check",
+        "note": "Brewery says the dedicated room has a sound system and identifies Revolution Sounds and Rat Cat as promotion associations. Neither is an exclusive or currently open submissions route. Retain existing estimate as unconfirmed.",
+        "checkedOn": "2026-12-20"
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -105415,6 +105435,12 @@
           "url": "https://www.ticketmaster.co.uk/rough-trade-nottingham-tickets-nottingham/venue/255001?language=en-gb&tt_scene=anchor_view",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.roughtrade.com/about/hire-rough-trade-event-space",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "Rough Trade Nottingham Nottingham UK",
@@ -105434,13 +105460,10 @@
       "capacitySource": "https://roughtrade.cdn.prismic.io/roughtrade/aQImyrpReVYa3zFF_RTNSpecsPublicFacing25.pdf#page=2",
       "capacityNote": "Technical pack separates normal live hires: 150 sellable plus 30 guest list, 60 sellable seated plus standing guests, and 170 sellable DJ plus 10. Use 150 as normal public standing inventory; operator's broad 180 includes the buffer. Pack links backline, load-in and PA.",
       "nationalBandResearch": {
-        "status": "operator-standing",
-        "url": "https://roughtrade.cdn.prismic.io/roughtrade/aQImyrpReVYa3zFF_RTNSpecsPublicFacing25.pdf#page=2",
-        "note": "Technical pack separates normal live hires: 150 sellable plus 30 guest list, 60 sellable seated plus standing guests, and 170 sellable DJ plus 10. Use 150 as normal public standing inventory; operator's broad 180 includes the buffer. Pack links backline, load-in and PA.",
-        "checkedOn": "2026-12-17",
-        "additionalSources": [
-          "https://www.roughtrade.com/en-gb/about/hire-rough-trade-event-space"
-        ]
+        "url": "https://www.roughtrade.com/about/hire-rough-trade-event-space",
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator’s overview identifies first-floor live room and gross 180. Existing venue-specific tech-pack capture distinguishes 150 sellable live tickets plus 30 guests. Pack could not be independently reopened in this pass; do not infer 180 sellable.",
+        "checkedOn": "2026-12-20"
       },
       "capacityReview": {
         "checkedOn": "2026-12-17",
