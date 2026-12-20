@@ -35444,7 +35444,7 @@
           "kind": "evidence",
           "url": "https://soho-social.com/the-underground/",
           "initialAccess": "reviewed",
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "The Underground Barnsley UK",
@@ -35482,6 +35482,22 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-confirmed-standing",
+        "url": "https://soho-social.com/the-underground/",
+        "note": "Operator confirms basement holds up to 200 standing or 100 seated. Entrance is down stairs. Concert hire/artist policy and house PA remain unverified.",
+        "checkedOn": "2026-12-20"
+      },
+      "capacity": 200,
+      "capacityStatus": "operator-confirmed-standing",
+      "capacitySource": "https://soho-social.com/the-underground/",
+      "capacityNote": "Operator confirms up to 200 standing or 100 seated in the downstairs Underground room; stairs at entrance.",
+      "capacityReview": {
+        "status": "operator-confirmed-standing",
+        "url": "https://soho-social.com/the-underground/",
+        "checkedOn": "2026-12-20",
+        "note": "Operator confirms up to 200 standing or 100 seated in the downstairs Underground room; stairs at entrance."
       }
     },
     {
@@ -43423,6 +43439,12 @@
           "url": "https://theforumonline.co.uk/facilities/live-performance-hall",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "venue",
+          "url": "https://theforumonline.co.uk/techspec.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "The Forum Music Centre Darlington UK",
@@ -43472,7 +43494,20 @@
           "checkedOn": "2026-12-08"
         }
       ],
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearchFollowUp": {
+        "status": "operator-room-technical-detail",
+        "url": "https://theforumonline.co.uk/techspec.pdf",
+        "note": "May 2026 technical specification: 200 standing, about 120 theatre seating or 80 cabaret; 8.5 × 3.6 m deck at 0.6 m height; Yamaha DM7-EX and d&b C7/D80, rear load-in with four steps onto stage.",
+        "checkedOn": "2026-12-20"
+      },
+      "stageResearch": {
+        "url": "https://theforumonline.co.uk/techspec.pdf",
+        "note": "May 2026 technical specification: 200 standing, about 120 theatre seating or 80 cabaret; 8.5 × 3.6 m deck at 0.6 m height; Yamaha DM7-EX and d&b C7/D80, rear load-in with four steps onto stage.",
+        "checkedOn": "2026-12-20",
+        "widthM": 8.5,
+        "depthM": 3.6
+      }
     },
     {
       "id": "stockton-on-tees-the-georgian-theatre",
@@ -43621,6 +43656,18 @@
           "url": "https://www.kustockton.co.uk/accessibility/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "venue",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/ku",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.kustockton.co.uk/accessibility",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "KU Stockton-on-Tees UK",
@@ -43654,7 +43701,40 @@
       ],
       "capacity": 300,
       "capacitySource": "https://musiciansunion.org.uk/fair-play-music-venues?layout=grid&page=3",
-      "capacityNote": "MU published capacity; layout may vary."
+      "capacityNote": "MU published capacity; layout may vary.",
+      "nationalBandResearchFollowUp": {
+        "status": "operator-artist-enquiry",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/ku",
+        "note": "Operator-supplied Fair Play profile explicitly invites local and touring enquiries through venue site; operator access page states ground-floor performance area, bar and adaptable toilets. No comparable current standing figure verified.",
+        "checkedOn": "2026-12-20",
+        "additionalSources": [
+          "https://www.kustockton.co.uk/accessibility"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/ku",
+          "kind": "booking-enquiry",
+          "conditions": "The operator’s Fair Play profile welcomes local and touring acts and points bands to the website contact tab or the published promoter email."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/ku",
+              "checkedOn": "2026-12-20"
+            }
+          ],
+          "checkedOn": "2026-12-20"
+        },
+        "checkedOn": "2026-12-20"
+      }
     },
     {
       "id": "hartlepool-the-studio",
@@ -103908,8 +103988,14 @@
         {
           "kind": "evidence",
           "url": "https://thewitham.org.uk/room/music-hall/",
-          "initialAccess": "reviewed-search-excerpt",
-          "checkedOn": "2026-12-14"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "kind": "venue",
+          "url": "https://thewitham.org.uk/wp-content/uploads/2019/05/Witham-Tech-Spec-August-2018.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "The Witham Barnard Castle UK",
@@ -103924,7 +104010,16 @@
       "capacity": 200,
       "capacitySource": "https://gigxchange.app/gigs/venues/durham/barnard-castle/the-witham",
       "capacityNote": "Unconfirmed standing estimate. Specialist source describes the existing 200 as approximate standing for the main venue. Operator’s room hire page identifies multiple spaces; do not apply the 200 figure to smaller rooms.",
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "nationalBandResearchFollowUp": {
+        "status": "operator-room-technical-detail",
+        "url": "https://thewitham.org.uk/room/music-hall/",
+        "note": "Operator links August 2018 Music Hall pack with raked main-stage 250 seats, acoustic-wall 170 seats and cabaret 150. Does not verify standing or current inventory. Keep standing estimate marked provisional.",
+        "checkedOn": "2026-12-20",
+        "additionalSources": [
+          "https://thewitham.org.uk/wp-content/uploads/2019/05/Witham-Tech-Spec-August-2018.pdf"
+        ]
+      }
     },
     {
       "id": "beccles-henham-park",
@@ -106483,8 +106578,14 @@
         {
           "kind": "evidence",
           "url": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
-          "initialAccess": "reviewed-search-excerpt",
-          "checkedOn": "2026-12-14"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.gosforthcivictheatre.co.uk/_files/ugd/052f33_512c8c6251474d6fb1dcfe3bb986997c.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "Gosforth Civic Theatre Newcastle upon Tyne UK",
@@ -106542,6 +106643,22 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-room-technical-detail",
+        "url": "https://www.gosforthcivictheatre.co.uk/venue-hire/gigs-and-shows",
+        "note": "Operator 6 × 5 m modular deck, 600 mm legs with 300 mm option; 325 standing including comps, maximum 200 seated, separate 60-person studio. Linked provisional inventory names SQ-6 and RCF; check allocation when advancing.",
+        "checkedOn": "2026-12-20",
+        "additionalSources": [
+          "https://www.gosforthcivictheatre.co.uk/_files/ugd/052f33_512c8c6251474d6fb1dcfe3bb986997c.pdf"
+        ]
+      },
+      "stageResearch": {
+        "url": "https://www.gosforthcivictheatre.co.uk/_files/ugd/052f33_512c8c6251474d6fb1dcfe3bb986997c.pdf",
+        "note": "Operator 6 × 5 m modular deck, 600 mm legs with 300 mm option; 325 standing including comps, maximum 200 seated, separate 60-person studio. Linked provisional inventory names SQ-6 and RCF; check allocation when advancing.",
+        "checkedOn": "2026-12-20",
+        "widthM": 6,
+        "depthM": 5
       }
     },
     {
@@ -106610,8 +106727,8 @@
         {
           "kind": "evidence",
           "url": "https://poprecs.co.uk/tech/",
-          "initialAccess": "reviewed-search-excerpt",
-          "checkedOn": "2026-12-15"
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "Pop Recs Sunderland UK",
@@ -106629,7 +106746,7 @@
       ],
       "capacity": 250,
       "capacitySource": "https://poprecs.co.uk/tech/",
-      "capacityNote": "Operator tech spec gives 250 standing for the live room.",
+      "capacityNote": "Operator’s February 2026 technical specification confirms 250 standing for the live room.",
       "capacityStatus": "confirmed-standing",
       "tourEvidence": [
         {
@@ -106674,6 +106791,12 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearchFollowUp": {
+        "status": "operator-room-technical-detail",
+        "url": "https://poprecs.co.uk/tech/",
+        "note": "Operator February 2026 tech confirms 250 standing, Behringer X32 with RCF, rear flat load directly to stage, and 11pm live curfew. Correct stale public estimate.",
+        "checkedOn": "2026-12-20"
       }
     },
     {
