@@ -48580,10 +48580,46 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "support-advance",
-        "url": "https://www.sneakypetes.co.uk/supports-information/",
-        "note": "Operator publishes practical details for already-booked support acts, including short sets and shared advance. The page is not an open invitation to apply and does not guarantee placement.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.sneakypetes.co.uk/contact/",
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator distinguishes local support applications from self-promoted gig hire; send music and socials for support, or band details and date options for hire.",
+        "checkedOn": "2026-12-20",
+        "previousResearch": {
+          "status": "support-advance",
+          "url": "https://www.sneakypetes.co.uk/supports-information/",
+          "note": "Operator publishes practical details for already-booked support acts, including short sets and shared advance. The page is not an open invitation to apply and does not guarantee placement.",
+          "checkedOn": "2026-12-13"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-enquiry-and-venue-hire",
+          "url": "https://www.sneakypetes.co.uk/contact/",
+          "conditions": "Local bands can pitch for support with music and social links. For self-promoted hire, send your proposed bill, a range of dates and recordings."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.sneakypetes.co.uk/contact/",
+              "checkedOn": "2026-12-20",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/sneaky-pete-s",
+              "checkedOn": "2026-12-20",
+              "sourceType": "musicians-union"
+            }
+          ],
+          "checkedOn": "2026-12-20"
+        },
+        "checkedOn": "2026-12-20"
       }
     },
     {
@@ -48641,10 +48677,41 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "room-identity",
-        "url": "https://www.edfringe.com/tickets/venues/bannermans",
-        "note": "Fringe organiser identifies the Bannermans venue. Festival layout is not interchangeable with regular gigs, and no general artist intake is established here.",
-        "checkedOn": "2026-12-13"
+        "url": "https://www.bannermanslive.co.uk/copy-of-jager-lounge",
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator form covers touring acts, local band nights, support slots and outside-promoter hire; shows are 18+.",
+        "checkedOn": "2026-12-20",
+        "previousResearch": {
+          "status": "room-identity",
+          "url": "https://www.edfringe.com/tickets/venues/bannermans",
+          "note": "Fringe organiser identifies the Bannermans venue. Festival layout is not interchangeable with regular gigs, and no general artist intake is established here.",
+          "checkedOn": "2026-12-13"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-application",
+          "url": "https://www.bannermanslive.co.uk/copy-of-jager-lounge",
+          "conditions": "The venue’s form accepts enquiries for local band nights, touring shows, support slots and outside-promoter hire. This venue is 18+."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.bannermanslive.co.uk/copy-of-jager-lounge",
+              "checkedOn": "2026-12-20",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-20"
+        },
+        "checkedOn": "2026-12-20"
       }
     },
     {
@@ -48760,10 +48827,16 @@
         }
       ],
       "nationalBandResearch": {
-        "status": "operator-contact",
         "url": "https://la-belleangele.com/contact/",
-        "note": "Operator publishes a general contact route. No comparable standing layout or public support application verified on this page.",
-        "checkedOn": "2026-12-13"
+        "status": "public-venue-or-promoter-check",
+        "note": "Venue offers its own linked technical pack and identifies stair access from Hasties Close; the 600 figure in the pack is not described as standing-only.",
+        "checkedOn": "2026-12-20",
+        "previousResearch": {
+          "status": "operator-contact",
+          "url": "https://la-belleangele.com/contact/",
+          "note": "Operator publishes a general contact route. No comparable standing layout or public support application verified on this page.",
+          "checkedOn": "2026-12-13"
+        }
       }
     },
     {
@@ -48813,10 +48886,66 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-gig-route",
         "url": "https://www.thebansheelabyrinth.com/gigs/",
-        "note": "Operator has a dedicated gigs page. Use it for the performance room rather than pooling the pub’s rooms; no credible standing figure confirmed here.",
-        "checkedOn": "2026-12-13"
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator confirms 80 standing for the gig room, 40 cabaret or 55 Fringe seating, stage dimensions, SQ6 and house backline; bring a bill and someone to run the door.",
+        "checkedOn": "2026-12-20",
+        "previousResearch": {
+          "status": "operator-gig-route",
+          "url": "https://www.thebansheelabyrinth.com/gigs/",
+          "note": "Operator has a dedicated gigs page. Use it for the performance room rather than pooling the pub’s rooms; no credible standing figure confirmed here.",
+          "checkedOn": "2026-12-13"
+        },
+        "technical": {
+          "stage": "14–18 ft wide × 6–8 ft deep",
+          "pa": "Allen & Heath SQ6; dB Technologies SIGMA tops and subs",
+          "backline": "Venue lists a Mapex Mars five-piece kit, Hartke bass head, Orange Micro Terror guitar heads and cabs.",
+          "accessibility": "Steps to the gig room; no wheelchair access per operator.",
+          "technicalSource": "https://www.thebansheelabyrinth.com/gigs/"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "grunge",
+          "metal",
+          "punk",
+          "rock"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "venue-gig-enquiry",
+          "url": "https://www.thebansheelabyrinth.com/gigs/",
+          "conditions": "The venue works with local and touring underground bands. For self-promoted hire, propose your bill and arrange someone to run the door. The room includes backline and a sound engineer. The room is 18+ and reached by stairs, with no wheelchair access."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thebansheelabyrinth.com/gigs/",
+              "checkedOn": "2026-12-20",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-20"
+        },
+        "checkedOn": "2026-12-20"
+      },
+      "capacity": 80,
+      "capacitySource": "https://www.thebansheelabyrinth.com/gigs/",
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator lists 80 standing in the gig room, separately from 40 cabaret and 55 Fringe seating.",
+      "capacityReview": {
+        "url": "https://www.thebansheelabyrinth.com/gigs/",
+        "status": "confirmed-standing",
+        "note": "Operator lists 80 standing in the gig room, separately from 40 cabaret and 55 Fringe seating.",
+        "checkedOn": "2026-12-20"
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.thebansheelabyrinth.com/gigs/",
+        "checkedOn": "2026-12-20",
+        "note": "Official promoter/venue calendar and policy show local and touring underground bands, including recent punk and other original acts."
       }
     },
     {
@@ -64037,10 +64166,16 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "operator-hire",
         "url": "https://www.thecabaretvoltaire.com/private-hire/",
-        "note": "Operator advertises private event hire. Club and late-night promotion are not evidence of an open original-band application.",
-        "checkedOn": "2026-12-13"
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator publishes hire route and a technical PDF; material distinguishes basement club with a live stage from café, and shows no open support application.",
+        "checkedOn": "2026-12-20",
+        "previousResearch": {
+          "status": "operator-hire",
+          "url": "https://www.thecabaretvoltaire.com/private-hire/",
+          "note": "Operator advertises private event hire. Club and late-night promotion are not evidence of an open original-band application.",
+          "checkedOn": "2026-12-13"
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -64051,20 +64186,26 @@
         "bookingModel": "self-promoted-hire",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
-          "url": "https://www.thecabaretvoltaire.com/private-hire/",
           "kind": "private-hire",
-          "conditions": "Operator advertises private event hire. Club and late-night promotion are not evidence of an open original-band application."
+          "url": "https://www.thecabaretvoltaire.com/private-hire/",
+          "conditions": "The basement club has a live stage and sound setup. Use the hire enquiry for an independently promoted event; this is not an open support-slot application."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.thecabaretvoltaire.com/private-hire/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-20",
+              "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.thecabaretvoltaire.com/menus/cab-vol-tech-spec.pdf#page=2",
+              "checkedOn": "2026-12-20",
+              "sourceType": "venue-website"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-20"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-20"
       }
     },
     {
@@ -64387,6 +64528,37 @@
         "lng": -3.214505,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://malonesedinburgh.com/live-music/",
+        "status": "public-venue-or-promoter-check",
+        "note": "Operator welcomes new musicians and offers separate self-run ticketed gig hire in its function room. Trad/country/solo pub programming does not establish a general originals policy.",
+        "checkedOn": "2026-12-20"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "artist-enquiry-and-venue-hire",
+          "url": "https://malonesedinburgh.com/live-music/",
+          "conditions": "The venue invites band and musician enquiries. Its function room is also available for self-promoted ticketed gigs; confirm availability and setup with the venue."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://malonesedinburgh.com/live-music/",
+              "checkedOn": "2026-12-20",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-20"
+        },
+        "checkedOn": "2026-12-20"
       }
     },
     {
