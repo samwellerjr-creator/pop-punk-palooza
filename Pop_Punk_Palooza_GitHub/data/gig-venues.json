@@ -28081,28 +28081,34 @@
         "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
+        "preferredArtistOrigin": "local",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "private-hire",
-          "url": "https://epic-tv.com/events/liveevents",
-          "conditions": "Live-event hire through the operator; not evidence of an open support-slot intake."
+          "kind": "gig-enquiry",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/epic-studios",
+          "conditions": "The venue welcomes local artists to open for touring acts and pitches from artists who can draw 400 or more. Include the proposed format, technical needs and previous ticket sales."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://epic-tv.com/events/liveevents",
               "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/epic-studios",
+              "checkedOn": "2026-12-21",
+              "sourceType": "venue-supplied-musicians-union-profile"
             }
           ],
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-21"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-21",
+        "bookingModelBasis": "The artist enquiry route and live-event hire are separate."
       },
       "capacityStatus": "confirmed-standing"
     },
@@ -28203,28 +28209,34 @@
         "checkedOn": "2026-12-17"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
+        "preferredArtistOrigin": "local",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
-          "unknown"
+          "broad live music programme"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "venue-hire",
-          "url": "https://www.voodoodaddysshowroom.co.uk/contact/",
-          "conditions": "Use the published Venue & Events contact for live-room hire; unsolicited support applications are not confirmed."
+          "kind": "direct-band-enquiry",
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/voodoo-daddy-s-showroom",
+          "conditions": "The venue considers local or regional support pitches for touring shows, and headlines for acts able to sell at least 125 tickets. Send a music or video link, socials, relevant achievements and a short bio."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.voodoodaddysshowroom.co.uk/contact/",
               "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/voodoo-daddy-s-showroom",
+              "checkedOn": "2026-12-21",
+              "sourceType": "venue-supplied-musicians-union-profile"
             }
           ],
-          "checkedOn": "2026-12-17"
+          "checkedOn": "2026-12-21"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-21",
+        "bookingModelBasis": "The artist enquiry route and live-event hire are separate."
       },
       "capacityStatus": "unconfirmed-standing-estimate"
     },
@@ -98071,7 +98083,33 @@
       "capacity": 240,
       "capacitySource": "https://images.savoysystems.co.uk/JPC/362846.pdf#page=1",
       "capacityStatus": "confirmed-standing",
-      "capacityNote": "Operator tech pack: 240 standing in auditorium, 30 separately in mezzanine. Venue describes 300 as a proposed redevelopment capacity, not a verified current limit."
+      "capacityNote": "Operator tech pack: 240 standing in auditorium, 30 separately in mezzanine. Venue describes 300 as a proposed redevelopment capacity, not a verified current limit.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "url": "https://johnpeelcentre.com/JohnPeelCentre.dll/Page?m=m&p=334814&sp=334828",
+          "conditions": "Local and touring acts can pitch headline or support shows. There is a separate Emerge route for acts from Suffolk and nearby: include location, genre, social links and live footage."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://johnpeelcentre.com/JohnPeelCentre.dll/Page?m=m&p=334814&sp=334828",
+              "checkedOn": "2026-12-21",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-21"
+        },
+        "checkedOn": "2026-12-21",
+        "bookingModelBasis": "Operator publishes main programming and Emerge routes."
+      }
     },
     {
       "id": "worksop-dukeries-brewery-tap",
@@ -114419,7 +114457,7 @@
       }
     }
   ],
-  "updatedOn": "2026-12-20",
+  "updatedOn": "2026-12-21",
   "coverage": [
     {
       "nation": "England",
