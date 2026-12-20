@@ -25760,6 +25760,12 @@
           "url": "https://www.rivieracentre.co.uk/rooms/arena/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "The Arena Torquay UK",
@@ -25791,59 +25797,53 @@
         "note": "Tom McRae listed at this venue (2026-10-21).",
         "checkedOn": "2026-12-08"
       },
-      "capacity": 1200,
+      "capacity": 1175,
       "capacitySource": "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf#page=3",
-      "capacityNote": "Operator hire pack gives 1,200 standing for Torwood Street.",
+      "capacityNote": "Operator hire pack: 1,175 usual saleable standing, or 1,125 with relocated mix position. The 1,200 gross standing includes staff, artists and crew. Theatre seated 434 in pack.",
       "capacityStatus": "confirmed-standing",
       "nationalBandResearch": {
         "status": "confirmed-layouts-separate-venue",
         "url": "https://www.arenatorquay.com/venue",
-        "note": "Operator confirms 1,200 standing and up to 450 seated, for Arena Torquay. Not the similarly named event room at Riviera International Centre or The Foundry.",
-        "checkedOn": "2026-12-19",
+        "note": "Operator hire pack: 1,175 usual saleable standing, or 1,125 with relocated mix position. The 1,200 gross standing includes staff, artists and crew. Theatre seated 434 in pack. Not the Riviera International Centre room or The Foundry.",
+        "checkedOn": "2026-12-20",
         "additionalSources": [
-          "https://www.rivieracentre.co.uk/rooms/arena/"
+          "https://www.rivieracentre.co.uk/rooms/arena/",
+          "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf"
         ]
-      }
-    },
-    {
-      "id": "barnstaple-the-factory",
-      "name": "The Factory",
-      "area": "Barnstaple",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/exeter/barnstaple/factory",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-20",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf",
+            "checkedOn": "2026-12-20"
+          }
+        ],
+        "finding": "The hire pack separates usual saleable standing from gross capacity and altered mix-position layout.",
+        "publicRoute": {
+          "url": "https://www.arenatorquay.com/venue",
+          "kind": "venue-hire-enquiry"
         },
-        {
-          "kind": "venue",
-          "url": "https://thefactoryvenue.co.uk/",
-          "initialAccess": "pending"
-        }
-      ],
-      "ticketSearch": "The Factory Barnstaple UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=The%20Factory%20Barnstaple%20UK%20live%20music%20upcoming%20events",
-      "county": "Devon",
-      "nation": "England",
-      "postcode": "EX31 3NL",
-      "discoveryGenres": [
-        "rock",
-        "indie",
-        "folk",
-        "acoustic"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 51.066442,
-        "lng": -4.081133,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+        "technical": {
+          "stage": "9 × 5 × 0.75 m stage; 6 × 3 m is the LED screen, not stage size.",
+          "pa": "Martin Audio MLA Compact/DSX, Yamaha CL5/Rio FOH and QL5 monitors; no house IEM.",
+          "backline": null,
+          "loadIn": "Rear Torwood Gardens Road ramp, 2 × 2 m goods lift (500 kg maximum), separate steps to pit.",
+          "accessibility": null,
+          "technicalSource": "https://www.arenatorquay.com/_files/ugd/729f7e_f69c58f2caad43dc93ac1c855dc47c05.pdf"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "unverified"
+        },
+        "gaps": [
+          "backline",
+          "accessibility",
+          "event-specific production advance"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -65489,6 +65489,42 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-20",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://bombaexeter.com/venue-hire/",
+            "checkedOn": "2026-12-20"
+          }
+        ],
+        "finding": "Operator confirms Funktion-One sound and intelligent lighting; live-band monitors, desk and patch remain unconfirmed. Existing standing estimate is provisional.",
+        "publicRoute": {
+          "url": "https://bombaexeter.com/venue-hire/",
+          "kind": "venue-hire-enquiry"
+        },
+        "technical": {
+          "stage": null,
+          "pa": "Operator lists a Funktion-One club sound system; confirm a full-band setup before booking.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://bombaexeter.com/venue-hire/"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "unverified"
+        },
+        "gaps": [
+          "stage",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "event-specific production advance"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -65677,7 +65713,7 @@
       "capacity": 90,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacitySource": "https://gigxchange.app/gigs/venues/exeter/old-fire-house",
-      "capacityNote": "Unconfirmed standing estimate from GigXchange. Venue operator has not confirmed the room layout.",
+      "capacityNote": "Unconfirmed standing estimate from GigXchange. Venue operator has not confirmed the room layout. Operator's 60 standing figure is for Attic Bar private hire; the venue’s regular gig layout is unconfirmed.",
       "nationalBandResearch": {
         "status": "operator-live-and-event-route",
         "url": "https://www.oldfirehouseexeter.co.uk/",
@@ -65687,6 +65723,43 @@
           "https://www.oldfirehouseexeter.co.uk/parties-events"
         ],
         "previousEvidenceDate": "2026-12-14"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-20",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.oldfirehouseexeter.co.uk/parties-events",
+            "checkedOn": "2026-12-20"
+          }
+        ],
+        "finding": "Attic Bar private hire holds 60 standing. Private events permit up to three performers and require self-supplied equipment; house-promoted gigs can differ.",
+        "publicRoute": {
+          "url": "https://www.oldfirehouseexeter.co.uk/parties-events",
+          "kind": "venue-hire-enquiry"
+        },
+        "technical": {
+          "stage": null,
+          "pa": null,
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://www.oldfirehouseexeter.co.uk/parties-events"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "unverified"
+        },
+        "gaps": [
+          "stage",
+          "pa",
+          "backline",
+          "loadIn",
+          "accessibility",
+          "event-specific production advance"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -65885,6 +65958,41 @@
           "checkedOn": "2026-12-14"
         },
         "checkedOn": "2026-12-14"
+      },
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-20",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://topshambrewery.co.uk/private-hire/",
+            "checkedOn": "2026-12-20"
+          }
+        ],
+        "finding": "The separate upstairs hire room above the brewery advertises up to 150 flexible-layout guests, not a confirmed concert standing number. The 160 quayside taproom reference is not the upstairs room's capacity.",
+        "publicRoute": {
+          "url": "https://topshambrewery.co.uk/private-hire/",
+          "kind": "venue-hire-enquiry"
+        },
+        "technical": {
+          "stage": "Operator lists a stage in the upstairs hire room; dimensions not published.",
+          "pa": "Operator lists PA and speakers in the upstairs hire room; equipment inventory not published.",
+          "backline": null,
+          "loadIn": null,
+          "accessibility": null,
+          "technicalSource": "https://topshambrewery.co.uk/private-hire/"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "unverified"
+        },
+        "gaps": [
+          "backline",
+          "loadIn",
+          "accessibility",
+          "event-specific production advance"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -94786,6 +94894,12 @@
           "url": "https://www.hallforcornwall.co.uk/technical-hire/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hallforcornwall.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/03102626/Technical-Specification-V4.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
         }
       ],
       "ticketSearch": "Hall for Cornwall Truro UK",
@@ -94815,7 +94929,42 @@
         "checkedOn": "2026-12-19",
         "previousEvidenceDate": "2026-12-14"
       },
-      "capacityStatus": "unknown"
+      "capacityStatus": "unknown",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-20",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://hallforcornwall.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/03102626/Technical-Specification-V4.pdf",
+            "checkedOn": "2026-12-20"
+          }
+        ],
+        "finding": "Cornwall Playhouse technical specification v4. The 1,254 venue figure is seated, not a general standing capacity.",
+        "publicRoute": {
+          "url": "https://www.hallforcornwall.co.uk/technical-hire/",
+          "kind": "venue-hire-enquiry"
+        },
+        "technical": {
+          "stage": "14.5 m × 6.2 m proscenium opening; 9 m from behind the iron to back wall.",
+          "pa": null,
+          "backline": null,
+          "loadIn": "Stage Door check-in; one truck at a time; route clearance 2.5 m high × 1.8 m wide; no onsite parking.",
+          "accessibility": null,
+          "technicalSource": "https://hallforcornwall.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/09/03102626/Technical-Specification-V4.pdf"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "unverified"
+        },
+        "gaps": [
+          "pa",
+          "backline",
+          "accessibility",
+          "event-specific production advance"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "warrington-the-old-market-square-warrington",
@@ -112709,7 +112858,41 @@
         ],
         "previousEvidenceDate": "2026-12-16"
       },
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "bandReadyResearch": {
+        "checkedOn": "2026-12-20",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://thingshappenhere.co.uk/wp-content/uploads/2025/10/Things-Happen-Here-tech-spec.pdf",
+            "checkedOn": "2026-12-20"
+          }
+        ],
+        "finding": "Main Meadowbrook taproom only; CLASH is separate. The operator’s ordinary figures are 220 standing and 100 seated.",
+        "publicRoute": {
+          "url": "https://thingshappenhere.co.uk/contact-us/",
+          "kind": "general-information"
+        },
+        "technical": {
+          "stage": "4 × 3 × 0.30 m.",
+          "pa": "Allen & Heath Qu-32 with AR2412, FBT PA and Mackie monitors; house engineer.",
+          "backline": null,
+          "loadIn": "Side double-door load-in.",
+          "accessibility": null,
+          "technicalSource": "https://thingshappenhere.co.uk/wp-content/uploads/2025/10/Things-Happen-Here-tech-spec.pdf"
+        },
+        "verifiedPromoters": [],
+        "approvedPhoto": {
+          "status": "unverified"
+        },
+        "gaps": [
+          "backline",
+          "accessibility",
+          "event-specific production advance"
+        ],
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
+      }
     },
     {
       "id": "dunfermline-mcq-s-at-coadys",
@@ -123519,6 +123702,75 @@
         "url": "https://exeterphoenix.org.uk/space-hire/",
         "note": "Both records represent Exeter Phoenix on Gandy Street. The existing canonical profile and pin are retained; the second data ID is archived.",
         "checkedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "barnstaple-the-factory",
+      "name": "The Factory",
+      "area": "Barnstaple",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/exeter/barnstaple/factory",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://thefactoryvenue.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ndc.ac.uk/about-the-college/history/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hbh-woolacotts.co.uk/contact/store/barnstaple.html",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/clubs/145978",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-20"
+        }
+      ],
+      "ticketSearch": "The Factory Barnstaple UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=The%20Factory%20Barnstaple%20UK%20live%20music%20upcoming%20events",
+      "county": "Devon",
+      "nation": "England",
+      "postcode": "EX31 3NL",
+      "discoveryGenres": [
+        "rock",
+        "indie",
+        "folk",
+        "acoustic"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 51.066442,
+        "lng": -4.081133,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "archiveReason": "closed-original-site",
+      "archiveEvidence": {
+        "url": "https://www.ndc.ac.uk/about-the-college/history/",
+        "additionalSources": [
+          "https://www.hbh-woolacotts.co.uk/contact/store/barnstaple.html",
+          "https://ra.co/clubs/145978"
+        ],
+        "note": "North Devon College confirms Brannams campus closed in July 2023. The retailer confirms its superstore occupies the former campus; historic listings identify this as the Roundswell Factory venue. No successor inferred.",
+        "checkedOn": "2026-12-20"
       }
     }
   ]
