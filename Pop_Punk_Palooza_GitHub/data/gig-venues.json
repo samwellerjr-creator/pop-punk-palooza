@@ -669,6 +669,12 @@
           "url": "https://www.engineroomssouthampton.co.uk/venue-hire",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/engine-rooms/specs/Live%20shows%20tech%20spec.pdf#page=2",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "EngineRooms Southampton",
@@ -744,9 +750,9 @@
       "aliases": [
         "EngineRooms Southampton"
       ],
-      "capacity": 800,
-      "capacitySource": "https://www.engineroomssouthampton.co.uk/venue-hire",
-      "capacityNote": "Largest published standing configuration. A separate standing layout holds 500.",
+      "capacity": 860,
+      "capacitySource": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/engine-rooms/specs/Live%20shows%20tech%20spec.pdf#page=2",
+      "capacityNote": "Operator live-production pack: 860 or 500 standing depending on setup, with guest allocation on top; 350 seated separately. General venue information says 400–800 guests, so confirm the exact configuration and sellable allocation before booking.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -784,7 +790,7 @@
         "bookingModelBasis": "Published hire and/or documented booking route; it does not establish how every show is booked."
       },
       "bandReadyResearch": {
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-21",
         "status": "reviewed-gaps-remain",
         "sources": [
           {
@@ -806,12 +812,12 @@
           "kind": "venue-hire"
         },
         "technical": {
-          "stage": null,
-          "pa": "Live hire pack lists PA and lighting by configuration.",
+          "stage": "7.3 m wide × 4.8 m deep, 0.9 m high, with 2.4 m clearance.",
+          "pa": "Venue hire page lists Yamaha DM7C at FOH and NEXO Alpha PA.",
           "backline": null,
           "loadIn": "Advancing contact coordinates load-in crew; confirm for the chosen layout.",
           "accessibility": "Venue FAQ describes level access to the entrance; artist route not verified.",
-          "technicalSource": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/engine-rooms/specs/Live%20shows%20tech%20spec.pdf"
+          "technicalSource": "https://www.engineroomssouthampton.co.uk/venue-hire"
         },
         "verifiedPromoters": [],
         "approvedPhoto": {
@@ -822,13 +828,13 @@
           "originals/covers policy",
           "stated genre preference",
           "unsolicited band applications",
-          "stage",
           "backline",
           "approved photo"
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "southampton-the-1865",
@@ -12611,6 +12617,12 @@
           "kind": "ticketing",
           "url": "https://www.skiddle.com/whats-on/Basingstoke/The-Forge-%28at-The-Anvil%29/",
           "initialAccess": "reachable"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://anvil-arts.files.svdcdn.com/production/Technical/The-Forge-Tech-Spec-2025.pdf?dm=1736513247#page=1",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Forge Anvil Arts Basingstoke",
@@ -12648,7 +12660,7 @@
         "checkedOn": "2026-12-13"
       },
       "bandReadyResearch": {
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-21",
         "status": "reviewed-gaps-remain",
         "sources": [
           {
@@ -12670,12 +12682,12 @@
           "kind": "venue-hire"
         },
         "technical": {
-          "stage": "Forge-specific technical specification linked; other Anvil Arts rooms use different specifications.",
-          "pa": null,
+          "stage": "The Forge rider lists a 6 m wide × 2 m deep stage.",
+          "pa": "Behringer X32 Compact, EM Acoustics EMS-121X mains and four monitor mixes.",
           "backline": null,
           "loadIn": null,
           "accessibility": "Studio is off the ground-floor foyer; route onto the stage itself was not verified.",
-          "technicalSource": "https://www.anvilarts.org.uk/visit-us/technical-information"
+          "technicalSource": "https://anvil-arts.files.svdcdn.com/production/Technical/The-Forge-Tech-Spec-2025.pdf?dm=1736513247#page=1"
         },
         "verifiedPromoters": [],
         "approvedPhoto": {
@@ -12686,7 +12698,6 @@
           "originals/covers policy",
           "stated genre preference",
           "unsolicited band applications",
-          "pa",
           "backline",
           "loadIn",
           "approved photo"
@@ -13361,6 +13372,12 @@
           "url": "https://gigxchange.app/gigs/venues/portsmouth/southsea/gaiety-portsmouth",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thegaietysouthsea.co.uk/hire.php",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Gaiety Portsmouth and Southsea UK",
@@ -13371,7 +13388,7 @@
       "nation": "England",
       "capacity": 600,
       "capacitySource": "https://www.thegaietysouthsea.co.uk/hire.php",
-      "capacityNote": "Standing; 350 seated.",
+      "capacityNote": "Operator’s South Parade Pier private-hire specifications: 600 standing or 350 seated as separate layouts. Ask for sellable allocation for a particular gig.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -13449,7 +13466,8 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "capacityStatus": "confirmed-standing"
     },
     {
       "id": "basingstoke-central-studio",
@@ -31459,8 +31477,8 @@
       "nationalBandResearch": {
         "status": "operator-or-venue-booking-route",
         "url": "https://albertsshed.co.uk/play/",
-        "note": "Shared artist form welcomes originals and explicitly includes punk. Operator Southwater spec gives 250 standing, house PA and backline; separate room and directions from Shrewsbury.",
-        "checkedOn": "2026-12-18",
+        "note": "Shared artist form lists originals and punk. Southwater technical spec gives 250 standing, a 6.7 × 4.9 m stage, Allen & Heath SQ6 and specified house backline. Shrewsbury is a separate room.",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://albertsshed.co.uk/southwater-tech-spec/",
           "https://albertsshed.co.uk/southwater/",
@@ -91837,6 +91855,18 @@
           "url": "https://www.southampton.gov.uk/media/ysnjoone/webnotice-12072024-bitterneroyalbritishlegionclub237upperdeaconroadso195jr.pdf#page=1",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Southampton/Bitterne-Royal-British-Legion-Club/RBL-Bitterne-Music-Night/43126980/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "kind": "ticketing",
+          "url": "https://www.eventbrite.co.uk/e/rbl-bitterne-music-night-waldo-salt-charlie-smith-dkenzion-tickets-2004059668416",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Bitterne Royal British Legion Club Southampton UK",
@@ -91909,7 +91939,7 @@
         "submissionRoute": {
           "kind": "enquiry",
           "label": "Enquiry information",
-          "url": "https://www.eventbrite.co.uk/e/rbl-bitterne-music-night-red-light-spies-waldo-salt-charlie-smith-tickets-2004059668416",
+          "url": "https://www.eventbrite.co.uk/e/rbl-bitterne-music-night-waldo-salt-charlie-smith-dkenzion-tickets-2004059668416",
           "conditions": "The indie, alternative and punk bill was advertised as RBL Bitterne Music Night. Quote that name when asking about future editions at Upper Deacon Road."
         },
         "statedPolicy": {
@@ -91917,9 +91947,9 @@
           "checkedOn": "2026-12-14"
         },
         "observedProgramming": {
-          "note": "Red Light Spies and Waldo Salt shared the December 2026 bill with Charlie Smith and D’Kenzion. The night paired two local bands with two acoustic acts.",
+          "note": "Waldo Salt, Charlie Smith and D’Kenzion were listed for the 4 December 2026 RBL Bitterne Music Night.",
           "url": "https://www.skiddle.com/whats-on/Southampton/Bitterne-Royal-British-Legion-Club/RBL-Bitterne-Music-Night/43126980/",
-          "checkedOn": "2026-12-12",
+          "checkedOn": "2026-12-21",
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-14",
