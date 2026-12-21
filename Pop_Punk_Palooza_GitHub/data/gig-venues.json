@@ -31122,8 +31122,11 @@
       "nationalBandResearch": {
         "url": "https://www.thejam-factory.com/faqs",
         "status": "operator-or-venue-booking-route",
-        "note": "Operator explicitly invites bands to email its event inbox, distinct from the general contact. Cutting Teeth is observed emerging-artist programming, not blanket pop-punk preference. Standing and stage unverified.",
-        "checkedOn": "2026-12-18"
+        "note": "Operator explicitly invites bands to email its event inbox, distinct from the general contact. Cutting Teeth is observed emerging-artist programming, not blanket pop-punk preference. Standing and stage unverified. The venue’s alternative New Year’s Eve programme separates live bands from DJ billing.",
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://www.thejam-factory.com/event-details/alternative-nye-in-the-jam-factory-live-bands-dj-sets"
+        ]
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -93980,14 +93983,20 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "url": "https://www.claptrapthevenue.com/",
+        "url": "https://www.claptrapthevenue.com/artiste-area",
         "status": "room-or-programme-source-check",
-        "note": "Venue describes its first-floor performance room and directs access questions to staff. Official calendar links to event listings and public artist form is separate. The independently estimated standing capacity stays provisional.",
-        "checkedOn": "2026-12-17",
+        "note": "Operator’s Artist Area directs musicians to its own form and gives first-floor load-in advice, five Yamaha wedges and a Premier kit. Confirm the current inventory directly; keep estimated standing provisional.",
+        "checkedOn": "2026-12-21",
         "priorEvidence": {
-          "url": "https://www.claptrapthevenue.com/artiste-area",
-          "checkedOn": "2026-12-13",
-          "note": "Venue publishes an artist enquiry form and explicitly directs musicians there rather than relying on Facebook messages. Availability and preferred genres not stated."
+          "url": "https://www.claptrapthevenue.com/",
+          "status": "room-or-programme-source-check",
+          "note": "Venue describes its first-floor performance room and directs access questions to staff. Official calendar links to event listings and public artist form is separate. The independently estimated standing capacity stays provisional.",
+          "checkedOn": "2026-12-17",
+          "priorEvidence": {
+            "url": "https://www.claptrapthevenue.com/artiste-area",
+            "checkedOn": "2026-12-13",
+            "note": "Venue publishes an artist enquiry form and explicitly directs musicians there rather than relying on Facebook messages. Availability and preferred genres not stated."
+          }
         }
       },
       "bookingSuitability": {
@@ -96246,10 +96255,16 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "status": "dated-original-programme",
-        "url": "https://www.divewolves.co.uk/events/rbe-showcase",
-        "note": "R.B. Entertainment’s 11 September 2026 artist showcase was listed by the venue. Venue hire is separate; do not infer open pop-punk pitches.",
-        "checkedOn": "2026-12-14"
+        "url": "https://www.divewolves.co.uk/events/mean-ghouls",
+        "status": "room-or-programme-source-check",
+        "note": "The venue lists We Are Horror Records’ Mean Ghouls event on 21 November 2026, distinct from private hire. This is a dated original horror-punk example, not an exclusive promoter or an open artist submission route.",
+        "checkedOn": "2026-12-21",
+        "priorEvidence": {
+          "status": "dated-original-programme",
+          "url": "https://www.divewolves.co.uk/events/rbe-showcase",
+          "note": "R.B. Entertainment’s 11 September 2026 artist showcase was listed by the venue. Venue hire is separate; do not infer open pop-punk pitches.",
+          "checkedOn": "2026-12-14"
+        }
       }
     },
     {
@@ -102008,13 +102023,19 @@
         "checkedOn": "2026-12-08"
       },
       "nationalBandResearch": {
-        "status": "operator-or-venue-booking-route",
-        "url": "https://hermonarts.co.uk/",
-        "note": "Operator identifies a hireable chapel auditorium and separate smaller rooms with an actual late-2026 artist diary. No standing number established for a full-band configuration; distinguish direct room hire from curated programmes.",
-        "checkedOn": "2026-12-18",
-        "additionalSources": [
-          "https://www.countrymusic.co.uk/locations/hermon-arts-oswestry/"
-        ]
+        "url": "https://hermonarts.co.uk/hire/",
+        "status": "room-or-programme-source-check",
+        "note": "The operator provides a direct venue-hire route. This is separate from getting on an existing bill, and a standing configuration or house equipment should be checked with the operator.",
+        "checkedOn": "2026-12-21",
+        "priorEvidence": {
+          "status": "operator-or-venue-booking-route",
+          "url": "https://hermonarts.co.uk/",
+          "note": "Operator identifies a hireable chapel auditorium and separate smaller rooms with an actual late-2026 artist diary. No standing number established for a full-band configuration; distinguish direct room hire from curated programmes.",
+          "checkedOn": "2026-12-18",
+          "additionalSources": [
+            "https://www.countrymusic.co.uk/locations/hermon-arts-oswestry/"
+          ]
+        }
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
