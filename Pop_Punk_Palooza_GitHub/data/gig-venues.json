@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -3585,6 +3585,12 @@
           "url": "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf#page=2",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Lighthouse Poole Bournemouth and Poole",
@@ -3665,6 +3671,10 @@
           {
             "url": "https://www.lighthousepoole.co.uk/venue/concert-hall/",
             "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf",
+            "checkedOn": "2026-12-21"
           }
         ],
         "finding": "Operator lists separate Concert Hall, Theatre and Sherling Studio hire. The Sherling Studio team curates its programme; a hire enquiry is not a support application.",
@@ -3673,12 +3683,15 @@
           "kind": "venue-hire"
         },
         "technical": {
-          "stage": "Choose a room before using a tech pack; the Concert Hall and Sherling Studio are different.",
-          "pa": null,
+          "stage": "Concert Hall platform 17.44 × 7.89 m; other rooms differ.",
+          "pa": "Concert Hall: installed d&b Y-Series, DiGiCo S21",
           "backline": null,
           "loadIn": null,
           "accessibility": null,
-          "technicalSource": null
+          "technicalSource": {
+            "url": "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf",
+            "checkedOn": "2026-12-21"
+          }
         },
         "verifiedPromoters": [],
         "approvedPhoto": {
@@ -3689,7 +3702,6 @@
           "originals/covers policy",
           "stated genre preference",
           "unsolicited band applications",
-          "pa",
           "backline",
           "loadIn",
           "accessibility",
@@ -3702,10 +3714,12 @@
         "status": "room-or-programme-source-check",
         "url": "https://www.lighthousepoole.co.uk/wp-content/uploads/2024/10/Lighthouse-Venue-Hire-Brochure.pdf#page=6",
         "note": "Operator brochure specifies 1,476 seats and 1,500 flat-floor reception, not standing gig tickets. A separate technical sheet gives 2,000 standing mode; do not treat the dated technical layout as a current sellable count without reconciling the brochure and production layout.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
-          "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf#page=2"
-        ]
+          "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf#page=2",
+          "https://www.lighthousepoole.co.uk/wp-content/uploads/2022/10/LH-VH-Concert-Hall-Sep22-2.pdf"
+        ],
+        "finding": "Concert Hall technical pack explicitly lists 2,000 in standing mode, not plus its 459 balcony seats. Confirm layout for the actual event."
       },
       "capacityHistory": [
         {
@@ -19297,6 +19311,12 @@
           "url": "https://www.bridgwaterartscentre.co.uk/about-us/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bridgwaterartscentre.co.uk/wp-content/uploads/sites/43/2026/12/BAC-TECH-SPEC-12.26.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Bridgwater Arts Centre Bridgwater UK",
@@ -19323,10 +19343,12 @@
         "status": "room-or-programme-source-check",
         "url": "https://www.bridgwaterartscentre.co.uk/about-us/",
         "note": "Operator explicitly distinguishes cabaret or rows from standing-only music nights with a seated balcony. Do not infer a standing capacity from this. Sounds of the Sirens album launch is an original act example, not an open pitching policy.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
-          "https://www.bridgwaterartscentre.co.uk/event/sounds-of-the-sirens-the-house-that-i-grew-in-album-launch-tour-27/"
-        ]
+          "https://www.bridgwaterartscentre.co.uk/event/sounds-of-the-sirens-the-house-that-i-grew-in-album-launch-tour-27/",
+          "https://www.bridgwaterartscentre.co.uk/wp-content/uploads/sites/43/2026/12/BAC-TECH-SPEC-12.26.pdf"
+        ],
+        "finding": "Current technical pack gives 160 seats (not standing), 7.19 m proscenium opening, 5.7 m full depth, QU-5 and rear Queens Street load-in."
       }
     },
     {
@@ -19679,6 +19701,12 @@
           "url": "https://camra.org.uk/pubs/tunnels-frome-116712",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://the-tunnels-frome.co.uk/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Tunnels Frome UK",
@@ -19705,11 +19733,13 @@
         "status": "dated-original-music-evidence",
         "url": "https://the-tunnels-frome.co.uk/events/star-circus/",
         "note": "Operator lists a Star Circus headline show on 26 November at 23 Bath Street, corroborating recent original hard rock alongside separate club nights. Operator and CAMRA identify the current Tunnels as the former 23 Bath St site. No standing allocation or open pitch route verified.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://the-tunnels-frome.co.uk/events/",
-          "https://camra.org.uk/pubs/tunnels-frome-116712"
-        ]
+          "https://camra.org.uk/pubs/tunnels-frome-116712",
+          "https://the-tunnels-frome.co.uk/venue-hire/"
+        ],
+        "finding": "Operator offers basement hire for touring shows, with help on sound/door/promotion. No exact rider, standing figure or open artist route."
       }
     },
     {
@@ -20068,11 +20098,12 @@
         "status": "operator-conditional-programme-evidence",
         "url": "https://www.creativeinnovationcentre.co.uk/events/acoustic-music-club-thurs-21st-jan/",
         "note": "Operator's indexed 21 January Acoustic Music Club announcement welcomes acoustic performers playing originals or covers, separate from full-band bookings. Existing technical evidence shows a 100-capacity room without a dedicated house engineer. Direct acoustic event text fetch challenged; no broad policy inferred.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://www.creativeinnovationcentre.co.uk/facilities-hire/",
           "https://www.creativeinnovationcentre.co.uk/sound-equipment-at-ciccic-loading-parking/"
-        ]
+        ],
+        "finding": "Operator names X32 or Soundcraft M12 and JBL EON PA. Artists connect the gear; no dedicated engineer or house drums."
       }
     },
     {
@@ -114468,6 +114499,12 @@
           "kind": "evidence",
           "url": "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/964/Detail?APP_ID=9664",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.appleandparrot.com/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Apple & Parrot Torquay UK",
@@ -114478,6 +114515,14 @@
         "production": "Ask about stage dimensions, PA and capacity.",
         "url": "https://www.appleandparrot.com/",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "operator-hire-or-production",
+        "url": "https://www.appleandparrot.com/about/",
+        "checkedOn": "2026-12-21",
+        "note": "Operator lists its own PA and separate named artist booking contact. Equipment and currency of the named route remain unconfirmed.",
+        "additionalSources": [],
+        "finding": "Operator lists its own PA and separate named artist booking contact. Equipment and currency of the named route remain unconfirmed."
       }
     },
     {
