@@ -8697,6 +8697,12 @@
           "url": "https://www.hirethefacebar.com/blue-room/",
           "checkedOn": "2026-12-12",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://whatsonreading.com/venues/face-bar/whats-on/shadow-promotions-present-shadow-shuffle-iv",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Face Bar Reading",
@@ -8776,10 +8782,17 @@
         "status": "operator-room-capacities-layout-unknown",
         "url": "https://www.hirethefacebar.com/red-room/",
         "note": "Operator hire pages distinguish Red Room 300 and Blue Room 120, neither explicitly an all-standing gig allocation. Use hire contact for own event; do not infer independent in-house openings.",
-        "checkedOn": "2026-12-19",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://www.hirethefacebar.com/blue-room/",
           "https://www.hirethefacebar.com/"
+        ],
+        "finding": "Shadow Shuffle IV advertises separate Red and Blue Room punk and ska bills for 1 May 2027. Shadow Promotions is the named event organiser, not an assumed house booker.",
+        "sources": [
+          {
+            "url": "https://whatsonreading.com/venues/face-bar/whats-on/shadow-promotions-present-shadow-shuffle-iv",
+            "checkedOn": "2026-12-21"
+          }
         ]
       }
     },
@@ -13600,6 +13613,12 @@
           "url": "https://www.thelights.org.uk/assets/attach/22056/Technical-Guide-May-2024-ver12.pdf",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thelights.org.uk/assets/attach/25179/Hirer-s-pack-2026.pdf#page=7",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Lights Andover UK",
@@ -13613,9 +13632,9 @@
         "note": "Marty Wilde and the Wildcats advertised in the main auditorium for 20 June 2027; rock-and-roll programme evidence.",
         "checkedOn": "2026-12-08"
       },
-      "capacity": 249,
-      "capacitySource": "https://www.thelights.org.uk/hiring-us/auditorium",
-      "capacityNote": "Raked auditorium seated.",
+      "capacity": 350,
+      "capacitySource": "https://www.thelights.org.uk/assets/attach/25179/Hirer-s-pack-2026.pdf#page=7",
+      "capacityNote": "Arena: 350 standing or 200 seated for dining. The Auditorium is separate with 249 raked seats. Confirm the selected event layout.",
       "address": "West Street, Andover",
       "postcode": "SP10 1AH",
       "addressSource": "https://www.thelights.org.uk/assets/attach/22056/Technical-Guide-May-2024-ver12.pdf",
@@ -13637,7 +13656,12 @@
         ],
         "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Operator venue hire",
+          "url": "https://www.thelights.org.uk/hiring-us/arena-hall",
+          "conditions": "The operator’s 2026–27 pack lists the Arena at 350 standing, 200 seated for dining and a 5 × 5 m stage. The separate raked Auditorium has 249 seats."
+        },
         "statedPolicy": {
           "sources": [
             {
@@ -13648,10 +13672,10 @@
           "checkedOn": "2026-12-13"
         },
         "bookingModelBasis": "Published hire or programming route, not a statement about every event.",
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-21"
       },
       "bandReadyResearch": {
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-21",
         "status": "reviewed-gaps-remain",
         "sources": [
           {
@@ -13669,20 +13693,24 @@
           {
             "url": "https://www.thelights.org.uk/assets/attach/19033/Technical-Guide-Jun-2023-ver9.pdf",
             "checkedOn": "2026-12-13"
+          },
+          {
+            "url": "https://www.thelights.org.uk/assets/attach/25179/Hirer-s-pack-2026.pdf#page=7",
+            "checkedOn": "2026-12-21"
           }
         ],
-        "finding": "The Auditorium and Arena have separate hire routes. The Arena explicitly hosts live gig nights; the Auditorium’s stated 249 is raked seating.",
+        "finding": "The operator’s 2026–27 pack lists the Arena at 350 standing, 200 seated for dining and a 5 × 5 m stage. The separate raked Auditorium has 249 seats.",
         "publicRoute": {
-          "url": "https://www.thelights.org.uk/hiring-us",
+          "url": "https://www.thelights.org.uk/hiring-us/arena-hall",
           "kind": "venue-hire"
         },
         "technical": {
-          "stage": "Ask for the Arena or Auditorium by name; official technical guide covers separate layouts.",
-          "pa": null,
+          "stage": "Arena: 5 × 5 m. Auditorium is a separate room.",
+          "pa": "Arena has its own sound and lighting; confirm exact package.",
           "backline": null,
           "loadIn": null,
           "accessibility": null,
-          "technicalSource": "https://www.thelights.org.uk/assets/attach/19033/Technical-Guide-Jun-2023-ver9.pdf"
+          "technicalSource": "https://www.thelights.org.uk/assets/attach/25179/Hirer-s-pack-2026.pdf#page=7"
         },
         "verifiedPromoters": [],
         "approvedPhoto": {
@@ -13701,7 +13729,8 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "alton-the-lounge-bar",
@@ -16037,9 +16066,16 @@
         "status": "separate-wilde-technical-pack",
         "url": "https://www.southhillpark.org.uk/wp-content/uploads/2026/04/Wilde-Theatre-TECH-SPEC-2026.pdf#page=1",
         "note": "Newer Wilde Theatre production specification is available; do not treat inherited 325 as a verified standing layout or apply it to the venue’s other spaces.",
-        "checkedOn": "2026-12-19",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://www.southhillpark.org.uk/hire-us/technical-info/"
+        ],
+        "finding": "The Wilde Theatre production pack lists a variable 8.4–10.5 m proscenium and 9.6 m from stage front to cyc bar. The Cellar Bar is a separate room.",
+        "sources": [
+          {
+            "url": "https://www.southhillpark.org.uk/wp-content/uploads/2026/04/Wilde-Theatre-TECH-SPEC-2026.pdf#page=1",
+            "checkedOn": "2026-12-21"
+          }
         ]
       }
     },
@@ -16183,6 +16219,12 @@
           "url": "https://www.phoenixculturalcentre.org.uk/venue-hire",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.phoenixculturalcentre.org.uk/news",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Fiery Bird Woking UK",
@@ -16213,10 +16255,17 @@
         "status": "current-original-artist-showcase",
         "url": "https://www.fierybirdvenue.org.uk/front/event/grassroots-music-showcase-181226/",
         "note": "Operator-dated 18 December 2026 showcase is newer than the 2025 closure announcement. Operator actively supports original music and local and touring acts; 200 venue capacity is not expressly standing.",
-        "checkedOn": "2026-12-19",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://www.fierybirdvenue.org.uk/front/about-us/",
           "https://www.phoenixculturalcentre.org.uk/venue-hire"
+        ],
+        "finding": "The operator announced the return of Woking Roots: Ground Up Live to Fiery Bird on 12 June 2027; older closure references do not describe the current programme.",
+        "sources": [
+          {
+            "url": "https://www.phoenixculturalcentre.org.uk/news",
+            "checkedOn": "2026-12-21"
+          }
         ]
       },
       "bookingSuitability": {
@@ -16229,11 +16278,11 @@
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "venue-hire",
-          "label": "Official venue hire",
+          "label": "Operator venue hire",
           "url": "https://www.phoenixculturalcentre.org.uk/venue-hire",
-          "conditions": "Operator runs original music showcases and touring events; hire available separately. Unsolicited support application route not confirmed."
+          "conditions": "The operator announced the return of Woking Roots: Ground Up Live to Fiery Bird on 12 June 2027; older closure references do not describe the current programme."
         },
-        "checkedOn": "2026-12-19"
+        "checkedOn": "2026-12-21"
       }
     },
     {
@@ -19738,13 +19787,36 @@
         "status": "room-or-programme-source-check",
         "url": "https://glastonburycalling.com/venues/the-king-arthur/",
         "note": "Festival organiser identifies the same 31–33 Benedict Street venue and quotes 150 without a layout. Keep the existing operator hall reference 130 and the capacity discrepancy; a multi-venue festival slot does not establish general booking policy.",
-        "checkedOn": "2026-12-18",
-        "additionalSources": []
+        "checkedOn": "2026-12-21",
+        "additionalSources": [],
+        "finding": "The operator invites artist enquiries from solo acts to nine-piece bands. This is a direct route, not a guarantee of a slot, standing inventory or stage fit.",
+        "sources": [
+          {
+            "url": "https://www.thekingarthurglastonbury.com/gig-enquiries",
+            "checkedOn": "2026-12-21"
+          }
+        ]
       },
       "bookingResearch": {
         "url": "https://www.thekingarthurglastonbury.com/gig-enquiries",
         "checkedOn": "2026-12-14",
         "note": "Operator invites acts from solo artists to nine-piece bands through a dedicated gig enquiries page. Specific standing layout and genre preferences still unconfirmed."
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "yes",
+        "checkedOn": "2026-12-21",
+        "submissionRoute": {
+          "kind": "direct-band-enquiry",
+          "label": "Official artist enquiries",
+          "url": "https://www.thekingarthurglastonbury.com/gig-enquiries",
+          "conditions": "The operator invites artist enquiries from solo acts to nine-piece bands. This is a direct route, not a guarantee of a slot, standing inventory or stage fit."
+        }
       }
     },
     {
@@ -53784,6 +53856,12 @@
           "url": "https://www.otherspacearts.com/artistenquiries",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.otherspacearts.com/artist-event-info",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Other Space Arts Windsor UK",
@@ -53812,9 +53890,9 @@
         "unsolicitedApplications": "yes",
         "submissionRoute": {
           "kind": "direct-band-enquiry",
-          "label": "Other Space Arts artist enquiries",
+          "label": "Official artist enquiries",
           "url": "https://www.otherspacearts.com/artistenquiries",
-          "conditions": "Independent Windsor CIC explicitly invites musicians and other artists through its artist enquiry page. Original music is supported; separate upstairs hire, no stand-alone standing figure verified."
+          "conditions": "The operator lists distinct layouts: 60 upstairs; 80 or 100+ downstairs with doors open. None is explicitly labelled standing. Upstairs is not wheelchair accessible; check arrangements with the operator."
         },
         "statedPolicy": {
           "checkedOn": "2026-12-14",
@@ -53825,7 +53903,20 @@
             }
           ]
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-21"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-21",
+        "status": "reviewed-gaps-remain",
+        "sources": [
+          {
+            "url": "https://www.otherspacearts.com/artist-event-info",
+            "checkedOn": "2026-12-21"
+          }
+        ],
+        "finding": "The operator lists distinct layouts: 60 upstairs; 80 or 100+ downstairs with doors open. None is explicitly labelled standing. Upstairs is not wheelchair accessible; check arrangements with the operator.",
+        "showAvailability": "unknown",
+        "stageFit": "unknown"
       }
     },
     {
@@ -109655,6 +109746,12 @@
           "url": "https://whatsonreading.com/venues/castle-tap/whats-on-events",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecastletap.co.uk/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Castle Tap Reading UK",
@@ -109678,7 +109775,14 @@
         "url": "https://thecastletap.co.uk/info/",
         "status": "operator-or-promoter-route",
         "note": "Operator publishes a bookings address and describes regular live music, folk and open-mic events. Small pub format; do not assume an amplified seven-piece fits without asking.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-21",
+        "finding": "The operator lists an events inbox separately from general enquiries and describes weekend live music. Ask about the pub’s room, capacity and production before planning a full-band set.",
+        "sources": [
+          {
+            "url": "https://thecastletap.co.uk/",
+            "checkedOn": "2026-12-21"
+          }
+        ]
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -109690,8 +109794,9 @@
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "kind": "venue-events-enquiry",
-          "url": "https://thecastletap.co.uk/info/",
-          "conditions": "Use the pub’s published events address; no guarantee of original-band or full-band fit."
+          "label": "Official venue events enquiry",
+          "url": "https://thecastletap.co.uk/",
+          "conditions": "The operator lists an events inbox separately from general enquiries and describes weekend live music. Ask about the pub’s room, capacity and production before planning a full-band set."
         },
         "statedPolicy": {
           "sources": [
@@ -109702,7 +109807,7 @@
           ],
           "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-21"
       }
     },
     {
