@@ -47529,6 +47529,12 @@
           "url": "https://www.kingtuts.weareeveryone.com/contact",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kingtuts.co.uk/contact",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "King Tut's Wah Wah Hut Glasgow UK",
@@ -47588,20 +47594,25 @@
         "bookingModel": "in-house-booking",
         "unsolicitedApplications": "yes",
         "submissionRoute": {
-          "url": "https://www.kingtuts.weareeveryone.com/contact",
+          "url": "https://www.kingtuts.co.uk/contact",
           "kind": "artist-form",
-          "conditions": "Operator publishes a band/artist form for King Tut’s and other DF Concerts and Events gigs. Requests genre, city, socials and a listening link. No support slot or particular date is confirmed."
+          "conditions": "Use the dedicated Band Enquiry option, separate from the general contact and accessible phone lines. A pitch does not guarantee a slot."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.kingtuts.weareeveryone.com/contact",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.kingtuts.co.uk/contact",
+              "checkedOn": "2026-12-21",
+              "sourceType": "venue-website"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-21"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-21"
       }
     },
     {
@@ -67229,6 +67240,18 @@
           "url": "https://garageglasgow.co.uk/g2-venue-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://garageglasgow.co.uk/gig/point-north/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://garageglasgow.co.uk/gig/the-wldlfe/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "G2 Glasgow UK",
@@ -67258,7 +67281,7 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
         "submissionRoute": {
           "url": "https://garageglasgow.co.uk/g2-venue-hire/",
@@ -67274,8 +67297,35 @@
           ],
           "checkedOn": "2026-12-13"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-21",
+        "bookingModelBasis": "Official G2 hire route and bills with distinct named promoters; neither proves how every show is booked.",
+        "observedProgramming": {
+          "url": "https://garageglasgow.co.uk/gig/point-north/",
+          "note": "Triple G Events billed Point North; the separate THE WLDLFE event names DF Concerts, both in G2.",
+          "checkedOn": "2026-12-21",
+          "notBookingPolicy": true
+        }
+      },
+      "promoterEvidence": [
+        {
+          "promoter": "Triple G Events",
+          "url": "https://garageglasgow.co.uk/gig/point-north/",
+          "source": "https://garageglasgow.co.uk/gig/point-north/",
+          "kind": "dated-original-band-event",
+          "artist": "Point North",
+          "eventDate": "2027-06-13",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "promoter": "DF Concerts",
+          "url": "https://garageglasgow.co.uk/gig/the-wldlfe/",
+          "source": "https://garageglasgow.co.uk/gig/the-wldlfe/",
+          "kind": "dated-original-band-event",
+          "artist": "THE WLDLFE",
+          "eventDate": "2027-03-24",
+          "checkedOn": "2026-12-21"
+        }
+      ]
     },
     {
       "id": "glasgow-glasgow-green",
@@ -67392,6 +67442,12 @@
           "url": "https://ivoryblacks.com/upcoming-gigs-at-ivory-blacks-live-music-in-glasgow/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ivoryblacks.com/venue-hire/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Ivory Blacks Glasgow UK",
@@ -67432,6 +67488,31 @@
         "url": "https://ivoryblacks.com/upcoming-gigs-at-ivory-blacks-live-music-in-glasgow/",
         "note": "Venue-run listings are an original-gig discovery source. No room-specific standing cap or open submissions verified on the listing page.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "url": "https://ivoryblacks.com/venue-hire/",
+          "kind": "venue-hire",
+          "conditions": "The published form accepts enquiries from bands and promoters looking to hire for events; it does not promise placement on a bill."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://ivoryblacks.com/venue-hire/",
+              "checkedOn": "2026-12-21",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-21"
+        },
+        "checkedOn": "2026-12-21"
       }
     },
     {
@@ -68301,6 +68382,12 @@
           "url": "https://www.allotment.live/venues",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://swg3.tv/events/2027/february/rewired-culture-presents-25-feb/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Poetry Club SWG3 Glasgow UK",
@@ -68325,6 +68412,15 @@
           "source": "https://www.allotment.live/venues",
           "kind": "promoter-venue-directory",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "promoter": "Rewired Culture",
+          "url": "https://swg3.tv/events/2027/february/rewired-culture-presents-25-feb/",
+          "source": "https://swg3.tv/events/2027/february/rewired-culture-presents-25-feb/",
+          "kind": "dated-original-band-event",
+          "artist": "Rewired Culture local showcase",
+          "eventDate": "2027-02-25",
+          "checkedOn": "2026-12-21"
         }
       ],
       "capacity": 100,
@@ -106983,6 +107079,12 @@
           "url": "https://moshradar.com/gigs/glasgow/genre/punk/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://swg3.tv/media/uxtnkakj/swg3-production-spec-26-2027.pdf#page=8",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Galvanizers SWG3 Glasgow UK",
@@ -107006,7 +107108,39 @@
       "capacity": 1250,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://swg3.tv/explore/venue-hire-spaces/swg3-galvanizers/",
-      "capacityNote": "Operator’s published standing configuration for indoor Galvanizers, not the open-air Galvanizers Yard or the larger SWG3 site."
+      "capacityNote": "Operator’s published standing configuration for indoor Galvanizers, not the open-air Galvanizers Yard or the larger SWG3 site.",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "url": "https://swg3.tv/explore/venue-hire-spaces/swg3-galvanizers/",
+          "kind": "venue-hire",
+          "conditions": "Promoter hire for the indoor room; no general unsolicited act policy established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://swg3.tv/explore/venue-hire-spaces/swg3-galvanizers/",
+              "checkedOn": "2026-12-21",
+              "sourceType": "venue-website"
+            }
+          ],
+          "checkedOn": "2026-12-21"
+        },
+        "checkedOn": "2026-12-21"
+      },
+      "nationalBandResearch": {
+        "technical": {
+          "stage": "9.8 m wide × 6.1 m deep, 1.5 m high; indoor Galvanizers only.",
+          "technicalSource": "https://swg3.tv/media/uxtnkakj/swg3-production-spec-26-2027.pdf#page=8"
+        },
+        "checkedOn": "2026-12-21"
+      }
     },
     {
       "id": "dundee-caird-hall",
