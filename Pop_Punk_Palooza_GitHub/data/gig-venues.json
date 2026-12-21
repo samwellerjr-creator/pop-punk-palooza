@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -7331,6 +7331,12 @@
           "url": "https://www.headfirstbristol.co.uk/whats-on/the-lanes",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thelanesbristol.com/events",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Lanes Bristol",
@@ -7391,7 +7397,11 @@
         "url": "https://www.thelanesbristol.com/",
         "status": "room-or-programme-source-check",
         "note": "Operator advertises live shows and social leisure activity; group-booking is not direct band intake. Headfirst supports event-level sources; keep the 400 Cvent standing estimate explicitly provisional, not operator confirmed.",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://www.thelanesbristol.com/events"
+        ],
+        "finding": "Operator distinguishes weekly live bands from club nights, routes event listings to Headfirst, and advertises sound and band backline for hire. No model list, artist applications or standing layout stated."
       }
     },
     {
@@ -19475,6 +19485,12 @@
           "url": "https://www.blocbath.co.uk/whats-on/planet-janet",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.blocbath.co.uk/whats-on/mad-apple-circus",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Burdall's Yard Bath UK",
@@ -19546,11 +19562,13 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://www.blocbath.co.uk/about-us",
         "note": "Bath Laboratory of Culture runs programme and room hire at Burdall’s Yard. Its listings distinguish bookable shows from open-mic access. Follow the current operator rather than the predecessor’s hire page; no current verified standing figure replaces the 100 provisional estimate.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-21",
         "additionalSources": [
           "https://www.blocbath.co.uk/",
-          "https://www.blocbath.co.uk/whats-on/planet-janet"
-        ]
+          "https://www.blocbath.co.uk/whats-on/planet-janet",
+          "https://www.blocbath.co.uk/whats-on/mad-apple-circus"
+        ],
+        "finding": "BLOC lists Bristol’s original ska-punk nine-piece Mad Apple Circus with Reuben Lovett for 27 January 2027 during Independent Venue Week. This is programming evidence, not open booking intake or a standing layout."
       }
     },
     {
@@ -20148,6 +20166,12 @@
           "url": "https://good-show.co.uk/promoter/15121",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/the-gryphon-bristol/fri-15-jan-cairiss-support-162087",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Gryphon Bristol UK",
@@ -20174,7 +20198,11 @@
         "url": "https://good-show.co.uk/events/narcotic-gryphon",
         "status": "room-or-programme-source-check",
         "note": "Promoter listing confirms original heavy touring bill in the correct room. Does not prove a general music preference or an operator standing limit; 50 remains a venue reference with layout unresolved.",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://www.headfirstbristol.co.uk/whats-on/the-gryphon-bristol/fri-15-jan-cairiss-support-162087"
+        ],
+        "finding": "The seller’s event-specific listing puts Southampton post-metal band Cairiss in the room on Friday 15 January 2027. That verifies a touring heavy bill, not a standing figure or general booking preference."
       }
     },
     {
@@ -20287,7 +20315,9 @@
         "url": "https://www.thethunderbolt.net/hire",
         "status": "operator-or-venue-booking-route",
         "note": "Operator publishes 150 and house PA, stage, lighting and hire contact. A partner hire listing explicitly labels 150 standing in its show setup, but retain as provisional for regular gigs. Polygaze’s dated punk festival distinguishes main and garden bandstand.",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [],
+        "finding": "Exclusive hire specifies stage, house PA, lighting and dressing room, with a 50+ attendance expectation. The 150 headline is not explicitly a standing-only layout."
       },
       "capacityHistory": [
         {
@@ -20634,7 +20664,11 @@
         "url": "https://hirespace.com/Spaces/Bristol/279850/Attic-Bar/Main-Room/Events",
         "status": "operator-or-venue-booking-route",
         "note": "Specialist labels 240 specifically standing in Attic Main Room; operator gives same room count without explicitly labelling standing. Treat as provisional until standing configuration directly confirmed. Whole venue 700 is a different footprint.",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://fmbristol.co.uk/private-hire/"
+        ],
+        "finding": "Thursday promoter hire specifically includes a technician, staffed bar and security; the advertised 240 is the Attic Bar, not the entire site or a new standing confirmation."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -20777,6 +20811,13 @@
         },
         "checkedOn": "2026-12-13",
         "bookingModelBasis": "Published route or programme evidence; not exclusive and does not establish fit for a specific show."
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thejamjarbristol.com/music-venue-hire",
+        "status": "room-or-programme-source-check",
+        "checkedOn": "2026-12-21",
+        "additionalSources": [],
+        "finding": "Standard off-peak live hire includes L-Acoustics PA, a green room and venue staff; box office is excluded. Organisers pitch the event through the hire form."
       }
     },
     {
@@ -58717,6 +58758,12 @@
           "kind": "evidence",
           "url": "https://static1.squarespace.com/static/567fdb4269492e5c0a2733b6/t/569bdb0a5dc6dec5870eef99/1453054735265/Event_Guidelines_0116.pdf#page=1",
           "initialAccess": "historical-source"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cafekino.coop/s/Event_Guidelines_0116.pdf",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Cafe Kino Bristol UK",
@@ -58740,7 +58787,11 @@
         "status": "operator-confirmed-standing",
         "url": "https://www.cafekino.coop/basement-hire",
         "note": "Basement 65 standing/30 seated; check net audience once room holds and performers are counted. Venue publishes a hire and equipment route, not a guarantee of a curated slot.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://www.cafekino.coop/s/Event_Guidelines_0116.pdf"
+        ],
+        "finding": "The operator-linked guidelines count performers in the 65 standing limit and list a basic eight-channel PA. Confirm current equipment in advance; the current hire page gives a 22:00 finish, earlier than the linked PDF."
       },
       "capacityStatus": "operator-confirmed-standing"
     },
@@ -59017,7 +59068,9 @@
         "url": "https://www.locoklub.com/site-plan/",
         "status": "operator-booking-route",
         "note": "Tunnel 2 has 300 standing for gigs, 170 seated, and a distinct 400 club-night layout. Operator lists L-Acoustics PA and stage lighting; independent hire route exists.",
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [],
+        "finding": "The site's Social Club is a separate 235-standing space with two stages and lighting, not the 300-standing Tunnel 2 gig configuration. Keep quantities separate."
       },
       "capacityStatus": "confirmed-standing",
       "bookingSuitability": {
@@ -59222,27 +59275,27 @@
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
-          "unknown"
+          "lively bands, especially at weekends"
         ],
         "bookingModel": "in-house-booking",
         "unsolicitedApplications": "yes",
         "submissionRoute": {
           "kind": "artist-enquiry",
-          "url": "https://mrwolfs.com/contact/",
-          "conditions": "Use the operator’s published artist route. No slot or genre eligibility assumed."
+          "url": "https://mrwolfs.com/faq/",
+          "conditions": "Include band information, where you are based and music links. The venue favours lively bands, especially at weekends."
         },
         "statedPolicy": {
+          "checkedOn": "2026-12-21",
           "sources": [
             {
               "url": "https://mrwolfs.com/faq/",
-              "checkedOn": "2026-12-13"
+              "checkedOn": "2026-12-21"
             },
             {
               "url": "https://mrwolfs.com/contact/",
               "checkedOn": "2026-12-18"
             }
-          ],
-          "checkedOn": "2026-12-18"
+          ]
         },
         "observedProgramming": {
           "note": "The venue highlights homegrown and up-and-coming acts.",
@@ -59250,14 +59303,18 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-21",
         "bookingModelBasis": "The operator explicitly invites artist enquiries. This is not proof only the venue books all bills."
       },
       "nationalBandResearch": {
         "url": "https://mrwolfs.com/contact/",
         "status": "operator-or-venue-booking-route",
         "note": "Fresh venue-owned contact explicitly invites band submissions as a link to music. Keep historical 250 provisional until room standing is verified; operator programme separate from bookings intake.",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://mrwolfs.com/faq/"
+        ],
+        "finding": "Operator asks bands for their location and music links and says it tends to favour lively bands, especially on weekends. Does not limit applications to local acts."
       }
     },
     {
@@ -59292,6 +59349,12 @@
           "url": "https://www.oldmarketassembly.co.uk/venue-hire/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oldmarketassembly.co.uk/faq/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Old Market Assembly Bristol UK",
@@ -59331,7 +59394,11 @@
         "url": "https://www.oldmarketassembly.co.uk/venue-hire/",
         "status": "operator-booking-route",
         "note": "Private hire figures distinguish 300 dancing and 70 standing on the roof terrace. Neither is verified as a saleable standing gig layout for this listing.",
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://www.oldmarketassembly.co.uk/faq/"
+        ],
+        "finding": "Operator distinguishes its regular Friday and Saturday bands from ticketed music event hire. A private-event hire enquiry is not an artist slot request."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -59390,6 +59457,12 @@
           "url": "https://guestpectacular.com/artists/the-bar-stool-preachers",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theprospectbuilding.com/venue-hire",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "The Prospect Building Bristol",
@@ -59454,6 +59527,13 @@
         "url": "https://www.theprospectbuilding.com/all-events/lambrini-girls",
         "note": "Operator lists Lambrini Girls on 5 March 2027. Keep the venue and event-specific room capacity separate.",
         "checkedOn": "2026-12-11"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.theprospectbuilding.com/venue-hire",
+        "status": "room-or-programme-source-check",
+        "checkedOn": "2026-12-21",
+        "additionalSources": [],
+        "finding": "Crane lists a separate 11 × 7 m stage and 450 capacity when staged as Room 2; its standalone 1,350 standing figure must not be used for that configuration."
       }
     },
     {
@@ -59927,6 +60007,12 @@
           "kind": "evidence",
           "url": "https://www.trinitybristol.org.uk/booking/spaces/main-hall",
           "initialAccess": "historical-source"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.trinitybristol.org.uk/booking/gigs/gig-hire-faqs",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-21"
         }
       ],
       "ticketSearch": "Trinity Arts Centre Bristol UK",
@@ -59992,9 +60078,38 @@
         "status": "operator-confirmed-standing",
         "url": "https://www.trinitybristol.org.uk/booking/spaces",
         "note": "Main Hall 600 standing/200 seated; Fyfe Hall 300 standing, with seated capacity dependent on layout. Production pack is separate from artist booking.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-21",
+        "additionalSources": [
+          "https://www.trinitybristol.org.uk/booking/gigs/gig-hire-faqs"
+        ],
+        "finding": "For a specific support slot, Trinity asks for the gig and music link and can forward the pitch to the promoter. General 650 figure in the FAQ does not override the named Main Hall’s 600 standing."
       },
-      "capacityStatus": "operator-confirmed-standing"
+      "capacityStatus": "operator-confirmed-standing",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "checkedOn": "2026-12-21",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "conditional-band-enquiry",
+          "url": "https://www.trinitybristol.org.uk/booking/gigs/gig-hire-faqs",
+          "conditions": "Name the event and send a music link; Trinity can forward the pitch to the relevant promoter. Hire is separate."
+        },
+        "statedPolicy": {
+          "checkedOn": "2026-12-21",
+          "sources": [
+            {
+              "url": "https://www.trinitybristol.org.uk/booking/gigs/gig-hire-faqs",
+              "checkedOn": "2026-12-21"
+            }
+          ]
+        },
+        "bookingModelBasis": "Trinity says promoters organise most gigs; it programmes some events itself."
+      }
     },
     {
       "id": "bristol-zed-alley",
