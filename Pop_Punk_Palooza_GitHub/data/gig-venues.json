@@ -1,5 +1,5 @@
 {
-  "version": 88,
+  "version": 89,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -21136,6 +21136,12 @@
           "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/live-music-events/",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/location/1012",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Frog & Fiddle Cheltenham UK",
@@ -21200,7 +21206,11 @@
         "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/",
         "status": "operator-programme",
         "note": "Operator identifies live music venue and dedicated Barn. Existing approximate 200 stays provisional; no open artist intake verified from this page.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://wegottickets.com/location/1012"
+        ],
+        "finding": "Primary ticket index lists four Independent Venue Week nights and a later PROJECTOR UK tour date with TOAST and Chasing Dolls. Programming, not a blanket pitch route."
       }
     },
     {
@@ -21287,6 +21297,12 @@
           "url": "https://www.gloucesterguildhall.co.uk/hire-us/",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gloucesterguildhall.co.uk/hire-us/the-ballroom/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Gloucester Guildhall Gloucester UK",
@@ -21320,7 +21336,11 @@
         "url": "https://uat-gloucestercity.pplprojects.co.uk/media/cxjdccdi/fees-and-charges-2024-25.pdf#page=45",
         "status": "confirmed-standing",
         "note": "Council lists 400 standing separately from 440 mixed standing and seated; the operator still describes a 400-capacity main hall. Ballroom hire page confirms full PA, stage lighting and stage-adjacent dressing rooms. Hire is not an artist application.",
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.gloucesterguildhall.co.uk/hire-us/the-ballroom/"
+        ],
+        "finding": "Operator confirms live-music main stage and lighting options in its largest room. Alternate mapped Guildhall ID appears to be the same building; no merge without URL/pin audit."
       },
       "capacity": 400,
       "capacitySource": "https://uat-gloucestercity.pplprojects.co.uk/media/cxjdccdi/fees-and-charges-2024-25.pdf#page=45",
@@ -21461,7 +21481,11 @@
         "url": "https://www.sva.org.uk/faq",
         "status": "operator-collaboration",
         "note": "SVA rarely considers private hire and primarily runs or collaborates on public art and music. Not an open artist route.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.sva.org.uk/visit"
+        ],
+        "finding": "Operator distinguishes the Goods Shed by the station from its John Street venue and confirms live music at Jazz Stroud and Site Festival. No standing capacity established."
       }
     },
     {
@@ -31158,6 +31182,12 @@
           "url": "https://www.worcestermusicfestival.co.uk/venues/the-marrs-bar/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/themarrsbar",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Marrs Bar Worcester UK",
@@ -31184,7 +31214,11 @@
         "url": "https://www.worcestermusicfestival.co.uk/venues/the-marrs-bar/",
         "status": "promoter-original-band-evidence",
         "note": "Festival booker provides venue-specific emerging originals evidence. No continuous open intake or official standing figure found here.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://wegottickets.com/themarrsbar"
+        ],
+        "finding": "Venue's ticket seller page advertises in-house sound, lighting, engineers and a 5 kW system; no current channel list, placement or stage measurement found."
       }
     },
     {
@@ -31211,7 +31245,9 @@
         "url": "https://www.worcestermusicfestival.co.uk/venues/the-firefly/",
         "status": "promoter-original-band-evidence",
         "note": "Festival programme documents its own acts at this address. Not evidence of a general artist intake or current recurring gig policy.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [],
+        "finding": "September 2026 organiser schedule names Decay 87, Buzzsaw Radio and Twisted In A Layby at 54 Lowesmoor; stairs with no lift noted. Festival evidence only."
       }
     },
     {
@@ -31294,6 +31330,12 @@
           "url": "https://www.thejam-factory.com/faqs",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thejam-factory.com/event-details/alternative-nye-in-the-jam-factory-live-bands-dj-sets",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Jam Factory Hereford UK",
@@ -31320,10 +31362,11 @@
         "url": "https://www.thejam-factory.com/faqs",
         "status": "operator-or-venue-booking-route",
         "note": "Operator explicitly invites bands to email its event inbox, distinct from the general contact. Cutting Teeth is observed emerging-artist programming, not blanket pop-punk preference. Standing and stage unverified. The venue’s alternative New Year’s Eve programme separates live bands from DJ billing.",
-        "checkedOn": "2026-12-21",
+        "checkedOn": "2026-12-22",
         "additionalSources": [
           "https://www.thejam-factory.com/event-details/alternative-nye-in-the-jam-factory-live-bands-dj-sets"
-        ]
+        ],
+        "finding": "Venue lists Yūngold, Sidecar and VSX on 31 December 2026; mixed originals, covers and DJs, marked sold out. Establishes this bill only, not genre exclusivity."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -61848,6 +61891,12 @@
           "url": "https://cheltenhamtownhall.org.uk/home/booking/",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cheltenhamfestivals.org/venues/cheltenham-town-hall-standing",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Cheltenham Town Hall Cheltenham UK",
@@ -61870,7 +61919,11 @@
         "url": "https://cheltenhamtownhall.org.uk/faqs/",
         "status": "operator-venue-hire",
         "note": "Operator provides commercial hire enquiry and ground-floor access details; no exact standing number derived here.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.cheltenhamfestivals.org/venues/cheltenham-town-hall-standing"
+        ],
+        "finding": "Festival organiser distinguishes standing from reserved seating; 900 refers to seating, not the standing ticket limit."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -61950,7 +62003,11 @@
         "url": "https://www.smokeyjoescheltenham.co.uk/jazz",
         "status": "operator-programme",
         "note": "Operator documents jazz, comedy and private hire. No stronger standing limit or open pop-punk intake established.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.smokeyjoescheltenham.co.uk/"
+        ],
+        "finding": "Operator sends visitors to its Facebook page for events and lists the Bennington Street address. Event contact does not establish general band intake."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -69112,7 +69169,9 @@
         "url": "https://www.caferene.co.uk/",
         "status": "operator-programme",
         "note": "Venue advertises live music; no room-specific standing figure or dedicated artist submission found on the operator page.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [],
+        "finding": "Operator directs fans to Facebook for weekly live music and DJ listings. Annual blues festival is documented; no ongoing pop-punk booking policy established."
       }
     },
     {
@@ -94626,6 +94685,12 @@
           "url": "https://www.theprincealbertstroud.co.uk/tech-sheet",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theprincealbertstroud.co.uk/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Prince Albert Inn Stroud UK",
@@ -94678,36 +94743,33 @@
         "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
         "status": "artist-policy-and-room-tech",
         "note": "Venue says no new 2027 bookings until New Year. Local preference is for Saturday only; ticketed Sunday/Monday originals selective, rock generally unlikely. Separate published SQ5/AR2412 with a mono d&b rig from rider and stage requirements.",
-        "checkedOn": "2026-12-19",
+        "checkedOn": "2026-12-22",
         "additionalSources": [
           "https://www.theprincealbertstroud.co.uk/tech-sheet",
-          "https://www.theprincealbertstroud.co.uk/whats-on"
-        ]
+          "https://www.theprincealbertstroud.co.uk/whats-on",
+          "https://www.theprincealbertstroud.co.uk/"
+        ],
+        "finding": "Originals-first application route, with local bands preferred on free Saturday bills. Rock/metal and recently booked Stroud-area acts generally unlikely; no phone chasing. Homepage says 2027 pitches resume in the new year. House tech sheet specifies an Allen & Heath SQ5 and AR2412 feeding a mono d&b system; stereo playback/effects sum to mono."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "local",
         "preferredActType": "originals",
         "preferredGenresOrTypes": [
-          "Usually not rock, metal or blues; check programmed nights"
+          "unknown"
         ],
-        "bookingModel": "mixed",
+        "bookingModel": "in-house",
         "unsolicitedApplications": "conditional",
-        "submissionRoute": {
-          "kind": "artist-enquiry",
-          "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
-          "conditions": "Originals only; Saturday preference local, programme fit applies. Send links/live clips via venue form or email. Operator says no new 2027 bookings until the New Year (checked 19 Dec 2026)."
-        },
+        "submissionRoute": "https://www.theprincealbertstroud.co.uk/apply-to-play",
         "statedPolicy": {
           "sources": [
-            {
-              "url": "https://www.theprincealbertstroud.co.uk/apply-to-play",
-              "checkedOn": "2026-12-14"
-            }
+            "https://www.theprincealbertstroud.co.uk/apply-to-play",
+            "https://www.theprincealbertstroud.co.uk/"
           ],
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-22"
         },
-        "checkedOn": "2026-12-19",
-        "bookingModelBasis": "Local preference is for free Saturdays only, not general Sunday/Monday ticketed bookings."
+        "checkedOn": "2026-12-22",
+        "bookingModelBasis": "Local preference is for free Saturdays only, not general Sunday/Monday ticketed bookings.",
+        "artistOriginBasis": "Local preference applies to free Saturday bills; other days not stated."
       }
     },
     {
@@ -95542,6 +95604,12 @@
           "url": "https://www.rosestheatre.org/venue-hire/technical-information",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rosestheatre.org/events/lindisfarne",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Roses Theatre Tewkesbury UK",
@@ -95568,7 +95636,11 @@
         "url": "https://www.rosestheatre.org/venue-hire/technical-information",
         "status": "operator-seated-and-dock",
         "note": "Operator confirms 367 seats, a 90 m² raised stage and direct backstage access via a double-height scene dock. Six wheelchair spaces or a standing capacity were not inferred.",
-        "checkedOn": "2026-12-19"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.rosestheatre.org/events/lindisfarne"
+        ],
+        "finding": "Theatre lists Lindisfarne in the Main Auditorium 24 April 2027. Touring folk-rock evidence, not a pop-punk or standing policy."
       },
       "capacityReview": {
         "url": "https://www.rosestheatre.org/venue-hire",
@@ -96829,6 +96901,12 @@
           "url": "https://camra.org.uk/pubs/oil-basin-brewhouse-worcester-111471",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.worcestermusicfestival.co.uk/line-up/sunday/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Oil Basin Brewhouse Worcester UK",
@@ -96851,7 +96929,11 @@
         "url": "https://www.worcestermusicfestival.co.uk/venues/oil-basin-brewhouse/",
         "status": "room-or-programme-source-check",
         "note": "Festival promoter confirms original punk and separates downstairs accessible stage from stairs-only upstairs stage. Doesn't establish first-pitch route, routine guest allocation or general acceptances. CAMRA reports regular live music.",
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.worcestermusicfestival.co.uk/line-up/sunday/"
+        ],
+        "finding": "Organiser lists Counterpoint at Oil Basin for 2026 festival, explicitly original alternative rock/punk. Access differs by floor: downstairs stage accessible, upstairs not, per venue listing."
       }
     },
     {
@@ -101641,6 +101723,12 @@
           "url": "https://redditchrevival.co.uk/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.redditchrevival.co.uk/venue/the-hart-redditch",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Hart Redditch UK",
@@ -101658,7 +101746,14 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.redditchrevival.co.uk/venue/the-hart-redditch",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [],
+        "finding": "Promoter describes a dedicated stage, sound and around 40 guests at Headless Cross; layout is unspecified, so do not add 40 as standing.",
+        "checkedOn": "2026-12-22"
+      }
     },
     {
       "id": "llandrindod-wells-pavilion-mid-wales",
@@ -112421,6 +112516,12 @@
           "url": "https://drummondsworcester.co.uk/events/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.worcestermusicfestival.co.uk/venues/drummonds/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Drummonds Worcester UK",
@@ -112439,7 +112540,11 @@
         "url": "https://drummondsworcester.co.uk/events/",
         "status": "operator-programme",
         "note": "Operator event calendar establishes venue programme, not unsolicited original-band intake or standing capacity.",
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.worcestermusicfestival.co.uk/venues/drummonds/"
+        ],
+        "finding": "Festival room page at 28 New Street lists indie trio 3:33am and originals band Collider Skies. Promoter evidence does not establish general unsolicited booking."
       }
     },
     {
@@ -115409,7 +115514,7 @@
       }
     }
   ],
-  "updatedOn": "2026-12-21",
+  "updatedOn": "2026-12-22",
   "coverage": [
     {
       "nation": "England",
