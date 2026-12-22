@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -31757,6 +31757,12 @@
           "url": "https://www.thesugarmill.co.uk/sugarmill-sessions-launch-thursday-february-4th-2027/",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thesugarmill.co.uk/about-the-sugarmill/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Sugarmill Stoke-on-Trent UK",
@@ -31874,7 +31880,14 @@
             ]
           }
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.thesugarmill.co.uk/about-the-sugarmill/",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Operator says it promotes local bands and brings established acts back to the city. Sugarmill Sessions launch on 4 February confirms a new programme, not unscreened artist intake.",
+        "checkedOn": "2026-12-22"
+      }
     },
     {
       "id": "stoke-on-trent-the-underground",
@@ -31917,6 +31930,12 @@
           "kind": "evidence",
           "url": "https://purchase.seetickets.com/venue/the-underground/1350",
           "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.undergroundstoke.co.uk/new-events/gbh",
+          "checkedOn": "2026-12-22",
           "initialAccess": "reviewed"
         }
       ],
@@ -31988,6 +32007,13 @@
         "additionalSources": [
           "https://purchase.seetickets.com/venue/the-underground/1350"
         ]
+      },
+      "nationalBandResearch": {
+        "url": "https://www.undergroundstoke.co.uk/new-events/gbh",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Venue confirms GBH on 19 March 2027, current original punk evidence at Stoke's Underground, not an open support slot.",
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -32031,6 +32057,12 @@
           "kind": "evidence",
           "url": "https://rifffactory.co.uk/gig/infrasonics-sot",
           "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://rifffactory.co.uk/gig/a-tota-so-and-blank-atlas",
+          "checkedOn": "2026-12-22",
           "initialAccess": "reviewed"
         }
       ],
@@ -32078,6 +32110,13 @@
         "additionalSources": [
           "https://rifffactory.co.uk/gig/infrasonics-sot"
         ]
+      },
+      "nationalBandResearch": {
+        "url": "https://rifffactory.co.uk/gig/a-tota-so-and-blank-atlas",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Venue lists A-TOTA-SO and Blank Atlas on 6 March 2027 with primary seller. Original alternative live bill; no house capacity or pitch policy inferred.",
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -32193,6 +32232,12 @@
           "url": "https://www.skiddle.com/whats-on/Walsall/The-Station-Cannock/REAL-Goths-UK-presents-Insurgency-2027/42509492/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ticket247.co.uk/Page/The-Station-Cannock",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Station Cannock UK",
@@ -32214,6 +32259,40 @@
         "url": "https://www.skiddle.com/whats-on/Walsall/The-Station-Cannock/REAL-Goths-UK-presents-Insurgency-2027/42509492/",
         "note": "Promoter-submitted original goth/alternative band bill; not a new gig card.",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "url": "https://ticket247.co.uk/Page/The-Station-Cannock",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Dedicated ticket seller lists alternative genres including ska and punk-adjacent rock and describes original and tribute bookings. Floor area is not capacity; likely duplicate Station Cannock listing retained pending link audit.",
+        "checkedOn": "2026-12-22"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "both",
+        "preferredGenresOrTypes": [
+          "rock",
+          "metal",
+          "indie",
+          "grunge",
+          "ska",
+          "soul",
+          "blues",
+          "funk"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": null,
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://ticket247.co.uk/Page/The-Station-Cannock",
+              "checkedOn": "2026-12-22"
+            }
+          ],
+          "checkedOn": "2026-12-22"
+        },
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -42160,6 +42239,12 @@
           "url": "https://www.theliverooms.com/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theliverooms.com/event/the-bluetones/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Live Rooms Chester UK",
@@ -42211,7 +42296,11 @@
         "url": "https://www.theliverooms.com/hire-our-venue/",
         "status": "operator-or-venue-booking-route",
         "note": "Operator identifies an approximately 300 main room and separate 100-standing front room, both with production facilities. The 150 balcony is a separate configuration area; do not add it to the stated main-room figure or assume saleable tickets.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.theliverooms.com/event/the-bluetones/"
+        ],
+        "finding": "Venue lists The Bluetones in L1 on 1 May 2027, a current dated original indie touring bill. L1 layout cannot be inferred from this listing."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -42280,6 +42369,12 @@
           "url": "https://alexanderslive.seetickets.com/venue/alexander-s-live/8786",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alexanderslive.seetickets.com/search/all/1",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Alexander's Live Chester UK",
@@ -42314,7 +42409,11 @@
         "url": "https://www.alexanderslive.com/contact/",
         "status": "public-venue-or-promoter-check",
         "note": "Operator separates band enquiries from table reservations and accessibility. 150+ relates to functions across indoor and outdoor spaces, not confirmed main-room standing.",
-        "checkedOn": "2026-12-19"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://alexanderslive.seetickets.com/search/all/1"
+        ],
+        "finding": "Venue’s direct seller lists John Otway & The Big Band for 14 January alongside numerous tributes and comedy shows. Original live programming, not an artist intake route."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -42347,13 +42446,27 @@
       "area": "Warrington",
       "type": "unclassified",
       "guide": "national",
-      "sources": [],
+      "sources": [
+        {
+          "kind": "evidence",
+          "url": "https://www.nightclubs1.com/GB/Warrington/853358404760448/The-Auction-Rooms",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
+        }
+      ],
       "ticketSearch": "The Auction Rooms Warrington UK",
       "verificationStatus": "research-lead",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Auction%20Rooms%20Warrington%20UK%20live%20music%20upcoming%20events",
       "county": "Cheshire",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "url": "https://www.nightclubs1.com/GB/Warrington/853358404760448/The-Auction-Rooms",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Old third-party mirror labels the 16 Legh Street cocktail bar permanently closed; no current first-party status or original-band programme found. Flag uncertain, not confirmed for archival.",
+        "checkedOn": "2026-12-22"
+      }
     },
     {
       "id": "macclesfield-mash-guru",
@@ -74020,6 +74133,12 @@
           "url": "https://foxloweartscentre.org.uk/home/contact/",
           "checkedOn": "2026-12-19",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://foxloweartscentre.org.uk/whats-on-2/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Foxlowe Arts Centre Leek UK",
@@ -74067,6 +74186,13 @@
         "additionalSources": [
           "https://foxloweartscentre.org.uk/home/contact/"
         ]
+      },
+      "nationalBandResearch": {
+        "url": "https://foxloweartscentre.org.uk/whats-on-2/",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Venue states it hosts local, national and international acts; Cam Cole is listed 20 February. General room hire does not establish open support booking.",
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -84818,6 +84944,12 @@
           "url": "https://keelesu.com/shopsandservices/venues/ballroom/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://keelesu.com/pageassets/yoursu/advertise/Commercial-Booklet_Feb-2025-Edit-1.pdf#page=4",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Keele Students Union Newcastle-under-Lyme UK",
@@ -84849,6 +84981,13 @@
         "additionalSources": [
           "https://keelesu.com/pageassets/yoursu/aboutus/governance/Venue-Policies.pdf#page=31"
         ]
+      },
+      "nationalBandResearch": {
+        "url": "https://keelesu.com/pageassets/yoursu/advertise/Commercial-Booklet_Feb-2025-Edit-1.pdf#page=4",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Union commercial guide gives 1,100 for the Ballroom and 320 for the separate Squirrel bar, each unspecified layout in that guide; do not use these as standing concert counts by themselves.",
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -94218,6 +94357,13 @@
         "rooms": "Live Room with stage, PA and lighting; smaller Speak Easy for intimate gigs",
         "source": "https://www.artisantap.com/venue",
         "checkedOn": "2026-12-19"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.artisantap.com/venue",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Operator distinguishes two live rooms and a cocktail bar. Existing 100 figure is not applied to both rooms; confirm the room and public standing room layout with the event.",
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -94259,6 +94405,12 @@
           "kind": "evidence",
           "url": "https://www.atgtickets.com/venues/victoria-hall/seating/",
           "checkedOn": "2026-12-19",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.atgtickets.com/shows/suzi-quatro/victoria-hall/",
+          "checkedOn": "2026-12-22",
           "initialAccess": "reviewed"
         }
       ],
@@ -94304,6 +94456,13 @@
         "additionalSources": [
           "https://www.atgtickets.com/venues/victoria-hall/seating/"
         ]
+      },
+      "nationalBandResearch": {
+        "url": "https://www.atgtickets.com/shows/suzi-quatro/victoria-hall/",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "ATG confirms Suzi Quatro at Victoria Hall Stoke on 28 October 2027, not a duplicate town or building. Established touring rock, not a standing-layout or support-policy source.",
+        "checkedOn": "2026-12-22"
       }
     },
     {
@@ -95993,6 +96152,12 @@
           "url": "https://gswarrington.com/event/warrington-music-festival-2026/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gswarrington.com/the-old-market-square-gets-its-own-identity/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Old Market Square, Warrington Warrington UK",
@@ -96029,7 +96194,11 @@
         "url": "https://gswarrington.com/event/warrington-music-festival-2026/",
         "status": "room-or-programme-source-check",
         "note": "Host identifies Old Market Square as the Warrington Music Festival site. Treat as an event-specific outdoor stage, not a year-round music room or fixed standing allocation.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://gswarrington.com/the-old-market-square-gets-its-own-identity/"
+        ],
+        "finding": "Operator defines a distinct event space at Golden Square and documents programmed concerts and community festivals. No 2027 artist intake or standing number verified."
       }
     },
     {
@@ -102450,6 +102619,12 @@
           "url": "https://www.countrymusic.co.uk/locations/hermon-arts-oswestry/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hermonarts.co.uk/events/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Hermon Arts Oswestry UK",
@@ -102463,7 +102638,7 @@
         "url": "https://hermonarts.co.uk/hire/",
         "status": "room-or-programme-source-check",
         "note": "The operator provides a direct venue-hire route. This is separate from getting on an existing bill, and a standing configuration or house equipment should be checked with the operator.",
-        "checkedOn": "2026-12-21",
+        "checkedOn": "2026-12-22",
         "priorEvidence": {
           "status": "operator-or-venue-booking-route",
           "url": "https://hermonarts.co.uk/",
@@ -102472,7 +102647,11 @@
           "additionalSources": [
             "https://www.countrymusic.co.uk/locations/hermon-arts-oswestry/"
           ]
-        }
+        },
+        "additionalSources": [
+          "https://hermonarts.co.uk/events/"
+        ],
+        "finding": "Current 27 February 2027 Joel Paterson show confirms an active Chapel Street jazz programme. No new full-band standing measurement or unscreened pitch process."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -108855,6 +109034,12 @@
           "url": "https://www.skiddle.com/news/all/Independent-Venue-Week-Spotlight-The-Salty-Dog-Northwich/57153/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Crewe/The-Salty-Dog/Pete-Bentham--the-Dinner-LadiesZen-Baseballbat---The-Salty-Dog/43257991/",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Salty Dog Northwich UK",
@@ -108895,7 +109080,11 @@
         "url": "https://salty-dog.co.uk/the-salty-dog",
         "status": "room-or-programme-source-check",
         "note": "Operator, local visitor listing and independent venue-week coverage identify the grassroots pub and originals programming. No comparable operator standing figure or standing open application published on the checked page.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Crewe/The-Salty-Dog/Pete-Bentham--the-Dinner-LadiesZen-Baseballbat---The-Salty-Dog/43257991/"
+        ],
+        "finding": "Primary seller lists Pete Bentham & the Dinner Ladies and Zen Baseballbat on 13 March 2027 in Northwich. Evidence of DIY art-punk/ska-adjacent bill, not general booking policy."
       }
     },
     {
@@ -112081,6 +112270,12 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.glartent.com/GB/Nantwich/103208668230159/The-Granary-Arts-Caf%C3%A9",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Granary Arts Cafe Nantwich UK",
@@ -112094,7 +112289,14 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "url": "https://www.glartent.com/GB/Nantwich/103208668230159/The-Granary-Arts-Caf%C3%A9",
+        "status": "room-or-programme-source-check",
+        "additionalSources": [],
+        "finding": "Secondary mirror reproduces a 19 July 2026 operator post announcing non-renewal of lease and the social page becoming an archive. Seek direct or independent corroboration before archival; do not treat older shows as current.",
+        "checkedOn": "2026-12-22"
+      }
     },
     {
       "id": "corsham-pound-arts-centre",
@@ -113384,6 +113586,12 @@
           "url": "https://www.halton.gov.uk/business-employer-support-funding/social-value-marketplace/browse-community-requests/studio",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://councillors.halton.gov.uk/documents/g9022/Public%20reports%20pack%2003rd-Sep-2024%2018.30%20Corporate%20and%20Inclusion%20Policy%20and%20Performance%20Board.pdf?T=10#page=60",
+          "checkedOn": "2026-12-22",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "The Studio Widnes Widnes UK",
@@ -113403,7 +113611,11 @@
         "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
         "status": "operator-or-venue-booking-route",
         "note": "Venue’s Fair Play profile explicitly requests responses to call-outs and welcomes general enquiries with audio or video. Separate specialist directory estimates 300 standing; the MU headline count does not specify that layout.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-22",
+        "additionalSources": [
+          "https://councillors.halton.gov.uk/documents/g9022/Public%20reports%20pack%2003rd-Sep-2024%2018.30%20Corporate%20and%20Inclusion%20Policy%20and%20Performance%20Board.pdf?T=10#page=60"
+        ],
+        "finding": "Council pack describes a modular stage and 375 unspecified event capacity. This does not supersede the provisional 300 standing estimate. Venue-supplied Fair Play listing notes steps to stage and a floor-level performance option on request."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
