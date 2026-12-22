@@ -238,10 +238,10 @@ def booking_facts(venue):
     ]
     details = ''.join(f'<div><dt>{esc(label)}</dt><dd class="{"unknown" if val.lower()=="unknown" else ""}">{esc(val)}</dd></div>' for label, val in rows)
     route = suitability.get('submissionRoute') or {}
-    conditions = route.get('conditions')
+    conditions = route if isinstance(route, str) else route.get('conditions')
     guidance = f'<p>{esc(conditions)}</p>' if conditions else ''
     policy = suitability.get('statedPolicy', {})
-    direct = any(source.get('sourceType') == 'venue-email-reply' for source in policy.get('sources', []))
+    direct = any(isinstance(source, dict) and source.get('sourceType') == 'venue-email-reply' for source in policy.get('sources', []))
     observed = suitability.get('observedProgramming')
     evidence_note = '<p class="meta">Direct enquiries confirmed by the venue</p>' if direct else ''
     return f'<h3>Booking suitability</h3>{evidence_note}<dl class="booking-facts">{details}</dl>{guidance}'
