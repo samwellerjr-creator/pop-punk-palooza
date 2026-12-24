@@ -133,8 +133,8 @@ def save(path, title, description, content, script, lead=False):
     target = DIST / path.strip('/') / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     back = ('/gigs/#national-venues', '← UK gig guide') if path == '/venues/' else ('/venues/', '← Venue profiles')
-    directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=2">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
-    directory_version = '?v=road-4' if script == 'directory' else ''
+    directory_assets = '<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">\n<link rel="stylesheet" href="/venues/directory-tools.css?v=3">\n<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>' if script == 'directory' else ''
+    directory_version = '?v=ux-1' if script == 'directory' else ''
     script_tag = f'<script defer src="/venues/{script}.js{directory_version}"></script>' if script else ''
     target.write_text(f'''<!doctype html>
 <html lang="en-GB">
@@ -342,7 +342,7 @@ def build_index():
     rows = []
     pins = []
     genres = sorted({g for info in profiles.values() for g in info['genres']})
-    for key, info in sorted(profiles.items(), key=lambda item: (item[1]['city'], venues[item[0]]['name'])):
+    for key, info in sorted(profiles.items(), key=lambda item: (re.sub(r'^the\s+', '', venues[item[0]]['name'], flags=re.I).casefold(), item[1]['city'].casefold(), item[0])):
         originals, promoters = build_page(key, info)
         if info.get('closed'):
             continue
@@ -394,24 +394,27 @@ def build_index():
     def select(name, label, values):
         options = ''.join(f'<option>{esc(value)}</option>' for value in values)
         return f'<label>{label}<select name="{name}"><option value="">All</option>{options}</select></label>'
-    content = f'''<span class="tag">United Kingdom</span><h1>Venue profiles</h1>
-<p class="intro">Find a room for your next show. Check who’s played there, who puts gigs on and how to get in touch.</p>
-<p>We’re still checking the listings. Genre tags are a starting point. Choose “Originals” to find venues with evidence of original music.</p>
-<section class="directory-map" aria-labelledby="directory-map-title">
-  <h2 id="directory-map-title">Venue map</h2>
-  <div id="directory-venue-map" role="region" aria-label="Map of venue locations"></div>
-  <p id="directory-map-status" role="status">Loading venue pins…</p>
-  <details class="directory-pin-key"><summary>Pin key and capacity notes</summary><p><span style="--pin:#a3e635">Up to 100</span> <span style="--pin:#ff4fa3">101–200</span> <span style="--pin:#38bdf8">201–300</span> <span style="--pin:#facc15">301–500</span> <span style="--pin:#bb8af3">501+</span> <span style="--pin:#a1a1aa">Unknown</span></p><p>Some pin locations and capacity figures are estimates. Venues without coordinates still appear in the list.</p></details>
-</section>
+    content = f'''<span class="tag">United Kingdom · For bands</span><h1 class="directory-title">Venue finder</h1>
+<p class="intro directory-intro">Find the right room for your next gig. Search independent venues, check who books them and plan the journey.</p>
+<div class="directory-search-panel" aria-labelledby="venue-results-heading">
+  <h2 id="venue-results-heading">Find a venue</h2>
+  <form class="filters" hidden>
+<label>Venue, town or promoter<input type="search" name="search" placeholder="Try The Joiners, Bristol or a promoter"></label>
+{select('nation','Nation',['England','Scotland','Wales','Northern Ireland'])}
+<label>Genre<select name="genre"><option value="">All genres</option><option value="pop-punk">Pop punk</option><option value="punk">Punk & skate punk</option><option value="emo">Emo & post-hardcore</option><option value="hardcore">Hardcore & metalcore</option><option value="ska">Ska & ska punk</option><option value="alternative">Alternative & indie</option><option value="rock-metal">Rock & metal</option></select></label>
+{select('size','Room capacity',['Up to 100','101–200','201–500','501+','Unknown'])}
+{select('policy','Venue features',['South Coast','Originals','Named promoter','Tributes','House PA','Research leads'])}
+<div class="directory-filter-actions"><button type="button" id="quick-originals" aria-pressed="false">Original bands</button><button type="button" id="quick-pop-punk" aria-pressed="false">Pop punk</button><button type="reset">Clear filters</button></div>
+</form>
 <section class="directory-distance" aria-labelledby="directory-distance-title">
   <h2 id="directory-distance-title">Find venues near you</h2>
   <form id="venue-distance-form" class="directory-inline" hidden>
     <label for="venue-postcode">UK postcode<input id="venue-postcode" type="text" maxlength="10" autocomplete="off" spellcheck="false" autocapitalize="characters" placeholder="e.g. SO14 7LP" aria-describedby="venue-postcode-help"></label>
-    <button class="directory-primary" type="submit">Find nearest venues</button>
+    <button class="directory-primary" type="submit">Find nearest</button>
     <button id="clear-venue-distance" type="button" hidden>Clear postcode</button>
   </form>
-  <p id="venue-postcode-help">The first 20 driving routes are calculated for your filters, starting with nearby venues. Results with a route are sorted by one-way road miles. Use Calculate more to add routes. Return-trip costs use 40p per road mile, excluding parking, tolls and ferry fares.</p>
-  <p>On submit, <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> looks up the postcode. Your browser sends the resulting coordinates to the <a href="https://routing.openstreetmap.de/about.html" target="_blank" rel="noopener noreferrer">FOSSGIS driving service (OSRM)</a>, which logs route requests. PPP doesn’t save your postcode. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap">Fix the map</a>.</p>
+  <p id="venue-postcode-help">Optional: enter a postcode to see nearby venues and estimated travel costs. We calculate road routes for up to 20 matches at a time; other mapped venues show an explicitly labelled straight-line estimate.</p>
+  <details class="directory-privacy"><summary>How distance and travel costs work</summary><p>On submit, <a href="https://postcodes.io/" target="_blank" rel="noopener noreferrer">Postcodes.io</a> looks up the postcode. Your browser sends the resulting coordinates to the <a href="https://routing.openstreetmap.de/about.html" target="_blank" rel="noopener noreferrer">FOSSGIS driving service (OSRM)</a>, which logs route requests. PPP doesn’t save your postcode. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap">Fix the map</a>.</p><p>Return-trip costs use 40p per road mile, excluding parking, tolls and ferry fares. Road routes are calculated in batches; straight-line estimates are not road mileage.</p></details>
   <p id="venue-distance-status" role="status"></p>
   <p id="venue-sorted-jump" hidden><a href="#venue-results-title">See nearest venues ↓</a></p>
   <details id="venue-fuel" class="directory-fuel">
@@ -422,24 +425,35 @@ def build_index():
       <p id="venue-fuel-result" aria-live="polite">Enter road miles to see one-way and return costs.</p>
     </div>
   </details>
-  <p><a href="#venue-results-heading">Jump to venue results ↓</a></p>
 </section>
-<h2 id="venue-results-heading">Search venues</h2>
-<form class="filters" hidden>
-<label>Search by venue, town or promoter<input type="search" name="search" placeholder="Try Bristol or Allotment Live"></label>
-{select('nation','Nation',['England','Scotland','Wales','Northern Ireland'])}
-<label>Genre<select name="genre"><option value="">All genres</option><option value="pop-punk">Pop punk</option><option value="punk">Punk & skate punk</option><option value="emo">Emo & post-hardcore</option><option value="hardcore">Hardcore & metalcore</option><option value="ska">Ska & ska punk</option><option value="alternative">Alternative & indie</option><option value="rock-metal">Rock & metal</option></select></label>
-{select('size','Room capacity',['Up to 100','101–200','201–500','501+','Unknown'])}
-{select('policy','Show me',['South Coast','Originals','Named promoter','Tributes','House PA','Research leads'])}
-<div class="row"><output id="count" aria-live="polite"></output><button type="reset">Clear filters</button></div>
-</form>
-<h2 id="venue-results-title" tabindex="-1">Venue results</h2>
-<div class="directory-route-controls">
-  <p id="venue-route-count" aria-live="polite"></p>
-  <button id="venue-more-routes" type="button" hidden>Calculate more driving routes</button>
 </div>
-<div id="venue-results">
+<div class="directory-workspace">
+  <div class="directory-results-panel">
+    <div class="directory-results-header">
+      <h2 id="venue-results-title" tabindex="-1">Venue results</h2>
+      <div class="directory-results-tools" hidden>
+        <output id="count" aria-live="polite"></output>
+        <label>Sort by<select id="venue-sort"><option value="name">Venue name A–Z</option><option value="town">Town A–Z</option><option value="small">Capacity: small rooms first</option><option value="large">Capacity: large rooms first</option><option value="near" disabled>Nearest to me (enter postcode)</option></select></label>
+        <a class="directory-jump-map" href="#directory-map-title">View map ↓</a>
+      </div>
+    </div>
+    <p class="directory-explain">Genre and capacity tags are a starting point. Filter for original bands and check the venue profile for confirmed information.</p>
+    <div class="directory-route-controls">
+      <p id="venue-route-count" aria-live="polite"></p>
+      <button id="venue-more-routes" type="button" hidden>Calculate more driving routes</button>
+    </div>
+    <p id="venue-page-summary" class="directory-page-summary" aria-live="polite" hidden></p>
+    <div id="venue-results">
 {chr(10).join(rows)}
+</div>
+    <div class="directory-pagination" hidden aria-label="Result pages"><button type="button" id="venue-prev">← Previous</button><span id="venue-page-number"></span><button type="button" id="venue-next">Next →</button></div>
+  </div>
+  <aside class="directory-map-panel"><section class="directory-map" aria-labelledby="directory-map-title">
+  <div class="directory-panel-heading"><h2 id="directory-map-title">Venue map</h2><button id="venue-fit-map" type="button" hidden>Fit results</button></div>
+  <div id="directory-venue-map" role="region" aria-label="Map of venue locations"></div>
+  <p id="directory-map-status" role="status">Loading venue pins…</p>
+  <details class="directory-pin-key"><summary>Pin key and capacity notes</summary><p><span style="--pin:#a3e635">Up to 100</span> <span style="--pin:#ff4fa3">101–200</span> <span style="--pin:#38bdf8">201–500</span> <span style="--pin:#bb8af3">501+</span> <span style="--pin:#a1a1aa">Unknown</span></p><p>Pin colours show reported capacity bands, not guaranteed standing limits. Dashed pins indicate an unconfirmed or layout-dependent figure. A numbered pin groups nearby venues: select it to see the individual venues. Missing locations remain in the list.</p></details>
+<p class="directory-map-back"><a href="#venue-results-title">Back to results ↑</a></p></section></aside>
 </div>
 <footer>{link('/gigs/#national-venues','Browse all UK venues')}{link('/gigs/south-coast/','Find South Coast gigs')}</footer>'''
     save('/venues/', 'UK venue profiles', 'Search UK venues by music, capacity and promoter. Find booking contacts and upcoming gigs.', content, 'directory')
