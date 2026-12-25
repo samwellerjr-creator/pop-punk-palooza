@@ -51550,6 +51550,18 @@
           "url": "https://hootanannyinverness.co.uk/events/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hootanannyinverness.co.uk/events/joe-mccann-trio/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hootanannyinverness.co.uk/about-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hootananny Inverness UK",
@@ -51572,10 +51584,10 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "status": "room-or-programme-source-check",
         "primarySource": "https://hootanannyinverness.co.uk/live-music/",
-        "finding": "Daily live music includes Scottish traditional and ceilidh sets; keep listed as live music but latest operator programme does not establish a pop-punk booking route or numeric standing layout.",
+        "finding": "New operator 30 Dec 2026 Joe McCann Trio in current programme predominantly Scottish trad/ceilidh; older original-act history retained. Hotel separate, current amplified alternative band route not established.",
         "sources": [
           {
             "url": "https://hootanannyinverness.co.uk/live-music/",
@@ -51586,7 +51598,14 @@
             "checkedOn": "2026-12-18"
           }
         ],
-        "pass": "national-north-east-scotland-highlands-160"
+        "pass": "national-north-east-scotland-highlands-160",
+        "previousEvidenceDate": "2026-12-18",
+        "url": "https://hootanannyinverness.co.uk/events/joe-mccann-trio/",
+        "additionalSources": [
+          "https://hootanannyinverness.co.uk/events/joe-mccann-trio/",
+          "https://hootanannyinverness.co.uk/about-us/",
+          "https://hootanannyinverness.co.uk/live-music/"
+        ]
       }
     },
     {
@@ -51842,6 +51861,12 @@
           "url": "https://www.ticketmaster.co.uk/p-j-molloys-tickets-dunfermline/venue/444669",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/1040674659-kirsten-adamson-at-pj-molloys?came_from=253",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "PJ Molloys Dunfermline UK",
@@ -51887,7 +51912,14 @@
         "url": "https://outwithfestival.co.uk/",
         "status": "room-or-programme-source-check",
         "note": "Festival organiser confirms original-artist programming at PJ Molloy’s; the current primary seller lists NATI. Retain the provisional 350 pending operator layout and ordinary booking-route verification.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-25",
+        "previousEvidenceDate": "2026-12-17",
+        "previousEvidenceUrl": "https://outwithfestival.co.uk/",
+        "finding": "New artist event 8 May 2027 Kirsten Adamson and The Tanagers, venue-presented Americana/folk-rock. Earlier Callum Easter date conflict remains separate. 350 standing provisional, older 300 unspecified.",
+        "additionalSources": [
+          "https://www.bandsintown.com/e/1040674659-kirsten-adamson-at-pj-molloys?came_from=253",
+          "https://www.ticketmaster.co.uk/p-j-molloys-tickets-dunfermline/venue/444669"
+        ]
       }
     },
     {
@@ -52155,10 +52187,22 @@
           "url": "https://www.dreadnoughtrock.co.uk/wantashow",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "url": "https://www.dreadnoughtrock.co.uk/event-details-registration/perception-2027-01-15",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.dreadnoughtrock.co.uk/liveshows/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "DreadnoughtRock Bathgate UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=DreadnoughtRock%20Bathgate%20UK%20live%20music%20upcoming%20events",
       "county": "West Lothian",
@@ -52177,10 +52221,11 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
+        "preferredArtistOrigin": "both",
         "preferredActType": "both",
         "preferredGenresOrTypes": [
-          "unknown"
+          "rock",
+          "other genres"
         ],
         "bookingModel": "in-house-booking",
         "unsolicitedApplications": "yes",
@@ -52197,11 +52242,31 @@
               "url": "https://www.dreadnoughtrock.co.uk/wantashow",
               "checkedOn": "2026-12-15",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.dreadnoughtrock.co.uk/event-details-registration/perception-2027-01-15",
+              "checkedOn": "2026-12-25"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-25"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-25"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.dreadnoughtrock.co.uk/event-details-registration/perception-2027-01-15",
+        "finding": "New operator local-band headline 15 Jan 2027, support/tickets TBC; 18+. Operator calendar expressly local originals through international acts, and covers; live stage downstairs Fri/Sat, club upstairs. Existing direct submissions route retained.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.dreadnoughtrock.co.uk/event-details-registration/perception-2027-01-15",
+          "https://www.dreadnoughtrock.co.uk/liveshows/",
+          "https://www.dreadnoughtrock.co.uk/wantashow"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.dreadnoughtrock.co.uk/liveshows/",
+        "note": "Operator explicitly programmes local original acts through international touring acts.",
+        "checkedOn": "2026-12-25"
       }
     },
     {
@@ -52240,6 +52305,12 @@
           "kind": "evidence",
           "url": "https://www.macarts.scot/get-involved.html",
           "checkedOn": "2026-12-17",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketsource.com/macarts/t-vxzpooe",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -52292,11 +52363,15 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://www.macarts.scot/get-involved.html",
         "note": "Open performer form. Send accessible live footage; for headlines list previous headline dates; for support state where based. Staff explicitly support local talent and the house programme also welcomes touring artists. The 14–24 incubator is a separate route, not an age limit on general pitches.",
-        "checkedOn": "2026-12-17",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
           "https://www.macarts.scot/",
-          "https://www.macarts.scot/hire-macarts.html"
-        ]
+          "https://www.macarts.scot/hire-macarts.html",
+          "https://www.ticketsource.com/macarts/t-vxzpooe"
+        ],
+        "previousEvidenceDate": "2026-12-17",
+        "previousEvidenceUrl": "https://www.macarts.scot/get-involved.html",
+        "finding": "New operator ticket page 4 Jun 2027 Korgis songs/stories seated, not standing configuration. TV Smith and Billy Liar 16 Apr 2027 acoustic punk from calendar. Operator main room 300 standing retained and artist form existing."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "both",
@@ -52464,6 +52539,18 @@
           "url": "https://thestove.org/the-stove-cafe/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.soniclabs.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://eventsdg.co.uk/events/2087-behavin",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Stove Dumfries UK",
@@ -52476,10 +52563,16 @@
         "status": "room-or-programme-source-check",
         "url": "https://thestove.org/the-stove-cafe/",
         "note": "Operator presents a creative community café with gigs and the separately advertised Behavin? open mic. This confirms event use, not an open full-band booking route or standing gig layout.",
-        "checkedOn": "2026-12-17",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
-          "https://thestove.org/event/behavin/"
-        ]
+          "https://thestove.org/event/behavin/",
+          "https://www.soniclabs.uk/",
+          "https://eventsdg.co.uk/events/2087-behavin",
+          "https://thestove.org/the-stove-cafe/"
+        ],
+        "previousEvidenceDate": "2026-12-17",
+        "previousEvidenceUrl": "https://thestove.org/the-stove-cafe/",
+        "finding": "New organiser reports monthly improvisation workshops moved from Stove to Coach and Horses in Feb 2026; do not present as current Stove programme. Stove 27 Nov 2026 Behavin open mic welcomes any performers on night, not touring original band acceptance."
       }
     },
     {
@@ -52642,6 +52735,18 @@
           "url": "https://www.theirisayr.com/about-4",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.south-ayrshire.gov.uk/article/25832/Ayr-Common-Good-Former-Darlington-Church",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.theirisayr.com/event-details/nine-to-five-and-dolly-disco-the-cutty-sark",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Iris Ayr UK",
@@ -52668,10 +52773,16 @@
         "status": "room-or-programme-source-check",
         "url": "https://www.theirisayr.com/about-4",
         "note": "Operator describes converting the former Darlington Church into a community theatre, cinema and live music space. The advertised 160 is seated/project scope, not a verified standing capacity or current programming invitation.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
-          "https://www.theirisayr.com/"
-        ]
+          "https://www.theirisayr.com/",
+          "https://www.south-ayrshire.gov.uk/article/25832/Ayr-Common-Good-Former-Darlington-Church",
+          "https://www.theirisayr.com/event-details/nine-to-five-and-dolly-disco-the-cutty-sark",
+          "https://www.theirisayr.com/about-4"
+        ],
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://www.theirisayr.com/about-4",
+        "finding": "New council consultation (2021) establishes proposed community arts conversion, not current trading. Operator proposed 160-seat upstairs auditorium, and September 2026 event elsewhere at Cutty-Sark Centre. No current operation or standing verified; booking on hold."
       }
     },
     {
@@ -52710,6 +52821,12 @@
           "kind": "evidence",
           "url": "https://www.printhouseayr.co.uk/contact",
           "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.printhouseayr.co.uk/about-3",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -52755,17 +52872,22 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://www.printhouseayr.co.uk/hire",
         "note": "Operator invites event-hire enquiries and describes a live music and club space. The hire page's 350 maximum has no standing label; preserve the independent indicative standing figure as provisional only.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
           "https://www.printhouseayr.co.uk/",
-          "https://www.printhouseayr.co.uk/contact"
+          "https://www.printhouseayr.co.uk/contact",
+          "https://www.printhouseayr.co.uk/events/printhousepresents",
+          "https://www.printhouseayr.co.uk/about-3"
         ],
         "previousResearch": {
           "status": "operator-hire",
           "url": "https://www.printhouseayr.co.uk/hire",
           "note": "Operator offers events hire for up to 350 guests. Layout is not labelled standing, and hire is not a slot on a programmed bill.",
           "checkedOn": "2026-12-13"
-        }
+        },
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://www.printhouseayr.co.uk/hire",
+        "finding": "New operator event archive 13 Feb 2026 explicitly original local bill Static Sky, Jamie Clark, Citadels and Late Night Getaway Drivers. Current programme also includes tribute acts. Hire for promoters and artists; existing 350 provisional standing retained."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -52944,10 +53066,22 @@
           "url": "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/main-stage-2022.pdf#page=1",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.beaconartscentre.co.uk/event/indie-inverclyde-january-2027-289202/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/beacon-arts-centre-tech-spec-studio-2022_.pdf",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Beacon Arts Centre Greenock UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
       "discoveryUrl": "https://www.google.com/search?q=The%20Beacon%20Arts%20Centre%20Greenock%20UK%20live%20music%20upcoming%20events",
       "county": "Inverclyde",
@@ -52971,11 +53105,17 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
         "note": "Operator confirms black-box Studio at 200 standing or 120 theatre-style seats. Separate Main Theatre seats 500; neither figure should be applied across the whole site. Studio has its own technical spec and organiser hire contact.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
           "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/beacon-arts-centre-tech-spec-studio-2022_.pdf#page=1",
-          "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/main-stage-2022.pdf#page=1"
-        ]
+          "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/main-stage-2022.pdf#page=1",
+          "https://www.beaconartscentre.co.uk/event/indie-inverclyde-january-2027-289202/",
+          "https://www.beaconartscentre.co.uk/wp-content/uploads/2026/09/beacon-arts-centre-tech-spec-studio-2022_.pdf",
+          "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/"
+        ],
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
+        "finding": "New operator studio Indie Inverclyde 29 Jan 2027, Pindrop, Twenty Foot Leap and Elise Fraser; expressly local talent. Studio tech spec 10.7 x 6.3m tiered-end playing area, SQ6 + DX168, d&b E8 monitors and subs, stage-level rear load-in; riders 3 weeks ahead. 200 standing Studio only."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -53004,7 +53144,12 @@
       "capacity": 200,
       "capacityStatus": "confirmed-standing",
       "capacitySource": "https://www.beaconartscentre.co.uk/our-spaces/venue-hire/",
-      "capacityNote": "Beacon Arts Centre black-box Studio only: 200 standing or 120 theatre-style seats. Separate Main Theatre has 500 seats; no standing total assigned to the Main Theatre."
+      "capacityNote": "Beacon Arts Centre black-box Studio only: 200 standing or 120 theatre-style seats. Separate Main Theatre has 500 seats; no standing total assigned to the Main Theatre.",
+      "originalMusicEvidence": {
+        "url": "https://www.beaconartscentre.co.uk/event/indie-inverclyde-january-2027-289202/",
+        "note": "New operator studio Indie Inverclyde 29 Jan 2027, Pindrop, Twenty Foot Leap and Elise Fraser; expressly local talent. Studio tech spec 10.7 x 6.3m tiered-end playing area, SQ6 + DX168, d&b E8 monitors and subs, stage-level rear load-in; riders 3 weeks ahead. 200 standing Studio only.",
+        "checkedOn": "2026-12-25"
+      }
     },
     {
       "id": "banchory-the-barn",
@@ -53075,6 +53220,24 @@
           "url": "https://lanntair.com/conferences-hires/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://lanntair.com/events/event/the-big-hogmanay-bash/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lanntair.com/about-us/auditorium/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lanntair.com/about-us/conferenceshires/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "An Lanntair Stornoway UK",
@@ -53087,6 +53250,18 @@
         "url": "https://lanntair.com/events/event/generation-xyz/",
         "note": "November 2026 heavy rock bill with The Broken Ravens and local bands.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://lanntair.com/events/event/the-big-hogmanay-bash/",
+        "finding": "New operator 31 Dec live Hogmanay unseated local musicians event, no numerical standing allocation. Auditorium up to 200 multi-layout, other pages conflict 200/220 seated; existing heavy-rock original evidence retained.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://lanntair.com/events/event/the-big-hogmanay-bash/",
+          "https://lanntair.com/about-us/auditorium/",
+          "https://lanntair.com/about-us/conferenceshires/",
+          "https://lanntair.com/conferences-hires/"
+        ]
       }
     },
     {
@@ -53107,6 +53282,24 @@
           "url": "https://shetlandarts.org/venue-hire/performances/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://tickets.shetlandarts.org/sales/categories/music/siobhan-miller-trio",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://shetlandarts.org/venue-hire/corporate-events/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://tickets.shetlandarts.org/sales/categories/music",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Mareel Lerwick UK",
@@ -53123,7 +53316,18 @@
       "capacity": 600,
       "capacitySource": "https://shetlandarts.org/venue-hire/performances/",
       "capacityStatus": "confirmed-standing",
-      "capacityNote": "Operator specifies 600 standing in the auditorium; published seated and balcony configurations are separate."
+      "capacityNote": "Operator specifies 600 standing in the auditorium; published seated and balcony configurations are separate.",
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://tickets.shetlandarts.org/sales/categories/music/siobhan-miller-trio",
+        "finding": "New operator 27 March 2027 Siobhan Miller Trio folk programme; own ticket listings include local singer-songwriter nights. 600 standing auditorium, 330 tiered/220 cabaret, 40 separate green room; no aggregate.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://tickets.shetlandarts.org/sales/categories/music/siobhan-miller-trio",
+          "https://shetlandarts.org/venue-hire/corporate-events/",
+          "https://tickets.shetlandarts.org/sales/categories/music"
+        ]
+      }
     },
     {
       "id": "belfast-voodoo-belfast",
@@ -55697,6 +55901,18 @@
           "url": "https://www.skiddle.com/whats-on/Ayr/The-Ayr-Pavilion/The-Skids--Theatre-of-Hate/42482903/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://ayrpavilion.com/events/the-springsteen-sessions",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://winterstorm.co.uk/ayr-pavilion-stage-returns/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ayr Pavilion Ayr UK",
@@ -55759,34 +55975,43 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
         "note": "Programming partner invites agents, tour managers and promoters for club-scale shows, including originals and tributes. Existing 650 standing / 250 seated evidence is partner-sourced; preserve provisional standing pending venue/operator layout confirmation.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
-          "https://ayrpavilion.com/"
-        ]
+          "https://ayrpavilion.com/",
+          "https://ayrpavilion.com/events/the-springsteen-sessions",
+          "https://winterstorm.co.uk/ayr-pavilion-stage-returns/"
+        ],
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
+        "finding": "New venue 5 June 2027 covers/tribute bill, not original evidence. Programming partner Plan B explicitly directs agent/promoter enquiries to venue or Ian McCaig, confirms house PA and production. Earlier Skids/Theatre of Hate original gig retained; 650 provisional standing and future balcony expansion not yet confirmed."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
+        "preferredActType": "both",
         "preferredGenresOrTypes": [
           "unknown"
         ],
         "bookingModel": "mixed",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "programming-enquiry",
-          "url": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
-          "conditions": "Programming partner invites agents, tour managers and promoters for club-scale shows, including originals and tributes. Existing 650 standing / 250 seated evidence is partner-sourced; preserve provisional standing pending venue/operator layout confirmation."
+          "kind": "promoter-enquiry",
+          "url": "https://winterstorm.co.uk/ayr-pavilion-stage-returns/",
+          "conditions": "Venue or Plan B Events for booking/promoter enquiries; confirm fit."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.winterstorm.co.uk/ayr-pavilion-stage-returns/",
               "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://ayrpavilion.com/events/the-springsteen-sessions",
+              "checkedOn": "2026-12-25"
             }
           ],
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-25"
         },
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-25"
       }
     },
     {
@@ -56343,6 +56568,18 @@
           "url": "https://destinationsouthayrshire.co.uk/things-to-do/ayr-town-hall/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.adamholmesmusic.co.uk/shop/p/adam-holmes-live-in-ayr-friday-5-november-2027",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ayr Town Hall Ayr UK",
@@ -56365,11 +56602,16 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
         "note": "Council public lets form provides a route for event organisers. Council's destination site depicts live concerts; no comparable performance standing number or unsolicited artist policy verified.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
           "https://south-ayrshire.gov.uk/hall-bookings",
-          "https://destinationsouthayrshire.co.uk/things-to-do/ayr-town-hall/"
-        ]
+          "https://destinationsouthayrshire.co.uk/things-to-do/ayr-town-hall/",
+          "https://www.adamholmesmusic.co.uk/shop/p/adam-holmes-live-in-ayr-friday-5-november-2027",
+          "https://www.south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall"
+        ],
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://south-ayrshire.gov.uk/article/59284/Ayr-Town-Hall",
+        "finding": "New artist directly sells 5 Nov 2027 original acoustic seated show. Council main room £34/hr, balcony £44/hr, whole building £110/hr from Apr 2026 plus extras. 711 unspecified not standing."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -103858,6 +104100,18 @@
           "url": "https://risingnorthfestival.com/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.livinglerwick.co.uk/directory/business-directory/thule-bar",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/thule-bar-lerwick-shetland-113143",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Thule Lerwick UK",
@@ -103866,6 +104120,16 @@
         "url": "https://www.shetnews.co.uk/2026/08/14/gallery-musical-fun-mareel-rising/",
         "note": "Festival hosted local metal act Beast Head; regular bookings unknown.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.livinglerwick.co.uk/directory/business-directory/thule-bar",
+        "finding": "New BID confirms Esplanade ZE1 0LL and public pub contact, local heritage dating to around 1895. CAMRA downstairs pub; historical festival rock evidence only, not routine pitch. No standing.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.livinglerwick.co.uk/directory/business-directory/thule-bar",
+          "https://camra.org.uk/pubs/thule-bar-lerwick-shetland-113143"
+        ]
       }
     },
     {
@@ -103894,6 +104158,18 @@
           "url": "https://www.shetnews.co.uk/2026/11/13/nomadia-reunion-catches-eye-riffmas/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.shetlandaccordionandfiddle.com/club",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.shetland.org/blog/whats-on-december-shetland-2026",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lerwick British Legion Lerwick UK",
@@ -103911,7 +104187,18 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.shetlandaccordionandfiddle.com/club",
+        "finding": "New organiser confirms regular traditional music club at Legion Sep–Mar, local/visiting performers, non-members welcome. Riffmas 4–5 Dec 2026 original alternative festival separate, not regular open artist intake.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.shetlandaccordionandfiddle.com/club",
+          "https://wegottickets.com/f/30192",
+          "https://www.shetland.org/blog/whats-on-december-shetland-2026"
+        ]
+      }
     },
     {
       "id": "limavady-roe-valley-arts-cultural-centre",
@@ -104799,6 +105086,18 @@
           "url": "https://www.orkney.com/listings/rapture",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.gardensquareorkney.com/rapture/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://orkneycommunities.co.uk/OrkneyLiveWire/index.asp?pageid=659759",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rapture Kirkwall UK",
@@ -104807,6 +105106,17 @@
         "url": "https://purchase.seetickets.com/venue/rapture/44082",
         "note": "Ticketed live events; original repertoire unknown.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.orkney.com/listings/rapture",
+        "finding": "New destination listing describes two-level nightclub, ground floor dancefloor/bar and upstairs booth seating, high-spec sound and lighting but largely DJ programming. Historic Orkney Live Wire event separate; venue site 800 placeholder invalid as standing, current original band intake unverified.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.orkney.com/listings/rapture",
+          "https://www.gardensquareorkney.com/rapture/",
+          "https://orkneycommunities.co.uk/OrkneyLiveWire/index.asp?pageid=659759"
+        ]
       }
     },
     {
@@ -104823,6 +105133,18 @@
           "url": "https://www.macgochans-tobermory.co.uk/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://www.rocksleisure.co.uk/travel-in-our-circle/macgochans",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.macgochans-tobermory.co.uk/home",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Macgochans Tobermory UK",
@@ -104831,6 +105153,16 @@
         "url": "https://www.macgochans-tobermory.co.uk/",
         "note": "Regular live music advertised.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.rocksleisure.co.uk/travel-in-our-circle/macgochans",
+        "finding": "New operator group states year-round programme from emerging local artists to established bands and DJs, including April Mull Music Festival. Two-level restaurant, pub and beer garden; no recent named original-band date or standing capacity.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.rocksleisure.co.uk/travel-in-our-circle/macgochans",
+          "https://www.macgochans-tobermory.co.uk/home"
+        ]
       }
     },
     {
@@ -104847,6 +105179,18 @@
           "url": "https://www.thefiddlersinn.co.uk/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://www.thefiddlersinn.co.uk/map.asp",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thruddle.com/whats-on/campbeltown/PA286DL-FiddlersInn/live-music-fdc82ab3",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fiddlers Inn Campbeltown UK",
@@ -104855,6 +105199,16 @@
         "url": "https://www.thefiddlersinn.co.uk/",
         "note": "Local weekend music advertised.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.thefiddlersinn.co.uk/map.asp",
+        "finding": "New operator map explicitly warns site scheduled for deletion; 4 Lochend Street historical address and public contact. December 5 local lounge gig via Thruddle, programme/repertoire unknown. Avoid relying on old website long-term.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.thefiddlersinn.co.uk/map.asp",
+          "https://thruddle.com/whats-on/campbeltown/PA286DL-FiddlersInn/live-music-fdc82ab3"
+        ]
       }
     },
     {
@@ -105559,6 +105913,24 @@
           "url": "https://happeningnext.com/event/wreckless-live-bar-bliss-eid3a0ebdsg71",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://kirkintilloch.org/listing/bar-bliss/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://barbliss.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://bowhospitality.co.uk/venues/bar-bliss/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bar Bliss Kirkintilloch UK",
@@ -105567,6 +105939,17 @@
         "url": "https://happeningnext.com/event/wreckless-live-bar-bliss-eid3a0ebdsg71",
         "note": "November 2026 Wreckless gig listed; repertoire unverified.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://kirkintilloch.org/listing/bar-bliss/",
+        "finding": "New local BID confirms 1 Cowgate and live entertainment. Operator weekly local programme; seller generic claims solo/full rock acts, not verified direct open original band intake or room size.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://kirkintilloch.org/listing/bar-bliss/",
+          "https://barbliss.co.uk/",
+          "https://bowhospitality.co.uk/venues/bar-bliss/"
+        ]
       }
     },
     {
@@ -105988,6 +106371,18 @@
           "url": "https://carerswd.org/project/inn-defence/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/142798",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wanderlog.com/place/details/20551783/inn-defence",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Inn Defence Dumbarton UK",
@@ -106001,13 +106396,18 @@
         "status": "closure-reported-unconfirmed",
         "url": "https://www.happycow.net/reviews/inn-defence-dumbarton-417132",
         "note": "Public directory reports closure in June 2025, while older local partner/editorial pages still describe the music café. Treat as a closure lead pending reliable operator, successor or premises confirmation. No current music booking or standing number verified.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
           "https://carerswd.org/project/inn-defence/",
-          "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/"
-        ]
+          "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/",
+          "https://ratings.food.gov.uk/business/142798",
+          "https://wanderlog.com/place/details/20551783/inn-defence"
+        ],
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://www.happycow.net/reviews/inn-defence-dumbarton-417132",
+        "finding": "Food Standards Agency identifies Dandi restaurant/cafe at 141 High Street, inspection 6 July 2026, corroborating reported closure of previous Inn Defence. No evidence successor hosts bands; explicit historical hold, no pitch."
       },
-      "tradingStatus": "closure-reported-unconfirmed"
+      "tradingStatus": "former-venue-successor-music-unverified"
     },
     {
       "id": "dumbarton-denny-civic-theatre",
@@ -106041,6 +106441,12 @@
           "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/venue-hire",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Denny Civic Theatre Dumbarton UK",
@@ -106054,11 +106460,15 @@
         "status": "operator-or-venue-booking-route",
         "url": "https://bestacts.com/contact?enquiry=bring-a-show",
         "note": "Best Acts offers a bring-a-show enquiry and separate venue hire. Council identifies fixed raked theatre seating, 330 on its public page; no standing live-band capacity. No assumption that private venue hire places a support band.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "additionalSources": [
           "https://bestacts.com/denny-civic-theatre",
-          "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic"
-        ]
+          "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic",
+          "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/venue-hire"
+        ],
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://bestacts.com/contact?enquiry=bring-a-show",
+        "finding": "New council states mainly local productions, 330 fixed raked seats, variety of music/dance/theatre; five minutes from station. Hire page says 3 dressing rooms total 36. Not 330 standing."
       },
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
@@ -106066,23 +106476,27 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "mixed",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "programming-enquiry",
-          "url": "https://bestacts.com/contact?enquiry=bring-a-show",
-          "conditions": "Best Acts offers a bring-a-show enquiry and separate venue hire. Council identifies fixed raked theatre seating, 330 on its public page; no standing live-band capacity. No assumption that private venue hire places a support band."
+          "kind": "venue-hire",
+          "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/venue-hire",
+          "conditions": "Local and other organisations can enquire about hire; seated venue."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://bestacts.com/contact?enquiry=bring-a-show",
               "checkedOn": "2026-12-18"
+            },
+            {
+              "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic",
+              "checkedOn": "2026-12-25"
             }
           ],
-          "checkedOn": "2026-12-18"
+          "checkedOn": "2026-12-25"
         },
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-25"
       }
     },
     {
@@ -106129,6 +106543,18 @@
           "url": "https://www.hellripper.com/about",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ticket247.co.uk/Event/hellripper-granite-city-bawbreaker-tour-unit-51-aberdeen-at-unit-51-aberdeen-659222",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Billy-Gillies---10-Years-of-Unit-51/43349765/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Unit 51 Aberdeen UK",
@@ -106153,9 +106579,9 @@
         "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/",
         "status": "room-or-programme-source-check",
         "note": "Ticket seller has current club listings. Third-party descriptions associate Unit 51 with The Tunnels, but no operator source establishes their room relationship or permits a confident merge. Do not import the reported club capacities.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-25",
         "primarySource": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/",
-        "finding": "Dated Hellripper original metal show 2 April 2027, cross-checked against artist repertoire. This is event-level rock-adjacent evidence, not a general booking policy or pop-punk intake.",
+        "finding": "New current seller diary confirms mixed club and live listings; Hellripper 2 Apr 2027 original metal bill with touring and local supports Devil Master, Eternal Evil and Gype from linked seller. Billy Gillies 20 Feb dance event not original evidence; no standing or open policy.",
         "sources": [
           {
             "url": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/",
@@ -106166,7 +106592,14 @@
             "checkedOn": "2026-12-18"
           }
         ],
-        "pass": "national-north-east-scotland-highlands-160"
+        "pass": "national-north-east-scotland-highlands-160",
+        "previousEvidenceDate": "2026-12-18",
+        "previousEvidenceUrl": "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/",
+          "https://ticket247.co.uk/Event/hellripper-granite-city-bawbreaker-tour-unit-51-aberdeen-at-unit-51-aberdeen-659222",
+          "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Billy-Gillies---10-Years-of-Unit-51/43349765/"
+        ]
       }
     },
     {
@@ -111826,6 +112259,18 @@
           "url": "https://bethefirst.com/artist/slackrr/",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/Purple-Orange/The-Thymes---Single-Launch/43141433/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://coins.westlothian.gov.uk/Agenda.asp?meetingid=10152",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Purple Orange Bathgate UK",
@@ -111844,6 +112289,17 @@
         "url": "https://bethefirst.com/artist/slackrr/",
         "note": "Slackrr announced at this venue (2027-03-06); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.skiddle.com/whats-on/Edinburgh/Purple-Orange/Slackrr/42704254/",
+        "finding": "New organiser listing Slackrr 6 March 2027 18+ at 7A Union Road, support TBA. Prior 27 Nov 2026 Thymes debut single launch and council 7A/B address. No standing or open artist intake confirmed.",
+        "checkedOn": "2026-12-25",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Edinburgh/Purple-Orange/Slackrr/42704254/",
+          "https://www.skiddle.com/whats-on/Edinburgh/Purple-Orange/The-Thymes---Single-Launch/43141433/",
+          "https://coins.westlothian.gov.uk/Agenda.asp?meetingid=10152"
+        ]
       }
     },
     {
@@ -116599,6 +117055,18 @@
           "url": "https://ticketday.co.uk/venue/mcq-s-coadys-dunfermline",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://ticket247.co.uk/Venue/11173",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Absolute-Weller/42732883/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-25",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "McQ's at Coadys Dunfermline UK",
@@ -116631,7 +117099,15 @@
         "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
         "status": "room-or-programme-source-check",
         "note": "Primary ticket seller confirms an original folk-punk bill at McQ’s; the secondary feed reports a different date for Headsticks. Keep the room evidence, but do not add or date a gig based on this check.",
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-25",
+        "previousEvidenceDate": "2026-12-17",
+        "previousEvidenceUrl": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
+        "finding": "New seller archive local Fife alt-rock showcase Buzzkill, House 51, Tantra and Idle Minds 11 Apr 2026, plus Permacrisis single release 14 Mar and brass punk The Guillotines 7 Feb. Headsticks 17 Apr 2027 on sale separately, 20 Pilmuir Street. No standing or blanket open submissions.",
+        "additionalSources": [
+          "https://ticket247.co.uk/Venue/11173",
+          "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Headsticks/42739301/",
+          "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/Absolute-Weller/42732883/"
+        ]
       }
     },
     {
