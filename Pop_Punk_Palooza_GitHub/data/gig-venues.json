@@ -78892,6 +78892,24 @@
           "kind": "venue",
           "url": "https://www.bluesbar.co.uk/food-and-bookings/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.bluesbar.co.uk/live-music-calendar/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://yorkshiretapas.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.glartent.com/GB/Harrogate/788257577958123/Blues-Bar",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Yorkshire Tapas @ The Blues Bar Harrogate UK",
@@ -78908,6 +78926,17 @@
         "lng": -1.543057,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator Blues Bar live music calendar and Yorkshire Tapas restaurant share 4 Montpellier, Harrogate. Live nights and contemporary blues/rock performances documented; no credible standing number or verified current original pop-punk bill. Direct calendar is fan route.",
+        "url": "https://www.bluesbar.co.uk/live-music-calendar/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.bluesbar.co.uk/food-and-bookings/",
+          "https://yorkshiretapas.co.uk/",
+          "https://www.glartent.com/GB/Harrogate/788257577958123/Blues-Bar"
+        ]
       }
     },
     {
@@ -82255,6 +82284,24 @@
           "url": "https://duckndrake.co.uk/events/list/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://duckndrake.co.uk/live-music/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/duck-drake-leeds-177699",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/open-mics/leeds/duck-and-drake",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Duck & Drake Leeds UK",
@@ -82272,6 +82319,16 @@
         "lng": -1.537705,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator search extract lists pop, punk, glam and indie from multiple decades; direct page access failed. CAMRA confirms historic pub, GigXchange lists Wednesday walk-in open mic with PA/backline; no verified current original full-band bill, no credible standing figure.",
+        "url": "https://duckndrake.co.uk/live-music/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/duck-drake-leeds-177699",
+          "https://gigxchange.app/gigs/open-mics/leeds/duck-and-drake"
+        ]
       }
     },
     {
@@ -82300,6 +82357,18 @@
           "url": "https://harewood.org/events/becky-hill-live-at-harewood/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://harewood.org/hire/outdoor-events/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://harewood.org/venue-hire-enquiry-form/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Harewood House Leeds UK",
@@ -82316,6 +82385,40 @@
         "lng": -1.527314,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator advertises outdoor concert hire, hard-standing access roads, multiple entrances and infrastructure suppliers. Becky Hill June 10 2027 listed by venue, but site-wide festival capacity is not a standing room; exact layout and promoter acceptance unconfirmed.",
+        "url": "https://harewood.org/hire/outdoor-events/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://harewood.org/events/becky-hill-live-at-harewood/",
+          "https://harewood.org/venue-hire-enquiry-form/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://harewood.org/venue-hire-enquiry-form/",
+          "conditions": "Outdoor event hire; infrastructure, licence, security and configuration to agree."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://harewood.org/hire/outdoor-events/",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -82375,11 +82478,11 @@
           "unknown"
         ],
         "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
           "kind": "venue-hire",
-          "label": "Venue hire",
-          "url": "https://www.operanorth.co.uk/venue-hire/"
+          "url": "https://www.operanorth.co.uk/venue-hire/",
+          "conditions": "Performance hire; layout and technical requirements agreed with team."
         },
         "statedPolicy": {
           "sources": [
@@ -82387,11 +82490,24 @@
               "url": "https://www.operanorth.co.uk/venue-hire/",
               "checkedOn": "2026-12-16",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.operanorth.co.uk/venue-hire/",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-26"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-26"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Opera North confirms auditorium 450 standing or 330 seated, restored former cinema with technical support, box office and marketing. Current programme jazz/classical and varied arts; no explicit original pop-punk intake.",
+        "url": "https://www.operanorth.co.uk/venue-hire/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.operanorth.co.uk/howard-assembly-room/"
+        ]
       }
     },
     {
@@ -82420,6 +82536,24 @@
           "url": "https://www.leedsbeckettsu.co.uk/whats-on/coming-to-a-gig-at-lbsu/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.leedsbeckettsu.co.uk/advertise-with-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lbsu-events.native.fm/?pastEvent=85186",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/leeds/leeds-beckett-university",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Leeds Beckett Students' Union Leeds UK",
@@ -82439,11 +82573,26 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "nationalBandResearch": {
-        "url": "https://www.leedsbeckettsu.co.uk/whats-on/coming-to-a-gig-at-lbsu/",
-        "status": "operator-room-identity",
+        "url": "https://www.leedsbeckettsu.co.uk/advertise-with-us/",
+        "status": "reviewed-gaps-remain",
         "note": "Leeds Beckett Students’ Union documents the City Campus gig venue. Distinct from University of Leeds Stylus. The visitor guide is not an artist application.",
-        "checkedOn": "2026-12-14"
-      }
+        "checkedOn": "2026-12-26",
+        "previousResearch": {
+          "url": "https://www.leedsbeckettsu.co.uk/whats-on/coming-to-a-gig-at-lbsu/",
+          "status": "operator-room-identity",
+          "note": "Leeds Beckett Students’ Union documents the City Campus gig venue. Distinct from University of Leeds Stylus. The visitor guide is not an artist application.",
+          "checkedOn": "2026-12-14"
+        },
+        "finding": "Operator identifies 1020 capacity Events Hall; official ticketing describes touring acts at City Campus, GigXchange identifies approximately 1020 standing. Record provisional estimate on specific SU hall only. No confirmed unsolicited artist route.",
+        "additionalSources": [
+          "https://lbsu-events.native.fm/?pastEvent=85186",
+          "https://gigxchange.app/gigs/venues/leeds/leeds-beckett-university"
+        ]
+      },
+      "capacity": 1020,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange approximately 1020 standing; operator Events Hall 1020 unqualified.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/leeds/leeds-beckett-university"
     },
     {
       "id": "leeds-leeds-beckett-university",
@@ -82477,6 +82626,18 @@
           "url": "https://www.leedsbeckett.ac.uk/student-experience/life-in-leeds/why-leeds-is-great-if-youre-into-music/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://lbsu-events.native.fm/?pastEvent=85186",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.leedsbeckettsu.co.uk/advertise-with-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Leeds Beckett University Leeds UK",
@@ -82495,7 +82656,18 @@
         "lng": -1.547267,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "City Campus LBSU Events Hall, same room as Leeds Beckett Students Union record LS1 3HE, not a separate venue or University of Leeds Stylus. Operator lists 1020 unqualified; GigXchange estimates 1020 standing. Preserve alias and do not duplicate capacity on this profile.",
+        "url": "https://lbsu-events.native.fm/?pastEvent=85186",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.leedsbeckettsu.co.uk/advertise-with-us/",
+          "https://gigxchange.app/gigs/venues/leeds/leeds-beckett-university"
+        ]
+      },
+      "suspectedAliasOf": "leeds-leeds-beckett-students-union"
     },
     {
       "id": "leeds-millennium-square-leeds",
@@ -82524,6 +82696,12 @@
           "url": "https://www.millsqleeds.com/venue-hire-jg6y",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.millsqleeds.com/accessibility-5xnz",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Millennium Square Leeds Leeds UK",
@@ -82553,11 +82731,11 @@
           "unknown"
         ],
         "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
           "kind": "venue-hire",
-          "label": "Venue hire enquiry",
-          "url": "https://www.millsqleeds.com/venue-hire-jg6y"
+          "url": "https://www.millsqleeds.com/venue-hire-jg6y",
+          "conditions": "Outdoor events hire form; production and exact layout to agree."
         },
         "statedPolicy": {
           "sources": [
@@ -82565,11 +82743,24 @@
               "url": "https://www.millsqleeds.com/venue-hire-jg6y",
               "checkedOn": "2026-12-16",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.millsqleeds.com/venue-hire-jg6y",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-26"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-26"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Council operator re-confirms outdoor standing layout up to 5904; city-centre concert production/event hire and accessibility guidance. Event allocation varies; no generic band pitch route.",
+        "url": "https://www.millsqleeds.com/venue-hire-jg6y",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.millsqleeds.com/accessibility-5xnz"
+        ]
       }
     },
     {
@@ -82604,6 +82795,18 @@
           "url": "https://www.visitleeds.co.uk/things-to-do/view-all/a-nation-of-shopkeepers/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/nation-of-shopkeepers/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/clubs/18130",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Nation of Shopkeepers Leeds UK",
@@ -82622,6 +82825,16 @@
         "lng": -1.547517,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator events page describes live music and pub events; independent listing describes mixed DJ/live history. Current dated amplified original band bill, specific artist route and standing capacity not confirmed.",
+        "url": "https://www.anationofshopkeepers.com/events",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/nation-of-shopkeepers/",
+          "https://ra.co/clubs/18130"
+        ]
       }
     },
     {
@@ -82807,6 +83020,15 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Morley Dawson House cocktail bar venue opened 2024. Operator event calendar lists Pat Fulgoni Blues Experience blues/rock/soul; hire/reservations unavailable Friday and Saturday, no standing figure or direct band policy.",
+        "url": "https://www.rhythmandrye.com/live-music",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.rhythmandrye.com/"
+        ]
       }
     },
     {
@@ -83161,10 +83383,22 @@
           "url": "https://www.slamdunkfestival.com/north-travel",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.slamdunkfestival.com/essential-info",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.efestivals.co.uk/festivals/slamdunk/2027leeds",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Temple Newsam Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS15 0AE",
       "discoveryGenres": [
@@ -83183,6 +83417,20 @@
         "lng": -1.459699,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Official festival confirms Slam Dunk North at Temple Newsam on 29 May 2027, all-ages. Outdoor arena with temporary stages; third-party 15000 daily festival figure not fixed venue capacity. Bookings through organiser, not direct pub-style pitch.",
+        "url": "https://www.slamdunkfestival.com/essential-info",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.efestivals.co.uk/festivals/slamdunk/2027leeds"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.slamdunkfestival.com/essential-info",
+        "note": "Official festival confirms Slam Dunk North at Temple Newsam on 29 May 2027, all-ages. Outdoor arena with temporary stages; third-party 15000 daily festival figure not fixed venue capacity. Bookings through organiser, not direct pub-style pitch.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -83284,6 +83532,15 @@
         "lng": -1.541264,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Current operator programme is nightclub/DJ led; private event hire offers live music on request. No dated original full-band bill, credible standing figure or dedicated band submission policy.",
+        "url": "https://backroomleeds.co.uk/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://backroomleeds.co.uk/private-hire"
+        ]
       }
     },
     {
@@ -83318,6 +83575,12 @@
           "url": "https://thebotanist.uk.com/live-music",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://thebotanist.uk.com/locations/leeds",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Botanist Trinity Leeds Leeds UK",
@@ -83336,6 +83599,13 @@
         "lng": -1.543358,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Current operator verifies active Trinity Leeds bar/restaurant, house music Fri/Sat. Dec31 listings include Lee Bailey acoustic covers and duo; no dated original full-band show or artist intake. No standing concert figure.",
+        "url": "https://thebotanist.uk.com/locations/leeds",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": []
       }
     },
     {
@@ -83481,6 +83751,13 @@
         "lng": -1.549068,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator advertises acoustic and bands Saturday nights, two historic railway arches; side arch and upstairs hire available, no hire charge advertised for functions. No current original-band bill or exact capacity confirmed.",
+        "url": "https://ossett-brewery.co.uk/pages/the-hop-leeds",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": []
       }
     },
     {
@@ -83522,6 +83799,18 @@
           "url": "https://clothcatleeds.org.uk/projects/open-mic-nights/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/the-pack-horse-hyde-park/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://tickets.notathing.co.uk/venues/the-packhorse",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Pack Horse Leeds UK",
@@ -83555,7 +83844,18 @@
         "url": "https://www.concertarchives.org/bands/the-young-hearts?year=2026",
         "note": "The Young Hearts listed in tour history at this venue (2026-08-01); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Woodhouse pub and Upstairs at Pack Horse are the same address and live room. GigXchange Pack Horse estimate 80 vs Upstairs about 100; promoter lists 100 unqualified. Consolidate at later dedupe checkpoint; no duplicate numeric capacity on parent listing. Upstairs not step-free.",
+        "url": "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/the-pack-horse-hyde-park/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/leeds/the-pack-horse",
+          "https://tickets.notathing.co.uk/venues/the-packhorse"
+        ]
+      },
+      "suspectedAliasOf": "leeds-upstairs-at-the-pack-horse"
     },
     {
       "id": "leeds-the-vinyl-whistle",
@@ -83596,10 +83896,16 @@
           "url": "https://tickets.notathing.co.uk/venues/the-vinyl-whistle",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.ticketsource.com/alterviva-promotions/e-mvayvl",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Vinyl Whistle Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS6 2AD",
       "discoveryGenres": [
@@ -83632,7 +83938,23 @@
           "url": "https://www.recordoftheday.com/news-and-press/yolanda-brown-unveiled-as-artist-ambassador-for-independent-venue-week-2025",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Promoter lists Dobbö and Altalune full-band Nov9 2026, Poltergeist Promotions and funk jams. Jam-specific drums, guitar/bass amp, keys and mics; promoter TicketSource says mostly standing with moveable entrance ramp; no verified standing number.",
+        "url": "https://tickets.notathing.co.uk/venues/the-vinyl-whistle",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.ticketsource.com/alterviva-promotions/e-mvayvl",
+          "https://gigxchange.app/gigs/venues/leeds/the-vinyl-whistle",
+          "https://vinylwhistle.co.uk/"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://tickets.notathing.co.uk/venues/the-vinyl-whistle",
+        "note": "Promoter lists Dobbö and Altalune full-band Nov9 2026, Poltergeist Promotions and funk jams. Jam-specific drums, guitar/bass amp, keys and mics; promoter TicketSource says mostly standing with moveable entrance ramp; no verified standing number.",
+        "checkedOn": "2026-12-26"
+      }
     },
     {
       "id": "leeds-the-warehouse-leeds",
@@ -83666,6 +83988,12 @@
           "url": "https://www.theleedswarehouse.com/hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.ghostwriterevents.co.uk/our-venues/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Warehouse Leeds Leeds UK",
@@ -83711,6 +84039,15 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Live promoter current listing confirms 475, September 2025 tech pack confirms general-admission standing 475 and existing 8 × 4m stage; diary holder ade@ghostwriterevents.co.uk. Older 600 or larger nightclub layout not comparable.",
+        "url": "https://www.ghostwriterevents.co.uk/our-venues/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.ghostwriterevents.co.uk/wp-content/uploads/2025/07/The-Warehouse-Leeds-Venue-Information-and-Tech-Spec-September-2025-1.pdf#page=2"
+        ]
       }
     },
     {
@@ -83740,10 +84077,28 @@
           "url": "https://clothcatleeds.org.uk/projects/open-mic-nights/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://tickets.notathing.co.uk/venues/the-packhorse",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/leeds/the-pack-horse",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/the-pack-horse-hyde-park/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Upstairs At The Pack Horse Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS2 9DX",
       "discoveryGenres": [
@@ -83755,6 +84110,26 @@
         "lng": -1.555742,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Promoter Not a Thing lists upstairs 100 capacity and Oct23 2026 alt-rock bill Divers Green, Morphic, Dorodango; local and touring acts observed, gig room not step-free. GigXchange estimates 100 standing vs alternate alias estimate 80; use 100 provisional with independent promoter corroboration. GigXchange lists PA, mics, drums, amps and engineer; confirm per show.",
+        "url": "https://tickets.notathing.co.uk/venues/the-packhorse",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/leeds/upstairs-at-the-pack-horse",
+          "https://gigxchange.app/gigs/venues/leeds/the-pack-horse",
+          "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/the-pack-horse-hyde-park/"
+        ]
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange upstairs 100; promoter lists 100 unqualified; same-room alias estimate 80.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/leeds/upstairs-at-the-pack-horse",
+      "originalMusicEvidence": {
+        "url": "https://tickets.notathing.co.uk/venues/the-packhorse",
+        "note": "Promoter Not a Thing lists upstairs 100 capacity and Oct23 2026 alt-rock bill Divers Green, Morphic, Dorodango; local and touring acts observed, gig room not step-free. GigXchange estimates 100 standing vs alternate alias estimate 80; use 100 provisional with independent promoter corroboration. GigXchange lists PA, mics, drums, amps and engineer; confirm per show.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -110883,6 +111258,12 @@
           "url": "https://thestonerosesbaryork.co.uk/events/live-entertainment/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.concertarchives.org/venues/stone-roses-bar",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Stone Roses Bar York UK",
@@ -110906,6 +111287,16 @@
         "url": "https://thestonerosesbaryork.co.uk/events/live-entertainment/",
         "checkedOn": "2026-12-21",
         "note": "Official live entertainment page identified; no supported original-band booking policy or room-specific capacity."
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Official live entertainment page currently says no scheduled bands. Concert archive lists The Sherlocks Dec21 2025, historical original gig; independent pub not verified current original music intake or standing number.",
+        "url": "https://thestonerosesbaryork.co.uk/events/live-entertainment/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://thestonerosesbaryork.co.uk/",
+          "https://www.concertarchives.org/venues/stone-roses-bar"
+        ]
       }
     },
     {
@@ -116941,6 +117332,24 @@
           "url": "https://www.pealiesbarn.co.uk/event-details-registration/tv-death-w-hannah-robinson-camel-island-ivw-26",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.pealiesbarn.co.uk/events-1",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.pealiesbarn.co.uk/booking-enquiry",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.pealiesbarn.co.uk/amenities",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pealie's Barn Northallerton UK",
@@ -116955,6 +117364,26 @@
         "url": "https://www.pealiesbarn.co.uk/event-details-registration/tv-death-w-hannah-robinson-camel-island-ivw-26",
         "checkedOn": "2026-12-21",
         "note": "Operator Independent Venue Week bill documents TV Death with Hannah Robinson and Camel Island. Booking policy and standing room capacity unverified."
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator announced final event organised by existing Pealie team Sept12–13 2026 as team stepping away; current calendar no dates. Hire page remains online, lists historic Main Barn 120 standing/60 seated, courtyard 250 standing and parlour 80 standing; future operator/hire availability unverified. Preserve as status-uncertain, not bookable assumption; do not add historic capacity to active count.",
+        "url": "https://www.pealiesbarn.co.uk/event-details-registration/origin-festival-year-1",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.pealiesbarn.co.uk/events-1",
+          "https://www.pealiesbarn.co.uk/booking-enquiry",
+          "https://www.pealiesbarn.co.uk/amenities"
+        ]
+      },
+      "tradingStatus": "operator-ended-future-unconfirmed",
+      "historicalCapacityResearch": {
+        "checkedOn": "2026-12-26",
+        "mainBarnStanding": 120,
+        "mainBarnSeated": 60,
+        "courtyardStanding": 250,
+        "parlourStanding": 80,
+        "url": "https://www.pealiesbarn.co.uk/booking-enquiry"
       }
     },
     {
@@ -118902,6 +119331,18 @@
           "url": "https://www.skiddle.com/whats-on/York/Fulfordgate-Club-And-Institute/Baron-Crne-Paris--Mumbles-Manchester--Yutaniii-Leeds/43122102/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/109002205-parker-fans-at-fulfordgate-club-and-institute?came_from=257",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.useyourlocal.com/pubs/fulfordgate-club-and-institute-york-105747/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Fulfordgate Club And Institute York UK",
@@ -118918,6 +119359,16 @@
         "url": "https://www.skiddle.com/whats-on/York/Fulfordgate-Club-And-Institute/Baron-Crne-Paris--Mumbles-Manchester--Yutaniii-Leeds/43122102/",
         "checkedOn": "2026-12-21",
         "note": "Organiser ticket page documents an original heavy prog and psych bill with touring and regional acts on 10 November 2026; not a general booking policy."
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Artist event Nov20 2026 Parker Fans and Bull (York) establishes original band programming at club; additional Vagabond Dec5 listing. Traditional working mens club with independent promoters and DIY Disco events. Music capacity, public admission and submission conditions unknown.",
+        "url": "https://www.bandsintown.com/e/109002205-parker-fans-at-fulfordgate-club-and-institute?came_from=257",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.bandsintown.com/e/109062200-vagabond-at-fulfordgate-club-and-institute",
+          "https://www.useyourlocal.com/pubs/fulfordgate-club-and-institute-york-105747/"
+        ]
       }
     },
     {
@@ -124423,6 +124874,30 @@
           "url": "https://camra.org.uk/pubs/grindhouse-leeds-197294",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/108591859-tiger-island-at-grindhouse?came_from=283",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://leedsgigguide.com/promoters/shooting-tzars",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://louderthanwar.com/the-wind-up-birds-grindhouse-leeds-live-review/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/index.php/pubs/grindhouse-leeds-197294",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Grindhouse Leeds UK",
@@ -124441,6 +124916,17 @@
         "url": "https://www.splitbox.uk/",
         "note": "Splitbox listed in tour history at this venue (2026-09-03); not an assurance of event occurrence or current availability.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Artist listing confirms garage punk Perennial and Tiger Island Oct11 2026 free live date. May30 Wind-Up Birds/Divorce Finance/Imaginary Husband reviewed by music press; promoter Shooting Tzars. 22 New Briggate LS1 6NU per CAMRA; current standing capacity and band application unknown.",
+        "url": "https://www.bandsintown.com/e/108591859-tiger-island-at-grindhouse?came_from=283",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://leedsgigguide.com/promoters/shooting-tzars",
+          "https://louderthanwar.com/the-wind-up-birds-grindhouse-leeds-live-review/",
+          "https://camra.org.uk/index.php/pubs/grindhouse-leeds-197294"
+        ]
       }
     },
     {
@@ -126213,6 +126699,12 @@
           "url": "https://oldchapelleeds.org/book-a-room/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Leeds/Old-Chapel-Studios/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Old Chapel Studios Leeds UK",
@@ -126231,7 +126723,16 @@
         "note": "National Citizens listed at venue (2026-11-20); current operation unverified.",
         "checkedOn": "2026-12-08"
       },
-      "verificationStatus": "original-band-event-evidence"
+      "verificationStatus": "original-band-event-evidence",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator community CIC rehearsal studio in Holbeck with PA, free gear hire, easy load-in and parking after 5pm. National Citizens Nov20 2026 ticket listing shows public gigs take place, but rehearsal hire is not necessarily gig hire; no room standing figure.",
+        "url": "https://oldchapelleeds.org/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Leeds/Old-Chapel-Studios/"
+        ]
+      }
     },
     {
       "id": "bradford-angel-of-the-odd",
@@ -127569,10 +128070,34 @@
           "url": "https://northernguitars.co.uk/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.musicvenueproperties.com/northernguitars",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://tickets.notathing.co.uk/venues/northern-guitars",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.countrymusic.co.uk/locations/northern-guitars-leeds/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.musicvenueproperties.com/news-1/2-more-venues-secured---our-first-yorkshire-venues",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Northern Guitars Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Network or event discovery; current booking suitability requires verification.",
       "networkEvidence": [
         {
@@ -127608,6 +128133,26 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Community ownership secured by Music Venue Properties. Promoter Not a Thing focuses on local/emerging acts, lists 60 capacity and DIY Promotions; UK Country Music listing explicitly standing 60, provisional. Confirm full-band stage fit and house tech.",
+        "url": "https://www.musicvenueproperties.com/northernguitars",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://tickets.notathing.co.uk/venues/northern-guitars",
+          "https://www.countrymusic.co.uk/locations/northern-guitars-leeds/",
+          "https://www.musicvenueproperties.com/news-1/2-more-venues-secured---our-first-yorkshire-venues"
+        ]
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: countrymusic.co.uk labels 60 standing; Not a Thing and property organisation give 60 unqualified.",
+      "capacitySource": "https://www.countrymusic.co.uk/locations/northern-guitars-leeds/",
+      "originalMusicEvidence": {
+        "url": "https://www.musicvenueproperties.com/northernguitars",
+        "note": "Community ownership secured by Music Venue Properties. Promoter Not a Thing focuses on local/emerging acts, lists 60 capacity and DIY Promotions; UK Country Music listing explicitly standing 60, provisional. Confirm full-band stage fit and house tech.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
