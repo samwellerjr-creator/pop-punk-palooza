@@ -58016,6 +58016,24 @@
           "url": "https://musicaberdeen.com/events/2026/peatbog-faeries",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.thebarnarts.co.uk/about",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cvent.com/venues/banchory/entertainment-venue/barn-multi-arts-centre/venue-0a4236ef-f10e-4485-8633-e746fa06d0d4",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hiddenscotland.com/listings/the-barn-arts",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Barn Banchory UK",
@@ -58041,7 +58059,41 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Charitable multi-arts venue, auditorium equipped for performance and direct private hire. Cvent corroborates 300 standing/240 seated, Hidden Scotland 350 standing/250 seats. Retain provisional 300 pending operator layout; check programme/technical specification before pitch.",
+        "url": "https://www.thebarnarts.co.uk/about",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.cvent.com/venues/banchory/entertainment-venue/barn-multi-arts-centre/venue-0a4236ef-f10e-4485-8633-e746fa06d0d4",
+          "https://hiddenscotland.com/listings/the-barn-arts"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.thebarnarts.co.uk/about",
+          "conditions": "Private hire available; concert and production requirements to agree."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thebarnarts.co.uk/about",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
+      }
     },
     {
       "id": "stornoway-an-lanntair",
@@ -72561,6 +72613,12 @@
           "url": "https://www.b-baredinburgh.co.uk/play-at-b-bar",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "url": "https://www.useyourlocal.com/pubs/b-bar-edinburgh-106194/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "B Bar Edinburgh Edinburgh UK",
@@ -72585,18 +72643,17 @@
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
+        "preferredArtistOrigin": "both",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
           "unknown"
         ],
         "bookingModel": "in-house-booking",
-        "unsolicitedApplications": "yes",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "artist-application",
-          "label": "Play at B Bar form",
-          "url": "https://www.b-baredinburgh.co.uk/play-at-b-bar",
-          "conditions": "Send band details and links to recorded audio and video."
+          "kind": "artist-enquiry",
+          "url": "https://www.b-baredinburgh.co.uk/",
+          "conditions": "Direct artist invitation; send details about act."
         },
         "statedPolicy": {
           "sources": [
@@ -72604,12 +72661,30 @@
               "url": "https://www.b-baredinburgh.co.uk/play-at-b-bar",
               "checkedOn": "2026-12-15",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.b-baredinburgh.co.uk/",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-26"
         },
-        "checkedOn": "2026-12-15"
-      }
+        "checkedOn": "2026-12-26"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator invites performers from local scene and elsewhere in UK/internationally across rock, funk, soul, jazz and more; 75 South Bridge. GigXchange estimates 150 standing; no operator figure or dated original full-band bill confirmed.",
+        "url": "https://www.b-baredinburgh.co.uk/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/edinburgh/b-bar",
+          "https://www.useyourlocal.com/pubs/b-bar-edinburgh-106194/"
+        ]
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange about 150 standing; operator confirmation pending.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/b-bar"
     },
     {
       "id": "edinburgh-cabaret-voltaire",
@@ -72721,6 +72796,24 @@
           "kind": "venue",
           "url": "https://centralvenues.org/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://centralvenues.org/spaces",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://centralvenues.org/festival",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://centralvenues.org/about",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Central Hall Edinburgh UK",
@@ -72737,6 +72830,40 @@
         "lng": -3.204243,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator identifies 2 West Tollcross auditorium 675 seated, flexible floor for standing concerts but no standing number. Dedicated technical team and AV; accessible Dunbar Street entrance and lift. Avoid similarly named Central Hall elsewhere.",
+        "url": "https://centralvenues.org/spaces",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://centralvenues.org/festival",
+          "https://centralvenues.org/about"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://centralvenues.org/spaces",
+          "conditions": "Direct venue hire; agree concert configuration, costs and production."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://centralvenues.org/spaces",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -72764,6 +72891,36 @@
           "kind": "ticketing",
           "url": "https://www.ents24.com/edinburgh-events/edinburgh-corn-exchange",
           "checkedOn": "2026-12-08",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2cornexchangeedinburgh/about-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.venues.org.uk/venues/edinburgh-corn-exchange-the-exchange/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www-eur.cvent.com/venues/edinburgh/entertainment-venue/o2-academy-edinburgh-edinburgh-corn-exchange-/venue-16c6fc08-659e-45fb-b1f0-5e7f9dc30fde",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.edinburghguide.com/venues/live-music/o2-academy-edinburgh",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2cornexchangeedinburgh/venue-hire",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -72795,7 +72952,23 @@
         "url": "https://www.ents24.com/edinburgh-events/edinburgh-corn-exchange",
         "note": "Scotland Calling 2027 advertised; listing not proof of event occurrence.",
         "checkedOn": "2026-12-08"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator current trading name O2 Corn Exchange Edinburgh, previously O2 Academy Edinburgh. Exchange room 3000 standing per venue partner listing and Cvent, older guide 2800 standing, 1000 seated separate; use provisional 3000 pending current sellable concert layout.",
+        "url": "https://www.academymusicgroup.com/o2cornexchangeedinburgh/about-us",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.venues.org.uk/venues/edinburgh-corn-exchange-the-exchange/",
+          "https://www-eur.cvent.com/venues/edinburgh/entertainment-venue/o2-academy-edinburgh-edinburgh-corn-exchange-/venue-16c6fc08-659e-45fb-b1f0-5e7f9dc30fde",
+          "https://www.edinburghguide.com/venues/live-music/o2-academy-edinburgh",
+          "https://www.academymusicgroup.com/o2cornexchangeedinburgh/venue-hire"
+        ]
+      },
+      "capacity": 3000,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: Exchange room 3000 standing per Venues.org.uk and Cvent; older guide 2800; actual concert allocation to confirm.",
+      "capacitySource": "https://www.venues.org.uk/venues/edinburgh-corn-exchange-the-exchange/"
     },
     {
       "id": "edinburgh-george-iv-bar",
@@ -72817,6 +72990,24 @@
           "kind": "venue",
           "url": "https://georgeivbar.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.georgeivbar.com/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.georgeivbar.com/entertainment/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/george-iv-bar-edinburgh-151206",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "George IV Bar Edinburgh UK",
@@ -72838,6 +73029,16 @@
         "lng": -3.191667,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator current homepage lists live music Thu–Sun, entertainment page says seven nights. Folk, rock, R&B, ska, indie, Motown and requests; no dated original full-band gig found or capacity. Verify actual listing before visiting.",
+        "url": "https://www.georgeivbar.com/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.georgeivbar.com/entertainment/",
+          "https://camra.org.uk/pubs/george-iv-bar-edinburgh-151206"
+        ]
       }
     },
     {
@@ -73074,10 +73275,16 @@
           "kind": "venue",
           "url": "https://www.peoplesleisure.club/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://ra.co/news/83608",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "People's Leisure Club, Edinburgh Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EH1 1HB",
       "discoveryGenres": [
@@ -73093,6 +73300,20 @@
         "lng": -3.189226,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "New basement multi-arts venue run by Gilded Balloon, Kelburn Arts and Paradise Palms; operator shows 200+ club capacity and March20 Static live gig and May8 Matters Unknown. 200 club capacity not an explicit standing gig sellable figure; distinguish Gilded Saloon upstairs.",
+        "url": "https://www.peoplesleisure.club/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://ra.co/news/83608"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.peoplesleisure.club/",
+        "note": "New basement multi-arts venue run by Gilded Balloon, Kelburn Arts and Paradise Palms; operator shows 200+ club capacity and March20 Static live gig and May8 Matters Unknown. 200 club capacity not an explicit standing gig sellable figure; distinguish Gilded Saloon upstairs.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -73115,6 +73336,24 @@
           "kind": "venue",
           "url": "http://www.royalmiletavern.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.royalmiletavern.com/find-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.royalmiletavern.com/entertainment/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.oldtownpubco.com/events/mystery-artist/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Royal Mile Tavern Edinburgh UK",
@@ -73133,6 +73372,40 @@
         "lng": -3.18678,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Direct artist invitation via form/email/Facebook; pub advertises nightly live tunes and requests. Boxing Day 2026 operator listing classifies mystery artist as pub rock/classics/covers. No credible standing room limit or original full-band policy.",
+        "url": "https://www.royalmiletavern.com/find-us/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.royalmiletavern.com/entertainment/",
+          "https://www.oldtownpubco.com/events/mystery-artist/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://www.royalmiletavern.com/find-us/",
+          "conditions": "Venue invites live acts directly; original-band fit not established."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.royalmiletavern.com/find-us/",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -73155,10 +73428,34 @@
           "kind": "venue",
           "url": "https://scottishrugby.org/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://scottishrugby.org/2027-concerts-at-scottish-gas-murrayfield/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://murrayfieldexperience.com/the-murrayfield-experience-hospitality/concert-hospitality-at-murrayfield/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://murrayfieldexperience.com/plan-your-visit/stadium-guide/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://scottishrugby.org/tickets-and-events/events/foo-fighters-take-cover-tour/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Scottish Gas Murrayfield Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EH12 5PJ",
       "discoveryGenres": [
@@ -73174,6 +73471,22 @@
         "lng": -3.24104,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator confirms major stadium shows 2027 (Sam Fender July8/10, Foo Fighters and Bruno Mars). Pitch and seating deck used; sports capacity over 67000 not concert standing capacity. Event-specific configuration and major touring promoter required.",
+        "url": "https://scottishrugby.org/2027-concerts-at-scottish-gas-murrayfield/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://murrayfieldexperience.com/the-murrayfield-experience-hospitality/concert-hospitality-at-murrayfield/",
+          "https://murrayfieldexperience.com/plan-your-visit/stadium-guide/",
+          "https://scottishrugby.org/tickets-and-events/events/foo-fighters-take-cover-tour/"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://scottishrugby.org/2027-concerts-at-scottish-gas-murrayfield/",
+        "note": "Operator confirms major stadium shows 2027 (Sam Fender July8/10, Foo Fighters and Bruno Mars). Pitch and seating deck used; sports capacity over 67000 not concert standing capacity. Event-specific configuration and major touring promoter required.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -73255,6 +73568,12 @@
           "kind": "venue",
           "url": "https://www.thebailiebar.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.stockbridgeedinburgh.com/the-bailie-bar/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bailie Bar Edinburgh UK",
@@ -73272,6 +73591,15 @@
         "lng": -3.207169,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator lists Friday 10pm live music, Scottish folk/acoustic/rock and folk sessions. Exact original full-band event, PA and standing allocation not established; tables first come first served.",
+        "url": "https://www.thebailiebar.com/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.stockbridgeedinburgh.com/the-bailie-bar/"
+        ]
       }
     },
     {
@@ -73294,6 +73622,24 @@
           "kind": "venue",
           "url": "http://www.blackrosetavern.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.blackrosetavern.com/whats-on/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.blackrosetavern.com/about/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.blackrosetavern.com/contact/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Black Rose Tavern Edinburgh UK",
@@ -73311,6 +73657,16 @@
         "lng": -3.198114,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator current 49 Rose Street independent rock bar with open mic, karaoke, quiz and original songs among local live music. No current dated separate original full-band bill or standing capacity; similarly named Black Rose tribute at Bannermans is unrelated.",
+        "url": "https://www.blackrosetavern.com/whats-on/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.blackrosetavern.com/about/",
+          "https://www.blackrosetavern.com/contact/"
+        ]
       }
     },
     {
@@ -73333,6 +73689,18 @@
           "kind": "venue",
           "url": "https://www.bowlersrest.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://bowlersrest.com/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/clubs/279123",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bowlers Rest Edinburgh UK",
@@ -73351,6 +73719,15 @@
         "lng": -3.164612,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator community pub live music and open jams, 24 Mitchell Street at Elbe St; RA lists DJ fundraisers and club nights. No dated full-band original show or capacity verified.",
+        "url": "https://bowlersrest.com/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://ra.co/clubs/279123"
+        ]
       }
     },
     {
@@ -73385,10 +73762,28 @@
           "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-15"
+        },
+        {
+          "url": "https://www.ticketmaster.co.uk/the-caves-entradas-edinburgh/venue/444692",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://unusualvenuesedinburgh.com/whats-on/chuck-ragan-2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ohotel.uk/tech/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Caves Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EH1 1NS",
       "discoveryGenres": [
@@ -73420,13 +73815,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
           "kind": "venue-hire",
-          "label": "Live music hire enquiry",
           "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
-          "conditions": "Discuss the specific concert and access requirements with the venue team."
+          "conditions": "Venue hire for music events; confirm standing layout and technical requirements."
         },
         "statedPolicy": {
           "sources": [
@@ -73434,11 +73828,35 @@
               "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
               "checkedOn": "2026-12-15",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-26"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-26"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Venue confirms standing-only gigs and two-level access; current ticket agency reports 450 unreserved freeflow, older technical page 525 gross with 320 sightlines and venue reception 400. Use event-specific provisional 450 standing/freeflow, not gross. Chuck Ragan Jan14 in operator listings.",
+        "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.ticketmaster.co.uk/the-caves-entradas-edinburgh/venue/444692",
+          "https://unusualvenuesedinburgh.com/whats-on/chuck-ragan-2",
+          "https://ohotel.uk/tech/"
+        ]
+      },
+      "capacity": 450,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: Ticketmaster 450 unreserved freeflow across two tiers; operator confirms standing gigs; older spec 525 gross, 320 sightlines.",
+      "capacitySource": "https://www.ticketmaster.co.uk/the-caves-entradas-edinburgh/venue/444692",
+      "originalMusicEvidence": {
+        "url": "https://unusualvenuesedinburgh.com/venues/the-caves-venue-edinburgh",
+        "note": "Venue confirms standing-only gigs and two-level access; current ticket agency reports 450 unreserved freeflow, older technical page 525 gross with 320 sightlines and venue reception 400. Use event-specific provisional 450 standing/freeflow, not gross. Chuck Ragan Jan14 in operator listings.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -73461,6 +73879,24 @@
           "kind": "venue",
           "url": "https://dishcult.com/restaurant/outhousebar",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/2498/outhouse-bar",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.whatsoninedinburgh.co.uk/listings/the-outhouse/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/The-Outhouse/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Outhouse Edinburgh UK",
@@ -73478,6 +73914,16 @@
         "lng": -3.187005,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Fringe venue listing The Loft 60 capacity unqualified, no sound/lighting/dressing room listed for Fringe; 18 stairs with no wheelchair access to loft. No current original full-band evidence; venue accepts Fringe bookings.",
+        "url": "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/2498/outhouse-bar",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.whatsoninedinburgh.co.uk/listings/the-outhouse/",
+          "https://www.skiddle.com/whats-on/Edinburgh/The-Outhouse/"
+        ]
       }
     },
     {
@@ -73587,6 +74033,18 @@
           "kind": "venue",
           "url": "http://www.thesafarilounge.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://thesafarilounge.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/clubs/112185",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Safari Lounge Edinburgh UK",
@@ -73605,6 +74063,39 @@
         "lng": -3.167705,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator explicitly accommodates gigs and group events, 21 Cadzow Place; downstairs function room listed by RA, no verified current original full-band event or standing allocation.",
+        "url": "https://thesafarilounge.co.uk/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://ra.co/clubs/112185"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://thesafarilounge.co.uk/",
+          "conditions": "Venue accepts room enquiries for gigs; confirm original-band suitability and hire terms."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://thesafarilounge.co.uk/",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -73663,13 +74154,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
           "kind": "venue-hire",
-          "label": "Concert hire enquiry",
           "url": "https://cultureedinburgh.com/hire-usher-hall",
-          "conditions": "Ask the venue team about hiring for a performance; normal programmed shows partner with promoters."
+          "conditions": "Concert hire accepted; national/international promoters and event-specific production."
         },
         "statedPolicy": {
           "sources": [
@@ -73677,11 +74167,22 @@
               "url": "https://cultureedinburgh.com/hire-usher-hall",
               "checkedOn": "2026-12-15",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://cultureedinburgh.com/hire-usher-hall",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-15"
+          "checkedOn": "2026-12-26"
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-26"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Current council operator directly corroborates 2900 standing configuration versus 2200 seated, 1970 cabaret, stage 19.3m wide plus extension, easy load-in, nine dressing rooms and green room. National/international promoter model.",
+        "url": "https://cultureedinburgh.com/hire-usher-hall",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": []
       }
     },
     {
@@ -73837,6 +74338,18 @@
           "kind": "venue",
           "url": "https://aaronmmain.wixsite.com/west-port-oracle",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://ra.co/events/2603894",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://freefringe.com/Venue.aspx?OrderBy=VenueRoomName&VenueID=6828",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "West Port Oracle Edinburgh UK",
@@ -73855,6 +74368,40 @@
         "lng": -3.198471,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator advertises creative event hire including live music, DJs and comedy; downstairs Flight Club used for Fringe, December12 Chris Astrojazz DJ listing. No dated original full-band show or standing capacity confirmed.",
+        "url": "https://aaronmmain.wixsite.com/west-port-oracle",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://ra.co/events/2603894",
+          "https://freefringe.com/Venue.aspx?OrderBy=VenueRoomName&VenueID=6828"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://aaronmmain.wixsite.com/west-port-oracle",
+          "conditions": "Creative event/function hire enquiries welcome; confirm full-band capability."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://aaronmmain.wixsite.com/west-port-oracle",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -75262,6 +75809,24 @@
           "kind": "venue",
           "url": "https://angusalive.scot/theatres-venues/our-venues/forfar-reid-hall/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.cvent.com/venues/forfar/special-event-venue/forfar-reid-hall/venue-a30267b6-3a7e-423d-97d7-c809ae0d11f2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://angusalive.scot/venue-hire-charges/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://angusalive.scot/venue-hire/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Forfar Reid Hall Forfar UK",
@@ -75278,6 +75843,45 @@
         "lng": -2.889468,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Council trust venue hire for live concerts and ceilidhs; Cvent names 730 standing and 230 seated, other listing 500 unqualified. Use provisional 730 pending standing concert allocation. Operator hire schedule specifies ticketed events full-day charge and box-office levies.",
+        "url": "https://angusalive.scot/theatres-venues/our-venues/forfar-reid-hall/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.cvent.com/venues/forfar/special-event-venue/forfar-reid-hall/venue-a30267b6-3a7e-423d-97d7-c809ae0d11f2",
+          "https://angusalive.scot/venue-hire-charges/",
+          "https://angusalive.scot/venue-hire/"
+        ]
+      },
+      "capacity": 730,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: venue partner Cvent 730 standing, 230 seated; operator has not specified standing gig allocation.",
+      "capacitySource": "https://www.cvent.com/venues/forfar/special-event-venue/forfar-reid-hall/venue-a30267b6-3a7e-423d-97d7-c809ae0d11f2",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://angusalive.scot/venue-hire/",
+          "conditions": "Public concert hire; full-day ticketed-performance charges and box-office terms."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://angusalive.scot/theatres-venues/our-venues/forfar-reid-hall/",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -77730,6 +78334,18 @@
           "initialAccess": "pending",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.fva.org/directory2.asp?area=4&id=F0DC02D0-E834-49CB-900B-CAAE29D3F750",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Glenrothes/CISWO%2C-Glenrothes/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The CISWO, Glenrothes Glenrothes UK",
@@ -77747,7 +78363,21 @@
         "lng": -3.177653,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Charity directory identifies members recreation club, 390 South Street. GigXchange estimates ballroom 550 standing, Skiddle lists live venue and event reviews; programme includes tributes/covers and no confirmed current original full-band date. Confirm public admission and capacity.",
+        "url": "https://www.fva.org/directory2.asp?area=4&id=F0DC02D0-E834-49CB-900B-CAAE29D3F750",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/edinburgh/glenrothes/the-ciswo",
+          "https://www.skiddle.com/whats-on/Glenrothes/CISWO%2C-Glenrothes/"
+        ]
+      },
+      "capacity": 550,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange about 550 ballroom standing; operator allocation not verified.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/glenrothes/the-ciswo"
     },
     {
       "id": "gloucester-cafe-ren",
@@ -81137,10 +81767,22 @@
           "kind": "venue",
           "url": "https://www.mundellmusic.com/venue-backstage-at-the-green/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.mundellmusic.com/tm-event/wille-the-bandits/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.mundellmusic.com/live-music-shows/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Backstage at The Green Hotel Kinross UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "KY13 8AS",
       "discoveryGenres": [
@@ -81153,6 +81795,26 @@
         "lng": -3.424841,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Promoter directly states intimate room 120 capacity without layout; GigXchange labels 120 standing but source operator does not specify, retain provisional only. Current programme mixed tribute and originals such as Wille & The Bandits; promoter Mundell Music.",
+        "url": "https://www.mundellmusic.com/venue-backstage-at-the-green/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/edinburgh/kinross/backstage-at-the-green-hotel",
+          "https://www.mundellmusic.com/tm-event/wille-the-bandits/",
+          "https://www.mundellmusic.com/live-music-shows/"
+        ]
+      },
+      "capacity": 120,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange 120 standing; promoter 120 unqualified. Confirm standing vs seated live format.",
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/kinross/backstage-at-the-green-hotel",
+      "originalMusicEvidence": {
+        "url": "https://www.mundellmusic.com/venue-backstage-at-the-green/",
+        "note": "Promoter directly states intimate room 120 capacity without layout; GigXchange labels 120 standing but source operator does not specify, retain provisional only. Current programme mixed tribute and originals such as Wille & The Bandits; promoter Mundell Music.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -83945,10 +84607,34 @@
           "kind": "venue",
           "url": "https://www.historicenvironment.scot/visit-a-place/places/linlithgow-palace/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://partyatthepalace.co.uk/faqs/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.universe.com/events/party-at-the-palace-2026-day-tickets-tickets-2T1SDV",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://partyatthepalace.co.uk/getting-here-2/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://linlithgow.co.uk/event/party-at-the-palace-2026/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Peel, Linlithgow Palace Linlithgow UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "EH49 7AL",
       "discoveryGenres": [
@@ -83966,6 +84652,22 @@
         "lng": -3.600261,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Festival returned to historic Peel site for Aug8–9 2026, main plus local/new talent stage and comedy, original acts Peat & Diesel and Cast. Capacity lower than prior farm site; no comparable fixed standing venue number or 2027 band intake. Festival entrance via Low Port Centre, accessibility via path.",
+        "url": "https://partyatthepalace.co.uk/faqs/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.universe.com/events/party-at-the-palace-2026-day-tickets-tickets-2T1SDV",
+          "https://partyatthepalace.co.uk/getting-here-2/",
+          "https://linlithgow.co.uk/event/party-at-the-palace-2026/"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://partyatthepalace.co.uk/faqs/",
+        "note": "Festival returned to historic Peel site for Aug8–9 2026, main plus local/new talent stage and comedy, original acts Peat & Diesel and Cast. Capacity lower than prior farm site; no comparable fixed standing venue number or 2027 band intake. Festival entrance via Low Port Centre, accessibility via path.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -111964,6 +112666,12 @@
           "url": "https://spaces.weareinverurie.co.uk/all-venues/the-drouthy-laird",
           "initialAccess": "pending",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://www.pressandjournal.co.uk/fp/news/aberdeen-aberdeenshire/5769832/drouthy-laird-inverurie/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Drouthy Laird Inverurie UK",
@@ -111973,7 +112681,16 @@
         "note": "Venue advertises local musician showcases; repertoire unknown.",
         "checkedOn": "2026-12-08"
       },
-      "notes": "Venue advertises local musician showcases; repertoire unknown."
+      "notes": "Venue advertises local musician showcases; repertoire unknown.",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Local business directory venue listing specifies bar150, Parkers200, Kirkhill and Victoria suites70 each, flexible seating. 2023 extension headline 781 building-wide not comparable standing live room. Local musicians featured, no dated full-band current original proof.",
+        "url": "https://spaces.weareinverurie.co.uk/all-venues/the-drouthy-laird",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.pressandjournal.co.uk/fp/news/aberdeen-aberdeenshire/5769832/drouthy-laird-inverurie/"
+        ]
+      }
     },
     {
       "id": "bournemouth-and-poole-buffalo",
@@ -118235,6 +118952,18 @@
           "url": "https://www.oldbridgeinn.co.uk/events/lucia-the-best-boys",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.oldbridgeinn.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/open-mics/inverness/aviemore/the-old-bridge-inn-aviemore",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Old Bridge Inn Aviemore UK",
@@ -118254,7 +118983,17 @@
           "kind": "dated-original-band-event",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator current music calendar identifies main bar free folk sessions and Shelter riverside NYE event. Original touring acts including Dallahan, Jo Mango, Good Guy Hank; no standing limit or original pop-punk booking intake. Indoor main bar and outdoor Shelter differ.",
+        "url": "https://www.oldbridgeinn.co.uk/events",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.oldbridgeinn.co.uk/",
+          "https://gigxchange.app/gigs/open-mics/inverness/aviemore/the-old-bridge-inn-aviemore"
+        ]
+      }
     },
     {
       "id": "barnard-castle-the-witham",
@@ -121809,10 +122548,28 @@
           "url": "https://linktr.ee/fuzzbatgigs",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://homebaredinburgh.co.uk/about/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/home-of-noise-tickets-2005098998079",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketsource.com/janedavies/t-jxrpppg",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Home Bar Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
       "promoterEvidence": [
         {
@@ -121823,7 +122580,46 @@
           "eventDate": "2027-01-07/09",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator 69 Home Street, Friday live music, Thursday open mic, downstairs function suite for varied events. Dec2 Home of No)))ise original experimental artists Bone Folder and local acts, Aug3 Pixie Moonshine/Folke/Jane Davies original indie/folk; basement stairs. Standing capacity unknown.",
+        "url": "https://homebaredinburgh.co.uk/about/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.eventbrite.co.uk/e/home-of-noise-tickets-2005098998079",
+          "https://www.ticketsource.com/janedavies/t-jxrpppg"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://homebaredinburgh.co.uk/about/",
+        "note": "Operator 69 Home Street, Friday live music, Thursday open mic, downstairs function suite for varied events. Dec2 Home of No)))ise original experimental artists Bone Folder and local acts, Aug3 Pixie Moonshine/Folke/Jane Davies original indie/folk; basement stairs. Standing capacity unknown.",
+        "checkedOn": "2026-12-26"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://homebaredinburgh.co.uk/about/",
+          "conditions": "Downstairs function room hire for varied events; confirm exact live-band arrangement."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://homebaredinburgh.co.uk/about/",
+              "checkedOn": "2026-12-26"
+            }
+          ],
+          "checkedOn": "2026-12-26"
+        },
+        "checkedOn": "2026-12-26"
+      }
     },
     {
       "id": "edinburgh-leith-cricket-club",
@@ -121839,10 +122635,34 @@
           "url": "https://linktr.ee/fuzzbatgigs",
           "checkedOn": "2026-12-08",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.leithdepot.com/events.html",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/Leith-FAB-Cricket-Club/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://songkick.com/venues/2122714-leith-franklin-academical-beige-cricket-club",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/edinburgh/leith-fab-cricket-club",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Leith Cricket Club Edinburgh UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
       "promoterEvidence": [
         {
@@ -121853,7 +122673,23 @@
           "eventDate": "2027-01-07/09",
           "checkedOn": "2026-12-08"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Leith FAB Cricket Club, 1 Leith Links, separate from Leith Depot on Leith Walk. Depot promoted Night Caller debut album show Dec19 at cricket club and recurring December events. Listed 200 capacity on Songkick unqualified, no standing-specific figure; members club arrangements vary.",
+        "url": "https://www.leithdepot.com/events.html",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Edinburgh/Leith-FAB-Cricket-Club/",
+          "https://songkick.com/venues/2122714-leith-franklin-academical-beige-cricket-club",
+          "https://gigxchange.app/gigs/venues/edinburgh/leith-fab-cricket-club"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.leithdepot.com/events.html",
+        "note": "Leith FAB Cricket Club, 1 Leith Links, separate from Leith Depot on Leith Walk. Depot promoted Night Caller debut album show Dec19 at cricket club and recurring December events. Listed 200 capacity on Songkick unqualified, no standing-specific figure; members club arrangements vary.",
+        "checkedOn": "2026-12-26"
+      }
     },
     {
       "id": "belfast-the-limelight-1",
