@@ -10333,6 +10333,24 @@
           "url": "https://www.eventbrite.co.uk/e/slackrr-1000th-show-london-tickets-2003008319804",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/signature-brew-haggerston",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/london/42158/signature-brew-haggerston/bar-and-venue",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sharesy.com/v/signature-brew-haggerston-2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Signature Brew Haggerston London",
@@ -10420,13 +10438,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "information-only",
-          "label": "Haggerston event enquiry",
-          "url": "https://www.signaturebrew.co.uk/pages/haggerston",
-          "conditions": "The Haggerston page offers an event enquiry; it doesn’t say if bands can apply for a gig slot."
+          "kind": "artist-enquiry",
+          "url": "mailto:events@signaturebrew.co.uk",
+          "conditions": "Email links to music and social accounts for team review."
         },
         "statedPolicy": {
           "sources": [
@@ -10437,9 +10454,13 @@
             {
               "url": "https://www.signaturebrew.co.uk/pages/contact",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/signature-brew-haggerston",
+              "checkedOn": "2026-12-27"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-27"
         },
         "observedProgramming": {
           "note": "Original UK pop-punk appears in the calendar, including Slackrr.",
@@ -10447,7 +10468,17 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-27"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "MU venue-provided profile invites pitches with music and socials. Hire listings give 180 to 200 for railway arch, retained provisional 200, not venue confirmed concert allocation. Stage, sound system and green room listed; confirm exact rider.",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/signature-brew-haggerston",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.tagvenue.com/rooms/london/42158/signature-brew-haggerston/bar-and-venue",
+          "https://www.sharesy.com/v/signature-brew-haggerston-2"
+        ]
       }
     },
     {
@@ -10503,12 +10534,30 @@
           "url": "https://events.signaturebrew.co.uk/signature-brew-blackhorse-road",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/london/43048/signature-brew-blackhorse-road/brew-hall?event-offer=christmas",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.venuescanner.com/gb/venues/london/waltham-forest/book/signature-brew-blackhorse-road-1/brew-hall",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://events.signaturebrew.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Signature Brew Blackhorse Road London",
-      "capacity": 500,
-      "capacitySource": "https://produser.io/venues/lists/punk-venues-uk/",
-      "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+      "capacity": 300,
+      "capacitySource": "https://www.tagvenue.com/rooms/london/43048/signature-brew-blackhorse-road/brew-hall?event-offer=christmas",
+      "capacityNote": "Unconfirmed standing estimate: venue-managed hire listing specifies 300 stage to shutter in Brew Hall; larger historic 500 not established for same layout.",
       "county": "Greater London",
       "nation": "England",
       "postcode": "E17 5QJ",
@@ -10580,7 +10629,26 @@
           "notBookingPolicy": true
         },
         "checkedOn": "2026-12-13"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator confirms brewery venue. Venue-managed hire listing specifies standing 300 stage to shutter in Brew Hall; separate 500 crowd reference cannot establish same room layout. Retain 500 in history; use 300 provisional.",
+        "url": "https://www.signaturebrew.co.uk/pages/blackhorse-road",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.tagvenue.com/rooms/london/43048/signature-brew-blackhorse-road/brew-hall?event-offer=christmas",
+          "https://www.venuescanner.com/gb/venues/london/waltham-forest/book/signature-brew-blackhorse-road-1/brew-hall",
+          "https://events.signaturebrew.co.uk/"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 500,
+          "capacityNote": "Published venue or main-room figure; may vary by layout. Third-party figures are indicative.",
+          "capacitySource": "https://produser.io/venues/lists/punk-venues-uk/"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "london-the-dome",
@@ -10876,6 +10944,24 @@
           "url": "https://www.roundhouse.org.uk/visit/travel/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.roundhouse.org.uk/venue-hire/standing-receptions/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.roundhouse.org.uk/visit/ticket-information/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.roundhouse.org.uk/venue-hire/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Roundhouse London",
@@ -10917,6 +11003,16 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/1110282368",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator quotes 1800 standing reception Main Space, not confirmed concert floor allocation. Concert tickets separated into standing and seated areas. Do not use aggregate or corporate reception as concert standing figure.",
+        "url": "https://www.roundhouse.org.uk/venue-hire/standing-receptions/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.roundhouse.org.uk/visit/ticket-information/",
+          "https://www.roundhouse.org.uk/venue-hire/"
+        ]
       }
     },
     {
@@ -10942,6 +11038,18 @@
           "url": "https://www.academymusicgroup.com/o2forumkentishtown/getting-here",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2forumkentishtown/contact-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2forumkentishtown/faqs",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Forum Kentish Town London",
@@ -10966,6 +11074,15 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/27924865",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator lists official ticket partner and contact; FAQ separates seated and standing ticket areas with upper standing possible on some events. Exact standing allocation not stated.",
+        "url": "https://www.academymusicgroup.com/o2forumkentishtown/contact-us",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.academymusicgroup.com/o2forumkentishtown/faqs"
+        ]
       }
     },
     {
@@ -11002,6 +11119,24 @@
           "kind": "venue",
           "url": "https://www.academymusicgroup.com/o2academybrixton/getting-here",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2academybrixton/about-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2academybrixton/faqs",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.academymusicgroup.com/o2academybrixton/contact-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -11052,6 +11187,16 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/30104578",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator confirms Grade II listed touring concert room; FAQ separates seated and standing areas; current total capacity not equivalent to standing allocation. No direct unsolicited support intake verified.",
+        "url": "https://www.academymusicgroup.com/o2academybrixton/about-us",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.academymusicgroup.com/o2academybrixton/faqs",
+          "https://www.academymusicgroup.com/o2academybrixton/contact-us"
+        ]
       }
     },
     {
@@ -11071,6 +11216,24 @@
           "url": "https://www.alexandrapalace.com/contact/get-in-touch/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.alexandrapalace.com/wp-content/uploads/2024/09/Accessibility-Policy-Summary-V1.pdf#page=3",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.alexandrapalace.com/venue-hire/spaces/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.alexandrapalace.com/faqs/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Alexandra Palace London",
@@ -11087,7 +11250,21 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/way/4768526",
         "checkedOn": "2026-12-13"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator accessibility policy explicitly states Great Hall 10000 standing; venue hire covers several separate spaces. Confirm room and event-specific allocation.",
+        "url": "https://www.alexandrapalace.com/wp-content/uploads/2024/09/Accessibility-Policy-Summary-V1.pdf#page=3",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.alexandrapalace.com/venue-hire/spaces/",
+          "https://www.alexandrapalace.com/faqs/"
+        ]
+      },
+      "capacity": 10000,
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator accessibility policy states Great Hall 10000 standing; exact gig allocation may vary.",
+      "capacitySource": "https://www.alexandrapalace.com/wp-content/uploads/2024/09/Accessibility-Policy-Summary-V1.pdf#page=3"
     },
     {
       "id": "london-ovo-arena-wembley",
@@ -11111,6 +11288,12 @@
           "kind": "venue",
           "url": "https://www.ovoarena.co.uk/getting-here-accommodation",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ovoarena.co.uk/your-visit/about-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -11145,6 +11328,13 @@
         "source": "OpenStreetMap via Photon",
         "sourceUrl": "https://www.openstreetmap.org/relation/12935232",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator gives 12500 arena capacity without standing-only allocation. Large concert arena with event-specific layouts; no general band pitch route identified.",
+        "url": "https://www.ovoarena.co.uk/your-visit/about-us",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": []
       }
     },
     {
@@ -11170,6 +11360,24 @@
           "kind": "venue",
           "url": "https://www.theo2.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.theo2.co.uk/hire-a-venue/hire-the-o2-arena",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.theo2.co.uk/venues/detail/the-o2-arena",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.theo2.co.uk/08",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The O2 London",
@@ -11189,6 +11397,16 @@
         "lng": 0.003154,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator confirms arena has variable configurations and standing events; no standing-only figure established. Distinct from indigo and other venues in complex.",
+        "url": "https://www.theo2.co.uk/hire-a-venue/hire-the-o2-arena",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.theo2.co.uk/venues/detail/the-o2-arena",
+          "https://www.theo2.co.uk/08"
+        ]
       }
     },
     {
@@ -11226,6 +11444,12 @@
           "url": "https://troxy.co.uk/troxys-venue-capacity-just-jumped-to-3600/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://discover.ticketmaster.co.uk/music/step-inside-troxy-76608/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Troxy London",
@@ -11242,6 +11466,16 @@
         "lng": -0.044079,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator confirms 2026 refurbishment increased aggregate from 3100 to 3600; stalls and circle ticket arrangements vary. No comparable confirmed standing-only audience figure in current source.",
+        "url": "https://troxy.co.uk/troxys-venue-capacity-just-jumped-to-3600/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://troxy.co.uk/venue-hire/venue-specifications/",
+          "https://discover.ticketmaster.co.uk/music/step-inside-troxy-76608/"
+        ]
       }
     },
     {
@@ -11991,6 +12225,30 @@
           "url": "https://the-fighting-cocks.co.uk/events/antony-szmierek-2/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://the-fighting-cocks.co.uk/rehearsal-space/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://the-fighting-cocks.co.uk/getting-here/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://the-fighting-cocks.co.uk/contact-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://the-fighting-cocks.co.uk/gigs-events/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Fighting Cocks London",
@@ -12104,6 +12362,17 @@
             }
           ]
         }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator 150-capacity dedicated music room confirmed unqualified, with drum kit, bass/guitar cabs, PA and three mics for rehearsals; public concert backline to agree. Loading bay outside, limited metered parking.",
+        "url": "https://the-fighting-cocks.co.uk/rehearsal-space/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://the-fighting-cocks.co.uk/getting-here/",
+          "https://the-fighting-cocks.co.uk/contact-us/",
+          "https://the-fighting-cocks.co.uk/gigs-events/"
+        ]
       }
     },
     {
@@ -24566,7 +24835,16 @@
         "electronic",
         "indie"
       ],
-      "sourceVerification": "unverified"
+      "sourceVerification": "unverified",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator offers club nights and private hire; no current dated original-band gig or confirmed live-room standing capacity. Private party booking is not gig booking.",
+        "url": "https://theoldqueenshead.com/contact/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://theoldqueenshead.com/parties-group-bookings/"
+        ]
+      }
     },
     {
       "id": "london-ram-jam-records",
@@ -24586,6 +24864,18 @@
           "url": "https://www.ramjamrecords.co.uk/gig-event-calendar",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.ramjamrecords.co.uk/theatre",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tagvenue.com/venues/kingston-upon-thames/57590/ram-jam-records-2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ram Jam Records London UK",
@@ -24618,6 +24908,16 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator events and room hire confirm live music and theatre, intimate table layout. No exact standing layout or artist application policy verified.",
+        "url": "https://www.ramjamrecords.co.uk/theatre",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.ramjamrecords.co.uk/rehearsal-space-room-hire",
+          "https://www.tagvenue.com/venues/kingston-upon-thames/57590/ram-jam-records-2"
+        ]
       }
     },
     {
@@ -26897,6 +27197,12 @@
           "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trinity-bar",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.trinitybar.co.uk/private-party-booking-at-trinity/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Trinity Bar London UK",
@@ -26918,12 +27224,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "in-house-booking",
-        "unsolicitedApplications": "yes",
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "artist-application",
-          "label": "Performer enquiries",
-          "url": "https://www.trinitybar.co.uk/faq/?amp=1"
+          "kind": "artist-enquiry",
+          "url": "mailto:trinitybarharrow@gmail.com",
+          "conditions": "Bio, music links, what band brings, support/headline or own event; operator reviews."
         },
         "statedPolicy": {
           "sources": [
@@ -26931,11 +27237,26 @@
               "url": "https://www.trinitybar.co.uk/faq/?amp=1",
               "checkedOn": "2026-12-16",
               "sourceType": "venue-website"
+            },
+            {
+              "url": "https://www.trinitybar.co.uk/band-information-tech-spec/",
+              "checkedOn": "2026-12-27"
             }
           ],
-          "checkedOn": "2026-12-16"
+          "checkedOn": "2026-12-27"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-27"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Direct band tech pack and FAQ welcome headline/support and promoter pitches. Operator upstairs private hire up to 120; MU gives 130 live room and 200 whole bar unqualified. Do not promote either as verified standing limit. Staff sound engineer and venue PA; share door takings minus engineer, confirm current terms. Upstairs not step-free.",
+        "url": "https://www.trinitybar.co.uk/band-information-tech-spec/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.trinitybar.co.uk/faq/?amp=1",
+          "https://www.trinitybar.co.uk/private-party-booking-at-trinity/",
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/trinity-bar"
+        ]
       }
     },
     {
@@ -27101,6 +27422,24 @@
           "url": "https://breadandrosespub.co.uk/artists-bookings",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://breadandrosespub.co.uk/artist-bookings/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://breadandrosespub.co.uk/about/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.lemonrock.com/breadandrosesclapham",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bread & Roses London UK",
@@ -27120,6 +27459,40 @@
         "lng": -0.136459,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator explicit artist booking form and grassroots programme across genres. Third-party venue text says 120 audience capacity and full PA, not explicit standing. No verified exact standing number.",
+        "url": "https://breadandrosespub.co.uk/artist-bookings/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://breadandrosespub.co.uk/about/",
+          "https://www.lemonrock.com/breadandrosesclapham"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "conditional",
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://breadandrosespub.co.uk/artist-bookings/",
+          "conditions": "Submit details for venue review."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://breadandrosespub.co.uk/artist-bookings/",
+              "checkedOn": "2026-12-27"
+            }
+          ],
+          "checkedOn": "2026-12-27"
+        },
+        "checkedOn": "2026-12-27"
       }
     },
     {
@@ -27140,6 +27513,18 @@
           "url": "https://eastcroydon.org.uk/2026/12/04/live-music-in-december-2026-at-the-oval-tavern-131-oval-road-croydon/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/oval-tavern-croydon-141561",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.songkick.com/venues/505571-oval-tavern",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Oval Tavern London UK",
@@ -27147,7 +27532,17 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Oval%20Tavern%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Venue describes community programme folk, jazz, ska and rock; CAMRA lists booking email and confirms single pub room. No clear current original full-band bill or standing capacity.",
+        "url": "https://theovaltavern.co.uk/about-us/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/oval-tavern-croydon-141561",
+          "https://www.songkick.com/venues/505571-oval-tavern"
+        ]
+      }
     },
     {
       "id": "london-the-front-room",
@@ -27167,6 +27562,12 @@
           "url": "https://www.frontroom.space/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Croydon/The-Front-Room-/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Front Room London UK",
@@ -27174,7 +27575,16 @@
       "verificationStatus": "research-lead",
       "discoveryUrl": "https://www.google.com/search?q=The%20Front%20Room%20London%20UK%20live%20music%20upcoming%20events",
       "county": "Greater London",
-      "nation": "England"
+      "nation": "England",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator describes intimate Croydon live music and theatrical performance room. No credible standing capacity or dedicated unsolicited original-band submission policy verified.",
+        "url": "https://www.frontroom.space/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Croydon/The-Front-Room-/"
+        ]
+      }
     },
     {
       "id": "london-the-half-moon",
@@ -87145,6 +87555,18 @@
           "url": "https://www.barbican.org.uk/whats-on/2026/event/spiritualized-acoustic-mainlines",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-08"
+        },
+        {
+          "url": "https://www.barbican.org.uk/hire/promoters/barbican-hall",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.barbican.org.uk/our-story/architecture/our-venues",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Barbican Centre London UK",
@@ -87166,6 +87588,15 @@
         "url": "https://www.barbican.org.uk/whats-on/2026/event/spiritualized-acoustic-mainlines",
         "note": "Official Spiritualized original music concert on 12 December 2026; large touring venue.",
         "checkedOn": "2026-12-08"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Barbican Hall operator states 1949 divided across stalls, circle and balcony; adjustable acoustics and resident orchestra priority. Seated figure not standing. Separate theatre spaces.",
+        "url": "https://www.barbican.org.uk/hire/promoters/barbican-hall",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.barbican.org.uk/our-story/architecture/our-venues"
+        ]
       }
     },
     {
@@ -87300,6 +87731,18 @@
           "kind": "venue",
           "url": "https://cadoganhall.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://cadoganhall.com/hire-the-hall/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://cadoganhall.com/about-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Cadogan Hall London UK",
@@ -87316,6 +87759,15 @@
         "lng": -0.157232,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator concert hall max 953 seats including gallery. Concert space uses seating; standing live-room figure absent.",
+        "url": "https://cadoganhall.com/hire-the-hall/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://cadoganhall.com/about-us/"
+        ]
       }
     },
     {
@@ -87508,6 +87960,13 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator re-confirmed 1250 standing or 725 seated with Martin Audio system, lighting rig and screen; venue combines live music, drag, comedy and events. Exact concert allocation varies.",
+        "url": "https://claphamgrand.com/private-hire/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": []
       }
     },
     {
@@ -87530,6 +87989,24 @@
           "kind": "venue",
           "url": "https://crystalpalacebowl.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.crystalpalacebowl.com/about",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.crystalpalacebowl.com/newstage",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketmaster.co.uk/south-facing",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Crystal Palace Bowl London UK",
@@ -87551,6 +88028,16 @@
         "lng": -0.069053,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Official Bowl identifies heritage outdoor performance site, planned stage improvements and South Facing concert series ticketing. Temporary concert capacity depends on promoter layout; no fixed room number.",
+        "url": "https://www.crystalpalacebowl.com/about",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.crystalpalacebowl.com/newstage",
+          "https://www.ticketmaster.co.uk/south-facing"
+        ]
       }
     },
     {
@@ -87573,6 +88060,18 @@
           "kind": "venue",
           "url": "https://www.thamesluxurycharters.co.uk/fleet/dixie-queen/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.thamesluxurycharters.co.uk/news/guide-to-the-dixie-queen-london-charter-vessel/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.venuesearchlondon.com/venues/hire-dixie-queen-3/whole-vessel",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dixie Queen London UK",
@@ -87590,6 +88089,15 @@
         "lng": -0.062254,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator identifies charter vessel, hire listings quote 620 standing reception across vessel. Not a fixed original-band live room, no current original band admission evidence. Keep standing concert blank.",
+        "url": "https://www.thamesluxurycharters.co.uk/news/guide-to-the-dixie-queen-london-charter-vessel/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.venuesearchlondon.com/venues/hire-dixie-queen-3/whole-vessel"
+        ]
       }
     },
     {
@@ -87915,6 +88423,18 @@
           "kind": "venue",
           "url": "https://www.electricbrixton.uk.com/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.electricbrixton.uk.com/faqs/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.venuesearchlondon.com/venues/hire-electric/main-room",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Electric Brixton London UK",
@@ -87931,7 +88451,20 @@
         "lng": -0.116651,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator describes standing-only venue with limited accessible seating; hire agency gives 1500 live show and 1700 club/reception. Use comparable 1500 provisional pending operator confirmation, not club number.",
+        "url": "https://www.electricbrixton.uk.com/faqs/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.venuesearchlondon.com/venues/hire-electric/main-room"
+        ]
+      },
+      "capacity": 1500,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacityNote": "Unconfirmed standing estimate: hire agency 1500 live show; venue FAQ confirms standing-only arrangement but no number.",
+      "capacitySource": "https://www.venuesearchlondon.com/venues/hire-electric/main-room"
     },
     {
       "id": "london-endeavour-deptford",
@@ -88195,6 +88728,18 @@
           "url": "https://theharrisonpub.com/kings-cross-venue-gigs-live-music-comedy/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://theharrisonpub.com/private-party-venue-london/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://glasswerk.co.uk/venues/the-harrison",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Harrison Venue London UK",
@@ -88214,7 +88759,21 @@
         "lng": -0.120497,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator basement 60 standing with sound system, microphones, lighting and ventilation. Separate live music room site and November 2026 Jill Andrews promoter listing confirm usage; live allocation may vary.",
+        "url": "https://theharrisonpub.com/private-party-venue-london/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://harrisonvenuelondon.com/",
+          "https://glasswerk.co.uk/venues/the-harrison"
+        ]
+      },
+      "capacity": 60,
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator basement standing capacity 60; check event allocation.",
+      "capacitySource": "https://theharrisonpub.com/private-party-venue-london/"
     },
     {
       "id": "london-heaven",
@@ -88403,6 +88962,12 @@
           "url": "https://www.howlhoxton.com/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/howl-at-the-moon-london-124719",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Howl at the Moon London UK",
@@ -88421,6 +88986,15 @@
         "lng": -0.079914,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Current operator highlights Irish traditional sessions Saturdays and Sundays, not verified original amplified gigs; current capacity and pitch route unknown.",
+        "url": "https://www.howlhoxton.com/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/howl-at-the-moon-london-124719"
+        ]
       }
     },
     {
@@ -88455,6 +89029,18 @@
           "url": "https://www.hoxtonhall.co.uk/venue-hire",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.hoxtonhall.co.uk/help",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hoxtonhall.co.uk/contact",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hoxton Hall London UK",
@@ -88500,6 +89086,16 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator confirms Main Hall 350 standing or 231 seated including balconies; community-led music, theatre and dance. Exact production and intake to agree.",
+        "url": "https://www.hoxtonhall.co.uk/the-main-hall",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.hoxtonhall.co.uk/help",
+          "https://www.hoxtonhall.co.uk/contact"
+        ]
       }
     },
     {
@@ -88528,6 +89124,18 @@
           "url": "https://ica.art/venue-hire",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.ica.art/spaces/theatre",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ica.art/3/venue-hire",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "ICA London UK",
@@ -88547,7 +89155,20 @@
         "lng": -0.131172,
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator explicitly lists Theatre 350 standing. Broader contemporary arts programme; no direct original-pop-punk application policy verified.",
+        "url": "https://www.ica.art/spaces/theatre",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.ica.art/3/venue-hire"
+        ]
+      },
+      "capacity": 350,
+      "capacityStatus": "confirmed-standing",
+      "capacityNote": "Operator Theatre standing 350; performance-specific allocation may vary.",
+      "capacitySource": "https://www.ica.art/spaces/theatre"
     },
     {
       "id": "london-islington-assembly-hall",
@@ -88673,6 +89294,15 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "2026 technical spec confirms 732 GA standing downstairs and 218 mixed balcony; 950 combined not all standing. Seated arrangements vary (433 or 452 depending FOH). Direct live music hire.",
+        "url": "https://islingtonassemblyhall.co.uk/app/uploads/2026/03/IAH-TECH-SPEC-2026-WEBSITE.pdf#page=3",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://islingtonassemblyhall.co.uk/hire-the-venue/live-music-and-events/"
+        ]
       }
     },
     {
@@ -88765,6 +89395,12 @@
           "url": "https://hirecms.koko.co.uk/wp-content/uploads/2025/03/KOKO_VenueHire.pdf#page=9",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.koko.co.uk/faqs",
+          "kind": "evidence",
+          "checkedOn": "2026-12-27",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "KOKO London UK",
@@ -88784,10 +89420,10 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 1500,
+      "capacity": 1410,
       "capacityStatus": "confirmed-standing",
-      "capacitySource": "https://hire.koko.co.uk/locations/koko",
-      "capacityNote": "Main KOKO theatre standing hire up to 1,500, also labelled standing reception in pack. Confirm live production saleable capacity for specific gigs.",
+      "capacitySource": "https://www.koko.co.uk/faqs",
+      "capacityNote": "Operator public concert FAQ states 1410 standing; 1500 hire max remains layout-specific.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -88812,7 +89448,24 @@
           "checkedOn": "2026-12-16"
         },
         "checkedOn": "2026-12-16"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-27",
+        "finding": "Operator public gig FAQ explicitly 1410 standing across floor and balconies. Hire page advertises higher 1500 max; use concert-specific 1410, keep previous 1500 as hire configuration.",
+        "url": "https://www.koko.co.uk/faqs",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://hire.koko.co.uk/locations/koko"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 1500,
+          "capacityStatus": "confirmed-standing",
+          "capacityNote": "Main KOKO theatre standing hire up to 1,500, also labelled standing reception in pack. Confirm live production saleable capacity for specific gigs.",
+          "capacitySource": "https://hire.koko.co.uk/locations/koko"
+        }
+      ]
     },
     {
       "id": "london-london-omeara",
@@ -131226,7 +131879,7 @@
       }
     }
   ],
-  "updatedOn": "2026-12-26",
+  "updatedOn": "2026-12-27",
   "coverage": [
     {
       "nation": "England",
