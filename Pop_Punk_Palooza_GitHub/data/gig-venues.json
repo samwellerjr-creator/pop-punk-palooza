@@ -3784,6 +3784,18 @@
           "url": "https://www.hope.pub/access/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.hope.pub/contact/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.homegrownbrighton.co.uk/venues/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hope & Ruin Brighton and Hove",
@@ -3888,21 +3900,24 @@
           "unknown"
         ],
         "bookingModel": "mixed",
-        "unsolicitedApplications": "yes",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "direct-band-enquiry",
-          "label": "Artist enquiries",
+          "kind": "artist-enquiry",
           "url": "https://www.hope.pub/contact/",
-          "conditions": "The venue explicitly invites band and promoter enquiries. Programming runs from local to international; the upstairs gig room is reached by stairs only."
+          "conditions": "Direct band and promoter enquiries welcomed; agree terms with venue."
         },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.hope.pub/contact/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://www.hope.pub/contact/",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "observedProgramming": {
           "note": "Venue describes a grassroots programme spanning local and international artists.",
@@ -3911,7 +3926,17 @@
           "notBookingPolicy": true
         },
         "bookingModelBasis": "Published hire and/or documented booking route; it does not establish how every show is booked.",
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-26"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Official contact welcomes bands seeking gigs and promoters seeking a room. Operator listings January 15 ugly ozo, HIGHDRIVE, Divorce Attorney and SNM; upstairs 150 unqualified and separate downstairs bar events. Access requests require advance notice.",
+        "url": "https://www.hope.pub/contact/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.hope.pub/events/",
+          "https://www.homegrownbrighton.co.uk/venues/"
+        ]
       }
     },
     {
@@ -3978,6 +4003,24 @@
           "url": "https://thegreendoorstore.co.uk/wp-content/uploads/2021/06/Promoter-Terms-Conditions-Document-2021-1-1.pdf#page=8",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://thegreendoorstore.co.uk/faq/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thegreendoorstore.co.uk/about-2/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thegreendoorstore.co.uk/venue-info/hire/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Green Door Store Brighton and Hove",
@@ -4117,7 +4160,17 @@
           "checkedOn": "2026-12-13"
         }
       ],
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Venue FAQ confirms 18+, normal 7pm doors and 10:30pm live curfew; wheelchair arrangements in advance. Operator about separates 170 live room from 300 late-night club.",
+        "url": "https://thegreendoorstore.co.uk/faq/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://thegreendoorstore.co.uk/about-2/",
+          "https://thegreendoorstore.co.uk/venue-info/hire/"
+        ]
+      }
     },
     {
       "id": "brighton-and-hove-concorde-2",
@@ -4148,6 +4201,12 @@
           "url": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/concorde-2/specs/CONCORDE%202%20LIVE%20RATE%20CARD%20-%20620%20CAP%20.pdf#page=1",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://concorde-two.files.svdcdn.com/production/documents/Download-our-Wedding-Guide.pdf?dm=1723816915#page=2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Concorde 2 Brighton and Hove",
@@ -4160,7 +4219,7 @@
       "nation": "England",
       "capacity": 620,
       "capacitySource": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/concorde-2/specs/CONCORDE%202%20LIVE%20RATE%20CARD%20-%20620%20CAP%20.pdf#page=1",
-      "capacityNote": "Sellable live tickets for this rate-card configuration; guest allocation separate.",
+      "capacityNote": "Live rate card specifies 620 sellable tickets plus separate guest allocation; venue FAQ confirms fully standing. Private wedding layout 400 not comparable.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -4251,7 +4310,25 @@
           "artist": "Love",
           "eventDate": "2027-05-28"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator wedding guide has 400 standing party layout, not same as 620 sellable ticket live rate card plus 20 guest allowance. Venue explicitly fully standing for gigs, step-free throughout. Preserve 620 sellable for live configuration.",
+        "url": "https://concorde-two.files.svdcdn.com/production/documents/Download-our-Wedding-Guide.pdf?dm=1723816915#page=2",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.concorde2.co.uk/your-visit",
+          "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/concorde-2/specs/CONCORDE%202%20LIVE%20RATE%20CARD%20-%20620%20CAP%20.pdf#page=1"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 620,
+          "capacityNote": "Sellable live tickets for this rate-card configuration; guest allocation separate.",
+          "capacitySource": "https://gtb-prod-assetsbucket-berwttkf.s3.eu-west-2.amazonaws.com/venues/concorde-2/specs/CONCORDE%202%20LIVE%20RATE%20CARD%20-%20620%20CAP%20.pdf#page=1"
+        }
+      ],
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "brighton-and-hove-patterns",
@@ -4288,6 +4365,30 @@
           "url": "https://patternsbrighton.com/contact-us/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://flavoursearch.com/listings/2167/patterns/basement",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.functionfixers.co.uk/venue/patterns/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://patternsbrighton.com/accessibility/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://mutationsfestival.com/venues",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Patterns Brighton and Hove",
@@ -4314,9 +4415,9 @@
         "checkedOn": "2026-12-08"
       },
       "verificationStatus": "original-band-event-evidence",
-      "capacity": 275,
-      "capacitySource": "https://patternsbrighton.com/",
-      "capacityNote": "Upstairs event space: 275 standing or 180 seated. The venue publishes 400 across the building. Basement gig capacity requires separate confirmation.",
+      "capacity": 320,
+      "capacitySource": "https://flavoursearch.com/listings/2167/patterns/basement",
+      "capacityNote": "Unconfirmed standing estimate: venue-partner basement hire 320 standing/100 seated; another listing 250 standing downstairs. Upstairs 275 standing separate. Actual gig allocation needs operator confirmation.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -4396,7 +4497,26 @@
           "kind": "promoter-confirmed-room",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Venue-partner hire listing describes basement live performance space 320 standing/100 seated; FunctionFixers lists 250 standing downstairs, and operator 275 standing upstairs, not basement. Treat 320 as provisional, not saleable allocation. Access requires 18 stairs from basement to accessible toilet; separate club and live programme.",
+        "url": "https://flavoursearch.com/listings/2167/patterns/basement",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.functionfixers.co.uk/venue/patterns/",
+          "https://patternsbrighton.com/accessibility/",
+          "https://mutationsfestival.com/venues"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 275,
+          "capacityNote": "Upstairs event space: 275 standing or 180 seated. The venue publishes 400 across the building. Basement gig capacity requires separate confirmation.",
+          "capacitySource": "https://patternsbrighton.com/"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "brighton-and-hove-chalk",
@@ -4439,6 +4559,18 @@
           "url": "https://chalkvenue.com/about",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.axs.com/uk/venues/127918/chalk-brighton-tickets",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.axs.com/uk/venues/127918/chalk-brighton-tickets/staticDetails",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "CHALK Brighton and Hove",
@@ -4539,6 +4671,16 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Ticket seller lists original Opus Kink March 27 and ARXX April 30, separately marked tribute shows. Operator live-specific contact, distinct club email. Existing 600 provisional standing retained over 825 unspecified layout.",
+        "url": "https://www.axs.com/uk/venues/127918/chalk-brighton-tickets",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://chalkvenue.com/contact",
+          "https://www.axs.com/uk/venues/127918/chalk-brighton-tickets/staticDetails"
+        ]
       }
     },
     {
@@ -4588,6 +4730,24 @@
           "url": "https://www.komedia.co.uk/wp-content/uploads/2024/06/KOMEDIA-2024-BASEMENT-SPEC-AND-RIG-PLAN.pdf#page=1",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.komedia.co.uk/the-alternative-wedding-venue-of-your-dreams/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.komedia.co.uk/visit/faqs/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Komedia Brighton Brighton and Hove",
@@ -4609,7 +4769,7 @@
       "capacitySource": "https://www.komedia.co.uk/wp-content/uploads/2024/06/KOMEDIA-2024-BASEMENT-SPEC-AND-RIG-PLAN.pdf#page=1",
       "capacityNote": "Basement: 415 standing; separate Studio and seated configurations. The Basement technical pack lists a fixed 5 × 2 m stage, extendable to 7 × 3 m.",
       "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
+        "preferredArtistOrigin": "both",
         "preferredActType": "unknown",
         "preferredGenresOrTypes": [
           "unknown"
@@ -4617,10 +4777,9 @@
         "bookingModel": "independent-promoters",
         "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "conditional-band-enquiry",
-          "label": "Promoter referrals",
+          "kind": "artist-enquiry",
           "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
-          "conditions": "Artists may send music links and a short bio for guidance. Komedia says external promoters programme the shows; this does not book a slot. Venue hire remains separate."
+          "conditions": "Venue directs artists to external promoters; submit an enquiry rather than assume in-house booking."
         },
         "statedPolicy": {
           "sources": [
@@ -4632,9 +4791,13 @@
             {
               "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "observedProgramming": {
           "note": "Komedia programmes live music alongside comedy. The March Violets’ November 2026 show was a standing gig, bringing post-punk and gothic rock to the venue.",
@@ -4642,7 +4805,7 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-26",
         "bookingModelBasis": "Venue-authored Musicians’ Union profile states it does not programme shows in-house."
       },
       "bandReadyResearch": {
@@ -4699,7 +4862,18 @@
         "showAvailability": "unknown",
         "stageFit": "unknown"
       },
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Venue statement on MU explicitly says it does not book in-house and helps artists find relevant independent promoters; support opportunities for local and international bills. Basement 415 standing, Studio 150 standing/90 seated, music curfew 11pm.",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/komedia-brighton",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.komedia.co.uk/the-alternative-wedding-venue-of-your-dreams/",
+          "https://www.komedia.co.uk/visit/faqs/",
+          "https://www.komedia.co.uk/venue-hire/"
+        ]
+      }
     },
     {
       "id": "brighton-and-hove-the-prince-albert",
@@ -4779,6 +4953,24 @@
           "url": "https://princealbertbrighton.co.uk/gigs/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.punx.co.uk/venues/the-prince-albert/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://princealbertbrighton.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ticketday.co.uk/event/a-weekend-of-debauchery-sunday-7901",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Prince Albert Brighton and Hove",
@@ -4964,7 +5156,18 @@
           "kind": "venue-series",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Punk specialist lists upcoming punk shows; venue homepage includes original emo-influenced artists and Chuck Ragan. Operator contact has venue booking and technical spec links. No explicit fresh 120 standing layout.",
+        "url": "https://www.punx.co.uk/venues/the-prince-albert/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://princealbertbrighton.co.uk/",
+          "https://princealbertbrighton.co.uk/contact-us/",
+          "https://ticketday.co.uk/event/a-weekend-of-debauchery-sunday-7901"
+        ]
+      }
     },
     {
       "id": "brighton-and-hove-brighton-dome",
@@ -5007,6 +5210,12 @@
           "url": "https://brightondome.org/studio-theatre/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://brightondome.org/plan-your-visit/booking-tickets/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Brighton Dome Brighton and Hove",
@@ -5017,9 +5226,9 @@
       },
       "county": "East Sussex",
       "nation": "England",
-      "capacity": 1700,
-      "capacitySource": "https://brightondome.org/venue-hire/concerts-and-performances/",
-      "capacityNote": "Concert Hall including the upper circle; not standing-floor capacity.",
+      "capacity": null,
+      "capacitySource": "https://brightondome.org/concert-hall/",
+      "capacityNote": "1700 seated / 1860 part-standing mixed configuration; no comparable fully standing room count.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -5098,7 +5307,25 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Current operator booking guide explains GA is standing area plus unreserved seats downstairs. Concert Hall 1700 fully seated or 1860 part-standing with removable stalls, not fully standing. Keep separately from Corn Exchange and Studio.",
+        "url": "https://brightondome.org/plan-your-visit/booking-tickets/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://brightondome.org/concert-hall/",
+          "https://brightondome.org/venue-hire/concerts-and-performances/"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 1700,
+          "capacityNote": "Concert Hall including the upper circle; not standing-floor capacity.",
+          "capacitySource": "https://brightondome.org/venue-hire/concerts-and-performances/"
+        }
+      ],
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "worthing-the-factory-live",
@@ -5141,6 +5368,24 @@
           "url": "https://www.thefactorylive.co.uk/who-we-are",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.thefactorylive.co.uk/event/uksubs",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thefactorylive.co.uk/event?category=Original",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thefactorylive.co.uk/event/emoclub",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Factory Live Worthing",
@@ -5242,7 +5487,18 @@
         "showAvailability": "unknown",
         "stageFit": "unknown"
       },
-      "capacityStatus": "confirmed-standing"
+      "capacityStatus": "confirmed-standing",
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator listings distinguish original UK Subs and street punk support, original rock/metal events and bespoke emerging original artists Jan31, from Jan15 emo club/covers event. Existing 285 confirmed standing and Yamaha system; original programme not all bookings.",
+        "url": "https://www.thefactorylive.co.uk/event/uksubs",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.thefactorylive.co.uk/event?category=Original",
+          "https://www.thefactorylive.co.uk/event/emoclub",
+          "https://www.thefactorylive.co.uk/contact-/-hire"
+        ]
+      }
     },
     {
       "id": "eastbourne-printers-playhouse",
@@ -18235,6 +18491,18 @@
           "url": "https://www.parkwoodtheatres.co.uk/dam/jcr%3Ac9ab6e4f-be71-4fc8-b7d7-d25c4a8ed864/Hawth%20Theatre%20Technician%20Advert%202022.pdf#page=1",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.parkwoodtheatres.co.uk/the-hawth/about-us?cky_preview=true",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.parkwoodtheatres.co.uk/about-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hawth Crawley UK",
@@ -18243,9 +18511,9 @@
       "discoveryUrl": "https://www.google.com/search?q=The%20Hawth%20Crawley%20UK%20live%20music%20upcoming%20events",
       "county": "West Sussex",
       "nation": "England",
-      "capacity": 855,
-      "capacitySource": "https://www.parkwoodtheatres.co.uk/the-hawth/about-us",
-      "capacityNote": "Main auditorium seated; 146-seat Studio is separate.",
+      "capacity": null,
+      "capacitySource": "https://www.parkwoodtheatres.co.uk/the-hawth/about-us?cky_preview=true",
+      "capacityNote": "Main auditorium 855 seated, Studio 146 seated; no standing concert figure verified.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -18326,7 +18594,26 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator describes main auditorium up to 855 and 146-seat Studio distinct from outdoor amphitheatre. Technical specs available on request; no explicit comparable standing gig allocation. Preserve seated figures only as layouts.",
+        "url": "https://www.parkwoodtheatres.co.uk/the-hawth/about-us?cky_preview=true",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.parkwoodtheatres.co.uk/about-us",
+          "https://www.parkwoodtheatres.co.uk/the-hawth/technical",
+          "https://www.parkwoodtheatres.co.uk/the-hawth/hiring-the-hawth"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 855,
+          "capacityNote": "Main auditorium seated; 146-seat Studio is separate.",
+          "capacitySource": "https://www.parkwoodtheatres.co.uk/the-hawth/about-us"
+        }
+      ],
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "shoreham-by-sea-ropetackle-arts-centre",
@@ -18357,6 +18644,18 @@
           "url": "https://ropetacklecentre.co.uk/faqs/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://housetheatre.org.uk/members/ropetackle-arts-centre",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://work.ropetacklecentre.co.uk/about/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Ropetackle Arts Centre Shoreham-by-Sea UK",
@@ -18459,6 +18758,16 @@
         "status": "confirmed-standing",
         "note": "Auditorium: 350 standing or 200 seated. The mezzanine is a separate room.",
         "checkedOn": "2026-12-20"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Theatre network describes community-run purpose-built venue with separate mezzanine and two bars; operator hire confirms 350 standing / 200 seated auditorium and small 40-standing mezzanine. Venue hire route with production support; no assumption about direct open slots.",
+        "url": "https://housetheatre.org.uk/members/ropetackle-arts-centre",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://work.ropetacklecentre.co.uk/about/",
+          "https://work.ropetacklecentre.co.uk/venue-hire/"
+        ]
       }
     },
     {
@@ -20015,6 +20324,18 @@
           "url": "https://ra.co/clubs/11709",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://livehastings.com/venue/the-crypt/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ticket247.co.uk/Venue/25241",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Crypt Hastings UK",
@@ -20086,14 +20407,27 @@
         "checkedOn": "2026-12-13"
       },
       "nationalBandResearch": {
-        "status": "room-or-programme-source-check",
-        "url": "https://thecrypt.uk/",
+        "status": "reviewed-gaps-remain",
+        "url": "https://livehastings.com/venue/the-crypt/",
         "note": "Current venue site and live event sources confirm activity; older property or festival listings do not establish closure of this current operation. Existing 450 is a headline capacity, not verified pure standing; compare event configurations before quoting.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-26",
         "additionalSources": [
           "https://thecrypt.uk/faq/",
-          "https://ra.co/clubs/11709"
-        ]
+          "https://ra.co/clubs/11709",
+          "https://ticket247.co.uk/Venue/25241",
+          "https://thecrypt.uk/gigs/"
+        ],
+        "previousResearch": {
+          "status": "room-or-programme-source-check",
+          "url": "https://thecrypt.uk/",
+          "note": "Current venue site and live event sources confirm activity; older property or festival listings do not establish closure of this current operation. Existing 450 is a headline capacity, not verified pure standing; compare event configurations before quoting.",
+          "checkedOn": "2026-12-18",
+          "additionalSources": [
+            "https://thecrypt.uk/faq/",
+            "https://ra.co/clubs/11709"
+          ]
+        },
+        "finding": "Independent local listing shows current electronic/DJ focus and December day-clubbing event; primary ticket seller January29 drum and bass. Historical original live gigs retained but no current full original band confirmed or credible separate standing room."
       },
       "capacityPrevious": {
         "capacity": 450,
@@ -20149,6 +20483,18 @@
           "kind": "evidence",
           "url": "https://www.skiddle.com/whats-on/Hastings/The-Pig-Hastings/",
           "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://whatsonsea.com/events/back-teeth-touring-rock-band-from-birmingham/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.livehastings.com/coming-up/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -20265,14 +20611,27 @@
         "checkedOn": "2026-12-18"
       },
       "nationalBandResearch": {
-        "status": "operator-or-venue-booking-route",
-        "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+        "status": "reviewed-gaps-remain",
+        "url": "https://whatsonsea.com/events/back-teeth-touring-rock-band-from-birmingham/",
         "note": "Venue partner's Main Bar offer specifies 150 standing and 100 seated, with stage, PA and lights. Separately marketed Back Room is a different layout. Published host offer supports provisional 150 standing pending direct operator technical confirmation; observed public shows separate from venue hire.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-26",
         "additionalSources": [
           "https://www.tagvenue.com/venues/hastings/64026/the-pig",
-          "https://www.skiddle.com/whats-on/Hastings/The-Pig-Hastings/"
-        ]
+          "https://www.skiddle.com/whats-on/Hastings/The-Pig-Hastings/",
+          "https://www.livehastings.com/coming-up/",
+          "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar"
+        ],
+        "previousResearch": {
+          "status": "operator-or-venue-booking-route",
+          "url": "https://www.tagvenue.com/rooms/hastings/107843/the-pig/main-bar",
+          "note": "Venue partner's Main Bar offer specifies 150 standing and 100 seated, with stage, PA and lights. Separately marketed Back Room is a different layout. Published host offer supports provisional 150 standing pending direct operator technical confirmation; observed public shows separate from venue hire.",
+          "checkedOn": "2026-12-18",
+          "additionalSources": [
+            "https://www.tagvenue.com/venues/hastings/64026/the-pig",
+            "https://www.skiddle.com/whats-on/Hastings/The-Pig-Hastings/"
+          ]
+        },
+        "finding": "Local listing February20 Back Teeth original punk/emo band; cross-check calendar Live Hastings, primary ticket link not yet verified. Main Bar provisional 150 standing, separate back room. Existing original evidence retained."
       },
       "capacityPrevious": {
         "capacity": 150,
@@ -77490,10 +77849,28 @@
           "url": "https://bordehill.co.uk/whats-on/for-culture-lovers/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://bordehill.co.uk/events/borde-hill-summer-series/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://bordehill.co.uk/events/ragnbone-man-concert-sussex/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://supermodified.uk/summer-loving-borde-hill/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Borde Hill Garden Haywards Heath UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "RH16 1XP",
       "discoveryGenres": [
@@ -77585,6 +77962,21 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Official outdoor 2027 Summer Series Aug20 Rag’n’Bone Man with Kate Nash; Aug22 James Morrison/Emeli Sandé with Corinne Bailey Rae and Toploader. Site-specific concert series not a permanent grassroots room; capacity and unsigned intake unknown.",
+        "url": "https://bordehill.co.uk/events/borde-hill-summer-series/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://bordehill.co.uk/events/ragnbone-man-concert-sussex/",
+          "https://supermodified.uk/summer-loving-borde-hill/"
+        ]
+      },
+      "originalMusicEvidence": {
+        "url": "https://bordehill.co.uk/events/borde-hill-summer-series/",
+        "note": "Official outdoor 2027 Summer Series Aug20 Rag’n’Bone Man with Kate Nash; Aug22 James Morrison/Emeli Sandé with Corinne Bailey Rae and Toploader. Site-specific concert series not a permanent grassroots room; capacity and unsigned intake unknown.",
+        "checkedOn": "2026-12-26"
       }
     },
     {
@@ -107817,6 +108209,24 @@
           "kind": "venue",
           "url": "https://wtm.uk/visit/our-venues/pavilion-theatre-atrium/",
           "initialAccess": "pending"
+        },
+        {
+          "url": "https://wtm.uk/news/pavilion-turns-100/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cvent.com/venues/worthing/entertainment-venue/pavilion-theatre/venue-589e7011-19d1-4535-8ec2-9ede71a509ae",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wtm.uk/hire-our-venue/local-talent-community-performances/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pavilion, Worthing Worthing UK",
@@ -107834,9 +108244,9 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": 750,
-      "capacitySource": "https://wtm.uk/wp-content/uploads/2022/04/Youth-Ambassador-Trustee-Role-and-Info-Pack_compressed.pdf#page=2",
-      "capacityNote": "Pavilion Theatre seated, not the Atrium. 2022 operator document; confirm current layout.",
+      "capacity": 1100,
+      "capacitySource": "https://www.cvent.com/venues/worthing/entertainment-venue/pavilion-theatre/venue-589e7011-19d1-4535-8ec2-9ede71a509ae",
+      "capacityNote": "Unconfirmed standing estimate: Cvent venue listing says 1100 standing concerts; operator confirms removable seating and 1100 floor-event audience. Atrium separate.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -107920,7 +108330,26 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator 2026 centenary article confirms sprung floor beneath seating and up to 1100 audience for floor events. Cvent venue listing explicitly gives 1100 standing concerts, separate from seating and Atrium; provisional until operator confirms sellable standing configuration.",
+        "url": "https://wtm.uk/news/pavilion-turns-100/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.cvent.com/venues/worthing/entertainment-venue/pavilion-theatre/venue-589e7011-19d1-4535-8ec2-9ede71a509ae",
+          "https://wtm.uk/visit/our-venues/pavilion-theatre-atrium/",
+          "https://wtm.uk/hire-our-venue/local-talent-community-performances/"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 750,
+          "capacityNote": "Pavilion Theatre seated, not the Atrium. 2022 operator document; confirm current layout.",
+          "capacitySource": "https://wtm.uk/wp-content/uploads/2022/04/Youth-Ambassador-Trustee-Role-and-Info-Pack_compressed.pdf#page=2"
+        }
+      ],
+      "capacityStatus": "unconfirmed-standing-estimate"
     },
     {
       "id": "wrexham-saith-seren",
@@ -109193,6 +109622,24 @@
           "url": "https://www.rother.gov.uk/corporate-projects/de-la-warr-pavillion-regeneration/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.dlwp.com/de-la-warr-pavilion-unveils-new-auditorium-seating/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://eventotron.com/applause-outdoors-2026-904/venues/de-la-warr-pavilion",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.dlwp.com/contact-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "De La Warr Pavilion Bexhill UK",
@@ -109298,14 +109745,28 @@
         "checkedOn": "2026-12-18"
       },
       "nationalBandResearch": {
-        "status": "operator-or-venue-booking-route",
-        "url": "https://www.dlwp.com/were-improving-so-even-more-great-things-can-happen-at-the-de-la-warr-pavilion/",
+        "status": "reviewed-gaps-remain",
+        "url": "https://www.dlwp.com/de-la-warr-pavilion-unveils-new-auditorium-seating/",
         "note": "Operator says final live auditorium date 27 December 2026, cinema use in January, then temporary works closure. Café Bar & Kitchen gigs continue from late January and must not inherit auditorium capacity. Hire page says 1,000 theatre-style seated in auditorium, not standing; 400 standing is first-floor hire, not auditorium.",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-26",
         "additionalSources": [
           "https://dlwp.com/hire-us/",
-          "https://www.rother.gov.uk/corporate-projects/de-la-warr-pavillion-regeneration/"
-        ]
+          "https://www.rother.gov.uk/corporate-projects/de-la-warr-pavillion-regeneration/",
+          "https://eventotron.com/applause-outdoors-2026-904/venues/de-la-warr-pavilion",
+          "https://www.dlwp.com/contact-us/",
+          "https://www.dlwp.com/visit-us/"
+        ],
+        "previousResearch": {
+          "status": "operator-or-venue-booking-route",
+          "url": "https://www.dlwp.com/were-improving-so-even-more-great-things-can-happen-at-the-de-la-warr-pavilion/",
+          "note": "Operator says final live auditorium date 27 December 2026, cinema use in January, then temporary works closure. Café Bar & Kitchen gigs continue from late January and must not inherit auditorium capacity. Hire page says 1,000 theatre-style seated in auditorium, not standing; 400 standing is first-floor hire, not auditorium.",
+          "checkedOn": "2026-12-18",
+          "additionalSources": [
+            "https://dlwp.com/hire-us/",
+            "https://www.rother.gov.uk/corporate-projects/de-la-warr-pavillion-regeneration/"
+          ]
+        },
+        "finding": "Operator confirms new removable auditorium seats in 2026 and phase-based access restrictions during refurbishment. Eventotron venue entry indicates January2027 auditorium refurbishment for 18 months and separate 500-standing outdoor terrace; confirm actual closure timeline with operator, do not treat venue as closed or terrace as auditorium. Standing indoors remains unknown."
       },
       "capacityPrevious": {
         "capacity": 1000,
@@ -110413,6 +110874,24 @@
           "url": "https://seafordsessions.org/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://seafordlittletheatre.co.uk/Link%20Pages/theatrehire.html",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.seafordlittletheatre.co.uk/Link%20Pages/seatingplan.html",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://seafordlittletheatre.co.uk/contact.html",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Seaford Little Theatre Seaford UK",
@@ -110423,9 +110902,9 @@
         "checkedOn": "2026-12-08"
       },
       "notes": "Promoter books professional folk, roots and Americana bands; stage lighting and PA; genre fit limited.",
-      "capacity": 95,
-      "capacitySource": "https://www.seafordlittletheatre.co.uk/Link%20Pages/seatingplan.html",
-      "capacityNote": "Seated; not Seaford Musical Theatre's Barn.",
+      "capacity": null,
+      "capacitySource": "https://seafordlittletheatre.co.uk/Link%20Pages/theatrehire.html",
+      "capacityNote": "Operator confirms 95 seats in Little Theatre; no standing figure.",
       "bookingSuitability": {
         "preferredArtistOrigin": "unknown",
         "preferredActType": "unknown",
@@ -110509,7 +110988,25 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Theatre operator hire page confirms 95 seats, stage, green room, dressing rooms and lighting/sound. Original music series evidence retained separately; no standing layout. Not the Barn Theatre.",
+        "url": "https://seafordlittletheatre.co.uk/Link%20Pages/theatrehire.html",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.seafordlittletheatre.co.uk/Link%20Pages/seatingplan.html",
+          "https://seafordlittletheatre.co.uk/contact.html"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 95,
+          "capacityNote": "Seated; not Seaford Musical Theatre's Barn.",
+          "capacitySource": "https://www.seafordlittletheatre.co.uk/Link%20Pages/seatingplan.html"
+        }
+      ],
+      "capacityStatus": "standing-not-confirmed"
     },
     {
       "id": "ryde-coburgs",
@@ -111136,6 +111633,12 @@
           "url": "https://brightondome.org/access/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://brightondome.org/download/file/VlRvcm4zNTBxV1lGVTc2OSs0RXRlZz09/Bars-Duty-Manager-JD/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 1EE",
@@ -111236,6 +111739,16 @@
         "status": "confirmed-standing",
         "note": "Corn Exchange: operator lists 1,000 standing and 500 seated. Concert hire lists separate 505 theatre and 800 reception layouts.",
         "checkedOn": "2026-12-20"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator recruitment pack explicitly differentiates Corn Exchange 1000 standing/500 seated and Studio 200 standing/150 seated, while conference reception format 800. Fix profile mislabelling 1000 as seats; no venue-wide combined size.",
+        "url": "https://brightondome.org/download/file/VlRvcm4zNTBxV1lGVTc2OSs0RXRlZz09/Bars-Duty-Manager-JD/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://brightondome.org/venue-hire/concerts-and-performances/",
+          "https://brightondome.org/corn-exchange/"
+        ]
       }
     },
     {
@@ -111591,6 +112104,18 @@
           "url": "https://pride-tickets.org/wp-content/uploads/2025/10/POTP26-Terms-Conditons-of-Entry-191025.pdf#page=1",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.joyconcerts.com/festivals",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.joyconcerts.com/listings",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 6SD",
@@ -111653,6 +112178,15 @@
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Official organiser identifies Live at Preston Park as large outdoor series, with 2027 dates on current listings. Different events have different site footprints; no fixed live-room capacity or direct band application confirmed.",
+        "url": "https://www.joyconcerts.com/festivals",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.joyconcerts.com/listings"
+        ]
       }
     },
     {
@@ -111848,6 +112382,24 @@
           "url": "https://discover.ticketmaster.co.uk/music/the-great-escape-festival-dont-miss-these-acts-77455/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://greatescapefestival.com/festival-venue/tge-beach-the-deep-end/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/festivals/the-great-escape/?skcampaign=event_page",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://business.ticketmaster.co.uk/ticketmaster-newmusic-the-great-escape/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN2 1TW",
@@ -111942,6 +112494,16 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Official festival stage page identifies Deep End as Ticketmaster New Music showcase with programmed set times. 2027 festival date advertised May12–15; stage is temporary and specific lineup/room capacity not yet confirmed.",
+        "url": "https://greatescapefestival.com/festival-venue/tge-beach-the-deep-end/",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.skiddle.com/festivals/the-great-escape/?skcampaign=event_page",
+          "https://business.ticketmaster.co.uk/ticketmaster-newmusic-the-great-escape/"
+        ]
       }
     },
     {
@@ -111970,6 +112532,24 @@
           "kind": "evidence",
           "url": "https://bootleggerbars.com/experiences/private-hire/",
           "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.eventbrite.com/o/the-bootlegger-brighton-121496234711",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://bootleggerbars.com/whats-on/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitbrighton.com/things-to-do/the-bootlegger-brighton-p2288281",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -112061,6 +112641,16 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator ticket account describes jazz, swing, blues and rock n roll; official events and tourism pages corroborate cocktail-led entertainment. No dated full-band original pop punk or standing room evidence.",
+        "url": "https://www.eventbrite.com/o/the-bootlegger-brighton-121496234711",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://bootleggerbars.com/whats-on/",
+          "https://www.visitbrighton.com/things-to-do/the-bootlegger-brighton-p2288281"
+        ]
       }
     },
     {
@@ -112096,6 +112686,12 @@
           "url": "https://brightoncentre.co.uk/visiting-us/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf#page=4",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 2GR",
@@ -112108,7 +112704,7 @@
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 5532,
       "capacitySource": "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf#page=4",
-      "capacityNote": "Main auditorium: up to 5,532 for a standing concert or 4,270 fully seated. The Wing is a separate room.",
+      "capacityNote": "Operator access statement confirms maximum 5532 in standing-concert configuration, 4270 seated; not solely standing floor.",
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
         "status": "reviewed-incomplete",
@@ -112185,7 +112781,24 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
-      }
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Operator access statement explicitly confirms main auditorium maximum 5532 standing concert or 4270 seated; distinct event configuration, not exclusively floor capacity. Access booking via dedicated line; no general unsigned support route.",
+        "url": "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf#page=4",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://conferences.brightoncentre.co.uk/venue/spaces/first-floor/auditorium-1/"
+        ]
+      },
+      "capacityHistory": [
+        {
+          "capacity": 5532,
+          "capacityNote": "Main auditorium: up to 5,532 for a standing concert or 4,270 fully seated. The Wing is a separate room.",
+          "capacitySource": "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf#page=4"
+        }
+      ],
+      "capacityStatus": "operator-confirmed-standing"
     },
     {
       "id": "brighton-and-hove-the-lewes-road-inn",
@@ -122526,6 +123139,24 @@
           "url": "https://camra.org.uk/pubs/charles-dickens-worthing-112389",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://independentworthing.co.uk/events/dream-smotherers-presents-colossal-squid-mxlz1zhl",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.experiencesussex.com/event/the-2026-dream-smotherers-xmas-covers-party/297992101/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://worthingwave.com/venues/the-charles-dickens/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Charles Dickens Worthing UK",
@@ -122597,6 +123228,16 @@
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
         "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Local event listing places Colossal Squid Feb20 2027 in BuNker11 underneath Charles Dickens; Dream Smotherers promoter. Dec12 charity event explicitly covers-only, not original proof. Confirm exact basement room and current capacity; existing original evidence remains.",
+        "url": "https://independentworthing.co.uk/events/dream-smotherers-presents-colossal-squid-mxlz1zhl",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.experiencesussex.com/event/the-2026-dream-smotherers-xmas-covers-party/297992101/",
+          "https://worthingwave.com/venues/the-charles-dickens/"
+        ]
       }
     },
     {
@@ -127734,6 +128375,18 @@
           "url": "https://www.meltingvinyl.co.uk/event/port-of-cool/",
           "checkedOn": "2026-12-13",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitlewes.co.uk/whats-on/summer-at-the-sidings-p2187971",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitlewes.co.uk/whats-on/every-sort-of-people-party-in-newhaven-p2375731",
+          "kind": "evidence",
+          "checkedOn": "2026-12-26",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Sidings Newhaven UK",
@@ -127761,13 +128414,12 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "conditional",
         "submissionRoute": {
-          "kind": "enquiry",
-          "label": "Undercurrents organiser",
-          "url": "https://www.lookagainnewhaven.co.uk/undercurrents",
-          "conditions": "For Undercurrents, use the Look Again programme contact and name the specific event. The outdoor site is on Railway Approach, two minutes on foot from Newhaven Town station."
+          "kind": "venue-hire",
+          "url": "https://newhavenenterprisezone.com/the-sidings/",
+          "conditions": "Community courtyard welcomes event proposals; artist and production arrangements event-specific."
         },
         "statedPolicy": {
           "sources": [
@@ -127775,9 +128427,13 @@
               "url": "https://www.lookagainnewhaven.co.uk/undercurrents",
               "checkedOn": "2026-12-13",
               "sourceType": "promoter-website"
+            },
+            {
+              "url": "https://www.visitlewes.co.uk/whats-on/summer-at-the-sidings-p2187971",
+              "checkedOn": "2026-12-26"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-26"
         },
         "observedProgramming": {
           "note": "The Port of Cool bill in July 2026 included MEMORIALS, The Baby Seals and Paddy Steer alongside DJs and independent traders.",
@@ -127785,7 +128441,7 @@
           "checkedOn": "2026-12-12",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-26"
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -127837,6 +128493,16 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "nationalBandResearch": {
+        "checkedOn": "2026-12-26",
+        "finding": "Council tourism listing confirms summer live bands/community events at Sidings, separate DJ slots; operator community courtyard invites event proposals. Port of Cool July2026 was mixed live/DJ outdoor event; no 2027 date or fixed standing cap confirmed.",
+        "url": "https://www.visitlewes.co.uk/whats-on/summer-at-the-sidings-p2187971",
+        "status": "reviewed-gaps-remain",
+        "additionalSources": [
+          "https://www.visitlewes.co.uk/whats-on/every-sort-of-people-party-in-newhaven-p2375731",
+          "https://newhavenenterprisezone.com/the-sidings/"
+        ]
       }
     },
     {
