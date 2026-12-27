@@ -51119,6 +51119,298 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-241",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 87
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1077,
+          "newPremisesLocations": 24,
+          "newApproximatePostcodeLocations": 0,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1073
+        },
+        "promotersAdded": 0,
+        "notes": "25 address and status checks; 24 named premises, 0 labelled postcode estimates, One Star and Shadow alias hold; multiple distinct rooms have shared or adjacent premises. 81 Renshaw Backroom reactivation corroborated by new primary 2027 event listings. No outreach or capacity changes. Net 24 new public pins, 1,073 mapped profiles. No capacity changes.",
+        "reviews": [
+          {
+            "venueId": "manchester-yes-pink-room",
+            "url": "https://www.ticketmaster.co.uk/venue/255025",
+            "outcome": "Primary seller and named OSM venue agree M1 7DB; operator homepage has inconsistent M1 7BD/M1 7DB. Same premises as YES parent, distinct room with separate capacity, map marks building not room entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9062401417",
+              "https://www.yes-manchester.com/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cardiff-great-hall",
+            "url": "https://www.cardiffboxoffice.com/accessibility-great-hall/",
+            "outcome": "Named Great Hall node explicitly distinct from Y Plas. Operator directs customers to Senghennydd Road CF24 4AY rather than general Park Place student union postcode. Map identifies room premises, not entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6046997422",
+              "https://www.cardiffstudents.com/whatson/live-music/venues/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cardiff-y-plas",
+            "url": "https://www.cardiffboxoffice.com/accessibility-y-plas/",
+            "outcome": "Named level-two room point, operator confirms Park Place CF10 3QN entrance versus OSM alternative street/postcode. Distinct from Great Hall and generic SU point. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6865047467",
+              "https://www.ticketweb.uk/venue/y-plas-cardiff/443605",
+              "https://www.cardiffboxoffice.com/venues/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bristol-exchange-basement",
+            "url": "https://www.axs.com/venues/134751/bristol-exchange-basement-bristol-tickets",
+            "outcome": "Named Exchange building matches operator and seller. Basement is a distinct separate room, not main-room capacity; map identifies shared premises not room entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/126148590",
+              "https://exchangebristol.com/info/contact-2/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "manchester-the-talleyrand",
+            "url": "https://linktr.ee/TheTalleyrand",
+            "outcome": "Named pub/arts venue node and FSA exact address, venue link hub confirms postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6744474302",
+              "https://ratings.food.gov.uk/business/1820197/the-talleyrand-manchester/online-ratings"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "birmingham-centrala",
+            "url": "https://centrala-space.org.uk/",
+            "outcome": "Named arts centre at Unit 4, not generic Minerva Works. Official address and tourism directory corroborate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5208305185",
+              "https://visitbirmingham.com/listing/centrala/141546101/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nottingham-jt-soar",
+            "url": "https://wegottickets.com/location/10969",
+            "outcome": "Named JT Soar recording-studio building at former warehouse; current primary ticket listings verify original music events. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/136702416",
+              "https://notts.com/venues/jt-soar/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nottingham-fox-grapes",
+            "url": "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/",
+            "outcome": "Named Castle Rock pub building at exact address and tourism listing. FSA coordinates differ; use named premises. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/132319163",
+              "https://www.visit-nottinghamshire.co.uk/food-and-drink/fox-and-grapes-p726451"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nottingham-rough-trade-nottingham",
+            "url": "https://www.roughtrade.com/stores/nottingham",
+            "outcome": "Named record shop/live venue building checked Dec 2026, matches RSD address; specific live room is upstairs. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/95230873",
+              "https://www.recordstoreday.co.uk/shops/rough-trade-nottingham"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nottingham-the-king-billy",
+            "url": "https://ratings.food.gov.uk/business/771621",
+            "outcome": "Named King William IV building (alt name King Billy), local authority and OSM agree NG2 4RG rather than secondary NG2 4PB. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/132319161",
+              "https://thekingbilly.co.uk/",
+              "https://notts.com/venues/the-king-billy-king-william-iv/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-anarchy-brew-co",
+            "url": "https://www.anarchybrewco.com/find-us",
+            "outcome": "Named brewery/taproom premises matches operator, not neighbouring brewery. FSA confirms unit A1. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/542081403",
+              "https://ratings.food.gov.uk/business/1755478",
+              "https://camra.org.uk/pubs/anarchy-brew-co-tap-newcastle-upon-tyne-193493"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-globe-newcastle",
+            "url": "https://theglobenewcastle.bar/",
+            "outcome": "Named venue building operator and MU address agree. Separate main/small bars share premises; not Glasgow or Stockton Globe. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/459613362",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-globe"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-o2-city-hall-newcastle",
+            "url": "https://www.academymusicgroup.com/o2cityhallnewcastle/getting-here",
+            "outcome": "Named hall building matches operator and primary seller. OSM capacity is not standing layout evidence; unchanged. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/147021120",
+              "https://www.ticketmaster.co.uk/o2-city-hall-newcastle-tickets-newcastle-upon-tyne/venue/509264"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-cluny-2",
+            "url": "https://www.ticketweb.uk/venue/cluny-2-newcastle-upon-tyne/449095",
+            "outcome": "Named Cluny 2 theatre node, distinct from main Cluny at 36 Lime Street, separate capacity and access. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1476614464",
+              "https://www.thegigcartel.com/Venues/Newcastle-The-Cluny.htm",
+              "https://ouseburn.co.uk/directory/cluny/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-star-and-shadow-cinema",
+            "url": "https://www.starandshadow.org.uk/contact-us/where/",
+            "outcome": "Named co-op building and FSA match address; existing public Star and Shadow pin represents the same live room (200 standing). Hold second pin pending alias merge; do not confuse cinema seating with live room.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/304986300",
+              "https://ratings.food.gov.uk/business/1943096",
+              "https://starandshadow.org.uk/hire-and-enquire/faqs/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "glasgow-galvanizers-swg3",
+            "url": "https://swg3.tv/explore/venue-hire-spaces/swg3-galvanizers/",
+            "outcome": "Named indoor Galvanizers point, distinct from Galvanizers Yard outdoor, Box Office, and parent SWG3; operator and seller agree complex address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12078998629",
+              "https://www.ticketmaster.co.uk/galvanizers-swg3-tickets-glasgow/venue/444471",
+              "https://swg3.tv/explore/faqs"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dundee-caird-hall",
+            "url": "https://www.leisureandculturedundee.com/culture/caird-hall/access-information",
+            "outcome": "Named concert hall building not bus stops or Marryat Hall; operator and FSA agree address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/45403863",
+              "https://ratings.food.gov.uk/business/2007123"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dumfries-easterbrook-hall",
+            "url": "https://www.crichton.co.uk/directory/easterbrook-hall/",
+            "outcome": "Named Hall building matches trust and orchestra venue; OSM/council DG1 4TA also used for campus, preserve operator postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/97674411",
+              "https://www.sco.org.uk/venues/dumfries-easterbrook-hall/",
+              "https://dumfriesgalloway.moderngov.co.uk/mgLocationDetails.aspx?RID=24"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "edinburgh-home-bar",
+            "url": "https://homebaredinburgh.co.uk/contact/",
+            "outcome": "Named bar node verified July2026, matches operator and FSA. Downstairs room shares building. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2089188356",
+              "https://homebaredinburgh.co.uk/about/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "edinburgh-leith-cricket-club",
+            "url": "https://wegottickets.com/location/15816",
+            "outcome": "Named cricket club building matches event seller and FSA, distinguish club gigs promoted by Leith Depot from the Depot venue itself. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/90521092",
+              "https://ratings.food.gov.uk/business/663127"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "belfast-the-limelight-1",
+            "url": "https://www.ticketmaster.co.uk/venue/459772",
+            "outcome": "Named room-specific ground-floor node checked March 2026, separate from Limelight 2 and overall complex. Operator gives 1 Ormeau Avenue for complex; primary room-specific seller 17. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/450146569",
+              "https://www.limelightbelfast.com/venues"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newry-nan-rice-s",
+            "url": "https://publicnoticeportal.uk/notice/alcohol-and-licensing/6ad8026e20e6412a1d5e515a",
+            "outcome": "Named bar footprint and local authority premises match October 2026 entertainment licence renewal application. Application not proof of approval. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/747746126",
+              "https://ratings.food.gov.uk/business/752856/nan-rices-newry",
+              "https://www.newry.ie/articles/the-arts/what-will-you-do-to-boost-newrys-nightlife-its-time-we-all-took-responsibility"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-the-hold-the-shipping-forecast",
+            "url": "https://www.visitliverpool.com/event/big-condo-records-presents-aftermath-11/77434101/",
+            "outcome": "City tourism event listing explicitly links The Hold to basement at Shipping Forecast. Named pub footprint shared premises, distinct room; not exact entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/152364833",
+              "https://www.theshippingforecastliverpool.com/",
+              "https://www.visitliverpool.com/event/big-condo-records-presents-fresh-frequency/77875101/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-81-renshaw",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/81-Renshaw/Dead-Raze---Album-Launch-Saturday/43145523/",
+            "outcome": "Named shop building matches primary 2027 Dead Raze punk album launch and Backroom show, corroborating reopened live room despite old shop copy calling it former venue. Capacity/layout not reclassified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1248932332",
+              "https://www.skiddle.com/whats-on/Liverpool/81-Renshaw/Johnny-Dowd-with-Mark-Lotterman-in-The-Backroom/43146029/",
+              "https://theguideliverpool.com/a-historic-liverpool-record-shop-is-reopening-its-venue-space/",
+              "https://www.recordstoreday.co.uk/shops/81-renshaw"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-the-tunnel",
+            "url": "https://heebiejeebiesliverpool.com/tunnel/",
+            "outcome": "Operator identifies Tunnel as former EBGBs basement, named OSM EBGBS premises at 80 adjacent to Heebie Jeebies at 82. Distinct from unrelated Wapping Tunnel or upstairs bar. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1175740069",
+              "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=13",
+              "https://heebiejeebiesliverpool.com/contact/"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
