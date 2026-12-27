@@ -50537,6 +50537,294 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-239",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 83
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1030,
+          "newPremisesLocations": 21,
+          "newApproximatePostcodeLocations": 3,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1026
+        },
+        "promotersAdded": 0,
+        "notes": "25 address and status checks; 21 named premises, 3 labelled postcode estimates, one alias hold for Deer’s Head Music Hall (existing same premises public pin). No outreach or capacity changes. Net 24 new public pins; 1,026 mapped profiles. No capacity changes.",
+        "reviews": [
+          {
+            "venueId": "stornoway-an-lanntair",
+            "url": "https://lanntair.com/visitor-info/",
+            "outcome": "Named auditorium building at the modern harbour arts centre rather than the former town hall. Operator confirms corner near bus station; tourism address corroborates. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/396467564",
+              "https://www.visitouterhebrides.co.uk/see-and-do/3-an-lanntair-p560831"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lerwick-mareel",
+            "url": "https://shetlandarts.org/venue/mareel/",
+            "outcome": "Named arts venue building matches operator and official tourism postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/181495379",
+              "https://www.shetland.org/visit/do/family/mareel"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "belfast-the-deer-s-head-music-hall",
+            "url": "https://www.thedeersheadbelfast.com/music-hall/",
+            "outcome": "MU confirms first-floor Music Hall within the brewpub; named OSM building and ticket seller match. Existing public Deer’s Head pin is within the same premises. Hold a second pin pending canonical merge; do not treat the hall as additional capacity.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/712073810",
+              "https://www.ticketmaster.co.uk/the-deer-s-head-tickets-belfast/venue/461747",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-deer-s-head-music-hall"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "belfast-the-sunflower-public-house",
+            "url": "https://sunflowerbelfast.com/",
+            "outcome": "Named pub building at corner of Kent and Union streets, official site describes downstairs and upstairs music spaces. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/425535568",
+              "https://camra.org.uk/pubs/sunflower-belfast-118435"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "derry-new-gate-arts-culture-centre",
+            "url": "https://www.newgatearts.com/contact",
+            "outcome": "Named local authority point matches official centre address rather than historic New Gate nearby; exact entrance not verified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1677470",
+              "https://www.newgatearts.com/about"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "derry-sandinos",
+            "url": "https://camra.org.uk/pubs/sandinos-londonderry-199033",
+            "outcome": "Named cafe/bar node matches local authority address and postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/634256656",
+              "https://ratings.food.gov.uk/business/940809"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bicester-the-bell",
+            "url": "https://camra.org.uk/pubs/bell-bicester-156356",
+            "outcome": "Named pub footprint and exact address corroborated by venue site and FSA. The pub advertises a mixture of original and cover music. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1203984192",
+              "https://www.thebellbicester.com/Facilities.html",
+              "https://ratings.food.gov.uk/business/222564"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bexhill-de-la-warr-pavilion",
+            "url": "https://www.dlwp.com/contact-us/",
+            "outcome": "Named listed Pavilion building rather than similarly named bus stop; venue-issued postcode confirmed. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/247116304",
+              "https://www.dlwp.com/information-and-faqs/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "new-milton-forest-arts-centre",
+            "url": "https://www.forest-arts.co.uk/contact-us",
+            "outcome": "Named theatre point is distinct from school sharing postcode and FSA postcode-level coordinate. Operator contact typo H25 omitted B; county directory confirms BH25. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1127148343",
+              "https://www.connecttosupporthampshire.org.uk/search/community-directory/?id=14589b59-6f98-4c08-89de-a802010a80cf"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cowes-sounds-grounds",
+            "url": "https://www.sounds-grounds.co.uk/",
+            "outcome": "Named record shop node matches exact venue address; occasional events should not be confused with dedicated live hall. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5107613911",
+              "https://www.experiencecowes.org/business/sounds-grounds/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "somerton-the-etsome-arms",
+            "url": "https://modgov.southsomerset.gov.uk/mgAi.aspx?ID=13972",
+            "outcome": "Named pub FSA point separate from Etsome Offy with shared postcode; licensing address and operator-supplied MU entry agree. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1134142",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-etsome-arms"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "corby-the-steel-bar-venue",
+            "url": "https://thesteelbarvenue.co.uk/",
+            "outcome": "Operator confirms Corby Town FC premises; seller confirms postcode. Football ground point is not a separately verified bar entrance; use postcode only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NN172FB",
+              "https://wegottickets.com/location/27997",
+              "https://www.skiddle.com/whats-on/Northampton/The-Steel-Bar/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "ebbw-vale-the-new-tavern",
+            "url": "https://www.tickettailor.com/events/thenewtavern/2535207",
+            "outcome": "Primary seller confirms address for basement event. Development Bank verifies reopened former Plaza; do not use separate Continental Bar FSA point as exact venue. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NP236HG",
+              "https://developmentbank.wales/news-and-events/entrepreneur-takes-ebbw-vale-nightlife-venue-development-bank-support",
+              "https://www.tickettailor.com/events/thenewtavern/2469962"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "stowmarket-john-peel-centre",
+            "url": "https://johnpeelcentre.com/JohnPeelCentre.dll/Page?m=m&p=334814&sp=334818",
+            "outcome": "Named arts centre building beside Market Place; official directions use Church Walk entrance, OSM tags Market Place/IP14 1YY. Venue footprint pin, keep published event entrance address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/791417957",
+              "https://johnpeelcentre.com/JohnPeelCentre.dll/Page?m=m&p=334814&sp=334815"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dunbar-the-eagle-inn",
+            "url": "https://ourdunbar.com/mc-locations/the-eagle-inn/",
+            "outcome": "Named location at 75 High Street matches FSA; community site uses number 73, same pub. CAMRA has different postcode; retain FSA/community postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/13969244270",
+              "https://ratings.food.gov.uk/business/1558776/eagle-inn",
+              "https://camra.org.uk/pubs/eagle-inn-dunbar-150452"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dunbar-dunbar-parish-church-hall",
+            "url": "https://www.dunbarparishchurch.org/",
+            "outcome": "Named hall building on High Street, not the parish church on Queen’s Road. Civic Week programme gives hall-specific postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/211284867",
+              "https://dunbarcivicweek.org.uk/files/2024/05/Dunbar-Civic-Week-2024-All.pdf#page=4"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "portrush-portrush-playhouse",
+            "url": "https://www.ticketmaster.co.uk/the-playhouse-tickets-portrush/venue/199022",
+            "outcome": "Named Playhouse cinema/theatre location above Kiwis, confirmed by seller and event promoter. The pub and upstairs theatre should not share unverified capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11499974667",
+              "https://www.ticketsource.com/whats-on/above-kiwis-brew-bar/the-playhouse-portrush",
+              "https://shine.tickets/events/show/5659/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "abingdon-the-northcourt-live",
+            "url": "https://www.thenorthcourt.com/parking-travel",
+            "outcome": "Named music venue point within football club rather than pitch or Christ Church sharing postcode; official travel guide confirms. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11819785766",
+              "https://www.thenorthcourt.com/about-the-northcourt-live"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "grantham-edward-s-bar-lounge",
+            "url": "https://camra.org.uk/pubs/edwards-grantham-176501",
+            "outcome": "Named bar and current listings confirm address; FSA geocode shared with Chequers and unrelated bakery; use approximate postcode only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NG316LR",
+              "https://happeningnext.com/event/boxing-day-boogie-eid3a0ef9901a",
+              "https://ratings.food.gov.uk/business/238816"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "bishop-s-stortford-the-half-moon",
+            "url": "https://thehalfmoonbs.reservio.com/",
+            "outcome": "Named pub building with exact street and postcode; CAMRA/FSA corroboration. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/836382020",
+              "https://camra.org.uk/pubs/half-moon-inn-bishops-stortford-182189",
+              "https://ratings.food.gov.uk/business/1919176"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "redditch-the-hart",
+            "url": "https://thehartpub.co.uk/pages/contact",
+            "outcome": "Named current operator and FSA location corroborate street number. OSM still shows former boarded-up White Hart, so use current authority point rather than old status. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1534777",
+              "https://thehartpub.co.uk/pages/about-the-hart"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "llandrindod-wells-pavilion-mid-wales",
+            "url": "https://www.pavilionmidwales.org.uk/contact",
+            "outcome": "Named live venue building distinct from indoor bowls centre or church sharing postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/863268374",
+              "https://www.pavilionmidwales.org.uk/venue-info"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "llandrindod-wells-the-albert-hall",
+            "url": "https://thealberthall.co.uk/your-visit/getting-here/",
+            "outcome": "Named theatre footprint matches operator directions and Visit Wales; not Pavilion Mid Wales. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/487040468",
+              "https://www.visitwales.com/attraction/theatre-or-performing-arts-venue/albert-hall-562761"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lerwick-the-thule",
+            "url": "https://www.livinglerwick.co.uk/directory/business-directory/thule-bar",
+            "outcome": "Named pub point and postcode corroborated by CAMRA/local authority; avoid postcode centroid shared with shops. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/14055730910",
+              "https://camra.org.uk/pubs/thule-bar-lerwick-shetland-113143"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lerwick-lerwick-british-legion",
+            "url": "https://www.oscr.org.uk/about-charities/search-the-register/charity-details?number=SC031917",
+            "outcome": "Named British Legion community building and registered charity address match. FSA shared postcode point is imprecise; no assumption of open public bookings. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/71005626",
+              "https://ratings.food.gov.uk/business/408724"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
