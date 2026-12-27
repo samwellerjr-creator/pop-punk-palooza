@@ -50825,6 +50825,300 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-240",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 89
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1053,
+          "newPremisesLocations": 19,
+          "newApproximatePostcodeLocations": 4,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1049
+        },
+        "promotersAdded": 0,
+        "notes": "25 address and status checks; 19 named premises, 4 labelled postcode estimates, two status/identity holds at Oakham and Workington. Distinct rooms at Oxford and Bristol share premises; Penarth seasonal event site, not year-round booking. No outreach or capacity changes. Net 23 new public pins; 1,049 mapped profiles. No capacity changes.",
+        "reviews": [
+          {
+            "venueId": "limavady-roe-valley-arts-cultural-centre",
+            "url": "https://roevalleyarts.com/contact-us",
+            "outcome": "Town Hall and Arts Centre named building matches operator and council; centre contains Danny Boy Auditorium, not separate building. Official postcode covers broader area. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/639634345",
+              "https://causewaycoastandglens.gov.uk/see-do/arts_museums/arts/roe-valley-arts-and-cultural-centre"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "penarth-belle-vue-park-music-in-the-park",
+            "url": "https://www.penarthtowncouncil.gov.uk/venue/belle-vue-park-albert-cres-penarth-cf64-1by/",
+            "outcome": "Named park location, not permanent stage or indoor live venue. Friends of Belle Vue Park lists July 2027 annual festival date TBA, 2026 event was 12 July; no current general booking availability. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/224783483",
+              "https://friendsofbellevue.org.uk/",
+              "https://www.mitp.org.uk/mitp-index.html"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "workington-lounge-41",
+            "url": "https://ipa.allerdale.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/2183/Detail?APP_ID=23465",
+            "outcome": "Council register shows historical licence application, local pub history says original Lounge closed and address now Store 41; separate recent 2026 social mirror gives first floor 41–55 Jane Street, but FSA names Skinny Jimmy’s first floor. Current identity/entrance not settled. Hold new pin rather than represent old shop or assert closure.",
+            "additionalSources": [
+              "https://carlislepubs.co.uk/lost/lounge-41-jane-street-workington.html",
+              "https://www.findglocal.com/GB/Workington/318579721593602/Lounge41",
+              "https://ratings.food.gov.uk/business/1550538"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "oakham-victoria-hall",
+            "url": "https://www.rightmove.co.uk/properties/92851176",
+            "outcome": "Listed for auction; community venue use described in past tense. October auction postponed and no confirmed current event operator or reopening. Known physical building, but hold map to avoid implying active venue.",
+            "additionalSources": [
+              "https://oakham.nub.news/news/local-news/oakham-town-hall-auction-postponed-312993",
+              "https://www.rutlandandstamfordsound.co.uk/news/local-news/victoria-hall-oakham-goes-under-the-hammer/",
+              "https://www.openstreetmap.org/way/298852308"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "neath-duke-of-wellington",
+            "url": "https://www.skiddle.com/whats-on/Swansea/The-Duke-Of-Wellington-Neath/",
+            "outcome": "Ticket seller and CAMRA match exact address. FSA has postcode-level shared point; no exact named building verified. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/SA113NA",
+              "https://camra.org.uk/pubs/duke-of-wellington-neath-164856",
+              "https://ratings.food.gov.uk/business/65211"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "tiverton-tiverton-community-arts-theatre",
+            "url": "https://www.comedyhall.co.uk/contact-us/",
+            "outcome": "Promoter and local visitor directory confirm TCAT on High School site. No separate theatre point verified; do not represent school centre as exact entrance. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/EX166SQ",
+              "https://visitmiddevon.co.uk/listing/tiverton-community-arts-theatre/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "beverley-the-sun-inn",
+            "url": "https://camra.org.uk/pubs/sun-inn-beverley-180802",
+            "outcome": "Named historic pub adjacent to Minster; FSA confirms address but coordinates shared with another bar. Use named point. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/115671868",
+              "https://ratings.food.gov.uk/business/109530/sun-inn-east-riding-of-yorkshire"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "ealing-the-questors-theatre",
+            "url": "https://questors.org.uk/visit-the-questors-theatre/getting-here/",
+            "outcome": "Named theatre building, official exact address and council venue listing agree. Separate Playhouse/Studio rooms. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/91236803",
+              "https://www.ealing.gov.uk/site/scripts/events_info.php?locationID=92"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lanark-lanark-memorial-hall",
+            "url": "https://www.slleisureandculture.co.uk/info/464/lanark_memorial_hall/856/contact_details",
+            "outcome": "Named memorial hall building matches council and local destination directory; temporary festive closure not permanent. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/152803783",
+              "https://www.lanark.co.uk/directory/business/lanark-memorial-hall"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "hertford-the-hertford-club-kevolution",
+            "url": "https://hertford.club/contact/",
+            "outcome": "Named private members club at exact address. Kevolution is a recurring event/promoter series, not separate venue or general open bookings. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/211720296",
+              "https://hertford.club/about/",
+              "https://www.lemonrock.com/kevolutionatthehertfordclubhertford"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "hull-o-rileys-live-music-venue",
+            "url": "https://www.orileyshull.uk/",
+            "outcome": "Named local authority establishment geocode distinct from postcode centroid and other nearby establishment; operator and tourism agree address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/193309",
+              "https://www.visithull.com/listing/orileys/251746101/",
+              "https://ticket247.co.uk/Venue/199"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "monmouth-savoy-theatre",
+            "url": "https://monmouth-savoy.co.uk/contact/",
+            "outcome": "Named theatre point, not heritage plaque, matches local tourism address. FSA geocode shared with other premises. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1759030011",
+              "https://www.visitmonmouthshire.com/things-to-do/the-savoy-theatre-p1663221"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cambridge-mash-cambridge",
+            "url": "https://mashcambridge.com/contact",
+            "outcome": "Venue operator and Ticketmaster confirm CB2 3PF rather than FIXR CB2 3HX. Named OSM nightclub point agrees with operator postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2382425586",
+              "https://www.ticketmaster.co.uk/mash-tickets-cambridge/venue/414383",
+              "https://fixr.co/event/mcr-xmas-at-mash-tickets-767286786"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "manchester-o2-ritz-manchester",
+            "url": "https://www.academymusicgroup.com/o2ritzmanchester/getting-here",
+            "outcome": "Named live music venue footprint with OSM entrance and FSA address corroboration. No existing Ritz profile mapped. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/705574571",
+              "https://ratings.food.gov.uk/business/1820096"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "oxford-o2-academy2-oxford",
+            "url": "https://www.academymusicgroup.com/o2academyoxford/accessibility",
+            "outcome": "Operator confirms a separate smaller upper-level room, same named O2 Academy premises, not a duplicate act/venue record. Shared map point; distinct room profile/capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/175707022",
+              "https://www.livenation.co.uk/o2-academy2-oxford-tickets-vdp4402",
+              "https://www.academymusicgroup.com/o2academyoxford/getting-here"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "margate-dreamland-ballroom",
+            "url": "https://www.dreamland.co.uk/visit/",
+            "outcome": "Operator distinguishes Ballroom from Scenic Stage/Hall by the Sea and specifies indoor-event entry. No separate named ballroom point found; labelled postcode only, distinct room not a duplicate of outdoor arena. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/CT91XJ",
+              "https://www.dreamland.co.uk/our-venues/",
+              "https://www.dreamland.co.uk/hire/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "glasgow-slay-glasgow",
+            "url": "https://slayglasgow.com/contact-us/",
+            "outcome": "Named venue node matches operator; FSA shared coordinates with casino, not exact venue. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9750981325",
+              "https://slayglasgow.com/venue-hire/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "shipley-kirkgate-community-centre",
+            "url": "https://kirkgatecentre.org.uk/contact.html",
+            "outcome": "Named Kirkgate Centre point; official street address corroborated by police local venue listing. Nearby earlier townhall node not separate venue. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9207275190",
+              "https://www.westyorkshire.police.uk/events/contact-point-kirkgate-community-centre-shipley-16"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "shipley-beehive",
+            "url": "https://beehive-saltaire.co.uk/contact/",
+            "outcome": "Named pub building exact operator/CAMRA address, distinct from other FSA postcode locations. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/166096015",
+              "https://camra.org.uk/pubs/beehive-shipley-126416"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "oldham-the-bank-top-tavern",
+            "url": "https://www.jwlees.co.uk/bank-top-tavern",
+            "outcome": "Named venue node matches pub operator and address; FSA point is some distance away, use named location. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/10030511879",
+              "https://camra.org.uk/pubs/bank-top-tavern-oldham-153239",
+              "https://ratings.food.gov.uk/business/560362"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-biddle-bros",
+            "url": "https://ratings.food.gov.uk/business/1321477",
+            "outcome": "2026 local authority inspection corroborates exact address and postcode rather than Skiddle E5 0AX. Named bar footprint. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/593535886",
+              "https://www.culturereverb.co.uk/venues/biddle-bros/",
+              "https://www.skiddle.com/whats-on/London/Biddle-Bros/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "ashton-under-lyne-the-station-hotel",
+            "url": "https://www.skiddle.com/whats-on/Oldham/The-Station-Hotel/",
+            "outcome": "Named pub point corroborated by CAMRA and punk promoter address, not rail station. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/269256569",
+              "https://camra.org.uk/pubs/station-ashton-under-lyne-120542",
+              "https://www.punx.co.uk/venues/the-station-hotel/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "blackpool-scream-shake-horror-bar",
+            "url": "https://ratings.food.gov.uk/business/1742930",
+            "outcome": "Named cafe building part confirms 33 Birley and FSA 33; CAMRA uses 35. Treat as same venue, preserve address range and current named point. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1137657595",
+              "https://camra.org.uk/pubs/scream-shake-blackpool-197988"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "birmingham-the-tower-of-song",
+            "url": "https://www.towerofsong.co.uk/contact-us",
+            "outcome": "Operator and MU confirm full address; other premises use same number/postcode, so no verified exact entrance; postcode-only. General contact form explicitly not artist applications. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/B303JX",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/tower-of-song",
+              "https://www.towerofsong.co.uk/events/new-years-eve-party-3"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "bristol-lantern-hall-at-bristol-beacon",
+            "url": "https://bristolbeacon.org/plan-your-visit/lantern-hall/",
+            "outcome": "Operator confirms distinct performance room inside Bristol Beacon. Named building footprint, not exact room entrance; existing Beacon pin same building but distinct hall. Keep room-specific capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/94826517",
+              "https://bristolbeacon.org/venue-hire/hire-lantern-hall/",
+              "https://bristolbeacon.org/plan-your-visit/seating-plans/"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
