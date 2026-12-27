@@ -49388,6 +49388,291 @@
             ]
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-235",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 24,
+        "recordChecks": 24,
+        "sourceCounts": {
+          "distinctUrls": 87
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 937,
+          "newPremisesLocations": 19,
+          "newApproximatePostcodeLocations": 5,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 936
+        },
+        "promotersAdded": 0,
+        "notes": "24 address and location checks; 19 named premises points and 5 clearly labelled postcode estimates. Three previously unlisted active Welsh venue profiles added to alphabetical directory; Fish Factory Penryn URL replaces Falmouth row, legacy URL retained via canonical redirect. Existing pins unchanged. No outreach.",
+        "reviews": [
+          {
+            "venueId": "glastonbury-the-king-arthur",
+            "url": "https://www.thekingarthurglastonbury.com/",
+            "outcome": "Operator and named OSM pub both match street number; local authority exact premises confirms. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1845894831",
+              "https://ratings.food.gov.uk/business/1955674"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-waiting-room",
+            "url": "https://www.thewaitingroomn16.com/waitingroomtech2025.pdf#page=1",
+            "outcome": "Venue technical pack identifies basement at 175; OSM Three Crowns building at same address, not Deptford or other Waiting Room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/816170887",
+              "https://hotvox.co.uk/venue/the-waiting-room/",
+              "https://ratings.food.gov.uk/business/469694"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-oslo",
+            "url": "https://www.oslohackney.com/find-us/",
+            "outcome": "Official venue old railway shed matches OSM building and FSA business record. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/240442388",
+              "https://ratings.food.gov.uk/business/681493"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "falmouth-the-fish-factory",
+            "url": "https://www.fishfactoryarts.space/contact/visiting",
+            "outcome": "Operator confirms ground-floor Sail Loft after relocation from Falmouth; no separate precise venue pin found. Current community events corroborate trading. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/TR108AG",
+              "https://www.fishfactoryarts.com/aboutus",
+              "https://cornishstuff.com/penryn/free-christmas-toys-at-penryns-fish-factory-on-wednesday-23-december-2/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "plymouth-the-dep",
+            "url": "https://www.thedepovenue.com/contact",
+            "outcome": "Operator address and uniquely named Depo building on Union Street corroborated by local tourism; building centroid, entrance unverified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/241096893",
+              "https://www.visitplymouth.co.uk/things-to-do/the-depo-p3632863"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-district",
+            "url": "https://www.dadafest.co.uk/venue/district",
+            "outcome": "Recent promoter/Skiddle and OSM name, street number and postcode agree L1 0BW; earlier L1 0BE alternative retained in history. FSA New Bird Kitchen at The Picket premises corroborates site. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2265042278",
+              "https://www.skiddle.com/whats-on/Liverpool/District/",
+              "https://ra.co/clubs/306673",
+              "https://ratings.food.gov.uk/business/1850527"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "carlisle-the-source",
+            "url": "https://thesourcecollective.wixsite.com/website",
+            "outcome": "Operator names Atlas Works, event promoter 3 Nelson Street, OSM Atlas Works building; FSA alternate CA2 5ND for same complex. Pin building, not specific upstairs entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/333577351",
+              "https://ticket247.co.uk/Venue/5779",
+              "https://ratings.food.gov.uk/business/999135"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "sunderland-the-fire-station",
+            "url": "https://www.thefirestation.org.uk/getting-here-7v82",
+            "outcome": "Operator performance venue High Street West matches uniquely named OSM Fire Station building; distinguish fire service and Engine Room bar. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1552891588",
+              "https://www.thefirestation.org.uk/booking-tickets-z24j"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dundee-church-dundee",
+            "url": "https://musichalldundee.com/contact/",
+            "outcome": "Current Music Hall Dundee name and address match OSM named point; formerly Church, keep stable ID. Map point identifies the named venue/building, not necessarily its entrance. Nearby HIDDEN Dundee shares 15 Ward Road and has its own lower-floor programme and hire; distinct venue, not duplicate.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/317919578",
+              "https://musichalldundee.com/",
+              "https://ratings.food.gov.uk/business/186542",
+              "https://hiddendundee.com/venue-hire/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "belfast-the-empire-music-hall",
+            "url": "https://www.thebelfastempire.com/booklets/Empire-Tech-Spec.pdf#page=1",
+            "outcome": "Named OSM building at 42 Botanic Avenue matches operator tech spec and arts festival. Ticketmaster BT7 1FQ conflicts; use operator address, not ticket-seller postcode centroid. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/480852126",
+              "https://belfastinternationalartsfestival.com/venue/belfast-empire-music-hall/",
+              "https://www.eventim.co.uk/city/belfast-193/venue/empire-music-hall-15488/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-boom",
+            "url": "https://boomleeds.com/info/getting-here",
+            "outcome": "New Canalside venue confirmed operator and named OSM Boom node, corroborating Canalside building (way 234342455); do not use previous Millwright Street pin. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6715488968",
+              "https://www.canalsideleeds.com/about",
+              "https://www.openstreetmap.org/way/234342455"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "pontypool-hog-and-hosper",
+            "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-dragonffli",
+            "outcome": "Dragonffli OSM point and CAMRA postcode match Crumlin Street/Road, formerly Hog & Hosper; retain stable profile. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9573557848",
+              "https://camra.org.uk/pubs/dragonffli-pontypool-161353"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-alphabet-brighton",
+            "url": "https://www.alphabetbrighton.com/enquiries",
+            "outcome": "Exact street number from operator; Historic England confirms listed 11 Dyke Road, independent building map approximately 50.8242,-0.1451. Use labelled postcode until exact independent premises point verified. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BN13FE",
+              "https://historicengland.org.uk/listing/the-list-entry/1380450",
+              "https://eventotron.com/brighton-fringe-2026/venues/a-l-p-h-a-b-e-t"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "brighton-and-hove-dust",
+            "url": "https://dustvenue.com/contact",
+            "outcome": "Operator confirms basement 77 East Street; no exact named map result. Shared postcode includes multiple businesses, use labelled postcode centroid not neighbouring business point. Approximate postcode centroid only; exact entrance unverified. DUST occupies basement of CHALK development with separate entrance at 77 East Street; separate live room, not duplicate.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BN11NF",
+              "https://ra.co/clubs/225267",
+              "https://www.alttickets.com/venue/brighton/brighton-dust"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "portsmouth-and-southsea-kola",
+            "url": "https://ticket247.co.uk/Venue/22378",
+            "outcome": "Promoter address and named local authority establishment match at 1 Granada Road; FSA geocode distinct from nearby 39 Granada Road and postcode centroid. Current KOLA trading corroborated. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1863362",
+              "https://www.skiddle.com/whats-on/Portsmouth/KOLA/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "portsmouth-and-southsea-portsmouth-rail-social-club",
+            "url": "https://ratings.food.gov.uk/business/94459",
+            "outcome": "Named council establishment and local directory match address; local authority point essentially identical to postcode centroid, so explicitly approximate rather than claiming building precision. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/PO15BL",
+              "https://www.yell.com/biz/the-portsmouth-rail-social-club-portsmouth-10836663/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "chatham-poco-loco",
+            "url": "https://www.visitmedway.org/attractions/poco-loco/",
+            "outcome": "Tourism venue listing, OSM named building and FSA address match; no ambiguity with other sites. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/661606481",
+              "https://ratings.food.gov.uk/business/851474",
+              "https://camra.org.uk/pubs/poco-loco-chatham-167930"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "havant-the-spring-arts-and-heritage-centre",
+            "url": "https://www.thespring.co.uk/support-us/leave-a-legacy/",
+            "outcome": "Operator address matches OSM arts centre building, FSA Spring Cafe same address; building centre not doorway. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/101446560",
+              "https://www.thespring.co.uk/contact-us/",
+              "https://ratings.food.gov.uk/business/71014"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cardiff-spit-and-sawdust",
+            "url": "https://www.spitandsawdust.co.uk/visit",
+            "outcome": "Current operator and OSM named Cardiff warehouse match; different London pub excluded. FSA named Unit B corroborates location. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/788084171",
+              "https://ratings.food.gov.uk/business/970218"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "swansea-hippos",
+            "url": "https://camra.org.uk/pubs/hippos-swansea-183796",
+            "outcome": "CAMRA and FSA named premises 207 High Street postcode SA1 1PE. OSM node has postcode SA1 5PE but name/street/coordinates correspond within metres to independent FSA point; prefer verified address postcode. Map point identifies the named venue/building, not necessarily its entrance. Down By Here is 210 High Street; Hippos 207 High Street is separate, not duplicate.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/13447950614",
+              "https://ratings.food.gov.uk/business/1419293",
+              "https://www.downbyhere.co.uk/directions"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "pontypool-working-mens-club",
+            "url": "https://pontypoolworkingmensclub.co.uk/contact.php",
+            "outcome": "Club operator and council establishment confirm address. FSA geocode within 2m of postcode centroid, so do not claim entrance accuracy. Distinct from Dragonffli. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NP46HN",
+              "https://ratings.food.gov.uk/business/574353"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "cardiff-cultvr-lab",
+            "url": "https://www.cultvr.cymru/your-visit/getting-here/",
+            "outcome": "Operator and OSM named CULTVR point 325–327 Penarth Road match FSA named premises. Different businesses at same postcode excluded. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12291766416",
+              "https://ratings.food.gov.uk/business/1251911"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bridport-the-ropemakers",
+            "url": "https://www.palmersbrewery.com/our-pubs/show/location/ropemakers-bridport",
+            "outcome": "Brewery venue address matches OSM named building and CAMRA; FSA postcode-shared coordinates not used. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/520967233",
+              "https://camra.org.uk/pubs/ropemakers-bridport-141090"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "frome-the-tree-house",
+            "url": "https://www.discoverfrome.co.uk/listing/the-vine-tree-the-tree-house/",
+            "outcome": "Local official tourism listing and CAMRA confirm Tree House music room inside Vine Tree building, not Croydon Tree House or another Vine Tree. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/353608548",
+              "https://camra.org.uk/pubs/vine-tree-frome-116710",
+              "https://ratings.food.gov.uk/business/1758142"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
