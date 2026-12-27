@@ -51411,6 +51411,299 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-242",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 88
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1102,
+          "newPremisesLocations": 21,
+          "newApproximatePostcodeLocations": 4,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1098
+        },
+        "promotersAdded": 0,
+        "notes": "25 address and status checks; 21 named premises, 4 labelled postcode estimates, Distinct named rooms share buildings at Norwich, Manchester and Leeds; Crawley reopening checked; four postcode estimates labelled. No outreach or capacity changes.",
+        "reviews": [
+          {
+            "venueId": "liverpool-rough-trade-liverpool",
+            "url": "https://www.roughtrade.com/en-gb/stores/liverpool",
+            "outcome": "Operator confirms dedicated in-store live space; map identifies store premises, not stage entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12857229892",
+              "https://www.ticketmaster.co.uk/rough-trade-liverpool-tickets-liverpool/venue/254352"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-o2-academy-2-liverpool",
+            "url": "https://www.academymusicgroup.com/o2academyliverpool/getting-here",
+            "outcome": "Academy 2 is a separately ticketed room at the named O2 Academy building, not a separate venue entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/213185601",
+              "https://www.ticketmaster.co.uk/o2-academy-2-liverpool-tickets-liverpool/venue/509906"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "northwich-the-salty-dog",
+            "url": "https://salty-dog.co.uk/the-salty-dog",
+            "outcome": "Operator and named pub building agree; use their postcode rather than CW9 5BZ in an older promoter listing. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/528163574",
+              "https://camra.org.uk/pubs/salty-dog-northwich-137954"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "blackpool-underground-alt",
+            "url": "https://www.undergroundalt.co.uk/",
+            "outcome": "Venue and council current licence agree address; nearby alt-3 on Birley Street is another premises, not Underground ALT. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/FY11RE",
+              "https://licensingservice.blackpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1501/Detail?APP_ID=121849"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "norwich-the-waterfront-studio",
+            "url": "https://www.ueasu.org/bookings/external/waterfront/",
+            "outcome": "Official hire page distinguishes Main Room and Studio; map shared building, not separate room entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/343888773",
+              "https://www.ueasu.org/ents/event/36548/",
+              "https://www.ticketweb.uk/venue/the-adrian-flux-waterfront-norwich/437935"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "coalville-the-victoria-bikers-pub",
+            "url": "https://www.vicbikerspub.co.uk/contact",
+            "outcome": "Operator and CAMRA identify live-music pub at named point. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3721818427",
+              "https://camra.org.uk/pubs/victoria-coalville-171287"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-digital",
+            "url": "https://www.tokyoindustries.com/project/digital-newcastle/",
+            "outcome": "Named club point agrees with city tourism address; promoter site notes upgraded live main room alongside club programming. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/215622716",
+              "https://newcastlegateshead.com/business-directory/things-to-do/digital-newcastle",
+              "https://www.tko-live.com/venues/digital/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lancaster-ye-olde-john-o-gaunt",
+            "url": "https://camra.org.uk/pubs/john-ogaunt-lancaster-119159",
+            "outcome": "Number 53 in CAMRA/OSM and 55 in local authority FSA, same named premises on Market Street. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3789045767",
+              "https://ratings.food.gov.uk/business/109114/ye-olde-john-ogaunt-lancaster"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-o2-academy-islington",
+            "url": "https://www.academymusicgroup.com/o2academyislington/getting-here",
+            "outcome": "Use named academy point, not shopping centre centroid. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/582582173",
+              "https://www.ticketmaster.co.uk/o2-academy-islington-tickets-london/venue/510085"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-the-fox-newt",
+            "url": "https://www.visitleeds.co.uk/things-to-do/view-all/the-fox-newt/",
+            "outcome": "Tourism and CAMRA confirm exact pub building; current booking details remain separate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1425305183",
+              "https://camra.org.uk/pubs/fox-newt-leeds-177471",
+              "https://ratings.food.gov.uk/business/1078609"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "shrewsbury-the-wheatsheaf-frankwell",
+            "url": "https://loopfest.co.uk/wheatsheaf-frankwell/",
+            "outcome": "Festival venue page and CAMRA differ on street number 17 versus 19, identify same pub. Distinct from other Wheatsheaf pubs. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/856905177",
+              "https://camra.org.uk/pubs/wheatsheaf-shrewsbury-145076",
+              "https://ratings.food.gov.uk/business/1799857"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bathgate-purple-orange",
+            "url": "https://www.skiddle.com/whats-on/Edinburgh/Purple-Orange/The-Thymes---Single-Launch/43141433/",
+            "outcome": "November 2026 original single launch confirms room; ticket page says 7A, social listings 7B, OSM point identifies the music shop rather than room. Label approximate. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/EH481NS",
+              "https://midlothianview.com/news/extended-licence-opens-up-music-venue-in-west-lothian",
+              "https://www.culturereverb.co.uk/venues/purple-orange-arts-venue/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "glasgow-room-2",
+            "url": "https://room-2.co.uk/",
+            "outcome": "Operator and festival venue route match named Room 2 nightclub point. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6437947662",
+              "https://www.celticconnections.com/venues/room-2/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bristol-moor-beer-co",
+            "url": "https://moorbeer.co.uk/pages/visit-us",
+            "outcome": "Named brewery building with taproom confirmed by operator. FSA geocode is distant and not used. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/393897572",
+              "https://moorbeer.co.uk/pages/contact-us",
+              "https://camra.org.uk/pubs/moor-beer-bristol-113763"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-grindhouse",
+            "url": "https://camra.org.uk/index.php/pubs/grindhouse-leeds-197294",
+            "outcome": "Named bar point matches FSA, CAMRA and public music-event evidence. No new booking policy inferred. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2144729418",
+              "https://ratings.food.gov.uk/business/1346075"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "sunderland-the-saltgrass",
+            "url": "https://mysunderland.co.uk/the-saltgrass",
+            "outcome": "Tourism, CAMRA and named pub footprint agree; local FSA point also matches. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/577656233",
+              "https://camra.org.uk/pubs/saltgrass-sunderland-192708",
+              "https://ratings.food.gov.uk/business/1738834"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "sunderland-the-ship-isis",
+            "url": "https://camra.org.uk/pubs/ship-isis-sunderland-192696",
+            "outcome": "Named licensed pub building matches CAMRA and FSA street address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/577656606",
+              "https://ratings.food.gov.uk/business/652596"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "reading-castle-tap",
+            "url": "https://thecastletap.co.uk/info/",
+            "outcome": "Venue operator confirms regular live music and exact address; historic pub building and map point agree. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/4181221213",
+              "https://www.visit-reading.com/business/information/product-catch-all/castle-tap-p1992371",
+              "https://find-and-update.company-information.service.gov.uk/company/16594236"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "norwich-space-studios",
+            "url": "https://www.spacestudiosnorwich.com/event-details-registration/the-space-christmas-party-1",
+            "outcome": "Current operator event page confirms exact address; FSA point shared with multiple establishments including 3 and 8 Swan Lane, so approximate only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NR21HZ",
+              "https://nnfestival.org.uk/venue/space-studios/",
+              "https://ratings.food.gov.uk/business/1437139"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "worthing-charles-dickens",
+            "url": "https://ratings.food.gov.uk/business/1080438",
+            "outcome": "Council/FSA street number and named pub building agree; local BID notes new owner and team. Verify current booking preference separately. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/985989801",
+              "https://worthingtowncentre.co.uk/listings/the-charles-dickens/",
+              "https://camra.org.uk/pubs/charles-dickens-worthing-112389"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "crawley-swan",
+            "url": "https://camra.org.uk/pubs/swan-crawley-160285",
+            "outcome": "CAMRA records November 2026 reopening after refurbishment; Yell listing reports new management and live entertainment. OSM historic disused tag is stale, but building matches. Current original-band programme not reconfirmed. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/43890087",
+              "https://crawley.gov.uk/business/licensing/licences-register/swan-1",
+              "https://www.yell.com/biz/the-swan-crawley-9576211/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "milton-keynes-marshall-studios",
+            "url": "https://www.marshall.com/gb/en/marshall-records/recording-studio",
+            "outcome": "Recording studio includes a live audience room and artist-confirmed July 2026 live show. Factory-site address verified, exact studio entrance not mapped. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/MK11DQ",
+              "https://www.connorselby.com/event-details/connor-selby-live-at-the-marshall-studio",
+              "https://www.mkfm.com/events/venue/marshall-studio-bletchley-milton-keynes/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "manchester-club-academy",
+            "url": "https://cdn.manchesteracademy.net/venue/info",
+            "outcome": "Operator confirms Club Academy is within Students’ Union alongside Academy 2 and 3; named basement room point, separate event space. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/13078344738",
+              "https://www.ticketmaster.co.uk/manchester-club-academy-tickets-manchester/venue/256072"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "morecambe-johnny-s-warehouse-bar-and-events-venue",
+            "url": "https://johnnys-morecambe.com/band-venue-in-morecambe/",
+            "outcome": "Named Johnny’s bar building matches FSA combined complex; operator describes purpose-built band room rather than bowling alley. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/971213611",
+              "https://johnnys-morecambe.com/live-music-and-events/",
+              "https://ratings.food.gov.uk/business/963904"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-brudenell-community-room",
+            "url": "https://www.brudenellsocialclub.co.uk/contact/directions",
+            "outcome": "Operator confirms two rooms with step-free access from shared main entrance. Use shared building point for Community Room, not duplicate main-room profile. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/248480535",
+              "https://www.brudenellsocialclub.co.uk/about/accessibility/"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
