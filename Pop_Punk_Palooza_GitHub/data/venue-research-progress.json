@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-27",
+  "updatedOn": "2026-12-28",
   "priority1": {
     "title": "Complete nationwide venue research",
     "status": "in-progress",
@@ -1576,7 +1576,7 @@
     }
   },
   "masterResearchPlan": {
-    "updatedOn": "2026-12-27",
+    "updatedOn": "2026-12-28",
     "baseline": {
       "venueLeads": 1286,
       "originalMusicEvidence": 110,
@@ -1645,7 +1645,7 @@
       {
         "id": "P11",
         "title": "Addresses and coordinates",
-        "status": "in-progress; venue addresses and missing map pins"
+        "status": "in-progress; original-music evidence address queue checked, eight identity/status holds retained; remaining research leads and historical records next"
       },
       {
         "id": "P12",
@@ -51704,6 +51704,314 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-243",
+        "date": "2026-12-28",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 101
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1126,
+          "newPremisesLocations": 24,
+          "newApproximatePostcodeLocations": 0,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1122,
+          "remainingOriginalMusicEvidenceUnmapped": 8,
+          "unreviewedOriginalMusicEvidenceLocations": 0
+        },
+        "promotersAdded": 0,
+        "notes": "25 address and status checks; 24 named premises, 0 labelled postcode estimates, one status hold at Queens Academy Newport, former site closed with new premises unconfirmed. Last 25 unreviewed original-music evidence records checked; eight unresolved earlier and current holds retained. No outreach or capacity changes.",
+        "reviews": [
+          {
+            "venueId": "margate-olby-s-music-room",
+            "url": "https://www.gbmusicculture.co.uk/",
+            "outcome": "Promoter confirms 2027 festival live music at King Street and cafe upstairs; tourism lists band shows there. Operator lists separate Fort Hill Creative Hub address; venue point at ticketed King Street premises rather than studio postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/8286317568",
+              "https://olbyscreativehub.co.uk/contact/",
+              "https://www.visitthanet.co.uk/events/the-signatures-live-168026/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "manchester-gorilla",
+            "url": "https://www.thisisgorilla.com/contact/",
+            "outcome": "Named Gorilla venue point, ticketing address agrees. Separate venue from nearby Ritz. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3636739696",
+              "https://www.ticketmaster.co.uk/manchester-gorilla-tickets-manchester/venue/255867",
+              "https://ratings.food.gov.uk/business/1817564"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-dingwalls",
+            "url": "https://dingwalls.com/faqs/",
+            "outcome": "Current venue/operator and landlord list same building and postcode; separate Dingwalls 2 side room within building, not conflated capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/104239168",
+              "https://camdenmarket.com/things-to-do/dingwalls",
+              "https://dingwalls.com/info/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "high-wycombe-wycombe-arts-centre",
+            "url": "https://wycombeartscentre.com/plan-your-visit/",
+            "outcome": "Named arts centre (former St John church buildings); council and Ticketmaster corroborate address. Multiple spaces; map site rather than exact room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1452072386",
+              "https://directory.familyinfo.buckinghamshire.gov.uk/service/3411?collection=things-to-do&max_age=14&min_age=11&page=1",
+              "https://www.ticketmaster.co.uk/wycombe-arts-centre-tickets-high-wycombe/venue/413730"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lancaster-the-bobbin",
+            "url": "https://camra.org.uk/pubs/bobbin-lancaster-119209",
+            "outcome": "Named pub footprint matches Historic England and FSA. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/571360347",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1290604",
+              "https://ratings.food.gov.uk/business/109202"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "falmouth-fives-cyderhouse",
+            "url": "https://fivescyderhouse.co.uk/",
+            "outcome": "Named building matches tourism and FSA. CAMRA confirms distinct downstairs entertainment space; do not infer standing capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/309216709",
+              "https://www.falmouth.co.uk/explore/fives-cyderhouse/",
+              "https://ratings.food.gov.uk/business/1623836",
+              "https://camra.org.uk/pubs/fives-cyderhouse-falmouth-138801"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-colour-factory",
+            "url": "https://www.colourfactory.com/faqs",
+            "outcome": "Named events venue warehouse, operator privacy page confirms address and FSA identifies Unit 8a. Not nearby catering node. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/344501804",
+              "https://www.colourfactory.com/privacy-policy",
+              "https://ratings.food.gov.uk/business/1301758"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-old-chapel-studios",
+            "url": "https://oldchapelleeds.org/how-to-find-us/",
+            "outcome": "Named rehearsal/recording studio point matches official sat-nav location; original music event evidence retained, not a claim of regular public venue hire. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/14286886701",
+              "https://oldchapelleeds.org/contact/",
+              "https://www.skiddle.com/whats-on/Leeds/Old-Chapel-Studios/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bradford-angel-of-the-odd",
+            "url": "https://www.undergroundbradford.co.uk/angel-of-the-odd/",
+            "outcome": "Operator identifies sister bar at number 15, current city events guide 11–15 and alternative postcode. Map is same street-number building formerly tagged Al’s Dive Bar, not Underground at number 9. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1150003998",
+              "https://itsoninbradford.co.uk/venues/angel-of-the-odd/",
+              "https://ratings.food.gov.uk/business/1546114"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "pewsey-barge-inn-honeystreet",
+            "url": "https://thebargeinnhoneystreet.uk/contact-us/",
+            "outcome": "Canalside pub building matches operator, CAMRA and FSA; postcode centroid and bus stop are not exact premises. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/924954259",
+              "https://camra.org.uk/pubs/barge-inn-honeystreet-138604",
+              "https://ratings.food.gov.uk/business/260793"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "abertillery-abertillery-rfc",
+            "url": "https://www.abertillerybgrfc.co.uk/contact",
+            "outcome": "Official club and 2026 council event agree NP13 1TU; named rugby-ground point identifies site, not clubhouse entry or stage. Council says drive in via Glandwr Street. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/559181377",
+              "https://abertilleryandllanhilleth-wcc.gov.uk/party-in-the-park-2026-info/",
+              "https://www.pitchero.com/clubs/abertillerybgrfc2/contact"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "esher-esher-theatre",
+            "url": "https://eshertheatre.com/visit",
+            "outcome": "Named theatre point, promoter and operator visitor pages identify the same site near Civic Centre. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11392700310",
+              "https://undercoverfest.com/venues/esher-theatre/",
+              "https://www.essentialsurrey.co.uk/locations/esher-theatre/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "compton-martin-fernhill-farm",
+            "url": "https://www.fernhill-farm.co.uk/event-site",
+            "outcome": "Operator event site and named farm/ArcTanGent point identify farm; festival stages and entrance vary by event, no separate permanent room implied. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2743396730",
+              "https://www.fernhill-farm.co.uk/contact",
+              "https://www.fernhill-farm.co.uk/fernhill-farm-events/2026/12/19/mutton-club-mid-winter-celebration"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newport-queen-s-academy",
+            "url": "https://newport.al/venues/the-queens-academy/",
+            "outcome": "Venue social announcement reproduced by public social mirror and current event directory report closure at the Bridge Street site and cancellation of August events, with replacement location being sought. Old official contact page still lists former site; later advertised December gig removed from monitored sources. No confirmed new premises. Do not map as current.",
+            "additionalSources": [
+              "https://www.glartent.com/GB/Newport/855674744287851/The-Queens-Academy",
+              "https://queensacademynewport.co.uk/contact",
+              "https://newport.al/events/red-method/",
+              "https://www.openstreetmap.org/node/9148537971"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "bradford-bradford-live",
+            "url": "https://trafalgartickets.com/bradford-live-bradford/en-GB/your-visit",
+            "outcome": "Operator active visitor and venue-hire pages plus current city tourism events confirm former Odeon building reopened as Bradford Live; stale OSM disused tag does not establish closure. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/175506723",
+              "https://www.visitbradford.com/things-to-do/bradford-live-p2387931",
+              "https://trafalgar.events/venues/bradford-live-venue-hire/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "port-talbot-afan-ales",
+            "url": "https://www.afanales.co.uk/whats-on",
+            "outcome": "Operator and CAMRA identify same named pub point. FSA confirms premises. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11497110279",
+              "https://camra.org.uk/pubs/afan-ales-fine-wines-port-talbot-197635",
+              "https://ratings.food.gov.uk/business/1407375"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "stanley-white-room-music-cafe",
+            "url": "https://www.ticketsource.com/white-room-events",
+            "outcome": "Current ticketing listing identifies active room, FSA and named building confirm address. Intimate acoustic preference remains distinct from booking suitability. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/518418040",
+              "https://ratings.food.gov.uk/business/1916646",
+              "https://www.folkandhoney.co.uk/venues/the-white-room-music-cafe-v5284/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-northern-guitars",
+            "url": "https://www.musicvenueproperties.com/northernguitars",
+            "outcome": "Venue landlord, city tourism and named bar/music shop point agree address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5002591273",
+              "https://www.visitleeds.co.uk/things-to-do/view-all/northern-guitars-cafe-bar/",
+              "https://ratings.food.gov.uk/business/1288725"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bournemouth-wight-bear",
+            "url": "https://www.thewightbear.co.uk/contact",
+            "outcome": "Named micropub building matches operator/CAMRA/FSA, not nearby transport stop. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/769588967",
+              "https://camra.org.uk/pubs/wight-bear-ale-house-southbourne-149705",
+              "https://ratings.food.gov.uk/business/772262"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cardiff-the-canopi",
+            "url": "https://www.thecanopi.org/",
+            "outcome": "Named local authority establishment geocode distinct from other postcode premises; operator and city tourism agree address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1714163",
+              "https://www.visitcardiff.com/highlights/the-canopi/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "wingham-the-anchor",
+            "url": "https://theanchoratwingham.com/",
+            "outcome": "Named pub building matches operator and CAMRA; avoid bus stops named Anchor. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/186912494",
+              "https://camra.org.uk/pubs/anchor-inn-wingham-142496",
+              "https://ratings.food.gov.uk/business/466217"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dartington-things-happen-here",
+            "url": "https://thingshappenhere.co.uk/contact-us/",
+            "outcome": "Operator confirms original venue at Meadowbrook and separate second CLASH taproom at Cider Press Centre, not relocation. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9013286346",
+              "https://thingshappenhere.co.uk/whats-the-story/",
+              "https://wegottickets.com/thingshappenhere"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dunfermline-mcq-s-at-coadys",
+            "url": "https://www.skiddle.com/whats-on/Dunfermline/McQ%27s-%40-Coadys/",
+            "outcome": "Current ticketing confirms 2027 events at Coadys address; map identifies shared pub premises not upstairs entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5935153419",
+              "https://ratings.food.gov.uk/business/454666",
+              "https://www.restaurants10.com/GB/Dunfermline/136853873028036/Coadys-Bar"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "frome-archangel",
+            "url": "https://www.frometowncouncil.gov.uk/directory/archangel/",
+            "outcome": "Named inn matches council and festival venue address; no independent standing capacity inferred. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1166443684",
+              "https://fromefestival.co.uk/venue/archangel/",
+              "https://camra.org.uk/pubs/archangel-frome-116686"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "oxford-truck-store",
+            "url": "https://truckmusic.store/pages/contact",
+            "outcome": "Named record-shop building at exact address; ticket source distinguishes Oxford store from other branches/Truck Festival. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/146182879",
+              "https://truckmusic.gigantic.com/promoter/truck-store",
+              "https://wegottickets.com/location/31663"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
@@ -55943,6 +56251,28 @@
         "structuredSubmissionRouteRecords": 624
       },
       "next": "P11: prioritise unmapped original-music rooms; verify exact public address and postcode and use reliable geocoding only with actual site validation. P12: audit aliases, closed/renamed and mistaken records (including Stroud and Alfie/ALTR). P8–10: close missing genre, standing-capacity, stage, PA and artist-route evidence; prioritise current grassroots rooms. P1–2 and deferred national source gaps remain against original targets. Initial review is not band-ready or roadmap completion."
+    },
+    "originalMusicLocationSweep": {
+      "checkedOn": "2026-12-28",
+      "status": "completed initial address checks; unresolved holds retained",
+      "unmappedOriginalMusicEvidence": 8,
+      "unreviewedOriginalMusicEvidence": 0,
+      "holdIds": [
+        "manchester-the-star-garter",
+        "newcastle-upon-tyne-think-tank-underground",
+        "glasgow-the-garage",
+        "belfast-the-deer-s-head-music-hall",
+        "workington-lounge-41",
+        "oakham-victoria-hall",
+        "newcastle-upon-tyne-star-and-shadow-cinema",
+        "newport-queen-s-academy"
+      ],
+      "remainingUnmappedByStatus": {
+        "research-lead": 164,
+        "original-band-event-evidence": 8,
+        "original-band-research-lead": 39,
+        "historical-original-music-evidence": 6
+      }
     }
   }
 }
