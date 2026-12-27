@@ -50221,6 +50221,322 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-238",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 26,
+        "recordChecks": 26,
+        "sourceCounts": {
+          "distinctUrls": 104
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1006,
+          "newPremisesLocations": 21,
+          "newApproximatePostcodeLocations": 2,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1002
+        },
+        "promotersAdded": 0,
+        "notes": "26 address and status checks; 21 named premises locations, two labelled postcode estimates, three holds (including Star & Garter duplicate). Cannock and Wrexham aliases already mapped publicly; corrected Cannock postcode. Garage closure/refurbishment and Think Tank Underground room ambiguity flagged. 21 net new pins. No outreach or capacity changes.",
+        "reviews": [
+          {
+            "venueId": "norwich-epic-studios",
+            "url": "https://epic-tv.com/events/visit",
+            "outcome": "Named studio building exact address and MU venue entry agree; distinct from neighbouring shop sharing the postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/101270223",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/epic-studios"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "birmingham-castle-falcon",
+            "url": "https://camra.org.uk/pubs/castle-falcon-birmingham-121327",
+            "outcome": "Named former pub building matches CAMRA exact address; local tourism page has inconsistent postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/76562329",
+              "https://www.birmingham-theatre.co.uk/venues/the-castle-and-falcon/location",
+              "https://visitbirmingham.com/listing/castle-and-falcon/182886101/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "stourbridge-katie-fitzgerald-s",
+            "url": "https://www.katiessecretgarden.com/",
+            "outcome": "Katie’s Secret Garden is concert space in the existing Katie Fitzgerald’s premises, not a separate address; distinguish cellar room and concert room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/383443194",
+              "https://www.katiessecretgarden.com/spaces",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/katie-fitzgerald-s"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "hereford-the-jam-factory",
+            "url": "https://www.thejam-factory.com/",
+            "outcome": "Named music venue point in Widemarsh Street, corroborated by local tourism and CAMRA. FSA coordinates shared with different bar, use named OSM point. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/14349789082",
+              "https://camra.org.uk/pubs/jam-factory-hereford-181970",
+              "https://www.herefordcitylife.co.uk/experience/whats-on/jam-factory"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-under-lyme-the-rigger",
+            "url": "https://www.theriggervenue.co.uk/venue-info",
+            "outcome": "Named OSM building matches venue road and postcode, CAMRA gives street number. Operator currently advertises Amplified unsigned night, originals preferred. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/221494741",
+              "https://camra.org.uk/pubs/rigger-newcastle-under-lyme-123048",
+              "https://www.theriggervenue.co.uk/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cannock-the-station",
+            "url": "https://ticket247.co.uk/Venue/5147",
+            "outcome": "Primary promoter and Ticketmaster agree on the shopping-centre postcode; FSA address WS11 4AS not reliable for venue directions. Existing same-venue alias public pin retained, canonical postcode location only approximate. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/WS111WS",
+              "https://www.skiddle.com/whats-on/Walsall/The-Station/",
+              "https://www.ticketmaster.co.uk/the-station-tickets-cannock/venue/416827",
+              "https://find-and-update.company-information.service.gov.uk/company/11231935"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "nottingham-metronome",
+            "url": "https://metronome.uk.com/contact/",
+            "outcome": "NTU and MU both confirm Huntingdon Street, no separate verified venue point found; use postcode centroid only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NG11AP",
+              "https://www.ntu.ac.uk/about-us/events/events/2026/10/seb-rochfords-finding-ways",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/metronome"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "mansfield-the-black-market-venue-warsop",
+            "url": "https://www.blackmarketlive.co.uk/contact",
+            "outcome": "Operator street address and named local authority geocode match CAMRA. Multiple rooms on same premises. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/223209",
+              "https://camra.org.uk/pubs/black-market-venue-warsop-165302",
+              "https://www.blackmarketlive.co.uk/copy-of-about-us"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leicester-the-soundhouse",
+            "url": "https://visitleicester.info/point-of-interest/the-soundhouse-leicester/",
+            "outcome": "Named music-venue building matches local tourism and ticket seller address; FSA point corroborates. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/465142870",
+              "https://www.ticketweb.uk/venue/the-soundhouse-leicester/442775",
+              "https://ratings.food.gov.uk/business/36124"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lincoln-southside",
+            "url": "https://www.southsidelincs.com/",
+            "outcome": "Operator and seller confirm former St Katherine’s Church; OSM named building postcode differs (LN5 8LY); use published venue postcode and building pin. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/200654163",
+              "https://www.southsidelincs.com/about",
+              "https://www.gigantic.com/venue/lincoln-/southside"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "sheffield-yellow-arch",
+            "url": "https://www.yellowarch.com/contact/",
+            "outcome": "Named OSM live venue building distinct from adjacent recording studios; MU and primary seller exact address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1121462379",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/yellow-arch",
+              "https://www.ticketmaster.co.uk/yellow-arch-studios-tickets-sheffield/venue/256688"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "manchester-the-star-garter",
+            "url": "https://www.starandgarter.co.uk/",
+            "outcome": "Current named OSM point and primary ticket address place this record at the same Fairfield Street premises as already mapped manchester-the-star-and-garter-manchester (within 6m). Retain identifiers, do not duplicate public pin; location awaiting canonical merge.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6437164347",
+              "https://www.ticketmaster.co.uk/the-star-and-garter-entradas-manchester/venue/417037",
+              "https://camra.org.uk/pubs/star-garter-manchester-137555"
+            ],
+            "precision": "alias-hold"
+          },
+          {
+            "venueId": "manchester-manchester-academy",
+            "url": "https://cdn.manchesteracademy.net/venue/info",
+            "outcome": "Operator distinguishes standalone Academy 1 building from Students’ Union rooms. OSM specifically identifies Academy 1. Existing Academy 3 pin is close and may be imprecise; retain distinct rooms and review separately. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/172821403",
+              "https://cdn.manchesteracademy.net/info/accessibility",
+              "https://camra.org.uk/pubs/academy-1-manchester-129893"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "durham-the-old-cinema-launderette",
+            "url": "https://oldcinemalaunderette.uk/get-in-touch",
+            "outcome": "Named local authority geocode exactly matches ticket/festival address; primary seller has Skapones February 2027. Laundry is also an occasional live room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/303979",
+              "https://durhamjazzfestival.co.uk/venues/old-cinema-launderette/",
+              "https://wegottickets.com/f/16593/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-trillians-rock-bar",
+            "url": "https://www.getintonewcastle.co.uk/venues/trillians",
+            "outcome": "Named OSM node and local authority match NE1 8ER, CAMRA uses NE1 8DE. Use published FSA/NE1 address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2169860531",
+              "https://ratings.food.gov.uk/business/235557",
+              "https://trilliansnewcastle.co.uk/contact/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-grove",
+            "url": "https://www.thegrovenewcastle.co.uk/contact-us/",
+            "outcome": "Operator postcode and OSM named venue exact match; tourism uses NE6 2AW for same street address. Retain venue-issued postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12645056589",
+              "https://ouseburn.co.uk/directory/the-grove/",
+              "https://newcastlegateshead.com/business-directory/food-and-drink/the-grove"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-cluny",
+            "url": "https://thecluny.com/accessibility/",
+            "outcome": "Named OSM pub matches operator; separate Cluny 2 room should not inherit the main room’s capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/109938338",
+              "https://thecluny.com/contact/",
+              "https://ouseburn.co.uk/directory/cluny/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-cumberland-arms",
+            "url": "https://www.thecumberlandarms.co.uk/privacy-policy/",
+            "outcome": "Named OSM building and operator address match; multiple events/room arrangements. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/131754376",
+              "https://www.thecumberlandarms.co.uk/contact/",
+              "https://newcastlegateshead.com/business-directory/food-and-drink/the-cumberland-arms"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-think-tank-underground",
+            "url": "https://www.ticketmaster.co.uk/think-tank-underground-tickets-newcastle/venue/409855",
+            "outcome": "Ticketmaster still labels Underground and gives Neville Street; operator now brands Think Tank? at Times Square, and BEX listing uses Think Tank not Underground. Shared postcode but exact room or separate access not established; hold map rather than double-pin or inherit capacity.",
+            "additionalSources": [
+              "https://www.thinktankncl.co.uk/faq-contact/",
+              "https://www.metaltalk.net/events/bex-newcastle",
+              "https://www.yourfutureisdigital.com/faqs/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-nx-newcastle",
+            "url": "https://www.nxnewcastle.com/faqs/",
+            "outcome": "Named OSM former cinema building matches current operator and ticketing address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/142345242",
+              "https://www.ticketmaster.co.uk/nx-tickets-newcastle-upon-tyne/venue/254946",
+              "https://newcastlegateshead.com/business-directory/things-to-do/nx-newcastle"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "wrexham-the-parish",
+            "url": "https://www.skiddle.com/whats-on/Wrexham/The-Parish-Wrexham/Ugly-Ozo-at-The-Parish-Wrexham/43044544/",
+            "outcome": "Alias of canonical wrexham-the-parish-wrexham, current primary event address and named OSM/FSA agree. Existing public pin already maps canonical profile; no separate profile or pin. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/447977857",
+              "https://ratings.food.gov.uk/business/1067751",
+              "https://camra.org.uk/pubs/parish-wrexham-136822"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "buckley-the-tivoli",
+            "url": "https://www.ticketmaster.co.uk/the-tivoli-entradas-buckley/venue/436144",
+            "outcome": "Named OSM venue building rather than bus stop; primary seller matches street and postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1270381648",
+              "https://www.gigantic.com/the-wildhearts-tickets/buckley-the-tivoli/2027-02-05-19-00"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "blackwood-blackwood-miners-institute",
+            "url": "https://www.blackwoodminersinstitute.com/en/terms-and-conditions/",
+            "outcome": "Named building matches arts centre official and public tourism address; ignore distant similarly named OSM node. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/998152906",
+              "https://www.visitcaerphilly.com/en/listings/blackwood-miners-institute/",
+              "https://www.blackwoodminersinstitute.com/en/your-visit/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "glasgow-the-garage",
+            "url": "https://news.stv.tv/west-central/the-garage-nightclub-set-for-refurbishment-as-new-owners-announce-exciting-plans",
+            "outcome": "Named physical venue confirmed but original Garage closing after final events, new owner plans refurbishment and continuation as live venue; existing 2027 bookings conditional on completion, do not imply open booking or cancel shows. Hold new map pin pending reopening/identity and show-specific venue confirmation.",
+            "additionalSources": [
+              "https://garageglasgow.co.uk/contact/",
+              "https://news.stv.tv/west-central/glasgows-iconic-garage-nightclub-to-close-after-more-than-30-years-in-business",
+              "https://mixmag.net/read/legendary-glasgow-nightclub-the-garage-close-after-32-years-news",
+              "https://www.openstreetmap.org/node/280211892"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "edinburgh-the-liquid-room",
+            "url": "https://tech.liquidroom.com/FILES/Tech_Spec%202026.pdf#page=3",
+            "outcome": "2026 operator technical pack, official Fringe listing and named OSM agree EH1 2HE; homepage gives EH1 1HE. Keep confirmed premises postcode. Separate Warehouse room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3007617849",
+              "https://www.liquidroom.com/info",
+              "https://www.edfringe.com/for-artists-and-industry/venue-search/overview/1207/the-liquid-room"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dundee-beat-generator-live",
+            "url": "https://www.beatgenerator.co.uk/",
+            "outcome": "Named OSM venue on North Lindsay Street matches operator; city council gives 66–70. Dated listing and venue hire information corroborate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5029459821",
+              "https://www.dundeecity.gov.uk/events/venue/130",
+              "https://www.beatgenerator.co.uk/blog/blog/blog/venue-bglive-dundee"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
