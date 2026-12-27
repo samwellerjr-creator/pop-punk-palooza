@@ -49949,6 +49949,278 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-237",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 23,
+        "recordChecks": 23,
+        "sourceCounts": {
+          "distinctUrls": 81
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 983,
+          "newPremisesLocations": 15,
+          "newApproximatePostcodeLocations": 8,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 981
+        },
+        "promotersAdded": 0,
+        "notes": "23 address and location checks; 15 named premises and 8 clearly labelled postcode estimates. Gloucester Guildhall canonical record backfilled; existing alias pin retained. No prior pins or capacities changed. No outreach.",
+        "reviews": [
+          {
+            "venueId": "coventry-the-arches",
+            "url": "https://ticket247.co.uk/Venue/3174",
+            "outcome": "Promoter names current venue and address; FSA named business has no geocode. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/CV13JQ",
+              "https://ticket247.co.uk/Page/ArchesVenue",
+              "https://www.gigantic.com/venue/coventry/the-arches"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "trowbridge-the-pump",
+            "url": "https://thepumptrowbridge.co.uk/contact/",
+            "outcome": "Official venue advance matches the Lamb Inn address; registered company address is not venue. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BA140NH",
+              "https://thepumptrowbridge.co.uk/venue-advance/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "guildford-the-holroyd-arms",
+            "url": "https://www.holroydarms.co.uk/index",
+            "outcome": "Operator and CAMRA agree; FSA shares geocode with shop at different number. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/GU28AF",
+              "https://camra.org.uk/pubs/holroyd-arms-guildford-150601",
+              "https://ratings.food.gov.uk/business/649722"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "guildford-the-star-inn",
+            "url": "https://www.starinnguildford.co.uk/contact-us",
+            "outcome": "Back Room is live room; FSA point only a few metres from postcode centroid. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/GU13TY",
+              "https://www.starinnguildford.co.uk/back-room",
+              "https://ratings.food.gov.uk/business/649751"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "shoreham-by-sea-ropetackle-arts-centre",
+            "url": "https://ropetacklecentre.co.uk/visit/",
+            "outcome": "Official visit page; FSA matches postcode centroid exactly, refurbishment postponed to 2028. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BN435EG",
+              "https://ropetacklecentre.co.uk/privacy-policy/",
+              "https://ropetacklecentre.co.uk/ropetackle-refurbishment-moves-to-2028/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "brighton-and-hove-daltons",
+            "url": "https://www.daltonsbrighton.com/contact",
+            "outcome": "Official venue address and council evidence. Adjacent Zip and aquarium FSA geocodes shared; use approximate only and follow venue lower promenade directions. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BN21TB",
+              "https://www.daltonsbrighton.com/",
+              "https://democracy.brighton-hove.gov.uk/mgConvert2PDF.aspx?ID=204218#page=1"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "brighton-and-hove-the-pipeline",
+            "url": "https://www.thepipelinebrighton.co.uk/",
+            "outcome": "Operator and Music Venue Properties confirm; no named premises point found. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BN11HT",
+              "https://www.musicvenueproperties.com/thepipeline"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "brighton-and-hove-the-cowley-club",
+            "url": "https://cowley.club/contact-us",
+            "outcome": "OSM named community centre matches exact street number and postcode. Club remains operational but seeks support. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1155489312",
+              "https://cowley.club/about/accessibility"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-the-rossi-bar",
+            "url": "https://www.visitbrighton.com/things-to-do/the-rossi-bar-p2178191",
+            "outcome": "Named OSM address verified; not Hope and Ruin across the road. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/6509200414",
+              "https://www.ticketmaster.co.uk/rossi-bar-tickets-brighton/venue/414834"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "hastings-the-pig",
+            "url": "https://whatshappeninghastings.co.uk/event/king-reverend-ep-launch-the-pig/",
+            "outcome": "Current local listing and venue guide agree; FSA names pub at number 36, so map postcode only pending exact entrance. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/TN341JL",
+              "https://www.livehastings.com/venue/the-pig/",
+              "https://ratings.food.gov.uk/business/1931238"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "bridgwater-bridgwater-arts-centre",
+            "url": "https://www.bridgwaterartscentre.co.uk/the-venue/",
+            "outcome": "Named OSM building matches venue and Historic England listing. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/117012792",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1197363/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "frome-the-tunnels",
+            "url": "https://the-tunnels-frome.co.uk/",
+            "outcome": "Former 23 Bath Street venue reopened as The Tunnels Frome; named node and CAMRA match. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/275022596",
+              "https://camra.org.uk/pubs/tunnels-frome-116712"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "gloucester-gloucester-guildhall",
+            "url": "https://www.gloucesterguildhall.co.uk/visit/find-us/",
+            "outcome": "Named local authority geocode within five metres of existing alias map pin. Backfill canonical record only; retain existing public pin, no duplicate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/147554",
+              "https://www.visitgloucester.co.uk/things-to-do/gloucester-guildhall-p403473"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "banbury-also-known-as",
+            "url": "https://www.akabanbury.com/",
+            "outcome": "Named OSM building matches venue address and CAMRA. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/984911365",
+              "https://camra.org.uk/pubs/also-known-as-banbury-156145"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-good-mixer",
+            "url": "https://www.thegoodmixer.co.uk/events",
+            "outcome": "Named OSM point matches street and number; OSM postcode differs, operator and FSA use NW1 7HJ. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/26610587",
+              "https://ratings.food.gov.uk/business/425792"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-lower-third",
+            "url": "https://www.outernet.com/venues/the-lower-third",
+            "outcome": "Named building at 26 Denmark Street; operator and OSM postcodes vary, same building. Not separate Forge room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/279007871",
+              "https://thelowerthird.co.uk/information/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-ivy-house",
+            "url": "https://www.ivyhousenunhead.com/about",
+            "outcome": "Venue and listed building name and exact address match. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/243679451",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1408530"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-sound-lounge",
+            "url": "https://www.thesoundlounge.org.uk/copy-of-visit-us",
+            "outcome": "Named node matches number 216; MU and FSA corroborate. Roots venue, pop-punk suitability unconfirmed. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3276817701",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-sound-lounge",
+              "https://ratings.food.gov.uk/business/1316485"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "redruth-the-ladder",
+            "url": "https://theladderredruth.com/contact",
+            "outcome": "FSA geocode of Naturally Learning at same listed former library building. Operator directory and writers group directions confirm shared premises; nursery entrance is step-free, not necessarily gig entrance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1708527",
+              "https://theladderredruth.com/directory",
+              "https://thewritersblock.org.uk/how-to-find-us/",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1468716"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "torquay-the-arena",
+            "url": "https://www.arenatorquay.com/find-us",
+            "outcome": "Named venue point matches operator street address; not the separate Foundry or Attic. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5576566390",
+              "https://www.arenatorquay.com/venue"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "canterbury-the-lady-luck",
+            "url": "https://www.canterbury.co.uk/businesses/202267-lady-luck",
+            "outcome": "Named OSM building matches city tourism and venue site. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/570455857",
+              "https://theladyluck.co.uk/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "chelmsford-hot-box-live",
+            "url": "https://hotboxlive.co.uk/contact-us/",
+            "outcome": "Named OSM Hot Box building number 28; local authority confirms arches 28–29, not adjacent Radio City Social. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/263978173",
+              "https://hotboxlive.co.uk/faqs-information/",
+              "https://ratings.food.gov.uk/business/1095974"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bury-st-edmunds-the-hunter-club",
+            "url": "https://hunterclub.offbeattickets.com/contact/",
+            "outcome": "Named Hunter Club Arts Centre local authority geocode at number 5; historic assessment confirms premises front Guildhall Street and St Andrew Street. OSM alternate address 65 Guildhall Street, retain operator public address and named FSA point near it. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1978946",
+              "https://visit-burystedmunds.co.uk/business-directory/the-hunter-club",
+              "https://burystedmundstowntrust.org.uk/wp-content/uploads/2020/04/St-Andrew-Street-South-Final-PF-a.pdf#page=7",
+              "https://www.openstreetmap.org/node/4560175389"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
