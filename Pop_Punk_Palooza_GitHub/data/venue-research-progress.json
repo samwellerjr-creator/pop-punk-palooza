@@ -49673,6 +49673,282 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-236",
+        "date": "2026-12-27",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 23,
+        "recordChecks": 23,
+        "sourceCounts": {
+          "distinctUrls": 85
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 960,
+          "newPremisesLocations": 16,
+          "newApproximatePostcodeLocations": 7,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 959
+        },
+        "promotersAdded": 0,
+        "notes": "23 address and location checks; 16 named premises and 7 clearly labelled postcode estimates. Billesley relocation confirmed; two seasonal event sites distinguished; no prior pins or capacities changed. No outreach.",
+        "reviews": [
+          {
+            "venueId": "aberdeen-unit-51",
+            "url": "https://ra.co/clubs/125031",
+            "outcome": "Local authority UNIT 51 geocode separate from Tunnels and postcode centre. Hellripper 2027 ticket listing uses AB10 1WD in description; retain discrepancy and verified same street. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1017294",
+              "https://www.skiddle.com/whats-on/Aberdeen/Unit-51/Hellripper-quotGRANITE-CITY-BAWBREAKERquot-Tour--Unit-51-Aberdeen/43196654/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "glasgow-mcchuill-s",
+            "url": "https://www.mcchuillsbar.com/",
+            "outcome": "Operator street number matches named OSM building. FSA business matches address but geocode coincides with another premises; use OSM building. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/115907192",
+              "https://www.whatsonglasgow.co.uk/listings/mcchuills-bar",
+              "https://ratings.food.gov.uk/business/31281"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "glasgow-the-audio-lounge",
+            "url": "https://ticket247.co.uk/Venue/16011",
+            "outcome": "Venue promoter and listings identify unit B1; named council geocode distinct from neighbouring unit B2 and postcode centroid. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1036355",
+              "https://communalleisure.com/the-audio-lounge/",
+              "https://www.skiddle.com/whats-on/Glasgow/The-Audio-Lounge/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "grimsby-yardbirds-rock-club",
+            "url": "https://yardbirdsrocks.co.uk/directions/",
+            "outcome": "Operator directions and CAMRA match named FSA business; FSA geocode only a few metres from postcode centroid, so conservatively approximate. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/DN327DD",
+              "https://camra.org.uk/pubs/yardbirds-rock-grimsby-199662",
+              "https://ratings.food.gov.uk/business/675354"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "hebden-bridge-hebden-bridge-trades-club",
+            "url": "https://thetradesclub.com/accessibility",
+            "outcome": "Official venue and both named OSM building/node agree; recorded venue on first floor, map building centroid. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/93689537",
+              "https://www.visitcalderdale.com/see-and-do/attractions/hebden-bridge-trades-club/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "huddersfield-amped",
+            "url": "https://www.accessable.co.uk/huddersfield-literature-festival/access-guides/amped",
+            "outcome": "Accessibility guide identifies Zetland Street entrance; OSM Amped named point lists Queensgate HD1 2RD and FSA also uses Queensgate. Same address block, do not confuse Parish sister venue. Use published entrance address. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/314441244",
+              "https://www.skiddle.com/whats-on/Huddersfield/AMPED/",
+              "https://ratings.food.gov.uk/business/1928303"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-outpost-liverpool",
+            "url": "https://www.skiddle.com/whats-on/Liverpool/Outpost/",
+            "outcome": "Current promoter events and CAMRA match venue address; named local authority geocode distinct from postcode centroid. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1244471",
+              "https://camra.org.uk/pubs/outpost-liverpool-166364"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-finsbury",
+            "url": "https://www.thefinsbury.co.uk/listings/16/04-t4ha7-fl9hc-w2h65",
+            "outcome": "Venue event page and OSM named building both confirm exact street number; FSA record address corroborates. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1013159521",
+              "https://www.thefinsbury.co.uk/access-info",
+              "https://ratings.food.gov.uk/business/470140"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-head-of-steam",
+            "url": "https://www.theheadofsteam.co.uk/bars/newcastle",
+            "outcome": "Official city centre venue and named council geocode match street number. Distinct from Quayside branch and Newcastle Tap. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/236879",
+              "https://camra.org.uk/pubs/head-of-steam-newcastle-upon-tyne-193081"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-zerox",
+            "url": "https://www.zeroxbar.com/theshootinggallery",
+            "outcome": "Operator identifies Shooting Gallery live room; ticketing address and local authority business match; named geocode distinct from postcode centre. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1945352",
+              "https://www.ticketmaster.co.uk/zerox-tickets-newcastle-upon-tyne/venue/414913"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "scunthorpe-cafe-indiependent",
+            "url": "https://cafeindie.org.uk/getting-here/",
+            "outcome": "Operator and official tourism match active arts/community cafe; exact venue point unavailable, approximate only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/DN156EH",
+              "https://visitnorthlincolnshire.com/attractions/cafe-indie",
+              "https://find-and-update.company-information.service.gov.uk/company/08593643"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "york-fulfordgate-club-and-institute",
+            "url": "https://www.skiddle.com/whats-on/York/Fulfordgate-Club-And-Institute/",
+            "outcome": "Named club node matches promoter street number and postcode; original punk event evidence from November, not DJ Christmas event. FSA common centre shared with nursing home; OSM chosen. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/4473638086",
+              "https://gigwhere.com/en/gigs/clitspit-and-more-york-c4c0f31a",
+              "https://ratings.food.gov.uk/business/245464"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "aviemore-the-old-bridge-inn",
+            "url": "https://www.oldbridgeinn.co.uk/contact",
+            "outcome": "Operator confirms address and live programme; postcode shared with guest houses and no named map point returned, approximate only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/PH221PU",
+              "https://www.oldbridgeinn.co.uk/events",
+              "https://camra.org.uk/pubs/old-bridge-inn-aviemore-176785"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "barnard-castle-the-witham",
+            "url": "https://thewitham.org.uk/visit-us/",
+            "outcome": "Named OSM arts centre matches operator exact address. No standing capacity inference. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/4127826412",
+              "https://thewitham.org.uk/about-/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "beccles-henham-park",
+            "url": "https://henhampark.com/about/contact-us/",
+            "outcome": "Seasonal festival site only; estate postal address is not a festival gate. Latitude separately gives NR34 8AW and ticket-type-specific travel routes; check event directions. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NR348AQ",
+              "https://henhampark.com/events/",
+              "https://www.latitudefestival.com/oldoak/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "bedford-bedford-park",
+            "url": "https://www.livenation.co.uk/bedford-park-tickets-vdp4391",
+            "outcome": "Promoter venue address used for approximate event site, not gate. Ticketmaster gives MK40 2PF; promoter FAQ gives MK41 7SS. Seasonal outdoor site; follow event-specific access and travel information. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/MK417TD",
+              "https://www.liveatbedfordpark.com/",
+              "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/16005367556125-Frequently-Asked-Questions-Live-at-Bedford-Park",
+              "https://www.ticketmaster.co.uk/bedford-park-tickets-bedford/venue/452281"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "birmingham-chas-mann-s",
+            "url": "https://chasmannmotorcycles.co.uk/upstairs-at/",
+            "outcome": "Operator address and named OSM building match Chas Mann premises; downstairs named in recent promoter listing and FSA upstairs record 71 The Green. Map building, not specific room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/162723635",
+              "https://www.eventbrite.co.uk/e/the-big-wolf-band-tickets-2003049893151",
+              "https://ratings.food.gov.uk/business/1180256"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "birmingham-the-billesley-rock-club",
+            "url": "https://moseleyrugby.co.uk/rock-club-date-for-your-diary/",
+            "outcome": "Old Billesley Pub closed. Existing project relocation evidence confirmed by host and 8 January 2027 advertised Live from the Clubhouse event. New site approximate, specific room/entrance and capacity not verified; do not map old pub. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/B130HN",
+              "https://moseleyrugby.co.uk/contact/",
+              "https://www.billesleyrockclub.com/",
+              "https://happeningnext.com/event/live-from-the-clubhouse-formerly-the-billesley-rock-club-eid3a0eecp7q9"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "boston-blackfriars-theatre-and-arts-centre",
+            "url": "https://www.blackfriarstheatre.co.uk/general-8",
+            "outcome": "Operator confirms current address and theatre programming; FSA exact business coordinates only a few metres from postcode centroid, use approximate. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/PE216HP",
+              "https://ratings.food.gov.uk/business/231512"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "boston-sam-newsom-centre",
+            "url": "https://www.boston.ac.uk/visit-us/our-campus-facilities/sam-newsom-centre",
+            "outcome": "College confirms named auditorium building and hire; OSM building matches postcode. College 100 figure seated only, not standing. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/403889551",
+              "https://www.boston.ac.uk/about-us/contact-us"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newport-the-cab",
+            "url": "https://newport.al/events/bad-beat-cosmic-joke/",
+            "outcome": "Local arts listing and named OSM node match 22 Cambrian Road; distinct from adjacent Efes Grill. Recent promoter original hardcore bill corroborates active venue. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9876800675",
+              "https://scopeshows.com/events/tempers-fray-and-nwp-burning-cupid-slighted-hand-the-cab-newport"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "eastbourne-pur-pulse",
+            "url": "https://wegottickets.com/f/29699",
+            "outcome": "Promoter links PurPulse to Belgian Café; festival organiser and OSM building confirm same Grand Parade premises. Map building, no proof separate entrance or room. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/576900003",
+              "https://www.hiddenbea.ch/events/pur-pulse-gig-the-belgian-cafe-2026-10",
+              "https://ratings.food.gov.uk/business/1951451"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-pink-moon",
+            "url": "https://eventotron.com/brighton-fringe-2027/venues/pink-moon",
+            "outcome": "Festival venue directory and named OSM point match 52 Ship Street. FSA coordinates shared with multiple neighbours, use OSM. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2571173026",
+              "https://www.brightonfringe.org/venues/pink-moon/",
+              "https://ratings.food.gov.uk/business/1800200"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
