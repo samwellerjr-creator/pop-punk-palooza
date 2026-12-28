@@ -53790,6 +53790,310 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-250",
+        "date": "2026-12-28",
+        "area": "General research leads: Wales, Scotland, Northern Ireland, Berkshire, Kent, London and South Coast",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 97
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1270,
+          "newPremisesLocations": 18,
+          "newApproximatePostcodeLocations": 1,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1266,
+          "remainingOriginalMusicEvidenceUnmapped": 8,
+          "unreviewedOriginalMusicEvidenceLocations": 0
+        },
+        "promotersAdded": 0,
+        "notes": "25 new address and status checks, 18 named premises, 1 labelled postcode estimates; Six holds: London Charter Hall identity ambiguous, Eden Project and King’s Hall geographic misattributions, Nightrain duplicate Bradford identity, Preston Park and TGE Beach Deep End temporary festival sites. No original-band evidence-category upgrades or capacity changes. No outreach.",
+        "reviews": [
+          {
+            "venueId": "brecon-the-muse",
+            "url": "https://www.themusebrecon.com/contact",
+            "outcome": "Named Muse venue point agrees operator and local cultural listing; distinct from the nearby Y Gaer museum. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/13787806374",
+              "https://breconjazz.org/muse-arts-centre/",
+              "https://www.themusebrecon.com/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "neath-the-gwyn-hall",
+            "url": "https://gwynhall.com/contact-us/",
+            "outcome": "Operator and council agree current address. Named arts building not found in map source; FSA coordinates shared with unrelated businesses so do not use as exact point. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/SA111DU",
+              "https://www.npt.gov.uk/culture-and-tourism/theatres/gwyn-hall/",
+              "https://ratings.food.gov.uk/business/778134/gwyn-hall-the-place-neath"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "pontypridd-clwb-y-bont",
+            "url": "https://www.clwbybont.cymru/en/",
+            "outcome": "Named club building matches operator and CAMRA; current programme includes community, live music and folk. No pop-punk policy inferred. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/109137964",
+              "https://camra.org.uk/pubs/clwb-y-bont-pontypridd-170435",
+              "https://www.clwbybont.cymru/en/events/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "abergavenny-the-melville-centre",
+            "url": "https://melvillecentre.org.uk/contact-us/",
+            "outcome": "Named arts centre building matches current operator and tourism. Old WordPress page uses another postcode; current operator preferred. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1230214677",
+              "https://www.visitmonmouthshire.com/things-to-do/the-melville-centre-p1793161",
+              "https://melvillecentre.org.uk/about/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "chepstow-the-drill-hall",
+            "url": "https://drillhallchepstow.co.uk/how-to-find-us/",
+            "outcome": "Named Drill Hall arts centre point matches town council; car park separately mapped, not used. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11148818672",
+              "https://chepstowtc.gov.uk/mc-locations/the-drill-hall/",
+              "https://www.derricksmusic.co.uk/venues/60-chepstow-drill-hall"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "kirkcaldy-the-windsor-hotel",
+            "url": "https://thewindsorhotel.co.uk/",
+            "outcome": "Named Windsor Hotel agrees FSA and Fife council polling scheme. Function suite and bar; original-band bookings remain unverified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/775881223",
+              "https://ratings.food.gov.uk/business/46753/the-windsor-hotel",
+              "https://whatsonfife.co.uk/listings/the-windsor-hotel/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dumfries-the-stove",
+            "url": "https://thestove.org/contact/",
+            "outcome": "Named cafe/community arts space matches operator and local tourism. Music events are part of broader arts programming. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12559159035",
+              "https://lovedumfries.co.uk/org/the-stove-network-trading-limited",
+              "https://thestove.org/the-stove-cafe/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "coleraine-the-diamond",
+            "url": "https://www.ulster.ac.uk/virtualcampus/coleraine/key-areas/the-diamond-hall",
+            "outcome": "Named Diamond Hall university building matches official campus description and ticket agent. Not the former Riverside Theatre or town square. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1487247078",
+              "https://www.ticketmaster.co.uk/diamond-hall-tickets-coleraine/venue/461768",
+              "https://crescat.io/venues/diamond-hall"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "enniskillen-the-ardhowen",
+            "url": "https://ardhowen.com/your-visit/getting-here/",
+            "outcome": "Named theatre building matches council and operator; separate nearby marina not used. Theatre layouts not assumed standing. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/179213127",
+              "https://www.fermanaghomagh.com/location/ardowen-theatre/",
+              "https://www.fermanaghlakelands.com/things-to-see-and-do/ardhowen-theatre-p672761"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "windsor-old-ticket-hall",
+            "url": "https://oldtickethall.co.uk/contact",
+            "outcome": "Named Old Ticket Hall point within station matches operator and tourist directory venue postcode; station itself uses SL4 1QG. Distinguish venue from station bus stops. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/4341725243",
+              "https://www.windsor.gov.uk/food-and-drink/old-ticket-hall-cafe-p257061",
+              "https://oldtickethall.co.uk/about-us"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "ashford-stour-centre",
+            "url": "https://www.freedom-leisure.co.uk/centres/the-stour-centre/contact-us/",
+            "outcome": "Named Stour Centre sports-centre building agrees operator location. Pin is leisure centre premises, exact event room entrance unverified. Sports hall hire is not regular original-band proof. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/771713159",
+              "https://www.visitkent.co.uk/businesses/the-stour-centre",
+              "https://www.freedom-leisure.co.uk/centres/the-stour-centre/indoor-sports/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-charter-hall",
+            "url": "https://thecharterhouse.org/venue-hire/",
+            "outcome": "London importer describes Great Hall at Charterhouse (museum and private hire) but another named Charter Hall is in Colchester. No authoritative exact Charter Hall live venue in London confirmed. Keep unresolved identity rather than selecting unrelated room.",
+            "additionalSources": [
+              "https://gigxchange.app/gigs/venues/london/charter-hall",
+              "https://colchester-venues.co.uk/venues/charter-hall/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "london-eden-project",
+            "url": "https://www.edenproject.com/visit/directions-to-the-eden-project",
+            "outcome": "Official Eden Project and Eden Sessions identify Cornwall, not London. No independent London venue under this name corroborated; retain misattribution hold.",
+            "additionalSources": [
+              "https://www.edensessions.com/eden-project",
+              "https://www.edenproject.com/visit"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "london-king-s-hall",
+            "url": "https://www.bradford-theatres.co.uk/kings-hall-winter-garden",
+            "outcome": "Imported London page explicitly describes Ilkley, West Yorkshire and operator confirms. No separate London room established. Do not assign Ilkley postcode to London.",
+            "additionalSources": [
+              "https://gigxchange.app/gigs/venues/london/king-s-hall",
+              "https://www.bradford.gov.uk/your-community/venues/kings-hall-ilkley/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "london-nightrain",
+            "url": "https://nightrain.co.uk/contact/",
+            "outcome": "Official Nightrain is Bradford. London source The London Reign is a different venue, and existing bradford-nightrain profile already mapped. No duplicate London pin.",
+            "additionalSources": [
+              "https://www.visitbradford.com/things-to-do/nightrain-p2309971",
+              "https://nightrain.co.uk/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "bournemouth-and-poole-buffalo",
+            "url": "https://www.barbuffalo.co.uk/contact/",
+            "outcome": "Current Buffalo bar and October 2026 event match named building, not demolished Buffalo Bar at 23 Woodend Road or other namesakes. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/931373251",
+              "https://www.screamsbythesea.com/event-details-registration/halloween-costume-competition-free-entry",
+              "https://camra.org.uk/pubs/buffalo-bar-winton-194262"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bournemouth-and-poole-zephyr",
+            "url": "https://www.windowshoppers.uk/bournemouth/lansdowne/zephyr-bar-in-lansdowne",
+            "outcome": "Named Zephyr Bar point matches recent address listing and past gig archive. Current full-band programme unverified; late-night rock bar alone does not establish artist policy. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/7263112583",
+              "https://www.setlist.fm/venue/zephyr-bournemouth-england-13d20115.html",
+              "https://bournemouth.cylex-uk.co.uk/company/zephyr-26906513.html"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-corn-exchange-brighton",
+            "url": "https://brightondome.org/corn-exchange/",
+            "outcome": "Named Corn Exchange building distinct from Dome Concert Hall. Operator specifies New Road BN1 1UG visitor entrance; mapping data records older Church Street entrance postcode. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/104520965",
+              "https://brightondome.org/plan-your-visit/getting-to-brighton-dome/",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1380398"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-dead-wax-social",
+            "url": "https://www.deadwaxsocial.pub/contact",
+            "outcome": "Named current bar matches FSA, local BID and operator’s 31 December 2026 event using BN1 1RD; homepage BN1 1FQ not recognised by postcode lookup. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1134860830",
+              "https://ratings.food.gov.uk/business/1959593",
+              "https://www.deadwaxsocial.pub/whats-on/2026/12/31/planet-wax-nye-party",
+              "https://brilliantbrighton.com/brands/dead-wax-social-2/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-preston-park",
+            "url": "https://nickcavebrighton.com/event-info.html",
+            "outcome": "Event organiser verifies public park for outdoor concert, not a permanent bookable room or fixed stage. Avoid generic park pin as exact venue; use event-specific site plans for actual gigs.",
+            "additionalSources": [
+              "https://www.axs.com/uk/venues/128443/preston-park-brighton-brighton-tickets",
+              "https://democracy.brighton-hove.gov.uk/ieDecisionDetails.aspx?AIId=98415"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "brighton-and-hove-quarters",
+            "url": "https://quartersbrighton.co.uk/contact",
+            "outcome": "Named Quarters point matches operator and ticket site; formerly The Arch/Zap, distinct from WaterBear at 169–170. Club-focused programme with some live music, no capacity upgrade. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/7933849293",
+              "https://purchase.seetickets.com/venue/quarters/10785",
+              "https://www.ticketmaster.co.uk/venue/255612",
+              "https://whatsonsea.com/venue/quarters-brighton/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-tge-beach-the-deep-end",
+            "url": "https://d32yfsbcvr2c70.cloudfront.net/content/uploads/2025/05/TGE25-Venue-Access-Guide-v3.pdf",
+            "outcome": "Official 2025 access guide confirms temporary infrastructure at Brighton Beach BN2 1EN; imported BN2 1TW differs and exact future Deep End stage placement is not established. Do not add a permanent room pin.",
+            "additionalSources": [
+              "https://greatescapefestival.com/apply-to-play/",
+              "https://gigxchange.app/gigs/venues/brighton/tge-beach-the-deep-end"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "brighton-and-hove-the-bootlegger",
+            "url": "https://bootleggerbars.com/venues/brighton/",
+            "outcome": "Named bar point at 78 Middle Street matches FSA and CAMRA BN1 1AL. Tourism lists BN1 1AN for same address; exact premises resolves conflict. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/967063280",
+              "https://camra.org.uk/pubs/bootlegger-brighton-127315",
+              "https://ratings.food.gov.uk/business/1406815",
+              "https://www.visitbrighton.com/things-to-do/the-bootlegger-brighton-p2288281"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-the-brighton-centre",
+            "url": "https://brightoncentre.co.uk/visiting-us/",
+            "outcome": "Named Brighton Centre building matches official access statement; bus stop not used. Separate major event auditorium configurations; no standing assumption. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/397430776",
+              "https://www.visitbrighton.com/things-to-do/brighton-centre-p1015231",
+              "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "brighton-and-hove-the-lewes-road-inn",
+            "url": "https://www.thelewesroadinn.co.uk/contact",
+            "outcome": "Named pub point matches operator, tourism and FSA. Live event mix not current original-band booking policy. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/472377057",
+              "https://ratings.food.gov.uk/business/1276579",
+              "https://www.visitbrighton.com/food-and-drink/the-lewes-road-inn-p1846851"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
@@ -58046,7 +58350,7 @@
         "newport-queen-s-academy"
       ],
       "remainingUnmappedByStatus": {
-        "research-lead": 78,
+        "research-lead": 59,
         "original-band-event-evidence": 8,
         "original-band-research-lead": 2,
         "historical-original-music-evidence": 4
@@ -58068,7 +58372,7 @@
     "generalResearchLeadLocationSweep": {
       "checkedOn": "2026-12-28",
       "status": "in progress",
-      "unreviewedGeneralLeads": 64,
+      "unreviewedGeneralLeads": 39,
       "holdIds": [
         "reigate-the-cage-wine-bar",
         "staines-the-hobgoblin",
@@ -58083,7 +58387,13 @@
         "liverpool-quarry",
         "liverpool-ebgbs",
         "warrington-the-auction-rooms",
-        "lancaster-the-gregson-centre"
+        "lancaster-the-gregson-centre",
+        "london-charter-hall",
+        "london-eden-project",
+        "london-king-s-hall",
+        "london-nightrain",
+        "brighton-and-hove-preston-park",
+        "brighton-and-hove-tge-beach-the-deep-end"
       ]
     }
   }
