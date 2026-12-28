@@ -52012,6 +52012,307 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-244",
+        "date": "2026-12-28",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 93
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1149,
+          "newPremisesLocations": 17,
+          "newApproximatePostcodeLocations": 6,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1145,
+          "remainingOriginalMusicEvidenceUnmapped": 8,
+          "unreviewedOriginalMusicEvidenceLocations": 0
+        },
+        "promotersAdded": 0,
+        "notes": "25 address and status checks; 17 named premises, 6 labelled postcode estimates, two status holds (Jac’s announced closure on 1 January, Castlegate long-term closure). First 25 original-band/historical lead records reviewed; no evidence-category upgrades. No outreach or capacity changes.",
+        "reviews": [
+          {
+            "venueId": "st-helens-the-citadel",
+            "url": "https://liveatcitadel.co.uk/visit-us",
+            "outcome": "Operator visitor information and council confirm theatre; keep provisional standing capacity separate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/14088025401",
+              "https://sthelens.gov.uk/article/13520/The-Citadel"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "aberdare-jac-s-music-venue",
+            "url": "https://nation.cymru/culture/much-loved-welsh-music-venue-announces-it-is-to-close-2/",
+            "outcome": "Operator announced final opening 1 January 2027. Venue still scheduled to trade until that date; withhold ongoing booking pin and retain historical address; recheck final closure after 1 January.",
+            "additionalSources": [
+              "https://www.tickettailor.com/events/jacsaberdare/",
+              "https://echorebel.co.uk/breaking-award-winning-welsh-music-venue-jacs-aberdare-announces-closure/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "banchory-the-barn",
+            "url": "https://www.nationaltheatrescotland.com/venues/barn-banchory",
+            "outcome": "Theatre partner and visitor information identify arts venue; named Woodend Barn Arts Centre building matches adjacent Buchanan’s Bistro; postcode centroid is not the building. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/92341879",
+              "https://www.thebarnarts.co.uk/plan-your-visit",
+              "https://visitabdn.com/businesses/the-barn"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "worksop-dukeries-brewery-tap",
+            "url": "https://ratings.food.gov.uk/business/1397617",
+            "outcome": "Local authority identifies named premises distinct from Dukeries Cafe and other postcode points. Ongoing stage fundraising and recent December event listings indicate operation; check before booking. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1397617",
+              "https://www.dukerieslive.co.uk/",
+              "https://camra.org.uk/pubs/dukeries-brewery-tap-worksop-167066",
+              "https://www.worksopguardian.co.uk/news/people/help-live-music-to-survive-in-worksop-as-10-band-fundraiser-planned-9067783"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "godalming-the-three-lions",
+            "url": "https://www.threelionsfarncombe.co.uk/",
+            "outcome": "Named pub also known as Scratchers, Historic England and operator agree location; no inferred original band policy. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/259500785",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1352728",
+              "https://ratings.food.gov.uk/business/1975609"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "ringwood-the-barn",
+            "url": "https://www.thebarnringwood.co.uk/contact/",
+            "outcome": "Specific event venue at school site, rather than school centroid, car park or bus stop. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1350941364",
+              "https://www.thebarnringwood.co.uk/plan-your-visit/how-to-find-us/",
+              "https://www.fane.co.uk/venue/ringwood/the-barn"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "seaford-seaford-little-theatre",
+            "url": "https://seafordlittletheatre.co.uk/findingus.html",
+            "outcome": "Theatre site confirmed by local directory; primarily community theatre rather than verified original-band bookings. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1506688952",
+              "https://www.escis.org.uk/community-and-social-activities/seaford-little-theatre/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "ryde-coburgs",
+            "url": "https://camra.org.uk/pubs/coburgs-ryde-176588",
+            "outcome": "Named venue address corroborated by local event guide and local authority. DJ and tribute nights are not proof of originals; preserve lead status. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5112771619",
+              "https://ratings.food.gov.uk/business/540987",
+              "https://www.iow.guide/events/layla-juliet-live-at-coburgs-ryde-2026-12-28"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "caernarfon-y-segontiwm",
+            "url": "https://creativecaernarfon.co.uk/contact-us/",
+            "outcome": "Operator and FSA confirm precise named cafe/arts venue; recent open mic not proof of full original-band bookings. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/262348320",
+              "https://www.gonorthwales.co.uk/things-to-do/y-segontiwm-music-venue-and-art-gallery-p461111",
+              "https://www.northwalesevents.com/venue/y-segontiwm/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "inverurie-the-drouthy-laird",
+            "url": "https://spaces.weareinverurie.co.uk/all-venues/the-drouthy-laird",
+            "outcome": "Named building matches local business organisation and council historic environment record; current programme separate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/105488599",
+              "https://her.aberdeenshire.gov.uk/Monument/MAB19059",
+              "https://www.events.weareinverurie.co.uk/community-business/the-drouthy-laird-hogmanay"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "grantham-the-castlegate",
+            "url": "https://camra.org.uk/pubs/castlegate-grantham-176470",
+            "outcome": "CAMRA explicitly records long-term closure from April 2020; 2020 local property report corroborates listing for sale. No evidence of reopening as this venue. Avoid mapping historic pub as currently bookable.",
+            "additionalSources": [
+              "https://grantham.nub.news/news/local-news/grantham-pubs-on-the-market"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "bodmin-the-beat",
+            "url": "https://www.thebeatbodmin.co.uk/contact",
+            "outcome": "Venue operator and recent event listing agree address; approximate postcode only; no exact entrance established. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/PL312JU",
+              "https://www.ticketsource.com/intobodmin/t-kdyvvmz",
+              "https://www.thebeatbodmin.co.uk/what-s-on"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "runcorn-alchemy",
+            "url": "https://camra.org.uk/pubs/alchemy-runcorn-179459",
+            "outcome": "Current pub listing, ticket platform and FSA agree street, but FSA point shared with nearby businesses; use approximate postcode, not exact premises. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/WA71AU",
+              "https://ratings.food.gov.uk/business/1000650",
+              "https://www.skiddle.com/whats-on/Warrington/Alchemy-Live-Music-Bar/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "coatbridge-the-listening-room-at-the-georgian-hotel",
+            "url": "https://www.georgianhotel.co.uk/contact/",
+            "outcome": "Named hotel premises confirmed with room-specific ticket evidence; not a separate exact entrance or confirmed current room capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/614181",
+              "https://wegottickets.com/f/27971",
+              "https://camra.org.uk/index.php/pubs/georgian-hotel-coatbridge-194460"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "east-kilbride-upstairs-at-the-village-inn",
+            "url": "https://www.ekrr.co.uk/current-sponsors/villagio",
+            "outcome": "Upstairs venue is within the Village Inn, named building rather than shared postcode point. Sponsor profile distinguishes upstairs music/function room from downstairs sports bar. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/946138479",
+              "https://camra.org.uk/pubs/village-inn-east-kilbride-194759",
+              "https://www.whatsonlanarkshire.co.uk/listings/the-village-inn/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cookstown-time-cookstown",
+            "url": "https://timebarandvenue.com/contact",
+            "outcome": "Operator and council identify venue; named nightclub building, not adjacent hospitality premises; original-band suitability remains unverified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/543725765",
+              "https://www.midulstercouncil.org/business/business-directory/business-directory-listings/food%2C-drink-associated-services/time",
+              "https://www.skiddle.com/whats-on/Belfast/Time-Bar-And-Venue/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "wells-studio-24",
+            "url": "https://studio24wells.com/contact/",
+            "outcome": "Operator, ticket platform and mapped music venue match premises. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/527939397",
+              "https://wegottickets.com/location/27102",
+              "https://ratings.food.gov.uk/business/1758045"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "fishguard-theatr-gwaun",
+            "url": "https://theatrgwaun.com/our-story/contact/",
+            "outcome": "Theatre operator and Visit Wales agree address; named theatre building, not shared postcode centre. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/854358250",
+              "https://www.visitwales.com/attraction/theatre-or-performing-arts-venue/theatr-gwaun-567281"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lurgan-the-cellar-bar",
+            "url": "https://cellarbar.net/contact/",
+            "outcome": "Named pub point and October 2026 entertainment licence renewal notice confirm number 50. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9418175281",
+              "https://publicnoticeportal.uk/notice/alcohol-and-licensing/6abda39962bd25bc90336b3d",
+              "https://ratings.food.gov.uk/business/703145/the-cellar-bar-lurgan"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "oswestry-hermon-arts",
+            "url": "https://hermonarts.co.uk/",
+            "outcome": "Operator identifies Chapel Street and film society confirms postcode; tourism uses Castle Street label. Exact entrance unconfirmed. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/SY111LF",
+              "https://www.oswestryfilmsociety.com/the-cinema",
+              "https://www.visitoswestry.co.uk/venue/hermon-arts-castle-street-oswestry/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "prestatyn-the-raven-bar",
+            "url": "https://ravenbar.co.uk/contact/",
+            "outcome": "Operator and CAMRA confirm number 236; OSM building retains previous Bar 236 name at identical address, not the shared FSA centroid. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/275382945",
+              "https://camra.org.uk/pubs/raven-prestatyn-136444",
+              "https://ratings.food.gov.uk/business/1866329/the-raven-cafe-bar-prestatyn"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "lampeter-victoria-hall",
+            "url": "https://goatsyouthhub.com/pages/victoria-hall",
+            "outcome": "Community hall current use and council record verify mailing address; FSA coordinate shared for site. Regular full-band booking not established. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/SA487EE",
+              "https://lampeter21.co.uk/organisations/venue-llambed-victoria-hall-lampeter/",
+              "https://ratings.food.gov.uk/business/432774/venue-llambed-development-trust-lampeter"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "lampeter-minds-eye-venue",
+            "url": "https://www.ceredigion.gov.uk/media/petaydv1/minds-eye-the-old-quarry-lampeter-bilingual.pdf#page=1",
+            "outcome": "Council premises licence and local directory confirm location; approximate shared postcode only, does not confirm current trading/programme. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/SA487JA",
+              "https://lampeter21.co.uk/organisations/minds-eye-venue-lampeter/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "magherafelt-the-blind-piglet",
+            "url": "https://dormansbar.com/theblindpiglet/",
+            "outcome": "Operator and event ticket page agree complex address; exact dedicated room point not established. Eventbrite placeholder date excluded as evidence of dated musical bill. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/BT456AA",
+              "https://dormansbar.com/contact/",
+              "https://www.eventbrite.co.uk/e/smokey-bacon-comedy-club-priority-waitlist-tickets-1993192140347"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "exmouth-the-grapevine",
+            "url": "https://www.crossedanchors.co.uk/grapevine/",
+            "outcome": "Operator, tourism and CAMRA identify same named pub; brewery moved to Exeter but pub remains active. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1844222622",
+              "https://www.visitexmouth.co.uk/food-and-drink/the-grapevine-brewhouse",
+              "https://camra.org.uk/pubs/grapevine-exmouth-166450"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
@@ -56270,8 +56571,8 @@
       "remainingUnmappedByStatus": {
         "research-lead": 164,
         "original-band-event-evidence": 8,
-        "original-band-research-lead": 39,
-        "historical-original-music-evidence": 6
+        "original-band-research-lead": 17,
+        "historical-original-music-evidence": 5
       }
     }
   }
