@@ -52313,6 +52313,256 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-245",
+        "date": "2026-12-28",
+        "area": "Verified addresses and missing venue pins across UK",
+        "venuesReviewed": 20,
+        "recordChecks": 20,
+        "sourceCounts": {
+          "distinctUrls": 77
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1165,
+          "newPremisesLocations": 12,
+          "newApproximatePostcodeLocations": 4,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1161,
+          "remainingOriginalMusicEvidenceUnmapped": 8,
+          "unreviewedOriginalMusicEvidenceLocations": 0
+        },
+        "promotersAdded": 0,
+        "notes": "20 address and status checks; 12 named premises, 4 labelled postcode estimates, four status holds (Pealie’s Barn, Twisted Tongue, Inn Defence, Retro Bar). All original-band/historical leads now address-reviewed; retain explicit closure/operator holds. No evidence-category upgrades. No outreach or capacity changes.",
+        "reviews": [
+          {
+            "venueId": "mold-theatr-clwyd",
+            "url": "https://www.theatrclwyd.com/visit/getting-here",
+            "outcome": "Named theatre building and current official visitor pages confirm campus; standing figure relates to Foyle Room, not whole building. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/90220545",
+              "https://www.theatrclwyd.com/contact-us",
+              "https://www.visitwales.com/attraction/theatre-or-performing-arts-venue/theatr-clwyd-567251"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "kirkwall-rapture",
+            "url": "https://www.gardensquareorkney.com/rapture/",
+            "outcome": "Current operator and tourism pages agree complex address, separate 11 Bridge Street historical listing; exact club entrance unverified. FSA point shared across garden complex. December live acts include covers; do not infer originals or 800 standing. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/KW151HR",
+              "https://www.orkney.com/listings/rapture",
+              "https://ratings.food.gov.uk/business/1863379"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "tobermory-macgochans",
+            "url": "https://www.macgochans-tobermory.co.uk/",
+            "outcome": "Named pub point within Macgochans premises; adjacent restaurant has separate point, no assumption of exact performance location. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/1580914931",
+              "https://camra.org.uk/pubs/macgochans-tobermory-168811",
+              "https://ratings.food.gov.uk/business/4623"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "campbeltown-the-fiddlers-inn",
+            "url": "https://www.thefiddlersinn.co.uk/",
+            "outcome": "Mapped venue building matches old operator home/map, exact recent local recurring event listings agree number 4. Old website may be discontinued; current original programming still unverified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/784956583",
+              "https://thruddle.com/whats-on/campbeltown",
+              "https://www.inapub.co.uk/pubs/in/Argyll/~/venues/fiddlers-inn/campbeltown/pa286dl/57492"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "cumbernauld-lanternhouse",
+            "url": "https://cumbernauldtheatre.co.uk/your-visit/",
+            "outcome": "Current operator identifies campus and sat-nav postcode, distinct theatre entrance but exact map point unverified. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/G672UF",
+              "https://lanternhousearts.org/your-visit/how-to-get-here/",
+              "https://www.nationaltheatrescotland.com/venues/lanternhouse-cumbernauld"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "welshpool-welshpool-town-hall",
+            "url": "https://en.powys.gov.uk/article/19281/The-Corn-Exchange-Welshpool-Town-Hall?ccp=true",
+            "outcome": "Council names Corn Exchange within town hall; map same building, not a separate performance room location. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/339971597",
+              "https://artsalive.co.uk/venues/welshpool-assembly-room/",
+              "https://en.powys.gov.uk/powyswarmspaces?ccp=true&id=0835-6438-5718-1898&view=detail"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "didcot-cornerstone-arts-centre",
+            "url": "https://cornerstone-arts.org/your-visit/directions/",
+            "outcome": "Named arts centre building, council confirms new chapter and official address, car park postcode is separate. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/973081276",
+              "https://www.southoxon.gov.uk/cornerstone-arts-centre/cornerstone-opens-a-new-chapter-for-local-creativity/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "ashington-bubbles-wine-bar",
+            "url": "https://cameronsbrewery.com/property/bubbles-wine-bar-ashington/",
+            "outcome": "Brewery lease advert, hygiene and ticket sources confirm premises; current operator unverified. Shared postcode geocode not exact, do not pitch landlord as booker. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NE639UJ",
+              "https://ratings.food.gov.uk/business/288603/bubbles-wine-bar-ltd-northumberland",
+              "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Bubbles-Wine-Bar/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "northallerton-pealie-s-barn",
+            "url": "https://www.pealiesbarn.co.uk/event-details-registration/origin-festival-year-1",
+            "outcome": "Operator explicitly states the team stepped away after final event 12–13 September 2026; old hire pages remain online but events page empty. New operator/current hire not confirmed, retain historical location without current pin.",
+            "additionalSources": [
+              "https://www.pealiesbarn.co.uk/events-1",
+              "https://www.pealiesbarn.co.uk/contact"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "blyth-the-blind-tiger",
+            "url": "https://ratings.food.gov.uk/business/1782602",
+            "outcome": "Local authority and current ticketed December show corroborate address; shared FSA geocode, exact entrance not established. Tribute event does not upgrade originals evidence. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NE241BU",
+              "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Blind-Tiger/",
+              "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Blind-Tiger/The-Gerry-Cinna-Man-Experience/43049611/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "whitehaven-the-twisted-tongue",
+            "url": "https://cumberland.moderngov.co.uk/mgAi.aspx?ID=10283",
+            "outcome": "Council review, local report of revoked licence and subsequent local report of Oscar’s Rock Bar opening at same premises. December events under Oscar’s name corroborate successor; old-name event mirrors do not establish current operation. Do not map old business as active or merge histories without verified current operator.",
+            "additionalSources": [
+              "https://cumbriacrack.com/2026/06/24/west-cumbrian-pub-has-licence-revoked-due-to-drug-concerns/",
+              "https://whitehaven.twoop.co.uk/post/new-rock-bar-in-cumbrian-town-aims-to-give-site-a-fresh-start-e0a652d3",
+              "https://happeningnext.com/event/boxing-day-entertainment-eid3a0efdutwk"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "ealing-the-grove",
+            "url": "https://www.thegrovew5.co.uk/find-us",
+            "outcome": "Named pub with matching postcode; not the nearby cafe or road of same name. Operator primarily pub/restaurant, historical music evidence not an active original-band policy. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/27475739",
+              "https://www.makeitealing.co.uk/business/the-grove/",
+              "https://ratings.food.gov.uk/business/1051409/grove-ealing"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "kirkintilloch-bar-bliss",
+            "url": "https://bowhospitality.co.uk/venues/bar-bliss/",
+            "outcome": "Operator, BID and distinct named local authority geocode agree address; live music listing is not evidence of current original-band acceptance. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/583685",
+              "https://kirkintilloch.org/listing/bar-bliss/",
+              "https://ratings.food.gov.uk/business/583685"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "romford-romford-united-services-social-club",
+            "url": "https://camra.org.uk/pubs/romford-united-services-social-club-romford-163984",
+            "outcome": "Named club building agrees with council town centre masterplan and ticketing address; membership and full-band opening remain unknown. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1143906242",
+              "https://democracy.havering.gov.uk/documents/s75623/Romford%20Masterplan%20-%20Appendix%202%20-%20Romford%20Masterplan%20Baseline.pdf#page=94",
+              "https://ticket247.co.uk/Venue/47"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "tenby-de-valence-pavilion",
+            "url": "https://www.devalencepavilion.com/contact",
+            "outcome": "Named pavilion building matches operator and Companies House address; keep configuration-specific capacity qualification. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/513859024",
+              "https://find-and-update.company-information.service.gov.uk/company/15384881",
+              "https://www.ticketsource.com/whats-on/tenby/de-valence-pavilion"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "skegness-the-hive",
+            "url": "https://www.thehiveskegness.co.uk/home",
+            "outcome": "Named complex with operator website tag and ticket address; alternate licence postcode identifies same Grand Parade complex. Pin not individual Warehouse or Busters entrances. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/13898365623",
+              "https://www.skiddle.com/whats-on/Skegness/The-Hive-Skegness/",
+              "https://visitlincscoast.co.uk/business-directory/the-hive",
+              "https://onlicence.uk/premises/the-hive-entertainment-complex-pe25-3c96a0ff25"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "wellingborough-the-castle-theatre",
+            "url": "https://www.parkwoodtheatres.co.uk/castle-theatre/contact-us",
+            "outcome": "Operator confirms address and FAQ; named theatre building matches postcode, distinct from museum and car park. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/280858428",
+              "https://www.parkwoodtheatres.co.uk/castle-theatre/faqs",
+              "https://ratings.food.gov.uk/business/166151/castle-theatre-northamptonshire"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "dumbarton-inn-defence",
+            "url": "https://ratings.food.gov.uk/business/142798",
+            "outcome": "FSA named Dandi restaurant inspected at number 141 on 6 July 2026. Directory reports Inn Defence closed June 2025; older partner article still online. Not a confirmed music venue under successor.",
+            "additionalSources": [
+              "https://www.happycow.net/reviews/inn-defence-dumbarton-417132",
+              "https://www.clydesider.org/inn-defence-a-musical-haven-on-the-high-street/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "dumbarton-denny-civic-theatre",
+            "url": "https://www.west-dunbarton.gov.uk/leisure-parks-events/denny-civic/about-the-denny-civic",
+            "outcome": "Named theatre building matches council venue and independent ticket listing; no standing capacity inferred from seats. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/236432927",
+              "https://www.ticketsource.com/venue/EIGMED",
+              "https://ratings.food.gov.uk/business/77768"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "manchester-retro-bar",
+            "url": "https://camra.org.uk/pubs/retro-bar-manchester-137624",
+            "outcome": "CAMRA records July 2025 long-term closure, Oxford Road Corridor BID labels closed, official site has no upcoming events and fundraiser archived. No operating successor verified.",
+            "additionalSources": [
+              "https://oxfordroadcorridor.com/venues/retro-bar-manchester/",
+              "https://www.retromanchester.com/",
+              "https://bandonthewall.org/events/save-the-retro-fundraiser-ft-strawberry-lemonade-sugartung-fork-llama-llama/"
+            ],
+            "precision": "hold"
+          }
+        ]
       }
     ],
     "previousQueue": {
@@ -56571,9 +56821,22 @@
       "remainingUnmappedByStatus": {
         "research-lead": 164,
         "original-band-event-evidence": 8,
-        "original-band-research-lead": 17,
-        "historical-original-music-evidence": 5
+        "original-band-research-lead": 2,
+        "historical-original-music-evidence": 4
       }
+    },
+    "originalHistoricalLeadLocationSweep": {
+      "checkedOn": "2026-12-28",
+      "status": "completed initial address checks; explicit closure/operator holds retained",
+      "unreviewedOriginalHistoricalLeads": 0,
+      "holdIds": [
+        "aberdare-jac-s-music-venue",
+        "grantham-the-castlegate",
+        "northallerton-pealie-s-barn",
+        "whitehaven-the-twisted-tongue",
+        "dumbarton-inn-defence",
+        "manchester-retro-bar"
+      ]
     }
   }
 }
