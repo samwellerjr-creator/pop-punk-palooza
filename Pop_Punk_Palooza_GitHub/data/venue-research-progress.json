@@ -1645,7 +1645,7 @@
       {
         "id": "P11",
         "title": "Addresses and coordinates",
-        "status": "95% public-mapped-share target met; 14 general leads still to review, explicit identity/status holds retained"
+        "status": "Initial address sweep complete; 95% public map target met, explicit identity/status holds retained; future new venues to be mapped as researched"
       },
       {
         "id": "P12",
@@ -54402,6 +54402,252 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "location-sweep-capacity-252",
+        "date": "2026-12-28",
+        "area": "Final 14 general address leads plus six room-capacity checks",
+        "venuesReviewed": 20,
+        "recordChecks": 20,
+        "sourceCounts": {
+          "distinctUrls": 72
+        },
+        "priorities": [
+          "P11",
+          "P12",
+          "P9"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 619,
+          "confirmedStandingExplicit": 201,
+          "confirmedStanding": 226,
+          "provisionalStanding": 204,
+          "activeRecordsWithLocation": 1305,
+          "newPremisesLocations": 12,
+          "newApproximatePostcodeLocations": 1,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1301,
+          "remainingOriginalMusicEvidenceUnmapped": 8,
+          "unreviewedOriginalMusicEvidenceLocations": 0,
+          "mappedShareOfActiveRecordsPublic": 0.968727
+        },
+        "promotersAdded": 0,
+        "notes": "Final 14 initial address checks: 12 named premises, 1 labelled approximate postcode, 1 duplicate hold (Atherton Snug). Six capacity checks: 500 Old Woollen confirmed standing; Red Room Face Bar 300, Holroyd Main Venue 200, Electric Ballroom 1500 maximum hire layout provisional; Piper and Library remain unresolved. No category upgrades or outreach.",
+        "reviews": [
+          {
+            "venueId": "swansea-ty-tawe",
+            "url": "https://www.visitswanseabay.com/listing/t%C5%B7-tawe/48766101/",
+            "outcome": "Named Welsh-language arts and community centre building matches tourism listing; not the shop node. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/713093565",
+              "https://www.ticketsource.com/whats-on/swansea/ty-tawe"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "widnes-the-studio-widnes",
+            "url": "https://www.halton.gov.uk/business-employer-support-funding/social-value-marketplace/browse-community-requests/studio",
+            "outcome": "Council and MU identify The Studio community arts venue on Lacey Street; named building matches. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/507342245",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+              "https://visithalton.co.uk/art-and-culture/the-studio/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-chandos-arms",
+            "url": "https://www.chandosarms.co.uk/info",
+            "outcome": "Operator footer and info, FSA and CAMRA agree Colindale address; ignore stray Whetstone template address on contact page. Pub music programme does not establish original-band preference. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/199925624",
+              "https://ratings.food.gov.uk/business/1846779/chandos-arms/online-ratings",
+              "https://camra.org.uk/pubs/chandos-arms-colindale-158084"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "oakham-platform-one-at-the-railway",
+            "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/platform-one-at-the-railway",
+            "outcome": "MU venue profile identifies Platform One function room within Railway pub; named building corroborated by CAMRA. House amps and drum kit reported by venue. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/891551775",
+              "https://camra.org.uk/pubs/railway-oakham-182887"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-the-pelton-arms",
+            "url": "https://www.peltonarms.com/contact.php",
+            "outcome": "Named Greenwich premises matches operator and CAMRA, which confirm address. Existing band enquiry route retained. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/889916461",
+              "https://camra.org.uk/pubs/pelton-arms-greenwich-158508"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "london-vespers",
+            "url": "https://vespersclub.com/faq",
+            "outcome": "Operator and MU identify Unit 2 basement in Cornerhouse; operator complex lists Vespers, formerly Peckham Audio. Point represents shared building, not exact basement entrance. No separate Peckham Audio record found. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12943500101",
+              "https://www.ryelanecornerhouse.com/home",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/vespers",
+              "https://gotobeat.com/venue/peckham-audio/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "wigan-the-snug-coffee-house",
+            "url": "https://thesnug.live/about/",
+            "outcome": "Music Venue Properties, operator and MU identify same 67a Market Street Atherton venue already mapped as manchester-the-snug-coffee-house. Keep identity hold rather than duplicate map pin; operator/council 80 capacity does not specify standing.",
+            "additionalSources": [
+              "https://www.musicvenueproperties.com/thesnug",
+              "https://businessdirectory.wigan.gov.uk/business/the-snug-coffee-house",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-snug-coffee-house"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "north-tyneside-salt-market-social",
+            "url": "https://saltmarketsocial.co.uk/",
+            "outcome": "Named venue point in Blue Warehouse at number 1 agrees operator address. Tourism directory uses adjacent Prince of Wales number 2; not that disused pub. Separate Loading Bay programme, no combined capacity. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12618839484",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/salt-market-social",
+              "https://newcastlegateshead.com/business-directory/shopping/the-salt-market-social"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "shipley-the-live-room",
+            "url": "https://theliveroom.info/contact/",
+            "outcome": "Named social club FSA point matches host club and current Live Room operator. Programme specifically folk, roots and acoustic; do not assume pop-punk suitability. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/327420",
+              "https://www.carolineclub.co.uk/",
+              "https://www.visitbradford.com/things-to-do/the-live-room-saltaire-p1624781"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bristol-to-the-moon",
+            "url": "https://tothemoon.cc/",
+            "outcome": "Named building matches operator, CAMRA and FSA. Mixed DJ and live music small bar; no standing layout assumed. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/191912829",
+              "https://ratings.food.gov.uk/business/873966",
+              "https://camra.org.uk/pubs/to-the-moon-bristol-113790"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "bristol-wiper-and-true-old-market-taproom",
+            "url": "https://wiperandtrue.com/pages/getting-to-the-taproom",
+            "outcome": "Named FSA taproom matches operator Unit 11; OSM building is shared Units 11–15, so use establishment point. Not St Werburghs taproom; retain mixed-layout capacity note. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1532362",
+              "https://visitbristol.co.uk/listing/wiper-and-true-taproom/311144301/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "torquay-the-attic",
+            "url": "https://www.atticlive.com/contact/",
+            "outcome": "Official venue and tourism identify distinct Attic room within four-space complex including mapped Foundry. Exact room point unavailable; postcode estimate only. Main electronic/DJ programme, no original live-band policy inferred. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/TQ11ED",
+              "https://www.englishriviera.co.uk/things-to-do/the-foundry-p2381083",
+              "https://www.atticlive.com/about/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "torquay-the-apple-parrot",
+            "url": "https://www.englishriviera.co.uk/food-and-drink/the-apple-and-parrot-p1553033",
+            "outcome": "Named pub matches council licence and CAMRA; tourism lists prior original acts, preserve existing research category until dated programme check. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/5004565537",
+              "https://www.torbay.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/964/Detail?APP_ID=45528",
+              "https://camra.org.uk/pubs/apple-parrot-torquay-148608"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newhaven-the-sidings",
+            "url": "https://newhavenenterprisezone.com/the-sidings/",
+            "outcome": "Named community site matches enterprise zone grid reference and tourism description adjacent Marine Workshops. Pin is permanent named site, not temporary stage or car park; retain outdoor programme caveat. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1153842584",
+              "https://www.visitlewes.co.uk/whats-on/every-sort-of-people-party-in-newhaven-p2375731"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-old-woollen",
+            "url": "https://oldwoollen.co.uk/weddings",
+            "outcome": "Operator’s newly reviewed hire details explicitly specify up to 500 standing or 225 seated in the Old Woollen space; official music venue about page independently gives 500. Event-specific sellable numbers can differ.",
+            "additionalSources": [
+              "https://oldwoollen.co.uk/about",
+              "https://www.visitleeds.co.uk/things-to-do/view-all/the-old-woollen/"
+            ],
+            "precision": "capacity-review"
+          },
+          {
+            "venueId": "reading-the-face-bar",
+            "url": "https://www-eur.cvent.com/venues/reading/bar-club/the-face-bar/venue-7a023fed-1960-4f95-a2e4-173d6077fa33",
+            "outcome": "Unconfirmed standing estimate. Cvent lists 300 standing for the venue, matching operator’s 300 Red Room figure; Red Room includes seating, and operator’s separate Blue Room is 120 unspecified. Older secondary listings disagree (250/150). Estimate for Red Room only, confirm show layout.",
+            "additionalSources": [
+              "https://www.hirethefacebar.com/red-room/",
+              "https://www.hirethefacebar.com/blue-room/",
+              "https://www.hallshire.com/halls/view/911/the-face-bar"
+            ],
+            "precision": "capacity-review"
+          },
+          {
+            "venueId": "guildford-the-holroyd-arms",
+            "url": "https://www.tagvenue.com/rooms/guildford/117885/the-holroyd-arms/main-venue",
+            "outcome": "Unconfirmed standing estimate. Venue hire marketplace describes the Main Venue at 200 standing / 60 seated, separate from The Hub 30. Skiddle confirms Suburbs moved to the refurbished main room; confirm live-band stage layout with operator.",
+            "additionalSources": [
+              "https://www.skiddle.com/whats-on/Guildford/Suburbs--Holroyd-Arms/",
+              "https://www.tagvenue.com/rooms/guildford/117889/the-holroyd-arms/the-hub"
+            ],
+            "precision": "capacity-review"
+          },
+          {
+            "venueId": "hastings-the-piper",
+            "url": "https://groundupmusic.substack.com/p/a-cosmic-community-chapel-on-the",
+            "outcome": "2026 interview with lead booker describes expanded 200-capacity upstairs gig space, but does not expressly identify 200 as standing count. Festival gives 70–100 seated and more standing without number. Earlier report 175 before expansion. Keep standing gap.",
+            "additionalSources": [
+              "https://www.hastingscomedyfestival.com/the-piper",
+              "https://www.hastingsindependentpress.co.uk/articles/news/the-piper-calls/"
+            ],
+            "precision": "capacity-review"
+          },
+          {
+            "venueId": "oxford-the-library",
+            "url": "https://oxfordgigguide.com/venue-accessibility-information/the-library/",
+            "outcome": "Local accessibility guide confirms basement gig room has no seating and requires steps; Skiddle gives 50 for the pub, not explicitly the basement room or standing configuration. Keep capacity blank pending room-specific confirmation.",
+            "additionalSources": [
+              "https://www.skiddle.com/whats-on/Oxford/The-Library%20Pub/"
+            ],
+            "precision": "capacity-review"
+          },
+          {
+            "venueId": "london-electric-ballroom",
+            "url": "https://hirespace.com/Spaces/London/303685/Electric-Ballroom/Entire-Venue/Events",
+            "outcome": "Unconfirmed standing estimate. HireSpace lists 1,500 standing for the venue, matching operator 1,500 event guests and council licensing ceiling. Operator FAQ confirms largely non-seated concerts, but Ticketmaster reports approximately 600 standing for a listing. Use 1,500 as maximum hire-layout estimate, not guaranteed sellable concert capacity.",
+            "additionalSources": [
+              "https://electricballroom.co.uk/faq/",
+              "https://electricballroom.co.uk/contact/",
+              "https://camden.moderngov.co.uk/mgAi.aspx?ID=61285",
+              "https://www.ticketmaster.co.uk/electric-ballroom-tickets-london/venue/254126?tt_scene=anchor_view"
+            ],
+            "precision": "capacity-review"
+          }
+        ]
       }
     ],
     "previousQueue": {
@@ -58679,8 +58925,8 @@
     },
     "generalResearchLeadLocationSweep": {
       "checkedOn": "2026-12-28",
-      "status": "in progress",
-      "unreviewedGeneralLeads": 14,
+      "status": "Completed initial address review; explicit identity/status holds retained",
+      "unreviewedGeneralLeads": 0,
       "holdIds": [
         "reigate-the-cage-wine-bar",
         "staines-the-hobgoblin",
@@ -58704,7 +58950,8 @@
         "brighton-and-hove-tge-beach-the-deep-end",
         "nottingham-fisher-gate-point",
         "nantwich-granary-arts-cafe",
-        "north-shields-alfie-and-fin-s"
+        "north-shields-alfie-and-fin-s",
+        "wigan-the-snug-coffee-house"
       ]
     }
   }
