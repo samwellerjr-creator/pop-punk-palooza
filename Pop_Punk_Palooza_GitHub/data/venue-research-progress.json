@@ -1645,7 +1645,7 @@
       {
         "id": "P11",
         "title": "Addresses and coordinates",
-        "status": "in-progress; original-music evidence address queue checked, eight identity/status holds retained; remaining research leads and historical records next"
+        "status": "95% public-mapped-share target met; 14 general leads still to review, explicit identity/status holds retained"
       },
       {
         "id": "P12",
@@ -54094,6 +54094,314 @@
             "precision": "named-premises"
           }
         ]
+      },
+      {
+        "id": "missing-map-pins-251",
+        "date": "2026-12-28",
+        "area": "General research leads: Hampshire, Midlands, North East, Northern Ireland, North West, South West, Kent and Yorkshire",
+        "venuesReviewed": 25,
+        "recordChecks": 25,
+        "sourceCounts": {
+          "distinctUrls": 99
+        },
+        "priorities": [
+          "P11",
+          "P12"
+        ],
+        "coverage": {
+          "venueRecords": 1343,
+          "numericCapacity": 616,
+          "confirmedStandingExplicit": 200,
+          "confirmedStanding": 225,
+          "provisionalStanding": 201,
+          "activeRecordsWithLocation": 1292,
+          "newPremisesLocations": 20,
+          "newApproximatePostcodeLocations": 2,
+          "searchablePublicProfiles": 1337,
+          "mappedPublicProfiles": 1288,
+          "remainingOriginalMusicEvidenceUnmapped": 8,
+          "unreviewedOriginalMusicEvidenceLocations": 0,
+          "mappedShareOfActiveRecordsPublic": 0.959047
+        },
+        "promotersAdded": 0,
+        "notes": "25 new address and status checks, 20 named premises, 2 labelled postcode estimates; Three holds: Fisher Gate Point same premises as mapped Old Bus Depot, Granary Arts Cafe lease non-renewal and Alfie and Fin’s current room/operator unresolved. No original-band evidence-category upgrades or capacity changes. No outreach. P11 95% mapped-share target reached conservatively using 1,288 public pins / 1,343 active records (95.9%); 14 unreviewed general leads remain before initial mapping sweep closure. Explicit identity/closure holds retained.",
+        "reviews": [
+          {
+            "venueId": "portsmouth-and-southsea-the-loft",
+            "url": "https://theloftsouthsea.co.uk/private-hire/",
+            "outcome": "Operator specifies upstairs at Kings pub, whose named premises point matches street number. Distinct from Southampton Loft and Kings Theatre; previous PO5 4LR superseded. Club/private-hire programme, original-band policy unverified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/392878897",
+              "https://theloftsouthsea.co.uk/menu",
+              "https://www.skylinesessions.co.uk/event-details/the-loft"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nottingham-fisher-gate-point",
+            "url": "https://www.fishergatepoint.com/hire-our-spaces-1",
+            "outcome": "Operator and promoter identify Old Bus Depot as gig space within Fisher Gate Point. Gallery and cafe exist but there is no separately identified permanent full-band venue point; existing nottingham-the-old-bus-depot already mapped. Avoid duplicate complex pin.",
+            "additionalSources": [
+              "https://www.imnotfromlondon.com/venue",
+              "https://www.fishergatepoint.com/theoldbusdepot",
+              "https://www.nottinghamcity.gov.uk/information-for-business/business-information-and-support/procurement/uk-shared-prosperity-fund-ukspf/community-venues-and-spaces-grant/offshoots-east-midlands-cic/"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "nottingham-six-barrel-drafthouse",
+            "url": "https://sixbarreldrafthouse.co.uk/hockley/",
+            "outcome": "Named Hockley pub building matches Hockley Hustle venue and operator; distinguish from chain branches. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/288620082",
+              "https://www.hockleyhustle.co.uk/venues/six-barrel-drafthouse",
+              "https://sixbarreldrafthouse.co.uk/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nottingham-the-kilpin-beer-cafe",
+            "url": "https://thekilpin.co.uk/",
+            "outcome": "Named Kilpin Beer Cafe entrance checked October 2026 matches CAMRA and local directory; no original-band policy inferred. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/2198753302",
+              "https://camra.org.uk/pubs/kilpin-beer-cafe-nottingham-162984",
+              "https://notts.com/venues/the-kilpin-beer-cafe/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-the-common-room-of-the-great-north",
+            "url": "https://thecommonroom.org.uk/get-in-touch/",
+            "outcome": "Named Common Room event-venue point matches operator and council. Multiple rooms and heritage events; no whole-building standing assumption. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11769448621",
+              "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/directory-approved-ceremony-venues/common-room",
+              "https://thecommonroom.org.uk/planning-your-visit/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-gosforth-civic-theatre",
+            "url": "https://www.gosforthcivictheatre.co.uk/contact-us",
+            "outcome": "Operator and FSA confirm NE3 3HD, whereas tourism uses nearby NE3 1HS. No named building point in map source and FSA lacks coordinates; use operator postcode estimate only. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/NE33HD",
+              "https://www.gosforthcivictheatre.co.uk/your-visit",
+              "https://ratings.food.gov.uk/business/1049528/gosforth-civic-theatre-newcastle-upon-tyne"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "sunderland-pop-recs",
+            "url": "https://poprecs.co.uk/",
+            "outcome": "Named independent venue FSA establishment point distinct from adjacent 170–171 business. Operator confirms current location since November 2021, not earlier Fawcett Street site. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1360821",
+              "https://www.mysunderland.co.uk/article/18823/Pop-Recs-Ltd",
+              "https://ratings.food.gov.uk/business/1360821/pop-recs-cic"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "newry-finegan-son-s",
+            "url": "https://fineganandson.com/contact",
+            "outcome": "Named cafe building at number 9 matches operator street address; FSA registration and Visit Mourne event give BT34 1DQ, operator page says BT34 1DN. Use exact verified premises, postcode from FSA/map. Current full-band booking status remains unknown. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/746127641",
+              "https://ratings.food.gov.uk/business/853228",
+              "https://www.visitmournegullionstrangford.com/whats-on/ceramic-mug-painting-night-at-finegan-and-son-newry-p1013751"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "barrow-in-furness-full-of-noises",
+            "url": "https://www.fonfestival.org/about/piel-view-house/",
+            "outcome": "Named FSA Piel View House location matches operator directions and is distinct from other postcode premises; older concert page LA13 9DB not used. Sound art/community venue, no standing assumption. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://ratings.food.gov.uk/business/1862514",
+              "https://ratings.food.gov.uk/business/1862514",
+              "https://cvannw.co.uk/network/full-of-noises"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "nantwich-granary-arts-cafe",
+            "url": "https://www.glartent.com/GB/Nantwich/103208668230159/The-Granary-Arts-Caf%C3%A9",
+            "outcome": "Mirrored operator announcement 19 July 2026 confirms decision not to renew lease and social page becoming archive. No fresh evidence of current operation. Preserve historic address; no current pin.",
+            "additionalSources": [
+              "https://www.skiddle.com/whats-on/Crewe/The-Granary-Arts-Cafe/",
+              "https://www.tripadvisor.co.uk/Restaurant_Review-g499514-d23452947-Reviews-The_Granary_Arts_Cafe-Nantwich_Cheshire_England.html"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "corsham-pound-arts-centre",
+            "url": "https://poundarts.org.uk/",
+            "outcome": "Named arts centre building matches official address and town council. Theatre programming and room configurations remain distinct. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/71196337",
+              "https://www.corsham.gov.uk/corsham-stories/stories-of-the-high-street/the-pound-arts-centre/",
+              "https://www.visitwiltshire.co.uk/things-to-do/the-pound-arts-centre-p1584633"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "south-petherton-david-hall",
+            "url": "https://thedavidhall.com/content/contact",
+            "outcome": "Named David Hall building matches operator and parish council programme; nearby bus stop not used. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/776888756",
+              "https://thedavidhall.com/content/how-to-get-here",
+              "https://southpethertonparishcouncil.gov.uk/fri-30-october-the-david-hall-south-petherton-dan-whitehouse/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "north-shields-three-tanners-bank",
+            "url": "https://www.ticketmaster.co.uk/three-tanners-bank-tickets-north-shields/venue/416438",
+            "outcome": "Named upstairs venue point distinct from Engine Room basement; 2027 joint event explicitly alternates performances between venues. Same postcode not duplicate. Existing capacity evidence retained. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/9297255864",
+              "https://ratings.food.gov.uk/business/1430546",
+              "https://www.universe.com/events/aparimita-by-trade-winds-tickets-MWTDP1",
+              "https://www.astonesthrowfestival.co.uk/faq/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "hebden-bridge-wadsworth-community-centre",
+            "url": "https://wadsworthcommunityassociation.org.uk/venue-hire/",
+            "outcome": "Named community centre building matches operator and ticket agent; nearby post office distinct. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/570009753",
+              "https://wegottickets.com/location/30175",
+              "https://wadsworthcommunityassociation.org.uk/centre-management/activities/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "north-shields-alfie-and-fin-s",
+            "url": "https://ratings.food.gov.uk/business/1765882",
+            "outcome": "FSA lists historical Alfie and Fins at unit 10, while ALTR listings give different Unit 1 and FSA records current Headquarters at Unit 1; promoter moved May 2026 ALTR show to Engine Room. No current operator/room identity confirmed. Do not assume same or map arcade centroid as exact venue.",
+            "additionalSources": [
+              "https://www.liift.live/event/pearl-charles-tynemouth-altr/",
+              "https://tynemouth.cylex-uk.co.uk/company/altr--tynemouth-28753208.html",
+              "https://www.davex.co.uk/pintfind/pub/alfie-and-fins-ne304bp"
+            ],
+            "precision": "hold"
+          },
+          {
+            "venueId": "liverpool-arts-bar-hope-street",
+            "url": "https://www.liverpoolartsbar.com/hope-street/",
+            "outcome": "Named Arties point and CAMRA match original Arts Bar Hope Street premises; local reporting confirms September 2026 rebrand. Distinct from Arts Bar Baltic, preserve record ID. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12140880341",
+              "https://camra.org.uk/pubs/arties-liverpool-166306",
+              "https://liverpoolstandard.co.uk/local/hope-streets-arts-bar-reopens-as-revamped-arties-liverpool/",
+              "https://ratings.food.gov.uk/business/1777573"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "worcester-drummonds",
+            "url": "https://swananddrummonds.marmaladesoup.co.uk/drummonds-home",
+            "outcome": "Swan with Two Nicks named building at same address matches shared Drummonds premises and operator; separate adjoining music room. No room entrance verified. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/271976743",
+              "https://ratings.food.gov.uk/business/674561/drummondsswan-with-two-nicks",
+              "https://www.worcestermusicfestival.co.uk/venues/drummonds/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "margate-faith-in-strangers",
+            "url": "https://faithinstrangers.co.uk/fisvenueinfo",
+            "outcome": "Named second-floor event space matches official technical and address page; current event mix, room-specific capacities not changed. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1244871995",
+              "https://faithinstrangers.co.uk/information/how-to-find-us",
+              "https://www.visitthanet.co.uk/attractions/faith-in-strangers/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "liverpool-handyman-bar-and-brewery",
+            "url": "https://www.handymansupermarket.co.uk/",
+            "outcome": "Named Handyman pub point matches current operator and CAMRA; event room to rear. Former supermarket name retained as alias. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/12222606711",
+              "https://camra.org.uk/pubs/handyman-supermarket-liverpool-166269",
+              "https://safespacemerseyside.co.uk/spaces/handyman-bar-and-brewery/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "leeds-old-woollen",
+            "url": "https://oldwoollen.co.uk/getting-here",
+            "outcome": "Operator identifies Old Woollen within Sunny Bank Mills; map source has named complex but not exact room, FSA points for unrelated mill businesses. Clearly labelled postcode estimate until exact room confirmed. Approximate postcode centroid only; exact entrance unverified.",
+            "additionalSources": [
+              "https://api.postcodes.io/postcodes/LS285UJ",
+              "https://oldwoollen.co.uk/about",
+              "https://www.visitleeds.co.uk/things-to-do/view-all/the-old-woollen/"
+            ],
+            "precision": "postcode-centroid"
+          },
+          {
+            "venueId": "pocklington-pocklington-arts-centre",
+            "url": "https://pocklingtonartscentre.co.uk/contact/",
+            "outcome": "Named arts centre matches operator and FSA premises; no standing configuration assumption. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3184385298",
+              "https://pocklingtonartscentre.co.uk/faq/",
+              "https://futureartscentres.org.uk/member/pocklington-arts-centre/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "margate-rosslyn-court",
+            "url": "https://www.rosslyncourt.com/contact",
+            "outcome": "Named B&B building matches operator ground-floor acoustic music room. Seated listening venue, no full-band standing inference. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/653398550",
+              "https://www.visitkent.co.uk/businesses/rosslyn-court-music-venue",
+              "https://wegottickets.com/location/22511"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "northampton-garibaldi-hotel",
+            "url": "https://mjazz.co.uk/find-a-venue/the-garibaldi/",
+            "outcome": "Named Garibaldi Hotel point at 21 matches arts directory 19 and FSA 19–21 premises. Separate from similarly named pubs. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/3016468515",
+              "https://ratings.food.gov.uk/business/2004339"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "barnsley-garrison",
+            "url": "https://camra.org.uk/pubs/garrison-barnsley-116117",
+            "outcome": "Named Garrison pub building agrees FSA and regional events directory; no current original-band category upgrade. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/way/1168596624",
+              "https://ratings.food.gov.uk/business/397720",
+              "https://www.sheffieldforum.co.uk/events/venue/45-the-garrison/"
+            ],
+            "precision": "named-premises"
+          },
+          {
+            "venueId": "shipley-triangle",
+            "url": "https://shipleytriangle.com/",
+            "outcome": "Named Triangle bottleshop/event space agrees tourism and FSA. Hire room within store; current band suitability unconfirmed. Map point identifies the named venue/building, not necessarily its entrance.",
+            "additionalSources": [
+              "https://www.openstreetmap.org/node/11141640429",
+              "https://www.visitbradford.com/stayandexplore/things-to-do/shopping/the-triangle-p1621331",
+              "https://shipleytriangle.com/products/hire-the-first-floor-for-your-special-event"
+            ],
+            "precision": "named-premises"
+          }
+        ]
       }
     ],
     "previousQueue": {
@@ -58350,7 +58658,7 @@
         "newport-queen-s-academy"
       ],
       "remainingUnmappedByStatus": {
-        "research-lead": 59,
+        "research-lead": 37,
         "original-band-event-evidence": 8,
         "original-band-research-lead": 2,
         "historical-original-music-evidence": 4
@@ -58372,7 +58680,7 @@
     "generalResearchLeadLocationSweep": {
       "checkedOn": "2026-12-28",
       "status": "in progress",
-      "unreviewedGeneralLeads": 39,
+      "unreviewedGeneralLeads": 14,
       "holdIds": [
         "reigate-the-cage-wine-bar",
         "staines-the-hobgoblin",
@@ -58393,7 +58701,10 @@
         "london-king-s-hall",
         "london-nightrain",
         "brighton-and-hove-preston-park",
-        "brighton-and-hove-tge-beach-the-deep-end"
+        "brighton-and-hove-tge-beach-the-deep-end",
+        "nottingham-fisher-gate-point",
+        "nantwich-granary-arts-cafe",
+        "north-shields-alfie-and-fin-s"
       ]
     }
   }
