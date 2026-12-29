@@ -119773,6 +119773,24 @@
           "url": "https://www.swanseafringe.com/venues",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.downbyhere.co.uk/about",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.downbyhere.co.uk/contact",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.downbyhere.co.uk/calendar/seamus-fogarty",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Down By Here Swansea",
@@ -119820,24 +119838,61 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "unknown",
-        "submissionRoute": {
-          "url": "https://www.elysiumgallery.com/venue-hire/",
-          "kind": "private-hire",
-          "conditions": "Hire route, not an offer to place an artist."
-        },
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "yes",
         "statedPolicy": {
           "sources": [
             {
-              "url": "https://www.elysiumgallery.com/venue-hire/",
-              "checkedOn": "2026-12-13"
+              "url": "https://www.downbyhere.co.uk/contact",
+              "checkedOn": "2026-12-29"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-29"
         },
-        "checkedOn": "2026-12-13"
-      }
+        "checkedOn": "2026-12-29",
+        "submissionRoute": {
+          "kind": "artist-enquiry",
+          "url": "https://www.downbyhere.co.uk/contact",
+          "conditions": "Current operator explicitly invites bands, artists, promoters and event enquiries; confirm offer and room arrangements."
+        }
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.downbyhere.co.uk/about",
+        "note": "Current operator Down By Here at 210 High Street hosts original music, arts and performance, but neither operator nor ticket listings specify standing capacity. Use its current booking contact rather than former Elysium hire route.",
+        "additionalSources": [
+          "https://www.downbyhere.co.uk/contact",
+          "https://www.downbyhere.co.uk/calendar/seamus-fogarty",
+          "https://www.skiddle.com/whats-on/Swansea/Down-By-Here/"
+        ]
+      },
+      "bookingSuitabilityHistory": [
+        {
+          "preferredArtistOrigin": "unknown",
+          "preferredActType": "unknown",
+          "preferredGenresOrTypes": [
+            "unknown"
+          ],
+          "bookingModel": "self-promoted-hire",
+          "unsolicitedApplications": "unknown",
+          "submissionRoute": {
+            "url": "https://www.elysiumgallery.com/venue-hire/",
+            "kind": "private-hire",
+            "conditions": "Hire route, not an offer to place an artist."
+          },
+          "statedPolicy": {
+            "sources": [
+              {
+                "url": "https://www.elysiumgallery.com/venue-hire/",
+                "checkedOn": "2026-12-13"
+              }
+            ],
+            "checkedOn": "2026-12-13"
+          },
+          "checkedOn": "2026-12-13"
+        }
+      ]
     },
     {
       "id": "swansea-hangar-18",
@@ -121644,6 +121699,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.divewolves.co.uk/contact",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Wolverhampton/DIVE%2C-Wolverhampton/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dive Bar Wolverhampton Wolverhampton UK",
@@ -121686,6 +121753,44 @@
         "url": "https://www.gigantic.com/the-empty-page-tickets/wolverhampton-dive/2027-01-30-18-00",
         "note": "New primary seller independent venue week Jan30 The Empty Page/False Advertising alternative grunge; Heavy Foks SLUMP Apr23 with Ghozer, Vassal and Sound of the Zegaphon. Named promoters not open slots.",
         "checkedOn": "2026-12-25"
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/wolverhampton/dive-bar",
+      "capacityNote": "Unconfirmed standing estimate: Specialist directory lists approximately 100 standing at the Exchange Vaults third-floor bar; operator offers hire but no number. Confirm main band-room layout and access before booking.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/wolverhampton/dive-bar",
+        "note": "Unconfirmed standing estimate: Specialist directory lists approximately 100 standing at the Exchange Vaults third-floor bar; operator offers hire but no number. Confirm main band-room layout and access before booking.",
+        "additionalSources": [
+          "https://www.divewolves.co.uk/contact",
+          "https://www.skiddle.com/whats-on/Wolverhampton/DIVE%2C-Wolverhampton/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.divewolves.co.uk/contact",
+          "conditions": "Official private event hire contact form; ask about live-band hire, not an artist slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.divewolves.co.uk/contact",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -124292,6 +124397,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://devolutionmagazine.co.uk/2025/10/08/live-review-unity-fest-corby-steel-bar-venue/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.corbytown.co.uk/news/new-bar-manager-2933348.html",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Steel Bar Venue Corby UK",
@@ -124368,6 +124485,17 @@
         "additionalSources": [
           "https://wegottickets.com/location/27997",
           "https://www.skiddle.com/whats-on/Northampton/The-Steel-Bar/"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://thesteelbarvenue.co.uk/",
+        "note": "Operator site direct open failed, but Skiddle confirms former Club House name and hire contact, and Unity Fest review confirms original bands. Main hall/function room distinction needs standing capacities; no number inferred.",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Northampton/The-Steel-Bar/",
+          "https://devolutionmagazine.co.uk/2025/10/08/live-review-unity-fest-corby-steel-bar-venue/",
+          "https://www.corbytown.co.uk/news/new-bar-manager-2933348.html"
         ]
       }
     },
@@ -134329,6 +134457,30 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.jambase.com/venue/yardbirds-club",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.gigantic.com/spineshank-tickets/grimsby-yardbirds-rock-club/2026-10-25-19-00",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.rockfiendpublicationsscotland.co.uk/rockmantic-2025",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://yardbirdsrocks.co.uk/venue-technical-specs/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "blocked-search-excerpt"
         }
       ],
       "ticketSearch": "Yardbirds Rock Club Grimsby UK",
@@ -134383,6 +134535,45 @@
           "https://camra.org.uk/pubs/yardbirds-rock-grimsby-199662",
           "https://ratings.food.gov.uk/business/675354"
         ]
+      },
+      "capacity": 300,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.jambase.com/venue/yardbirds-club",
+      "capacityNote": "Unconfirmed standing estimate: JamBase lists 300 for club; current gig sellers advertise standing tickets and a 2025 review describes the two-tier standing live room. Technical page direct access failed; confirm current audience capacity and layout with operator.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.jambase.com/venue/yardbirds-club",
+        "note": "Unconfirmed standing estimate: JamBase lists 300 for club; current gig sellers advertise standing tickets and a 2025 review describes the two-tier standing live room. Technical page direct access failed; confirm current audience capacity and layout with operator.",
+        "additionalSources": [
+          "https://www.gigantic.com/spineshank-tickets/grimsby-yardbirds-rock-club/2026-10-25-19-00",
+          "https://www.rockfiendpublicationsscotland.co.uk/rockmantic-2025",
+          "https://yardbirdsrocks.co.uk/venue-technical-specs/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://yardbirdsrocks.co.uk/contact-us/",
+          "conditions": "Operator contact form for general enquiries per indexed page; live form access failed, so confirm current booking channel."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://yardbirdsrocks.co.uk/contact-us/",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -134694,6 +134885,16 @@
         "additionalSources": [
           "https://www.skiddle.com/whats-on/Huddersfield/AMPED/",
           "https://ratings.food.gov.uk/business/1928303"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://huddersfieldhub.co.uk/introducing-huddersfields-latest-live-music-venue-amped-from-the-team-behind-the-parish/",
+        "note": "Opening interview describes approximately 200 for a flexible venue in 2025, not confirmed standing. Current directory lacks numeric standing figure; ask operator for live setup.",
+        "additionalSources": [
+          "https://ampedhudd.co.uk/",
+          "https://gigxchange.app/gigs/venues/bradford/huddersfield/amped-huddersfield"
         ]
       }
     },
@@ -138130,6 +138331,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/birmingham/18542/the-tower-of-song/tower-of-song",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/Birmingham/209249/The-Tower-Of-Song/Unique-Space/Events",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Tower of Song Birmingham UK",
@@ -138181,17 +138394,21 @@
         ],
         "bookingModel": "unknown",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://www.towerofsong.co.uk/contact-us",
+          "conditions": "General business queries only: operator explicitly says not to apply to play through this form. Ask for the appropriate artist route only."
+        },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://www.towerofsong.co.uk/contact-us",
-              "checkedOn": "2026-12-25"
+              "checkedOn": "2026-12-29"
             }
           ],
-          "checkedOn": "2026-12-25"
+          "checkedOn": "2026-12-29"
         },
-        "checkedOn": "2026-12-25"
+        "checkedOn": "2026-12-29"
       },
       "postcode": "B30 3JX",
       "address": "107 Pershore Road South, Kings Norton, Birmingham B30 3JX",
@@ -138213,6 +138430,21 @@
         "additionalSources": [
           "https://musiciansunion.org.uk/find-a-fair-play-music-venue/tower-of-song",
           "https://www.towerofsong.co.uk/events/new-years-eve-party-3"
+        ]
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.tagvenue.com/rooms/birmingham/18542/the-tower-of-song/tower-of-song",
+      "capacityNote": "Unconfirmed standing estimate: Operator currently says 60 and named room hire specifies 60 standing/40 seated; rival listing gives 75 or 85 standing. Use lower current figure pending operator check. Contact form specifically excludes play applications.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.tagvenue.com/rooms/birmingham/18542/the-tower-of-song/tower-of-song",
+        "note": "Unconfirmed standing estimate: Operator currently says 60 and named room hire specifies 60 standing/40 seated; rival listing gives 75 or 85 standing. Use lower current figure pending operator check. Contact form specifically excludes play applications.",
+        "additionalSources": [
+          "https://www.towerofsong.co.uk/",
+          "https://hirespace.com/Spaces/Birmingham/209249/The-Tower-Of-Song/Unique-Space/Events",
+          "https://www.towerofsong.co.uk/contact-us"
         ]
       }
     },
@@ -138906,6 +139138,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.findahall.co.uk/venues/centrala",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.fizzlebirmingham.com/venues-1/centrala",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fatsoma.com/e/4nfns3hr/noise-maker-market",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Centrala Birmingham UK",
@@ -138990,6 +139240,21 @@
         "note": "Named arts centre at Unit 4, not generic Minerva Works. Official address and tourism directory corroborate. Map point identifies the named venue/building, not necessarily its entrance.",
         "additionalSources": [
           "https://visitbirmingham.com/listing/centrala/141546101/"
+        ]
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.findahall.co.uk/venues/centrala",
+      "capacityNote": "Unconfirmed standing estimate: Ground floor 60 standing in hire-document summary and promoter usually runs gigs downstairs. First floor 140 standing; 200 combined not one room. Official document link blocked, confirm which floor and layout for each gig.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.findahall.co.uk/venues/centrala",
+        "note": "Unconfirmed standing estimate: Ground floor 60 standing in hire-document summary and promoter usually runs gigs downstairs. First floor 140 standing; 200 combined not one room. Official document link blocked, confirm which floor and layout for each gig.",
+        "additionalSources": [
+          "https://centrala-space.org.uk/space/hire-our-space-centrala-birmingham/",
+          "https://www.fizzlebirmingham.com/venues-1/centrala",
+          "https://www.fatsoma.com/e/4nfns3hr/noise-maker-market"
         ]
       }
     },
@@ -139413,6 +139678,40 @@
         "additionalSources": [
           "https://www.visit-nottinghamshire.co.uk/food-and-drink/fox-and-grapes-p726451"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.hockleyhustle.co.uk/venues/fox-and-grapes",
+        "note": "Festival and CAMRA list 200 people, neither specifies standing configuration of the live area. Single L-shaped pub with occasional bands; clarify stage/PA and standing setup.",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/fox-grapes-nottingham-central-163062",
+          "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/",
+          "conditions": "Pub general contact, not a confirmed band submission route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.castlerockbrewery.co.uk/pubs/fox-grapes/",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -142153,6 +142452,30 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.fatsoma.com/p/the-backroom-at-81-renshaw",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://shindie-mag.com/2026/08/08/introducing-81-renshaw/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.81renshaw.co.uk/bar",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/liverpool/81-renshaw",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "81 Renshaw Liverpool UK",
@@ -142210,6 +142533,41 @@
           "https://theguideliverpool.com/a-historic-liverpool-record-shop-is-reopening-its-venue-space/",
           "https://www.recordstoreday.co.uk/shops/81-renshaw"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.fatsoma.com/p/the-backroom-at-81-renshaw",
+        "note": "Reopened Backroom described as 90 attendees with flexible tables, screenings and gigs; no explicit standing layout. Historic 2018 standing sold-out show is not evidence of current standing number.",
+        "additionalSources": [
+          "https://shindie-mag.com/2026/08/08/introducing-81-renshaw/",
+          "https://www.81renshaw.co.uk/bar",
+          "https://gigxchange.app/gigs/venues/liverpool/81-renshaw"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://www.81renshaw.co.uk/bar",
+          "conditions": "Venue page provides contact for current bookings; ask about the Backroom and correct promoter route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.81renshaw.co.uk/bar",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -142262,6 +142620,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=5",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://evenitto.com/gb/en/venues/heebies-tunnel-liverpool",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=7",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Tunnel Liverpool UK",
@@ -142309,6 +142685,45 @@
           "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=13",
           "https://heebiejeebiesliverpool.com/contact/"
         ]
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=5",
+      "capacityNote": "Unconfirmed standing estimate: July 2026 operator tech guide lists 150 sellable plus 25 guest list, not total licensed standing; standing floor gig-room estimate uses sellable number conservatively. Former EBGBs is same basement, not a separate room. Stage 4.4 x 3m, stairs, full PA/backline, engineer; confirm final standing number and event terms.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=5",
+        "note": "Unconfirmed standing estimate: July 2026 operator tech guide lists 150 sellable plus 25 guest list, not total licensed standing; standing floor gig-room estimate uses sellable number conservatively. Former EBGBs is same basement, not a separate room. Stage 4.4 x 3m, stairs, full PA/backline, engineer; confirm final standing number and event terms.",
+        "additionalSources": [
+          "https://heebiejeebiesliverpool.com/tunnel/",
+          "https://evenitto.com/gb/en/venues/heebies-tunnel-liverpool",
+          "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf#page=7"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://heebiejeebiesliverpool.com/tunnel/",
+          "conditions": "Dedicated live gig hire form and operator tech pack, not a guaranteed support slot."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://heebiejeebiesliverpool.com/tunnel/",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -142531,6 +142946,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://crescat.io/venues/o2-academy-liverpool",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O2 Academy 2 Liverpool Liverpool UK",
@@ -142581,6 +143002,41 @@
         "additionalSources": [
           "https://www.ticketmaster.co.uk/o2-academy-2-liverpool-tickets-liverpool/venue/509906"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.skiddle.com/whats-on/Liverpool/O2-Academy-2-Liverpool/",
+        "note": "Multiple sources state smaller Academy 2 holds 500; operator confirms distinct room but does not specify standing number. The main 1,200 auditorium is separate; no combined-room figure substituted.",
+        "additionalSources": [
+          "https://www.academymusicgroup.com/o2academyliverpool/venue-hire",
+          "https://www.academymusicgroup.com/o2academyliverpool/accessibility",
+          "https://crescat.io/venues/o2-academy-liverpool"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://www.academymusicgroup.com/o2academyliverpool/venue-hire",
+          "conditions": "Official venue hire route; specify Academy 2 rather than main room. Not direct support-slot submission."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.academymusicgroup.com/o2academyliverpool/venue-hire",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -142651,6 +143107,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://louderthanwar.com/wonk-unit-the-salty-dog-northwich-live-review/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/manchester/northwich/the-salty-dog",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Salty Dog Northwich UK",
@@ -142717,6 +143185,17 @@
         "additionalSources": [
           "https://camra.org.uk/pubs/salty-dog-northwich-137954"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.skiddle.com/news/all/Independent-Venue-Week-Spotlight-The-Salty-Dog-Northwich/57153/",
+        "note": "2023 press lists 100-capacity pub, but no current standing number; current original-punk gigs corroborate use, not layout. Upstairs Doghouse is separate performance space.",
+        "additionalSources": [
+          "https://louderthanwar.com/wonk-unit-the-salty-dog-northwich-live-review/",
+          "https://gigxchange.app/gigs/venues/manchester/northwich/the-salty-dog",
+          "https://www.fatsoma.com/e/x5r0nvz0/janus-stark-ticnotoc-and-boi-toi-at-the-salty-dog-northwich-thursday-12-november-2026"
+        ]
       }
     },
     {
@@ -142757,6 +143236,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.blackpoolgazette.co.uk/news/exciting-new-bar-and-alternative-music-venue-set-to-open-in-blackpool-6579782",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Underground ALT Blackpool UK",
@@ -142802,6 +143287,17 @@
         "note": "Venue and council current licence agree address; nearby alt-3 on Birley Street is another premises, not Underground ALT. Approximate postcode centroid only; exact entrance unverified.",
         "additionalSources": [
           "https://licensingservice.blackpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1501/Detail?APP_ID=121849"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.undergroundalt.co.uk/about/",
+        "note": "New 2026 alternative venue at 168–170 North Promenade explicitly programmes punk, metal and emo. Licensing open blocked; unrelated older Underground Club number not transferred. No current room-specific standing number.",
+        "additionalSources": [
+          "https://licensingservice.blackpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/1501/Detail?APP_ID=121849",
+          "https://www.blackpoolgazette.co.uk/news/exciting-new-bar-and-alternative-music-venue-set-to-open-in-blackpool-6579782",
+          "https://www.undergroundalt.co.uk/"
         ]
       }
     },
@@ -143035,6 +143531,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/leicester/coalville/the-victoria-bikers-pub",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Victoria Bikers Pub Coalville UK",
@@ -143088,6 +143590,41 @@
         "additionalSources": [
           "https://camra.org.uk/pubs/victoria-coalville-171287"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://www.vicbikerspub.co.uk/venue",
+        "note": "Operator advertises live rock and occasional room hire plus outdoor meets/camping, no distinct indoor standing figure; outdoor capacity cannot substitute.",
+        "additionalSources": [
+          "https://www.vicbikerspub.co.uk/contact",
+          "https://gigxchange.app/gigs/venues/leicester/coalville/the-victoria-bikers-pub",
+          "https://camra.org.uk/pubs/victoria-coalville-171287"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "url": "https://www.vicbikerspub.co.uk/contact",
+          "conditions": "Operator occasionally hires rooms; ask about original rock billing and indoor gig space."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.vicbikerspub.co.uk/contact",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -144737,6 +145274,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/reading/the-castle-tap",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://thecastletapcic.co.uk/the-pub",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Castle Tap Reading UK",
@@ -144815,6 +145364,20 @@
           "https://www.visit-reading.com/business/information/product-catch-all/castle-tap-p1992371",
           "https://find-and-update.company-information.service.gov.uk/company/16594236"
         ]
+      },
+      "capacity": 40,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/reading/the-castle-tap",
+      "capacityNote": "Unconfirmed standing estimate: Specialist directory lists around 40 standing. Operator describes small pub with weekend music and separate TV room; confirm which area, standing room and full-band stage fit.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/reading/the-castle-tap",
+        "note": "Unconfirmed standing estimate: Specialist directory lists around 40 standing. Operator describes small pub with weekend music and separate TV room; confirm which area, standing room and full-band stage fit.",
+        "additionalSources": [
+          "https://thecastletap.co.uk/info/",
+          "https://thecastletapcic.co.uk/the-pub"
+        ]
       }
     },
     {
@@ -144891,6 +145454,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://thenorwichradical.com/tag/space-studios/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.unihomes.co.uk/blog/independent-music-venues-norwich",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Space Studios Norwich UK",
@@ -144968,6 +145543,17 @@
         "additionalSources": [
           "https://nnfestival.org.uk/venue/space-studios/",
           "https://ratings.food.gov.uk/business/1437139"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://thenorwichradical.com/tag/space-studios/",
+        "note": "2020 manager interview and 2026 student guide give 100 unqualified; current hire pages do not specify standing configuration. Roof/bar or seated events cannot establish live-room standing number.",
+        "additionalSources": [
+          "https://www.spacestudiosnorwich.com/about-7",
+          "https://norwichartscentre.co.uk/venue/space-studios/",
+          "https://www.unihomes.co.uk/blog/independent-music-venues-norwich"
         ]
       }
     },
@@ -145850,6 +146436,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://olbyscreativehub.co.uk/how-to-find-us/covid-19-safety/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
         }
       ],
       "ticketSearch": "Olby's Music Room Margate UK",
@@ -145904,6 +146496,44 @@
           "https://olbyscreativehub.co.uk/contact/",
           "https://www.visitthanet.co.uk/events/the-signatures-live-168026/"
         ]
+      },
+      "capacity": 340,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://olbyscreativehub.co.uk/studio-two/",
+      "capacityNote": "Operator specifies Studio Two main live room 340 standing (140 seated currently); historical 2021 temporary reduced figures are superseded. January 2027 renovation planned: reconfirm post-work capacity and re-opening before committing dates.",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "confirmed-standing",
+        "url": "https://olbyscreativehub.co.uk/studio-two/",
+        "note": "Operator specifies Studio Two main live room 340 standing (140 seated currently); historical 2021 temporary reduced figures are superseded. January 2027 renovation planned: reconfirm post-work capacity and re-opening before committing dates.",
+        "additionalSources": [
+          "https://olbyscreativehub.co.uk/how-to-find-us/covid-19-safety/",
+          "https://theisleofthanetnews.com/2026/10/28/olbys-creative-hub-to-shut-through-january-for-renovations-ahead-of-jazz-sessions-launch/"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "url": "https://olbyscreativehub.co.uk/studio-two/",
+          "conditions": "Live gig hire enquiry for Studio Two; confirm reopening and layout after January renovation."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://olbyscreativehub.co.uk/studio-two/",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -145998,6 +146628,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://crescat.io/venues/poco-loco",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.localauthority.news/medways-music-scene-remains-precarious/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Poco Loco Chatham UK",
@@ -146080,6 +146722,41 @@
           "https://ratings.food.gov.uk/business/851474",
           "https://camra.org.uk/pubs/poco-loco-chatham-167930"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://pocoloco.live/",
+        "note": "Operator confirms grassroots venue and direct enquiry form. Crescat explicitly says ask the venue about capacity. No verified standing figure; do not confuse with Boomtown stage of same name.",
+        "additionalSources": [
+          "https://crescat.io/venues/poco-loco",
+          "https://www.localauthority.news/medways-music-scene-remains-precarious/",
+          "https://www.spotlites.co.uk/medfringe"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "url": "https://pocoloco.live/",
+          "conditions": "Official contact form for venue enquiries; specify original music and ask about booking routes."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://pocoloco.live/",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -146562,6 +147239,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.studenthq.co.uk/blog/5-brilliant-student-pubs-to-visit-in-lancaster",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bobbin Lancaster UK",
@@ -146612,6 +147295,40 @@
           "https://historicengland.org.uk/listing/the-list/list-entry/1290604",
           "https://ratings.food.gov.uk/business/109202"
         ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://camra.org.uk/pubs/bobbin-lancaster-119209",
+        "note": "Public sources describe weekly live bands and small stage, no current standing-capacity number or explicit artist intake. Ask about room configuration and booking.",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Lancaster/The-Bobbin/",
+          "https://www.studenthq.co.uk/blog/5-brilliant-student-pubs-to-visit-in-lancaster"
+        ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "url": "https://camra.org.uk/pubs/bobbin-lancaster-119209",
+          "conditions": "CAMRA lists general pub email; no confirmed artist submission route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://camra.org.uk/pubs/bobbin-lancaster-119209",
+              "checkedOn": "2026-12-29"
+            }
+          ],
+          "checkedOn": "2026-12-29"
+        },
+        "checkedOn": "2026-12-29"
       }
     },
     {
@@ -146670,6 +147387,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://scopeshows.com/venues/the-cab",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://realitytheatre.org/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://media.stridetreglown.com/wp-content/uploads/2025/07/11085240/250619_Newport-Placemaking-Plan_Stage-3_FINAL_1_resize-for-web.pdf#page=22",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cab Newport UK",
@@ -146751,6 +147486,17 @@
         "note": "Local arts listing and named OSM node match 22 Cambrian Road; distinct from adjacent Efes Grill. Recent promoter original hardcore bill corroborates active venue. Map point identifies the named venue/building, not necessarily its entrance.",
         "additionalSources": [
           "https://scopeshows.com/events/tempers-fray-and-nwp-burning-cupid-slighted-hand-the-cab-newport"
+        ]
+      },
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://scopeshows.com/venues/the-cab",
+        "note": "Current punk/hardcore event seller lists 100 unqualified; operator excerpt and city plan confirm local/touring original bands but no standing layout. Operator gig page returned access challenge. Confirm room capacity and booking route.",
+        "additionalSources": [
+          "https://realitytheatre.org/the-cab/gigs-at-the-cab/",
+          "https://realitytheatre.org/",
+          "https://media.stridetreglown.com/wp-content/uploads/2025/07/11085240/250619_Newport-Placemaking-Plan_Stage-3_FINAL_1_resize-for-web.pdf#page=22"
         ]
       }
     },
