@@ -57653,6 +57653,260 @@
             "precision": "capacity-review"
           }
         ]
+      },
+      {
+        "id": "identity-cleanup-265",
+        "date": "2026-12-29",
+        "area": "National identity, alias and closure reconciliation",
+        "venuesReviewed": 20,
+        "recordChecks": 20,
+        "sourceCounts": {
+          "distinctUrls": 60
+        },
+        "priorities": [
+          "P12",
+          "P11",
+          "P8",
+          "P9"
+        ],
+        "coverage": {
+          "venueRecords": 1324,
+          "numericCapacity": 672,
+          "confirmedStandingExplicit": 210,
+          "confirmedStanding": 235,
+          "provisionalStanding": 253,
+          "activeRecordsWithLocation": 1306,
+          "newPremisesLocations": 1,
+          "newApproximatePostcodeLocations": 0,
+          "searchablePublicProfiles": 1320,
+          "mappedPublicProfiles": 1302,
+          "remainingOriginalMusicEvidenceUnmapped": 5,
+          "unreviewedOriginalMusicEvidenceLocations": 0,
+          "mappedShareOfActiveRecordsPublic": 0.9833836858006042
+        },
+        "promotersAdded": 0,
+        "notes": "20 new source checks; 19 historical duplicates, misattributions and closed sites archived without deleting their records; one renamed current venue and named-premises pin. Canonical links and original-band evidence retained. No outreach sent.",
+        "reviews": [
+          {
+            "venueId": "stroud-the-subscription-rooms",
+            "url": "https://thesubrooms.co.uk/about-us/plan-your-visit/",
+            "additionalSources": [
+              "https://www.stroudtown.gov.uk/stroud-subscription-rooms",
+              "https://historicengland.org.uk/listing/the-list/list-entry/1273685"
+            ],
+            "outcome": "The two records refer to The Sub Rooms at George Street, Stroud. Use the existing ballroom listing and pin; there is no second venue in Newbury.",
+            "status": "merged-duplicate",
+            "canonicalId": "stroud-the-subscription-rooms-newbury"
+          },
+          {
+            "venueId": "london-the-victoria",
+            "url": "https://www.jaguarshoes.com/pages/the-victoria",
+            "additionalSources": [
+              "https://camra.org.uk/pubs/victoria-hackney-156075",
+              "https://ligetiquartet.com/venue/victoria-dalston"
+            ],
+            "outcome": "The Victoria at 451 Queensbridge Road is the Dalston venue already listed. This duplicate does not represent a second live room.",
+            "status": "merged-duplicate",
+            "canonicalId": "london-the-victoria-dalston"
+          },
+          {
+            "venueId": "exeter-the-junction",
+            "url": "https://www.visitdevon.info/whats-on/venues/the-junction-plymouth",
+            "additionalSources": [
+              "https://camra.org.uk/pubs/junction-plymouth-154344",
+              "https://www.soundunlimited.co.uk/pages/community-places/the-junction-plymouth"
+            ],
+            "outcome": "The source listing identifies The Junction at 6 Mutley Plain, Plymouth, not Exeter. No separate Exeter room established. See the Plymouth venue instead.",
+            "status": "misattributed-location",
+            "canonicalId": "plymouth-the-junction"
+          },
+          {
+            "venueId": "rotherham-the-trades",
+            "url": "https://camra.org.uk/pubs/trades-rotherham-149209",
+            "additionalSources": [
+              "https://www.rothbiz.co.uk/2022/03/news-7604-operators-look-ahead-as.html",
+              "https://www.rothbiz.co.uk/2024/10/news-8527-rotherham-live-music-venue.html"
+            ],
+            "outcome": "The former Trades music venue was demolished in 2022. The later music operation at the Bridge Inn also closed in 2024; no current Trades venue is established.",
+            "status": "closed-demolished",
+            "canonicalId": null
+          },
+          {
+            "venueId": "barnsley-the-old-school-house",
+            "url": "https://camra.org.uk/pubs/old-school-house-barnsley-116396",
+            "additionalSources": [
+              "https://barnsleymbc.moderngov.co.uk/documents/g9837/Public%20reports%20pack%20Monday%2009-Mar-2026%2014.00%20North%20Area%20Council.pdf?T=10#page=8",
+              "https://barnsley.camra.org.uk/viewnode.php?id=60762"
+            ],
+            "outcome": "CAMRA records closure on 9 December 2025 and March 2026 council minutes confirm the pub closed. Future premises use remains uncertain.",
+            "status": "closed-long-term",
+            "canonicalId": null
+          },
+          {
+            "venueId": "harrogate-the-blues-bar",
+            "url": "https://www.bluesbar.co.uk/",
+            "additionalSources": [
+              "https://yorkshiretapas.co.uk/",
+              "https://camra.org.uk/pubs/blues-cafe-bar-harrogate-181487"
+            ],
+            "outcome": "Blues Bar hosts music at 4 Montpellier; Yorkshire Tapas is the upstairs restaurant at the same premises. Use the single active Blues Bar listing; do not confuse restaurant seating with gig capacity.",
+            "status": "merged-duplicate",
+            "canonicalId": "harrogate-yorkshire-tapas-the-blues-bar"
+          },
+          {
+            "venueId": "scarborough-the-cask-inn",
+            "url": "https://camra.org.uk/pubs/cask-keg-scarborough-152411",
+            "additionalSources": [
+              "https://www.yorkshirecoastgigs.co.uk/news/the-cask-keg-scarborough-launch-weekend-music-events/",
+              "https://www.scarborough.camra.org.uk/viewnode.php?id=49534"
+            ],
+            "outcome": "The former Cask Inn was refurbished and reopened as The Cask & Keg in August 2025 at the same address. The current venue and downstairs room have one listing; historic operator details do not carry over.",
+            "status": "merged-duplicate",
+            "canonicalId": "scarborough-the-cask-keg"
+          },
+          {
+            "venueId": "manchester-the-star-garter",
+            "url": "https://www.starandgarter.co.uk/",
+            "additionalSources": [
+              "https://www.ticketmaster.co.uk/the-star-and-garter-entradas-manchester/venue/417037",
+              "https://camra.org.uk/pubs/star-garter-manchester-137555"
+            ],
+            "outcome": "Both entries refer to the Star & Garter at 18–20 Fairfield Street. Retain its mapped profile and original-band evidence; do not count the 200 estimate twice.",
+            "status": "merged-duplicate",
+            "canonicalId": "manchester-the-star-and-garter-manchester"
+          },
+          {
+            "venueId": "liverpool-quarry",
+            "url": "https://quarrysound.co.uk/about-us/",
+            "additionalSources": [
+              "https://cultureliverpool.co.uk/news/quarry-announces-opening-weekend-parties-at-new-hardman-street/",
+              "https://www.artinliverpool.com/locations/quarry/"
+            ],
+            "outcome": "QUARRY relocated from Love Lane to 45 Hardman Street in September 2025. Keep the current location and capacity reference; historic site details are not current room specifications.",
+            "status": "merged-duplicate",
+            "canonicalId": "liverpool-quarry-liverpool"
+          },
+          {
+            "venueId": "liverpool-ebgbs",
+            "url": "https://heebiejeebiesliverpool.com/tunnel/",
+            "additionalSources": [
+              "https://heebiejeebiesliverpool.com/"
+            ],
+            "outcome": "Operator confirms Tunnel is the basement formerly known as EBGBs. Use the current Tunnel profile; Heebie Jeebies as a wider venue is not merged.",
+            "status": "merged-duplicate",
+            "canonicalId": "liverpool-the-tunnel"
+          },
+          {
+            "venueId": "lancaster-the-gregson-centre",
+            "url": "https://gregson.co.uk/the-hall/",
+            "additionalSources": [
+              "https://gregson.co.uk/spaces/",
+              "https://gregson.co.uk/contact-us/?direct=true"
+            ],
+            "outcome": "Both labels describe the Gregson Community and Arts Centre. Its Hall has an operator-stated 150 standing; the cinema and other rooms are distinct.",
+            "status": "merged-duplicate",
+            "canonicalId": "lancaster-gregson-arts-community-centre"
+          },
+          {
+            "venueId": "belfast-the-deer-s-head-music-hall",
+            "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-deer-s-head-music-hall",
+            "additionalSources": [
+              "https://www.thedeersheadbelfast.com/contact-us/",
+              "https://www.thedeersheadbelfast.com/music-hall/"
+            ],
+            "outcome": "The 200-capacity Music Hall is on the first floor of The Deer’s Head, 1–3 Lower Garfield Street. Keep the existing single music-hall listing; the brewpub is not a second 200-capacity room.",
+            "status": "merged-duplicate",
+            "canonicalId": "belfast-the-deers-head"
+          },
+          {
+            "venueId": "london-eden-project",
+            "url": "https://www.edenproject.com/whats-here/arts-and-culture-at-eden",
+            "additionalSources": [
+              "https://www.edensessions.com/eden-project"
+            ],
+            "outcome": "The imported source describes Eden Sessions at Bodelva, Cornwall, not a London venue. No separate London live room verified.",
+            "status": "misattributed-location",
+            "canonicalId": null
+          },
+          {
+            "venueId": "london-king-s-hall",
+            "url": "https://www.bradford-theatres.co.uk/kings-hall-winter-garden",
+            "additionalSources": [
+              "https://www.bradford.gov.uk/your-community/venues/kings-hall-ilkley/"
+            ],
+            "outcome": "The cited venue is King’s Hall and Winter Garden in Ilkley, West Yorkshire, not London. No separate London venue established.",
+            "status": "misattributed-location",
+            "canonicalId": null
+          },
+          {
+            "venueId": "london-nightrain",
+            "url": "https://nightrain.co.uk/contact/",
+            "additionalSources": [
+              "https://www.ticketmaster.co.uk/nightrain-entradas-bradford/venue/412345",
+              "https://nightrain.co.uk/the-venue/"
+            ],
+            "outcome": "The cited rock venue is Nightrain at Queensgate, Bradford, not London. Use the active Bradford profile.",
+            "status": "misattributed-location",
+            "canonicalId": "bradford-nightrain"
+          },
+          {
+            "venueId": "nottingham-fisher-gate-point",
+            "url": "https://www.fishergatepoint.com/theoldbusdepot",
+            "additionalSources": [
+              "https://www.fishergatepoint.com/hire-our-spaces-1",
+              "https://www.imnotfromlondon.com/venue"
+            ],
+            "outcome": "Old Bus Depot is the identified live gig space inside Fisher Gate Point. Use the existing room profile; the larger arts centre contains other spaces and is not a second verified full-band room.",
+            "status": "merged-duplicate",
+            "canonicalId": "nottingham-the-old-bus-depot"
+          },
+          {
+            "venueId": "newcastle-upon-tyne-star-and-shadow-cinema",
+            "url": "https://starandshadow.org.uk/hire-and-enquire/faqs/",
+            "additionalSources": [
+              "https://www.starandshadow.org.uk/about/sas/",
+              "https://starandshadow.org.uk/contact-us/where/"
+            ],
+            "outcome": "Star and Shadow Cinema is the cooperative venue containing a 200-standing music room and separate 80-seat cinema. Retain the music-room profile and pin, not a second capacity.",
+            "status": "merged-duplicate",
+            "canonicalId": "newcastle-upon-tyne-star-and-shadow"
+          },
+          {
+            "venueId": "manchester-retro-bar",
+            "url": "https://camra.org.uk/pubs/retro-bar-manchester-137624",
+            "additionalSources": [
+              "https://oxfordroadcorridor.com/venues/retro-bar-manchester/",
+              "https://www.nme.com/news/music/frank-turner-and-music-venue-trust-lend-support-as-manchesters-retro-bar-faces-closure-due-to-redevelopment-3860414"
+            ],
+            "outcome": "Retro Bar at 78 Sackville Street closed in July 2025; the local BID labels it closed. No current venue reopening established.",
+            "status": "closed-long-term",
+            "canonicalId": null
+          },
+          {
+            "venueId": "wigan-the-snug-coffee-house",
+            "url": "https://thesnug.live/",
+            "additionalSources": [
+              "https://www.musicvenueproperties.com/thesnug",
+              "https://businessdirectory.wigan.gov.uk/business/the-snug-coffee-house",
+              "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-snug-coffee-house"
+            ],
+            "outcome": "The Snug is at 67a Market Street, Atherton, Wigan, Greater Manchester. This identity duplicates the mapped record. Wigan Council says 80 capacity, not the older 100 reference; standing layout not explicit.",
+            "status": "merged-duplicate",
+            "canonicalId": "manchester-the-snug-coffee-house"
+          },
+          {
+            "venueId": "staines-the-hobgoblin",
+            "url": "https://camra.org.uk/pubs/london-stone-staines-upon-thames-159466",
+            "additionalSources": [
+              "https://www.riverthames.co.uk/eat-and-drink/pub/the-london-stone-staines-upon-thames/",
+              "https://ratings.food.gov.uk/business/860760",
+              "https://www.openstreetmap.org/node/268079877",
+              "https://www.lemonrock.com/londonstonestaines?page=gigs"
+            ],
+            "outcome": "Former Hobgoblin location now trades as The London Stone at 14 Church Street, Staines TW18 4EP. CAMRA describes original, cover and tribute acts; current cover listings verified, specific current original band and booking policy remain unverified.",
+            "status": "current-identity-corrected"
+          }
+        ]
       }
     ],
     "previousQueue": {

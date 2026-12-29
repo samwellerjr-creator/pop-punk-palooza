@@ -253,10 +253,13 @@ def build_page(key, info):
     hero, credit = banner(key, info, name)
     if info.get('closed'):
         sources = ' · '.join(link(url,label) for label,url in info['extraSources'])
-        content = (hero + '<p class="meta">Closed · archived listing</p>'
+        notice = info.get('archiveNotice', 'Closed · archived listing')
+        canonical = info.get('canonicalUrl')
+        next_link = link(canonical, 'View the current venue profile →') if canonical else link('/venues/', 'Find other venues →')
+        content = (hero + f'<p class="meta">{esc(notice)}</p>'
                    + f'<p class="intro">{esc(info["overview"])}</p>'
-                   + f'<p>{sources}</p><p><a href="/venues/">Find other venues →</a></p>')
-        save(paths[key], name + ' (closed)', info['overview'], content, '', True)
+                   + f'<p>{sources}</p><p>{next_link}</p>')
+        save(paths[key], name + (' (archived)' if info.get('archiveNotice') else ' (closed)'), info['overview'], content, '', True)
         return 'Unknown', []
     capacity = info['layout'].format(n=f"{venue.get('capacity') or 0:,}")
     originals = 'Yes' if evidence(venue)=='Yes' or key in ('southampton-the-hobbit', 'basingstoke-the-forge') else 'Unknown'
