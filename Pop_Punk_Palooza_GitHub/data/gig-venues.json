@@ -8661,6 +8661,18 @@
           "url": "https://www.cheeseandgrain.com/hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "url": "https://www.cheeseandgrain.com/contact/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cheeseandgrain.com/aboutthevenue/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Cheese & Grain Frome",
@@ -8734,6 +8746,42 @@
           "https://www.cheeseandgrain.com/accessibility/",
           "https://www.cheeseandgrain.com/hire/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.cheeseandgrain.com/contact/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:rob@cheeseandgrain.com",
+          "conditions": "Official contact names programme manager for playing or hiring the main hall. 2027 commercial evening hire rates and security/PRS costs are published separately; ask about curated or self-promoted options."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.cheeseandgrain.com/contact/",
+        "additionalSources": [
+          "https://www.cheeseandgrain.com/hire/",
+          "https://www.cheeseandgrain.com/aboutthevenue/"
+        ],
+        "note": "Official contact names programme manager for playing or hiring the main hall. 2027 commercial evening hire rates and security/PRS costs are published separately; ask about curated or self-promoted options."
       }
     },
     {
@@ -15183,6 +15231,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://crescat.io/venues/arches-venue",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://linktr.ee/archesvenuecoventry",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://niche-eats.co.uk/restaurants/coventry/arches-venue-coventry",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Arches Venue Coventry",
@@ -15258,6 +15324,42 @@
           "https://ticket247.co.uk/Page/ArchesVenue",
           "https://www.gigantic.com/venue/coventry/the-arches"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://crescat.io/venues/arches-venue",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://linktr.ee/archesvenuecoventry",
+          "conditions": "Official social hub links venue listings and social contacts. Directory separates CVROX Promotions band enquiries and venue room hire, but another directory lists a different combined address; verify preferred route via official channel before submitting."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://crescat.io/venues/arches-venue",
+        "additionalSources": [
+          "https://linktr.ee/archesvenuecoventry",
+          "https://niche-eats.co.uk/restaurants/coventry/arches-venue-coventry"
+        ],
+        "note": "Official social hub links venue listings and social contacts. Directory separates CVROX Promotions band enquiries and venue room hire, but another directory lists a different combined address; verify preferred route via official channel before submitting."
       }
     },
     {
@@ -24364,17 +24466,26 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:info@chapelarts.org",
+          "conditions": "Centre manager handles hires and programming. Operator presents a broad arts programme but explicitly excludes very loud music; check volume and technical fit before pitching a full amplified band."
+        },
         "statedPolicy": {
           "sources": [
             {
               "url": "https://chapelarts.org/about/",
               "checkedOn": "2026-12-13"
+            },
+            {
+              "url": "https://chapelarts.org/contact-us/",
+              "checkedOn": "2026-12-30"
             }
           ],
-          "checkedOn": "2026-12-13"
+          "checkedOn": "2026-12-30"
         },
         "observedProgramming": {
           "note": "The programme includes songwriters and tributes. Its venue specification sets a 95 dBA average at the mix position; don’t assume a loud amplified lineup is suitable.",
@@ -24382,7 +24493,8 @@
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-30",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model."
       },
       "nationalBandResearch": {
         "status": "operator-production-information",
@@ -24392,6 +24504,15 @@
         "additionalSources": [
           "https://chapelarts.org/contact-us/"
         ]
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://chapelarts.org/contact-us/",
+        "additionalSources": [
+          "https://chapelarts.org/about/"
+        ],
+        "note": "Centre manager handles hires and programming. Operator presents a broad arts programme but explicitly excludes very loud music; check volume and technical fit before pitching a full amplified band."
       }
     },
     {
@@ -26527,6 +26648,24 @@
           "url": "https://wegottickets.com/location/1012",
           "checkedOn": "2026-12-22",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/private-hire-pub/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wegottickets.com/f/33975",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fatsoma.com/p/audiojunkfood",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Frog & Fiddle Cheltenham UK",
@@ -26596,6 +26735,44 @@
           "https://wegottickets.com/location/1012"
         ],
         "finding": "Primary ticket index lists four Independent Venue Week nights and a later PROJECTOR UK tour date with TOAST and Chasing Dolls. Programming, not a blanket pitch route."
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/occasions/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Booking or enquiry information",
+          "url": "mailto:frogandfiddle@butcombepubs.com",
+          "conditions": "Pub operator expressly offers live music and private-event hire. Audio Junk Food promotes original alternative and punk shows including the January 30 Independent Venue Week bill; approach the relevant promoter for its shows. Specify the Barn, not a table booking, and confirm standing allocation and PA."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://butcombe.com/the-frog-and-fiddle-cheltenham/occasions/",
+        "additionalSources": [
+          "https://butcombe.com/the-frog-and-fiddle-cheltenham/private-hire-pub/",
+          "https://butcombe.com/the-frog-and-fiddle-cheltenham/",
+          "https://wegottickets.com/f/33975",
+          "https://www.fatsoma.com/p/audiojunkfood"
+        ],
+        "note": "Pub operator expressly offers live music and private-event hire. Audio Junk Food promotes original alternative and punk shows including the January 30 Independent Venue Week bill; approach the relevant promoter for its shows. Specify the Barn, not a table booking, and confirm standing allocation and PA."
       }
     },
     {
@@ -36825,6 +37002,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://linktr.ee/hunterclubartscentre",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hunter Club Bury St Edmunds UK",
@@ -36859,10 +37042,20 @@
         ],
         "bookingModel": "independent-promoters",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
+        "submissionRoute": {
+          "kind": "booking-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://hunterclub.offbeattickets.com/contact/",
+          "conditions": "Venue’s own event site provides a booking form; official social hub also available. Specify the music hall and full-band show rather than studio or Headhunters jazz sessions. No blanket support application policy verified."
+        },
         "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-15"
+          "sources": [
+            {
+              "url": "https://hunterclub.offbeattickets.com/contact/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
         },
         "observedProgramming": {
           "note": "Operator names resident promoter Washing Machine for mixed-genre all-ages shows. This verifies the promoter relationship, not an invitation for unsolicited pitches.",
@@ -36870,7 +37063,7 @@
           "checkedOn": "2026-12-15",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-15"
+        "checkedOn": "2026-12-30"
       },
       "originalMusicEvidence": {
         "url": "https://hunterclub.offbeattickets.com/tc-events/bind/",
@@ -36899,6 +37092,16 @@
           "https://burystedmundstowntrust.org.uk/wp-content/uploads/2020/04/St-Andrew-Street-South-Final-PF-a.pdf#page=7",
           "https://www.openstreetmap.org/node/4560175389"
         ]
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://hunterclub.offbeattickets.com/contact/",
+        "additionalSources": [
+          "https://linktr.ee/hunterclubartscentre",
+          "https://visit-burystedmunds.co.uk/business-directory/the-hunter-club"
+        ],
+        "note": "Venue’s own event site provides a booking form; official social hub also available. Specify the music hall and full-band show rather than studio or Headhunters jazz sessions. No blanket support application policy verified."
       }
     },
     {
@@ -49389,6 +49592,18 @@
           "url": "https://1in12club.co.uk/events/jamettone-hip-hop-improv-2/",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://1in12club.co.uk/contact-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://itsoninbradford.co.uk/venues/the-1-in-12-club/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The 1 in 12 Club Bradford UK",
@@ -49466,14 +49681,25 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "in-house-booking",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "booking-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://1in12club.co.uk/contact-us/",
+          "conditions": "Official contact page provides a dedicated gig-booking address. Volunteer-run members club: attendees need membership or must be signed in as a member’s guest. Check policies and event requirements with the club."
         },
-        "checkedOn": "2026-12-13"
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://1in12club.co.uk/contact-us/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "checkedOn": "2026-12-30",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model."
       },
       "nationalBandResearchHistory": [
         {
@@ -49482,7 +49708,18 @@
           "note": "Member-run Bradford club describes its own operation. Do not infer a general walk-in commercial booking route or a standing certification from the 90 third-party estimate.",
           "checkedOn": "2026-12-13"
         }
-      ]
+      ],
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://1in12club.co.uk/contact-us/",
+        "additionalSources": [
+          "https://1in12club.co.uk/membership/",
+          "https://1in12club.co.uk/about/the-club/",
+          "https://itsoninbradford.co.uk/venues/the-1-in-12-club/"
+        ],
+        "note": "Official contact page provides a dedicated gig-booking address. Volunteer-run members club: attendees need membership or must be signed in as a member’s guest. Check policies and event requirements with the club."
+      }
     },
     {
       "id": "bradford-tapestry-arts",
@@ -56548,6 +56785,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://theforumonline.co.uk/contact-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://theforumonline.co.uk/venue-hire/function-room",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Forum Music Centre Darlington UK",
@@ -56627,6 +56876,42 @@
         "url": "https://theforumonline.co.uk/events/memoria-ep-release-w-guests",
         "note": "Operator has a past 18 December 2026 Memoria EP release listing; its current calendar also shows an EP release in February 2027, date needs exact current event link. 7 January Heralds with Tunnelvision and Suspirium is confirmed and 28 November Riverside Rebellion historically proves punk booking by Big Figure Promotions. 200 standing/120 seated retained.",
         "checkedOn": "2026-12-25"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://theforumonline.co.uk/contact-us",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://theforumonline.co.uk/contact-us",
+          "conditions": "Official venue contact form, stage facilities and separate function hire are available. Ask about programmed full-band slots or self-promoted concert rather than rehearsal studio."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://theforumonline.co.uk/contact-us",
+        "additionalSources": [
+          "https://theforumonline.co.uk/facilities",
+          "https://theforumonline.co.uk/venue-hire/function-room"
+        ],
+        "note": "Official venue contact form, stage facilities and separate function hire are available. Ask about programmed full-band slots or self-promoted concert rather than rehearsal studio."
       }
     },
     {
@@ -60605,6 +60890,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.northwalesevents.com/venue/the-tivoli/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketweb.uk/venue/tivoli-buckley/443635",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Tivoli Buckley UK",
@@ -60675,6 +60972,42 @@
           "https://www.gigantic.com/venue-guide-the-tivoli-buckley",
           "https://www.skiddle.com/whats-on/Chester/The-Tivoli%2C-Buckley/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://venues4hire.org/venue/details/33500/the-tivoli",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Booking or enquiry information",
+          "url": "https://venues4hire.org/venue/details/33500/the-tivoli",
+          "conditions": "Verified room-hire listing has a named venue contact and phone; enquire about stage, PA and saleable standing allocation. Overall 800 reference differs from 700 dancing layout in hire listing; do not assume either is current concert limit."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://venues4hire.org/venue/details/33500/the-tivoli",
+        "additionalSources": [
+          "https://www.northwalesevents.com/venue/the-tivoli/",
+          "https://www.ticketweb.uk/venue/tivoli-buckley/443635"
+        ],
+        "note": "Verified room-hire listing has a named venue contact and phone; enquire about stage, PA and saleable standing allocation. Overall 800 reference differs from 700 dancing layout in hire listing; do not assume either is current concert limit."
       }
     },
     {
@@ -63859,6 +64192,12 @@
           "url": "https://la-belleangele.com/contact/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-13"
+        },
+        {
+          "url": "https://la-belleangele.com/wp-content/uploads/2023/06/LB-Tech-book-06-23.pdf#page=3",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "La Belle Angele Edinburgh UK",
@@ -63935,6 +64274,41 @@
           "note": "Operator publishes a general contact route. No comparable standing layout or public support application verified on this page.",
           "checkedOn": "2026-12-13"
         }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://la-belleangele.com/contact/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:matt@la-belleangele.com",
+          "conditions": "Official contact and technical pack for live music room; venue also runs club nights. Specify full band and intended show and ask whether venue or promoter is handling the bill."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://la-belleangele.com/contact/",
+        "additionalSources": [
+          "https://la-belleangele.com/wp-content/uploads/2023/06/LB-Tech-book-06-23.pdf#page=3",
+          "https://la-belleangele.com/"
+        ],
+        "note": "Official contact and technical pack for live music room; venue also runs club nights. Specify full band and intended show and ask whether venue or promoter is handling the bill."
       }
     },
     {
@@ -64076,6 +64450,24 @@
           "url": "https://themashhouse.co.uk/event/happydaze/",
           "checkedOn": "2026-12-11",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://themashhouse.co.uk/contact/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-mash-house",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://themashhouse.co.uk/about-us/?s=",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Mash House Edinburgh UK",
@@ -64111,6 +64503,42 @@
         "url": "https://themashhouse.co.uk/about-us/",
         "note": "Operator describes several floors and different event uses. The prior capacity estimate must not be treated as a whole-building limit.",
         "checkedOn": "2026-12-13"
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://themashhouse.co.uk/contact/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "booking-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:bookings@themashhouse.co.uk",
+          "conditions": "Official bookings email and enquiry form, and Musicians’ Union Fair Play listing. Specify full-band live room, not one of the venue’s club floors; ask about availability and technical setup."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://themashhouse.co.uk/contact/",
+        "additionalSources": [
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-mash-house",
+          "https://themashhouse.co.uk/about-us/?s="
+        ],
+        "note": "Official bookings email and enquiry form, and Musicians’ Union Fair Play listing. Specify full-band live room, not one of the venue’s club floors; ask about availability and technical setup."
       }
     },
     {
@@ -65695,6 +66123,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.whatsonfife.co.uk/listings/pj-molloys/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "PJ Molloys Dunfermline UK",
@@ -65748,6 +66182,41 @@
           "https://www.bandsintown.com/e/1040674659-kirsten-adamson-at-pj-molloys?came_from=253",
           "https://www.ticketmaster.co.uk/p-j-molloys-tickets-dunfermline/venue/444669"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://bigcountry.co.uk/thegigs/pj-molloys-26-2",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://www.whatsonfife.co.uk/listings/pj-molloys/",
+          "conditions": "Recent touring artist and local guide corroborate venue website and public phone 01383 729790; ask for gig booker and original-band slot rather than open mic or tribute booking."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://bigcountry.co.uk/thegigs/pj-molloys-26-2",
+        "additionalSources": [
+          "https://www.whatsonfife.co.uk/listings/pj-molloys/",
+          "https://www.skiddle.com/whats-on/Dunfermline/PJ-Molloys/"
+        ],
+        "note": "Recent touring artist and local guide corroborate venue website and public phone 01383 729790; ask for gig booker and original-band slot rather than open mic or tribute booking."
       }
     },
     {
@@ -69560,6 +70029,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://static1.squarespace.com/static/64773db069facb6ffbb39f00/t/65a3eec4e4d51b1f489432be/1705242334550/IrishandNI.VenueDirectory%2B2024.docx.pdf#page=15",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Sandinos Derry UK",
@@ -69619,6 +70094,41 @@
         "additionalSources": [
           "https://ratings.food.gov.uk/business/940809"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://camra.org.uk/pubs/sandinos-londonderry-199033",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:ann@sandinos.com",
+          "conditions": "CAMRA and music venue directory corroborate general public contact; venue has multiple rooms, so specify live band and ask about current promoter and stage setup. No blanket unsolicited policy."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://camra.org.uk/pubs/sandinos-londonderry-199033",
+        "additionalSources": [
+          "https://static1.squarespace.com/static/64773db069facb6ffbb39f00/t/65a3eec4e4d51b1f489432be/1705242334550/IrishandNI.VenueDirectory%2B2024.docx.pdf#page=15",
+          "https://www.skiddle.com/whats-on/Derry/Sandinos/"
+        ],
+        "note": "CAMRA and music venue directory corroborate general public contact; venue has multiple rooms, so specify live band and ask about current promoter and stage setup. No blanket unsolicited policy."
       }
     },
     {
@@ -78944,6 +79454,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-29",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://depotcardiff.com/posts/blackweir-2025-a-huge-success-and-just-the-beginning/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://depotcardiff.com/contact/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketmaster.co.uk/blackweir-tickets/artist/5503774",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Blackweir Fields, Cardiff Cardiff UK",
@@ -78992,6 +79520,42 @@
           "https://www.ticketmaster.co.uk/blackweir-fields-cardiff-tickets-cardiff/venue/254751",
           "https://cardiff.moderngov.co.uk/documents/s94443/Adroddiad.pdf?LLL=1#page=8"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://depotcardiff.com/posts/blackweir-2025-a-huge-success-and-just-the-beginning/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "event-promoter-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:info@depotcardiff.com",
+          "conditions": "Blackweir is an outdoor concert series promoted by DEPOT Live and Cuffe & Taylor, not a permanent venue. DEPOT public enquiry address can route questions about its own series; no open artist intake or pitch acceptance confirmed."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://depotcardiff.com/posts/blackweir-2025-a-huge-success-and-just-the-beginning/",
+        "additionalSources": [
+          "https://depotcardiff.com/contact/",
+          "https://www.ticketmaster.co.uk/blackweir-tickets/artist/5503774"
+        ],
+        "note": "Blackweir is an outdoor concert series promoted by DEPOT Live and Cuffe & Taylor, not a permanent venue. DEPOT public enquiry address can route questions about its own series; no open artist intake or pitch acceptance confirmed."
       }
     },
     {
@@ -81490,6 +82054,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-29",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://downloadfestival.co.uk/contact-us/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://downloadfestival.co.uk/artists-a-z/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.donington-park.co.uk/about/contact-us",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Donington Park Derby UK",
@@ -81535,6 +82117,43 @@
           "https://visitleicester.info/point-of-interest/download-festival/",
           "https://www.eventindustrynews.com/news/behind-the-noise-how-local-council-teams-keep-download-festival-safe-compliant-and-community-friendly"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "conditional",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://downloadfestival.co.uk/contact-us/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30",
+          "unsolicitedApplications": "Download Festival publishes a performer enquiry route requiring contact details and music/social links; not applicable to other Donington Park events."
+        },
+        "submissionRoute": {
+          "kind": "festival-artist-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:info@downloadfestival.co.uk",
+          "conditions": "Download’s own contact page invites performance enquiries with contact details, Spotify and relevant social links. This is festival-specific, not general Donington Park booking or a guaranteed slot."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://downloadfestival.co.uk/contact-us/",
+        "additionalSources": [
+          "https://downloadfestival.co.uk/artists-a-z/",
+          "https://www.donington-park.co.uk/about/contact-us"
+        ],
+        "note": "Download’s own contact page invites performance enquiries with contact details, Spotify and relevant social links. This is festival-specific, not general Donington Park booking or a guaranteed slot."
       }
     },
     {
@@ -81901,20 +82520,41 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "independent-promoters",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "promoter-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:bookings@theindienight.co.uk",
+          "conditions": "Official local tourism lists The Indie Night’s bookings email for its original gigs, including Independent Venue Week. Ask promoter about its own shows and whether the intimate room can accommodate full band; no exclusive route confirmed."
         },
-        "checkedOn": "2026-12-13",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.visitderby.co.uk/events/your-mates-ex-lilly-sphire-at-mr-shaws-house-for-independent-venue-week-2027",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "checkedOn": "2026-12-30",
         "observedProgramming": {
           "url": "https://www.visitderby.co.uk/events-1/joe-solo-and-calum-baird-live-at-mr-shaws-house",
           "note": "City listings name Joe Solo and Calum Baird at the Sadler Gate venue. An original acoustic bill is not evidence for a full drum-kit show or an unsolicited route.",
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
-        }
+        },
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.visitderby.co.uk/events/your-mates-ex-lilly-sphire-at-mr-shaws-house-for-independent-venue-week-2027",
+        "additionalSources": [
+          "https://www.visitderby.co.uk/events-1/joe-solo-and-calum-baird-live-at-mr-shaws-house",
+          "https://www.visitderby.co.uk/listings/mr-shaws-house"
+        ],
+        "note": "Official local tourism lists The Indie Night’s bookings email for its original gigs, including Independent Venue Week. Ask promoter about its own shows and whether the intimate room can accommodate full band; no exclusive route confirmed."
       }
     },
     {
@@ -82058,6 +82698,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitderby.co.uk/events/sandhouse-independent-venue-week-2027",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Vic Inn Derby UK",
@@ -82119,24 +82765,44 @@
         "preferredGenresOrTypes": [
           "unknown"
         ],
-        "bookingModel": "unknown",
+        "bookingModel": "mixed",
         "unsolicitedApplications": "unknown",
-        "submissionRoute": null,
-        "statedPolicy": {
-          "sources": [],
-          "checkedOn": "2026-12-13"
+        "submissionRoute": {
+          "kind": "promoter-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:bookings@theindienight.co.uk",
+          "conditions": "The Indie Night and Alpha Pro Creative promote original music at The Victoria Inn; use the public event contact for their own shows. The pub also describes regular local music; no open full-band submission policy verified."
         },
-        "checkedOn": "2026-12-13",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.visitderby.co.uk/events/sandhouse-independent-venue-week-2027",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "checkedOn": "2026-12-30",
         "observedProgramming": {
           "url": "https://www.skiddle.com/whats-on/Derby/The-Victoria-Inn-/FLASH-featuring-Ghrul-Porcelain-Girl-and-Dissociates/43236473/",
           "note": "Retain the mapped canonical room, current original-band bill and 120 provisional standing. The dated FLASH bill does not show a venue-wide unsolicited booking policy.",
           "checkedOn": "2026-12-13",
           "notBookingPolicy": true
-        }
+        },
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model."
       },
       "aliases": [
         "The Victoria Inn"
-      ]
+      ],
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.visitderby.co.uk/events/sandhouse-independent-venue-week-2027",
+        "additionalSources": [
+          "https://www.thevicderby.co.uk/"
+        ],
+        "note": "The Indie Night and Alpha Pro Creative promote original music at The Victoria Inn; use the public event contact for their own shows. The pub also describes regular local music; no open full-band submission policy verified."
+      }
     },
     {
       "id": "derby-vaillant-live-derby",
@@ -83713,6 +84379,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/Edinburgh-Corn-Exchange/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Edinburgh Corn Exchange Edinburgh UK",
@@ -83759,7 +84431,42 @@
       "capacity": 3000,
       "capacityStatus": "unconfirmed-standing-estimate",
       "capacityNote": "Unconfirmed standing estimate: Exchange room 3000 standing per Venues.org.uk and Cvent; older guide 2800; actual concert allocation to confirm.",
-      "capacitySource": "https://www.venues.org.uk/venues/edinburgh-corn-exchange-the-exchange/"
+      "capacitySource": "https://www.venues.org.uk/venues/edinburgh-corn-exchange-the-exchange/",
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.academymusicgroup.com/o2cornexchangeedinburgh/venue-hire",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Booking or enquiry information",
+          "url": "https://www.academymusicgroup.com/o2cornexchangeedinburgh/venue-hire",
+          "conditions": "Now branded O2 Corn Exchange; operator offers venue hire, but confirm concert configuration and promoter rather than assuming a band support slot."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.academymusicgroup.com/o2cornexchangeedinburgh/venue-hire",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Edinburgh/Edinburgh-Corn-Exchange/"
+        ],
+        "note": "Now branded O2 Corn Exchange; operator offers venue hire, but confirm concert configuration and promoter rather than assuming a band support slot."
+      }
     },
     {
       "id": "edinburgh-george-iv-bar",
@@ -84300,6 +85007,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-29",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://networksites.livenationinternational.com/networksites/avclvydb/sf-2027-special-event-conditions-v1.pdf#page=1",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.gigsinscotland.com/legal/terms-of-use",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.gigsinscotland.com/foo-fighters-access-info",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Scottish Gas Murrayfield Edinburgh UK",
@@ -84344,6 +85069,42 @@
         "additionalSources": [
           "https://scottishrugby.org/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "independent-promoters",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://networksites.livenationinternational.com/networksites/avclvydb/sf-2027-special-event-conditions-v1.pdf#page=1",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "event-promoter-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:hello@dfconcerts.co.uk",
+          "conditions": "DF Concerts is named in stadium concert-specific terms and publishes general enquiries; contact the relevant show promoter only. Stadium hospitality hire does not establish live concert availability or open support slots."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://networksites.livenationinternational.com/networksites/avclvydb/sf-2027-special-event-conditions-v1.pdf#page=1",
+        "additionalSources": [
+          "https://www.gigsinscotland.com/legal/terms-of-use",
+          "https://www.gigsinscotland.com/foo-fighters-access-info"
+        ],
+        "note": "DF Concerts is named in stadium concert-specific terms and publishes general enquiries; contact the relevant show promoter only. Stadium hospitality hire does not establish live concert availability or open support slots."
       }
     },
     {
@@ -85980,118 +86741,6 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
-      }
-    },
-    {
-      "id": "falkirk-the-rock-bottom",
-      "name": "The Rock Bottom",
-      "area": "Falkirk",
-      "county": "Falkirk",
-      "nation": "Scotland",
-      "guide": "national",
-      "type": "unclassified",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/glasgow/falkirk/the-rock-bottom",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.therockbottom.co.uk/",
-          "initialAccess": "pending"
-        },
-        {
-          "url": "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
-          "kind": "evidence",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed"
-        },
-        {
-          "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
-          "kind": "evidence",
-          "checkedOn": "2026-12-13",
-          "initialAccess": "reviewed"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://therockbottom.co.uk/",
-          "checkedOn": "2026-12-18",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=38",
-          "checkedOn": "2026-12-18",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.ticketsource.com/amurderofcrows",
-          "checkedOn": "2026-12-18",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "url": "https://www.foodyas.com/GB/Falkirk/470173719521716/The-Rock-Bottom",
-          "kind": "evidence",
-          "checkedOn": "2026-12-29",
-          "initialAccess": "reviewed"
-        }
-      ],
-      "ticketSearch": "The Rock Bottom Falkirk UK",
-      "verificationStatus": "original-band-event-evidence",
-      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
-      "postcode": "FK1 1XG",
-      "discoveryGenres": [
-        "rock",
-        "pop"
-      ],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 55.99869,
-        "lng": -3.779154,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      },
-      "availabilityNote": "Published owner statement gives final public day 19 December 2026, with a final live show and possible private functions afterwards. Recheck after the final date; not archived early.",
-      "announcedFinalPublicDate": "2026-12-19",
-      "tourEvidence": [
-        {
-          "artist": "Slackrr, Ratistas and Tequila Molotov",
-          "eventDate": "2026-12-18",
-          "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
-          "kind": "dated-original-band-event",
-          "checkedOn": "2026-12-13"
-        }
-      ],
-      "originalMusicEvidence": {
-        "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
-        "note": "Slackrr, Ratistas and Tequila Molotov listed for 2026-12-18; dated original-music programme evidence, not a guarantee of occurrence or availability.",
-        "checkedOn": "2026-12-13"
-      },
-      "nationalBandResearch": {
-        "status": "closure-announced",
-        "url": "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
-        "note": "Outlet quotes operator's final public opening date of Saturday 19 December 2026, with possible private functions afterwards. Promoter billing for Slackrr on 18 December is consistent with continuing live activity before closure. Do not archive early or change the gig guide; check after final opening.",
-        "checkedOn": "2026-12-18",
-        "additionalSources": [
-          "https://therockbottom.co.uk/",
-          "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=38",
-          "https://www.ticketsource.com/amurderofcrows"
-        ]
-      },
-      "tradingStatus": "closure-announced",
-      "capacityReview": {
-        "checkedOn": "2026-12-29",
-        "status": "standing-not-confirmed",
-        "url": "https://therockbottom.co.uk/",
-        "note": "Closure check after announced final public opening 19 Dec: website still advertises regular live bands but no current dated post-closure original-band event verified. Local press reported final public opening, possible private functions afterwards. Status conflict: do not infer reopening or current bookability; retain closure hold and no standing figure.",
-        "additionalSources": [
-          "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
-          "https://www.foodyas.com/GB/Falkirk/470173719521716/The-Rock-Bottom"
-        ]
       }
     },
     {
@@ -125938,6 +126587,35 @@
           "https://www.tickettailor.com/events/thenewtavern/2425618",
           "https://developmentbank.wales/news-and-events/entrepreneur-takes-ebbw-vale-nightlife-venue-development-bank-support"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": []
+        },
+        "observedProgramming": {
+          "note": "Dated Amped Up Promotions punk/metal and melodic hardcore events confirm relevant current programming.",
+          "url": "https://www.tickettailor.com/events/thenewtavern/2535207",
+          "checkedOn": "2026-12-30",
+          "notBookingPolicy": true
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-unconfirmed",
+        "checkedOn": "2026-12-30",
+        "url": "https://developmentbank.wales/news-and-events/entrepreneur-takes-ebbw-vale-nightlife-venue-development-bank-support",
+        "additionalSources": [
+          "https://www.tickettailor.com/events/thenewtavern/2469962",
+          "https://www.tickettailor.com/events/thenewtavern/2535207"
+        ],
+        "note": "Reopened former Plaza with current original punk and hardcore bills by Amped Up Promotions (28 Dec and 5 Feb). Promoter identified, but verified current direct band enquiry route not yet found; no open applications or room capacity established."
       }
     },
     {
@@ -126487,6 +127165,28 @@
           "https://ourdunbar.com/mc-events/christmas-karaoke-eagle-inn/",
           "https://www.dunbarmusicfestival.co.uk/programme/the-mighty-joes"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": []
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-unconfirmed",
+        "checkedOn": "2026-12-30",
+        "url": "https://ourdunbar.com/mc-events/christmas-karaoke-eagle-inn/",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/eagle-inn-dunbar-150452"
+        ],
+        "note": "Recent community listing confirms current pub operation and karaoke, not fresh original-band programming. No verified current band booker; CAMRA warns its data may be out of date."
       }
     },
     {
@@ -135308,6 +136008,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/grove-ealing-164336",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grove Ealing UK",
@@ -135357,6 +136063,41 @@
         "additionalSources": [
           "https://www.skiddle.com/whats-on/London/The-Grove/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thegrovew5.co.uk/find-us",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://www.thegrovew5.co.uk/find-us",
+          "conditions": "Current pub website lists general contact and focuses on food and occasions; historical ticket directory describes original acts but no current dated band show verified. Ask whether live original music is still programmed; do not infer its historic capacity or policy continues."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.thegrovew5.co.uk/find-us",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/grove-ealing-164336",
+          "https://www.skiddle.com/whats-on/London/The-Grove/"
+        ],
+        "note": "Current pub website lists general contact and focuses on food and occasions; historical ticket directory describes original acts but no current dated band show verified. Ask whether live original music is still programmed; do not infer its historic capacity or policy continues."
       }
     },
     {
@@ -139919,6 +140660,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://mashcambridge.com/tech",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "MASH Cambridge Cambridge UK",
@@ -139995,6 +140742,41 @@
           "https://www.ticketmaster.co.uk/mash-tickets-cambridge/venue/414383",
           "https://fixr.co/event/mcr-xmas-at-mash-tickets-767286786"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://mashcambridge.com/contact",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://mashcambridge.com/contact",
+          "conditions": "Official enquiry form and performance tech page are available. Specify live original-band show, not VIP table or club night; current intake policy unknown."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://mashcambridge.com/contact",
+        "additionalSources": [
+          "https://mashcambridge.com/tech",
+          "https://musiclivecambridge.com/venues/mash-cambridge"
+        ],
+        "note": "Official enquiry form and performance tech page are available. Specify live original-band show, not VIP table or club night; current intake policy unknown."
       }
     },
     {
@@ -140071,6 +140853,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.cheeseandgrain.com/contact/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Tree House Frome UK",
@@ -140143,6 +140931,42 @@
           "https://camra.org.uk/pubs/vine-tree-frome-116710",
           "https://ratings.food.gov.uk/business/1758142"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "mixed",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.cheeseandgrain.com/hire/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "programming-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:rob@cheeseandgrain.com",
+          "conditions": "Cheese & Grain programme team manages this upstairs sister room. Current hire page gives 110 capacity, 18+ and £250 evening event hire; specify Tree House at Vine Tree, not main hall. Confirm terms and layout."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.cheeseandgrain.com/hire/",
+        "additionalSources": [
+          "https://www.cheeseandgrain.com/our-new-100-capacity-venue-the-tree-house/",
+          "https://www.cheeseandgrain.com/contact/"
+        ],
+        "note": "Cheese & Grain programme team manages this upstairs sister room. Current hire page gives 110 capacity, 18+ and £250 evening event hire; specify Tree House at Vine Tree, not main hall. Confirm terms and layout."
       }
     },
     {
@@ -142064,6 +142888,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cardiffstudents.com/activities/resources/rooms/su-rooms/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Great Hall Cardiff UK",
@@ -142114,6 +142950,42 @@
         "additionalSources": [
           "https://www.cardiffstudents.com/whatson/live-music/venues/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Booking or enquiry information",
+          "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+          "conditions": "SU event-hire page has an enquiry form for Great Hall and Y Plas. Specify Great Hall live concert and ask about live-band hire or relevant promoter; formal room bookings for affiliated societies are separate."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+        "additionalSources": [
+          "https://www.cardiffstudents.com/whatson/live-music/venues/",
+          "https://www.cardiffstudents.com/activities/resources/rooms/su-rooms/"
+        ],
+        "note": "SU event-hire page has an enquiry form for Great Hall and Y Plas. Specify Great Hall live concert and ask about live-band hire or relevant promoter; formal room bookings for affiliated societies are separate."
       }
     },
     {
@@ -142154,6 +143026,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cardiff.ac.uk/study/student-life/students-union/venues-and-live-music/y-plas",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cardiffstudents.com/activities/resources/rooms/su-rooms/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Y Plas Cardiff UK",
@@ -142205,6 +143095,42 @@
           "https://www.ticketweb.uk/venue/y-plas-cardiff/443605",
           "https://www.cardiffboxoffice.com/venues/"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Booking or enquiry information",
+          "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+          "conditions": "Student union event-hire enquiry form covers Y Plas; specify live-band configuration and whether an external organiser can use it. Student society booking eligibility is separate from a general band application."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.cardiffstudents.com/our-venues/venue-hire/exhibitions-events/",
+        "additionalSources": [
+          "https://www.cardiff.ac.uk/study/student-life/students-union/venues-and-live-music/y-plas",
+          "https://www.cardiffstudents.com/activities/resources/rooms/su-rooms/"
+        ],
+        "note": "Student union event-hire enquiry form covers Y Plas; specify live-band configuration and whether an external organiser can use it. Student society booking eligibility is separate from a general band application."
       }
     },
     {
@@ -144541,6 +145467,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.meetdundeecityregion.co.uk/organising/venues/caird-hall-2024",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.disabilityscot.org.uk/organisation/caird-hall/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Caird Hall Dundee UK",
@@ -144612,6 +145550,42 @@
         "additionalSources": [
           "https://ratings.food.gov.uk/business/2007123"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "self-promoted-hire",
+        "unsolicitedApplications": "unknown",
+        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model.",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.meetdundeecityregion.co.uk/organising/venues/caird-hall-2024",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-hire",
+          "label": "Booking or enquiry information",
+          "url": "mailto:cairdhall@leisureandculturedundee.com",
+          "conditions": "Public venue contact corroborated by convention bureau and operator. Specify main Caird Hall concert layout, not Marryat Hall or seated conference; ask about programming or hire."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.meetdundeecityregion.co.uk/organising/venues/caird-hall-2024",
+        "additionalSources": [
+          "https://www.leisureandculturedundee.com/culture/caird-hall/access-information",
+          "https://www.disabilityscot.org.uk/organisation/caird-hall/"
+        ],
+        "note": "Public venue contact corroborated by convention bureau and operator. Specify main Caird Hall concert layout, not Marryat Hall or seated conference; ask about programming or hire."
       }
     },
     {
@@ -144965,6 +145939,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-29",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://wegottickets.com/f/14692/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.eastleague.org.uk/other-pages/links/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Leith Cricket Club Edinburgh UK",
@@ -145027,6 +146013,42 @@
           "https://gigxchange.app/gigs/venues/edinburgh/leith-fab-cricket-club",
           "https://wegottickets.com/location/15816"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.skiddle.com/whats-on/Edinburgh/Leith-FAB-Cricket-Club/",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://www.facebook.com/LeithFabCricketClub/",
+          "conditions": "Leith FAB private members club hosts community and live events and private functions; cricket association links its public social. Fuzz Fest is event-specific. Ask about membership, room hire and promoter; not a general festival artist application."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.skiddle.com/whats-on/Edinburgh/Leith-FAB-Cricket-Club/",
+        "additionalSources": [
+          "https://wegottickets.com/location/15816",
+          "https://wegottickets.com/f/14692/",
+          "https://www.eastleague.org.uk/other-pages/links/"
+        ],
+        "note": "Leith FAB private members club hosts community and live events and private functions; cricket association links its public social. Fuzz Fest is event-specific. Ask about membership, room hire and promoter; not a general festival artist application."
       }
     },
     {
@@ -156020,6 +157042,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://linktr.ee/thingshappenhere",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.involvingmusic.com/venues/things-happen-here/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Things Happen Here Dartington UK",
@@ -156113,6 +157147,41 @@
           "https://thingshappenhere.co.uk/whats-the-story/",
           "https://wegottickets.com/thingshappenhere"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://linktr.ee/thingshappenhere",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "venue-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "mailto:info@thingshappenhere.co.uk",
+          "conditions": "Official social hub publishes venue email. Specify Meadowbrook live room rather than sister taproom CLASH. Both host events; ask about band booking and technical setup. No universal artist application policy."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://linktr.ee/thingshappenhere",
+        "additionalSources": [
+          "https://thingshappenhere.co.uk/contact-us/",
+          "https://www.involvingmusic.com/venues/things-happen-here/"
+        ],
+        "note": "Official social hub publishes venue email. Specify Meadowbrook live room rather than sister taproom CLASH. Both host events; ask about band booking and technical setup. No universal artist application policy."
       }
     },
     {
@@ -156262,6 +157331,40 @@
           "https://gigxchange.app/gigs/venues/edinburgh/dunfermline/mcq-s-coadys",
           "https://dunfermline.com/organizer/mcqs-upstairs-coadys"
         ]
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://dunfermline.com/organizer/mcqs-upstairs-coadys",
+              "checkedOn": "2026-12-30"
+            }
+          ],
+          "checkedOn": "2026-12-30"
+        },
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or enquiry information",
+          "url": "https://www.facebook.com/p/Coadys-Bar-100057227899148/",
+          "conditions": "Local event organiser page links Coadys public social page and venue posts describe upstairs gigs. Specify MCQ’s upstairs, not downstairs pub; booker and artist intake need confirmation."
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2026-12-30",
+        "url": "https://dunfermline.com/organizer/mcqs-upstairs-coadys",
+        "additionalSources": [
+          "https://www.restaurants10.com/GB/Dunfermline/136853873028036/Coadys-Bar"
+        ],
+        "note": "Local event organiser page links Coadys public social page and venue posts describe upstairs gigs. Specify MCQ’s upstairs, not downstairs pub; booker and artist intake need confirmation."
       }
     },
     {
@@ -172123,6 +173226,140 @@
       },
       "tradingStatus": "merged-duplicate",
       "mergedInto": "liverpool-the-shipping-forecast"
+    },
+    {
+      "id": "falkirk-the-rock-bottom",
+      "name": "The Rock Bottom",
+      "area": "Falkirk",
+      "county": "Falkirk",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "unclassified",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/glasgow/falkirk/the-rock-bottom",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.therockbottom.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "url": "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
+          "kind": "evidence",
+          "checkedOn": "2026-12-13",
+          "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://therockbottom.co.uk/",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=38",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketsource.com/amurderofcrows",
+          "checkedOn": "2026-12-18",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.foodyas.com/GB/Falkirk/470173719521716/The-Rock-Bottom",
+          "kind": "evidence",
+          "checkedOn": "2026-12-29",
+          "initialAccess": "reviewed"
+        },
+        {
+          "url": "https://www.bars10.com/GB/Falkirk/470173719521716/The-Rock-Bottom",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=2",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Rock Bottom Falkirk UK",
+      "verificationStatus": "original-band-event-evidence",
+      "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
+      "postcode": "FK1 1XG",
+      "discoveryGenres": [
+        "rock",
+        "pop"
+      ],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 55.99869,
+        "lng": -3.779154,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "availabilityNote": "Former public live music venue. Operator posts reproduced on 16 December cancelled the planned 19 December event; a 19 December farewell thanked bands after the final live show on 18 December. Local reporting confirms the decision to close. Possible private functions do not establish a continuing public programme.",
+      "announcedFinalPublicDate": "2026-12-19",
+      "tourEvidence": [
+        {
+          "artist": "Slackrr, Ratistas and Tequila Molotov",
+          "eventDate": "2026-12-18",
+          "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
+          "kind": "dated-original-band-event",
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "originalMusicEvidence": {
+        "url": "https://www.ticketsource.com/amurderofcrows/slackrr-ratistas-tequila-molotov/e-ljjgoe",
+        "note": "Slackrr, Ratistas and Tequila Molotov listed for 2026-12-18; dated original-music programme evidence, not a guarantee of occurrence or availability.",
+        "checkedOn": "2026-12-13"
+      },
+      "nationalBandResearch": {
+        "status": "closure-announced",
+        "url": "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
+        "note": "Outlet quotes operator's final public opening date of Saturday 19 December 2026, with possible private functions afterwards. Promoter billing for Slackrr on 18 December is consistent with continuing live activity before closure. Do not archive early or change the gig guide; check after final opening.",
+        "checkedOn": "2026-12-18",
+        "additionalSources": [
+          "https://therockbottom.co.uk/",
+          "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=38",
+          "https://www.ticketsource.com/amurderofcrows"
+        ]
+      },
+      "tradingStatus": "closed-former-venue",
+      "capacityReview": {
+        "checkedOn": "2026-12-29",
+        "status": "standing-not-confirmed",
+        "url": "https://therockbottom.co.uk/",
+        "note": "Closure check after announced final public opening 19 Dec: website still advertises regular live bands but no current dated post-closure original-band event verified. Local press reported final public opening, possible private functions afterwards. Status conflict: do not infer reopening or current bookability; retain closure hold and no standing figure.",
+        "additionalSources": [
+          "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
+          "https://www.foodyas.com/GB/Falkirk/470173719521716/The-Rock-Bottom"
+        ]
+      },
+      "archiveReason": "closed-former-venue",
+      "archiveEvidence": {
+        "url": "https://www.bars10.com/GB/Falkirk/470173719521716/The-Rock-Bottom",
+        "additionalSources": [
+          "https://www.falkirkherald.co.uk/business/falkirk-town-centre-to-lose-beer-hall-music-venue-9489345",
+          "https://www.bandsintown.com/e/109041656-slackrr-at-the-rock-bottom?came_from=2"
+        ],
+        "note": "Former public live music venue. Operator posts reproduced on 16 December cancelled the planned 19 December event; a 19 December farewell thanked bands after the final live show on 18 December. Local reporting confirms the decision to close. Possible private functions do not establish a continuing public programme.",
+        "checkedOn": "2026-12-30"
+      }
     }
   ]
 }
