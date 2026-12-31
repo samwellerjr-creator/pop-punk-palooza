@@ -267,6 +267,7 @@ def build_page(key, info):
     facts = [('Original bands', originals), ('Covers bands', info.get('covers', 'Unknown')),
              ('Genres', ', '.join(info['genres']) or 'Unknown'), ('Capacity', capacity),
              ('Stage size', info.get('stage', 'Unknown')), ('House PA', info.get('pa', 'Unknown'))]
+    facts.extend(info.get('additionalFacts', []))
     if info.get('songwriters'):
         facts.insert(0, ('Original music', 'Yes · songwriter shows'))
     details = ''.join(f'<div><dt>{label}</dt><dd class="{"unknown" if val=="Unknown" else ""}">{esc(val)}</dd></div>' for label, val in facts)
@@ -274,6 +275,8 @@ def build_page(key, info):
     previous = ''
     if history:
         previous = f'<p>{esc(history[0])} {link(history[1],"Read the story ↗","link")}</p>'
+    elif info.get('previousActs'):
+        previous = '<p><strong>Previously on the bill</strong> · ' + esc(info['previousActs']) + '</p>'
     elif venue.get('tourEvidence'):
         artists = list(dict.fromkeys(t['artist'] for t in venue['tourEvidence'] if t.get('artist')))
         if artists:
@@ -321,12 +324,12 @@ def build_page(key, info):
     caveat = '<p class="meta">Research in progress · current bookings unconfirmed</p>' if info.get('lead') else ''
     if info.get('review') and info.get('lead'):
         caveat = f'<p class="meta">{esc(info["review"])} · originals unconfirmed</p>'
-    if info.get('national') and info['genres']:
+    if info.get('national') and info['genres'] and not info.get('genresConfirmed'):
         details = details.replace('Genres</dt>', 'Genres<br><small>Directory tags · unverified</small></dt>')
     if info.get('logo') == 'logo.png':
         hero += '<img src="logo.png" alt="The Underground" width="1013" height="474" style="display:block;width:min(68%,320px);height:auto;margin:1rem auto">'
     content = f'''{hero}
-<div class="row address"><address>{esc(info['address'])}</address>{link('https://www.google.com/maps/dir/?'+query,'Directions ↗')}</div>
+<div class="row address"><address>{esc(info['address'])}</address>{link(info.get('directionsUrl') or 'https://www.google.com/maps/dir/?'+query,'Directions ↗')}</div>
 <nav aria-label="On this page"><a href="#music">The music</a><a href="#play">Play here</a><a href="#gigs">Gigs</a></nav>
 {caveat}<p class="intro">{esc(info['overview'])}</p>
 <div class="columns">
