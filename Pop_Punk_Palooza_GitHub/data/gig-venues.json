@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -104754,6 +104754,18 @@
           "url": "https://www.murmurationbars.co.uk/contact/",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://happeningnext.com/event/starling-harrogate-eid3a0ds7gart",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://visitharrogate.co.uk/index/starling-independent-bar-cafe-kitchen",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Starling Harrogate UK",
@@ -104784,6 +104796,15 @@
         "url": "https://www.murmurationbars.co.uk/contact/",
         "checkedOn": "2026-12-21",
         "note": "Operator confirms 47 Oxford Street; general venue contact, not a dedicated artist-submission route."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://happeningnext.com/event/starling-harrogate-eid3a0ds7gart",
+        "additionalSources": [
+          "https://visitharrogate.co.uk/index/starling-independent-bar-cafe-kitchen"
+        ],
+        "note": "The 28 August 2026 event was a vinyl record sale rather than an original band performance. No dated qualifying bill established."
       }
     },
     {
@@ -104842,10 +104863,22 @@
           "url": "https://www.bluesbar.co.uk/events/list/?tribe_event_display=list&tribe_paged=6",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bluesbar.co.uk/event/dog-house-derelicts/2026-12-20/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://townwild.com/harrogate/dog-house-derelicts-dec-20",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Yorkshire Tapas @ The Blues Bar Harrogate UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "HG1 2TJ",
       "discoveryGenres": [
@@ -104878,7 +104911,24 @@
           "url": "https://www.bluesbar.co.uk/",
           "note": "Blues Bar hosts music at 4 Montpellier; Yorkshire Tapas is the upstairs restaurant at the same premises. Use the single active Blues Bar listing; do not confuse restaurant seating with gig capacity."
         }
-      ]
+      ],
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.bluesbar.co.uk/event/dog-house-derelicts/2026-12-20/",
+        "additionalSources": [
+          "https://townwild.com/harrogate/dog-house-derelicts-dec-20",
+          "https://camra.org.uk/pubs/blues-cafe-bar-harrogate-181487"
+        ],
+        "note": "The Blues Bar listed Leeds blues band Dog House Derelicts on 20 December 2026; the event describes a mixture of original and classic material. Yorkshire Tapas is upstairs at the same bar, not an additional stage."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.bluesbar.co.uk/event/dog-house-derelicts/2026-12-20/",
+        "note": "The Blues Bar listed Leeds blues band Dog House Derelicts on 20 December 2026; the event describes a mixture of original and classic material. Yorkshire Tapas is upstairs at the same bar, not an additional stage.",
+        "checkedOn": "2026-12-31",
+        "artist": "Dog House Derelicts",
+        "eventDate": "2026-12-20"
+      }
     },
     {
       "id": "hastings-the-stade-hall-hastings",
@@ -105097,10 +105147,28 @@
           "url": "https://www.slamdunkfestival.com/south-travel",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.futuresoundgroup.com/post/this-2nd-wave-announcement-completes-next-year-s-slam-dunk-festival-line-up",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hatfield-house.co.uk/our-venues/ground-events/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://alreadyheard.com/live-review-slam-dunk-festival-south-2026-may-23rd-2026/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hatfield Park Hatfield UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "AL9 5HX",
       "discoveryGenres": [
@@ -105108,7 +105176,8 @@
         "rock",
         "pop",
         "punk",
-        "classical"
+        "classical",
+        "pop punk"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -105125,6 +105194,23 @@
         "additionalSources": [
           "https://www.slamdunkfestival.com/south-travel"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.futuresoundgroup.com/post/this-2nd-wave-announcement-completes-next-year-s-slam-dunk-festival-line-up",
+        "additionalSources": [
+          "https://hatfield-house.co.uk/our-venues/ground-events/",
+          "https://alreadyheard.com/live-review-slam-dunk-festival-south-2026-may-23rd-2026/"
+        ],
+        "note": "Slam Dunk South was held in the park on 23 May 2026 with original rock and pop-punk bands including Good Charlotte and The Menzingers. Evidence relates to seasonal festival grounds, not routine grassroots bookings."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.futuresoundgroup.com/post/this-2nd-wave-announcement-completes-next-year-s-slam-dunk-festival-line-up",
+        "note": "Slam Dunk South was held in the park on 23 May 2026 with original rock and pop-punk bands including Good Charlotte and The Menzingers. Evidence relates to seasonal festival grounds, not routine grassroots bookings.",
+        "checkedOn": "2026-12-31",
+        "artist": "Slam Dunk South (Good Charlotte, The Menzingers)",
+        "eventDate": "2026-05-23"
       }
     },
     {
@@ -105450,15 +105536,28 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.hhtheatreco.com/guest-events",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.universe.com/events/china-crisis-boxmoor-playhouse-tickets-F384SP",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Boxmoor Playhouse Hemel Hempstead UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "HP1 1NP",
       "discoveryGenres": [
         "rock",
-        "pop"
+        "pop",
+        "new wave"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -105483,6 +105582,22 @@
           "https://www.creativehertfordshire.com/hhtheatreco/private-hire/",
           "https://www.hhtheatreco.com/contact-us"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.hhtheatreco.com/guest-events",
+        "additionalSources": [
+          "https://www.universe.com/events/china-crisis-boxmoor-playhouse-tickets-F384SP"
+        ],
+        "note": "The theatre's guest events listed China Crisis on 26 September 2026, alongside tribute bills. Guest-hire programme, not proof of direct band-booking policy."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.hhtheatreco.com/guest-events",
+        "note": "The theatre's guest events listed China Crisis on 26 September 2026, alongside tribute bills. Guest-hire programme, not proof of direct band-booking policy.",
+        "checkedOn": "2026-12-31",
+        "artist": "China Crisis",
+        "eventDate": "2026-09-26"
       }
     },
     {
@@ -105523,17 +105638,31 @@
           "url": "https://www.hrr.co.uk/temple-island/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.nikkershaw.net/nik-kershaw-rewinds-in-henley/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cheeselogs.co.uk/2026/08/27/rewind-south-2026-basil-brush-sonia-slade-and-the-human-league-among-saturdays-stars/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Temple Island Meadows Henley-on-Thames UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "RG9 3DB",
       "discoveryGenres": [
         "rock",
         "alternative rock",
         "pop",
-        "r&b"
+        "r&b",
+        "synthpop",
+        "new wave"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -105547,6 +105676,22 @@
         "status": "room-or-programme-source-check",
         "note": "Rewind and Ticketmaster identify the Henley outdoor festival site. It is not the separately marketed Temple Island venue. Artist access is festival-specific; no permanent standing room capacity.",
         "checkedOn": "2026-12-17"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.nikkershaw.net/nik-kershaw-rewinds-in-henley/",
+        "additionalSources": [
+          "https://cheeselogs.co.uk/2026/08/27/rewind-south-2026-basil-brush-sonia-slade-and-the-human-league-among-saturdays-stars/"
+        ],
+        "note": "Rewind South at Temple Island Meadows included The Human League on Saturday 22 August 2026. Outdoor festival programming; no assumption of regular venue hire."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.nikkershaw.net/nik-kershaw-rewinds-in-henley/",
+        "note": "Rewind South at Temple Island Meadows included The Human League on Saturday 22 August 2026. Outdoor festival programming; no assumption of regular venue hire.",
+        "checkedOn": "2026-12-31",
+        "artist": "The Human League",
+        "eventDate": "2026-08-22"
       }
     },
     {
@@ -105757,6 +105902,12 @@
           "url": "https://www.skiddle.com/whats-on/Hertford/The-Dog-And-Whistle/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.meetup.com/hertford-lift-off-music-events/events/317590890/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Dog And Whistle Hertford UK",
@@ -105790,6 +105941,15 @@
         "note": "Fair Play profile explicitly references international, local and emerging acts and an artist enquiry email. Current public calendar has not corroborated this older application route. Preserve it as source history rather than a current verified pitching instruction.",
         "checkedOn": "2026-12-19",
         "additionalSources": []
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/dog-and-whistle",
+        "additionalSources": [
+          "https://www.meetup.com/hertford-lift-off-music-events/events/317590890/"
+        ],
+        "note": "Musicians' Union profile describes bands and local talent, but recent named bill retrieved was DJ-led; no recent dated original-band event or explicit current originals-only programme confirmed."
       }
     },
     {
@@ -106252,6 +106412,12 @@
           "url": "https://www.monkeygigslist.co.uk/kingshead",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.monkeygigslist.co.uk/kingshead/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Kings Head Huddersfield UK",
@@ -106300,6 +106466,15 @@
           "checkedOn": "2026-12-13"
         },
         "checkedOn": "2026-12-13"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://camra.org.uk/pubs/kings-head-huddersfield-178743",
+        "additionalSources": [
+          "https://www.monkeygigslist.co.uk/kingshead/"
+        ],
+        "note": "Local gig guide describes Sunday rock bands; CAMRA reports temporary closure from 25 December 2026 during station work, expected to reopen by 1 February 2027. No current dated original-band bill; recheck reopening."
       }
     },
     {
@@ -106848,6 +107023,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g186317-d2066592-Reviews-The_Sailmakers_Arms-Kingston_upon_Hull_East_Riding_of_Yorkshire_England.html",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Sailmakers Arms Hull UK",
@@ -106880,6 +107061,15 @@
           "https://www.visithull.com/listing/the-sailmakers-arms/247457101/",
           "https://www.skiddle.com/whats-on/Hull/The-Sailmakers-Arms/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.visithull.com/listing/the-sailmakers-arms/247457101/",
+        "additionalSources": [
+          "https://www.tripadvisor.co.uk/Restaurant_Review-g186317-d2066592-Reviews-The_Sailmakers_Arms-Kingston_upon_Hull_East_Riding_of_Yorkshire_England.html"
+        ],
+        "note": "Weekly entertainment described but no named dated original-band bill established."
       }
     },
     {
@@ -107901,6 +108091,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stayhappening.com/e/new-years-eve-party-E118SB80HV24I",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Thomas Wolsey Ipswich UK",
@@ -107931,6 +108127,15 @@
           "https://thethomaswolsey.co.uk/about-the-pub/",
           "https://thethomaswolsey.co.uk/contact/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.eventbrite.com/e/new-years-eve-party-tickets-2004812107983?aff=ebdssbcategorybrowse",
+        "additionalSources": [
+          "https://stayhappening.com/e/new-years-eve-party-E118SB80HV24I"
+        ],
+        "note": "New Year's Eve bill is a Joe Keeley duo; no qualifying original full-band bill established."
       }
     },
     {
@@ -108377,6 +108582,18 @@
           "url": "https://www.centrestagemt.org.uk/venue-hire-the-theatre",
           "checkedOn": "2026-12-18",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://deancastlecountrypark.com/venue/palace-theatre/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ayrshire360.com/media/pplb12bm/annual-report_2026_web-version_singlepageformat.pdf#page=19",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Grand Hall Kilmarnock Kilmarnock UK",
@@ -108406,6 +108623,15 @@
           "https://engagementea.east-ayrshire.gov.uk/heritage-leisure-and-public-realm/news_feed/palace-theatre-and-grand-hall",
           "https://www.centrestagemt.org.uk/venue-hire-the-theatre"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://deancastlecountrypark.com/venue/palace-theatre/",
+        "additionalSources": [
+          "https://ayrshire360.com/media/pplb12bm/annual-report_2026_web-version_singlepageformat.pdf#page=19"
+        ],
+        "note": "Grand Hall and Palace complex closed in 2024 for refurbishment; historical big-name shows do not confirm current operation. Hold for redevelopment/reopening."
       }
     },
     {
@@ -108714,17 +108940,24 @@
           "url": "https://www.kingstheatrekirkcaldy.com/about",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.kingstheatrekirkcaldy.com/event-details/alans-big-bus-pass-birthday-bash",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Kings Theatre Kirkcaldy UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "KY1 1HR",
       "discoveryGenres": [
         "rock",
         "folk",
         "comedy",
-        "theatre"
+        "theatre",
+        "metal"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -108738,6 +108971,22 @@
         "status": "room-or-programme-source-check",
         "note": "Operator identifies an active intimate waterfront venue presenting local and national music and other performance. No room count or criteria for unsolicited submissions in the About page.",
         "checkedOn": "2026-12-17"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.kingstheatrekirkcaldy.com/event-details/alans-big-bus-pass-birthday-bash",
+        "additionalSources": [
+          "https://www.kingstheatrekirkcaldy.com/about"
+        ],
+        "note": "The King's hosted a guitar-led bill with 13 Tombs, Feral Ghoul and a reunion of Sawyer on 17 October 2026, supporting local charities."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.kingstheatrekirkcaldy.com/event-details/alans-big-bus-pass-birthday-bash",
+        "note": "The King's hosted a guitar-led bill with 13 Tombs, Feral Ghoul and a reunion of Sawyer on 17 October 2026, supporting local charities.",
+        "checkedOn": "2026-12-31",
+        "artist": "13 Tombs / Feral Ghoul / Sawyer",
+        "eventDate": "2026-10-17"
       }
     },
     {
@@ -109306,10 +109555,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://duckndrake.co.uk/event/mick-mconnel-and-blue-thunder/2027-02-05/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://duckndrake.co.uk/event/the-mick-mcconnell-band/2026-03-13/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Duck & Drake Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS2 7DR",
       "discoveryGenres": [
@@ -109333,6 +109594,22 @@
           "https://camra.org.uk/pubs/duck-drake-leeds-177699",
           "https://gigxchange.app/gigs/open-mics/leeds/duck-and-drake"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://duckndrake.co.uk/event/mick-mconnel-and-blue-thunder/2027-02-05/",
+        "additionalSources": [
+          "https://duckndrake.co.uk/event/the-mick-mcconnell-band/2026-03-13/"
+        ],
+        "note": "The pub advertised Mick McConnell and Blue Thunder for 5 February 2027, explicitly describing blues-rock original material alongside standards."
+      },
+      "originalMusicEvidence": {
+        "url": "https://duckndrake.co.uk/event/mick-mconnel-and-blue-thunder/2027-02-05/",
+        "note": "The pub advertised Mick McConnell and Blue Thunder for 5 February 2027, explicitly describing blues-rock original material alongside standards.",
+        "checkedOn": "2026-12-31",
+        "artist": "Mick McConnell and Blue Thunder",
+        "eventDate": "2027-02-05"
       }
     },
     {
@@ -109787,6 +110064,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.crashrecords.co.uk/products/royal-blood-leeds-26",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.leedsbeckettsu.co.uk/whats-on/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Leeds Beckett University Leeds UK",
@@ -109816,7 +110105,16 @@
           "https://gigxchange.app/gigs/venues/leeds/leeds-beckett-university"
         ]
       },
-      "suspectedAliasOf": "leeds-leeds-beckett-students-union"
+      "suspectedAliasOf": "leeds-leeds-beckett-students-union",
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.crashrecords.co.uk/products/royal-blood-leeds-26",
+        "additionalSources": [
+          "https://www.leedsbeckettsu.co.uk/whats-on/"
+        ],
+        "note": "Royal Blood's 18 November album launch took place at Leeds Beckett Students' Union, already a separate evidence-qualified record. Treat this university-level row as possible duplicate, not an additional venue."
+      }
     },
     {
       "id": "leeds-millennium-square-leeds",
@@ -109998,6 +110296,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Leeds/Nation-Of-Shopkeepers/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Nation of Shopkeepers Leeds UK",
@@ -110026,6 +110330,15 @@
           "https://discoverleeds.co.uk/things-to-see-and-do/food-and-drink/nation-of-shopkeepers/",
           "https://ra.co/clubs/18130"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.anationofshopkeepers.com/events",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Leeds/Nation-Of-Shopkeepers/"
+        ],
+        "note": "Venue advertises live music but current calendar evidence does not establish a named dated originals band. Hold."
       }
     },
     {
@@ -110895,15 +111208,30 @@
           "url": "https://www.leedssong.com/contact/",
           "checkedOn": "2026-12-14",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/108895302-liz-jones-and-broken-windows-at-the-attic?came_from=74",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brudenellsocialclub.co.uk/whats-on/theo-vandenhoff1/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Attic Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LS10 1HD",
       "discoveryGenres": [
         "rock",
-        "pop"
+        "pop",
+        "roots rock",
+        "blues",
+        "psychedelic rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -110917,6 +111245,22 @@
         "status": "organiser-room-identity",
         "note": "Leeds Song confirms its event venue at 3 Sheaf Street. This resolves the arts-space identity, not a standing limit or pop-punk application policy.",
         "checkedOn": "2026-12-14"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.bandsintown.com/e/108895302-liz-jones-and-broken-windows-at-the-attic?came_from=74",
+        "additionalSources": [
+          "https://www.brudenellsocialclub.co.uk/whats-on/theo-vandenhoff1/"
+        ],
+        "note": "Liz Jones & Broken Windows listed an original roots-rock six-piece show at The Attic on 6 November 2026."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/e/108895302-liz-jones-and-broken-windows-at-the-attic?came_from=74",
+        "note": "Liz Jones & Broken Windows listed an original roots-rock six-piece show at The Attic on 6 November 2026.",
+        "checkedOn": "2026-12-31",
+        "artist": "Liz Jones & Broken Windows",
+        "eventDate": "2026-11-06"
       }
     },
     {
@@ -110951,6 +111295,18 @@
           "url": "https://backroomleeds.co.uk/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://backroomleeds.co.uk/events",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitleeds.co.uk/things-to-do/view-all/the-backroom/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Backroom Leeds UK",
@@ -110977,6 +111333,15 @@
         "additionalSources": [
           "https://backroomleeds.co.uk/private-hire"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://backroomleeds.co.uk/events",
+        "additionalSources": [
+          "https://www.visitleeds.co.uk/things-to-do/view-all/the-backroom/"
+        ],
+        "note": "Current programme is focused on club nights and DJs. No qualifying original-band event established."
       }
     },
     {
@@ -111017,6 +111382,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thebotanist.uk.com/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Botanist Trinity Leeds Leeds UK",
@@ -111042,6 +111413,15 @@
         "url": "https://thebotanist.uk.com/locations/leeds",
         "status": "reviewed-gaps-remain",
         "additionalSources": []
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://thebotanist.uk.com/locations/leeds",
+        "additionalSources": [
+          "https://thebotanist.uk.com/"
+        ],
+        "note": "Regular musicians, duos and bands advertised, but examples are mixed popular repertoire; original-band programming not established."
       }
     },
     {
@@ -111189,6 +111569,18 @@
           "url": "https://ossett-brewery.co.uk/pages/the-hop-leeds",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitleeds.co.uk/things-to-do/view-all/hop-leeds/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Leeds/The-Hop-Leeds/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Hop Leeds UK",
@@ -111216,6 +111608,15 @@
         "url": "https://ossett-brewery.co.uk/pages/the-hop-leeds",
         "status": "reviewed-gaps-remain",
         "additionalSources": []
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.visitleeds.co.uk/things-to-do/view-all/hop-leeds/",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Leeds/The-Hop-Leeds/"
+        ],
+        "note": "Pub and generic venue listings do not confirm a current dated original-band event."
       }
     },
     {
@@ -112629,6 +113030,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Lincoln/Komodo/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Komodo Lincoln UK",
@@ -112658,6 +113065,15 @@
           "https://ticket247.co.uk/Venue/20517",
           "https://www.skiddle.com/whats-on/Lincoln/The-Komodo/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://crescat.io/venues/komodo",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Lincoln/Komodo/"
+        ],
+        "note": "Live Friday/open mic venue lead, but no named dated original-band show located."
       }
     },
     {
@@ -112704,6 +113120,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.visitlincoln.com/things-to-do/entertainment/live-music-and-comedy/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/venues/lincoln",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Tower Lincoln UK",
@@ -112732,6 +113160,15 @@
           "https://www.visitlincoln.com/listing/the-tower-bar/95826101/",
           "https://www.thetowerlincoln.com/pub"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.visitlincoln.com/things-to-do/entertainment/live-music-and-comedy/",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/lincoln"
+        ],
+        "note": "General city guide and venue registry do not establish recent original-band performance at this specific Tower room. Do not substitute another Lincoln venue."
       }
     },
     {
@@ -112924,6 +113361,18 @@
           "url": "https://licensing.liverpool.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/3105/111185?Licence=False",
           "initialAccess": "reviewed-search-excerpt",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/24-Kitchen-Street/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://crescat.io/venues/24-kitchen-street",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "24 Kitchen Street Liverpool UK",
@@ -112947,6 +113396,15 @@
         "url": "https://ra.co/events/2565984",
         "note": "Organiser lists a December house/DJ club night. Venue is operating for this event; that is not evidence of an original live-band bill or policy.",
         "checkedOn": "2026-12-13"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.skiddle.com/whats-on/Liverpool/24-Kitchen-Street/",
+        "additionalSources": [
+          "https://crescat.io/venues/24-kitchen-street"
+        ],
+        "note": "Current listings emphasise DJs and club events; mixed programming described, but no named recent original full-band bill confirmed."
       }
     },
     {
@@ -113287,6 +113745,18 @@
           "url": "https://ratings.food.gov.uk/business/1916612",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bandgroupeez.com/venues/blackstone-street-warehouse",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/concerts/franky-rizardo-marco-carola-yousef-ben-sterling-kellie-allen",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Blackstone Street Warehouse, Liverpool Liverpool UK",
@@ -113314,6 +113784,15 @@
         "additionalSources": [
           "https://ratings.food.gov.uk/business/1916612"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://bandgroupeez.com/venues/blackstone-street-warehouse",
+        "additionalSources": [
+          "https://www.concertarchives.org/concerts/franky-rizardo-marco-carola-yousef-ben-sterling-kellie-allen"
+        ],
+        "note": "28 December 2026 bill is DJ-led; no recent qualifying original-band bill. Hold."
       }
     },
     {
@@ -113354,6 +113833,18 @@
           "url": "https://buyers-club.co.uk/about/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://buyers-club.co.uk/events/list/?eventDisplay=past",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.getintothis.co.uk/2016/10/shimmer-band-bribes-red-rum-club-buyers-club-liverpool/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Buyers Club Liverpool UK",
@@ -113387,6 +113878,15 @@
           "note": "Current operator booking page is for restaurant reservations; do not put that forward as artist contact. Earlier venue programming needs separate contemporary evidence.",
           "checkedOn": "2026-12-13"
         }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://buyers-club.co.uk/events/list/?eventDisplay=past",
+        "additionalSources": [
+          "https://www.getintothis.co.uk/2016/10/shimmer-band-bribes-red-rum-club-buyers-club-liverpool/"
+        ],
+        "note": "Historical original band shows date to 2016; current venue events do not establish a recent original-band show."
       }
     },
     {
@@ -113712,17 +114212,36 @@
           "url": "https://heebiejeebiesliverpool.com/__trashed/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/Heebie-Jeebies/Sundown-Marathon-Every-Time-We-Start-Again-Single-Launch/42136182/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://heebiejeebiesliverpool.com/tunnel/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/Heebies-Tunnel/JohnsysShots-Presents/43223080/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Heebie Jeebies Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L1 4BH",
       "discoveryGenres": [
         "indie",
         "disco",
         "alternative",
-        "dj"
+        "dj",
+        "rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -113736,6 +114255,23 @@
         "status": "room-or-programme-source-check",
         "note": "Operator describes several spaces and provides hire; venue events identify Tunnel as the basement. Do not attach a basement show or capacity to the whole complex by default.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Liverpool/Heebie-Jeebies/Sundown-Marathon-Every-Time-We-Start-Again-Single-Launch/42136182/",
+        "additionalSources": [
+          "https://heebiejeebiesliverpool.com/tunnel/",
+          "https://www.skiddle.com/whats-on/Liverpool/Heebies-Tunnel/JohnsysShots-Presents/43223080/"
+        ],
+        "note": "Big Condo Records listed Sundown Marathon's second single launch on 25 April 2026 at The Tunnel, the current name for the basement venue formerly known as EBGBs. This evidence relates to the Heebie Jeebies basement only."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Liverpool/Heebie-Jeebies/Sundown-Marathon-Every-Time-We-Start-Again-Single-Launch/42136182/",
+        "note": "Big Condo Records listed Sundown Marathon's second single launch on 25 April 2026 at The Tunnel, the current name for the basement venue formerly known as EBGBs. This evidence relates to the Heebie Jeebies basement only.",
+        "checkedOn": "2026-12-31",
+        "artist": "Sundown Marathon",
+        "eventDate": "2026-04-25"
       }
     },
     {
@@ -114411,6 +114947,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.setlist.fm/venue/jacaranda-records-phase-one-liverpool-england-bd211c2.html",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://explore-liverpool.com/phase-one-officially-re-opens-its-doors-after-refurbishment/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Phase One Liverpool UK",
@@ -114443,6 +114991,15 @@
           "https://tickets.scruffoftheneck.com/event/bilk-intimate-stripped-back-jacaranda-records-phase-one/",
           "https://www.jacarandarecords.com/thejacclub/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.setlist.fm/venue/jacaranda-records-phase-one-liverpool-england-bd211c2.html",
+        "additionalSources": [
+          "https://explore-liverpool.com/phase-one-officially-re-opens-its-doors-after-refurbishment/"
+        ],
+        "note": "Historic venue and one setlist lead, but current venue status and exact recent dated original band bill are uncertain. Check whether Phase One is distinct/current rather than conflating Jacaranda Baltic and Jacaranda."
       }
     },
     {
@@ -114477,10 +115034,22 @@
           "url": "https://cultureliverpool.co.uk/news/on-the-waterfront-returns-in-2027-first-headliner-announced/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cultureliverpool.co.uk/tours-experiences/just-announced-on-the-waterfront-2026/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://explore-liverpool.com/on-the-waterfront-presents-red-rum-club-full-line-up-announced/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pier Head Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L3 1DP",
       "discoveryGenres": [
@@ -114488,7 +115057,8 @@
         "indie rock",
         "alternative rock",
         "pop",
-        "classical"
+        "classical",
+        "indie"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -114502,6 +115072,22 @@
         "status": "room-or-programme-source-check",
         "note": "Promoter confirms June 2027 event series at Pier Head. Outdoor event configuration and promoter-specific bookings; no year-round band submission or fixed standing capacity inferred.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://cultureliverpool.co.uk/tours-experiences/just-announced-on-the-waterfront-2026/",
+        "additionalSources": [
+          "https://explore-liverpool.com/on-the-waterfront-presents-red-rum-club-full-line-up-announced/"
+        ],
+        "note": "Culture Liverpool listed Red Rum Club headlining the Pier Head outdoor festival on 19 June 2026. Seasonal concert site; no assumption of routine booking."
+      },
+      "originalMusicEvidence": {
+        "url": "https://cultureliverpool.co.uk/tours-experiences/just-announced-on-the-waterfront-2026/",
+        "note": "Culture Liverpool listed Red Rum Club headlining the Pier Head outdoor festival on 19 June 2026. Seasonal concert site; no assumption of routine booking.",
+        "checkedOn": "2026-12-31",
+        "artist": "Red Rum Club",
+        "eventDate": "2026-06-19"
       }
     },
     {
@@ -114536,6 +115122,18 @@
           "url": "https://www.visitliverpool.com/listing/pins-social-club/69199101/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/no-play-nye-rooftop-bash-tickets/liverpool-pins-social-club/2026-12-31-19-00",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/New-Years-Eve/43205417/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "PINS Social Club Liverpool UK",
@@ -114562,6 +115160,15 @@
         "status": "room-or-programme-source-check",
         "note": "Hire listing puts 300 standing on the rooftop only. Do not assign this private-event figure across the premises or assume grassroots touring-band fit.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.gigantic.com/no-play-nye-rooftop-bash-tickets/liverpool-pins-social-club/2026-12-31-19-00",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/New-Years-Eve/43205417/"
+        ],
+        "note": "No Play NYE rooftop bill expressly features cover sets and DJ music; separate brass party is not confirmed original material. Hold."
       }
     },
     {
@@ -114761,6 +115368,12 @@
           "url": "https://www.reddogsaloon.co.uk/venues/liverpool",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/Red-Dog-Saloon---Liverpool-Restaurant/Nashville-Nights-Liverpool/42624927/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Red Dog Saloon Liverpool Restaurant Liverpool UK",
@@ -114784,6 +115397,16 @@
         "status": "room-or-programme-source-check",
         "note": "Restaurant operator promotes ticketed live blues and similar dining events. No verified pop-punk band pitch route or standing figure.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.reddogsaloon.co.uk/venues/liverpool",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Liverpool/Red-Dog-Saloon---Liverpool-Restaurant/Nashville-Nights-Liverpool/42624927/",
+          "https://www.reddogsaloon.co.uk/red-dog-live"
+        ],
+        "note": "Nashville Nights advertise live country classics and late-night entertainment; no qualifying original-band set established."
       }
     },
     {
@@ -114818,16 +115441,30 @@
           "url": "https://www.intheparkfestival.com/info-liverpool",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://africaoye.com/2026/03/new-wave-of-artists-announced-for-2026-inc-acts-from-mozambique-trinidad-and-senegal/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.africaoye.com/events/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Sefton Park Liverpool UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "L17 3BP",
       "discoveryGenres": [
         "rock",
         "alternative rock",
-        "pop"
+        "pop",
+        "afropop",
+        "world music"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -114841,6 +115478,22 @@
         "status": "room-or-programme-source-check",
         "note": "Council describes park events and separate Palm House performance venue. Organiser documents an unallocated-standing festival layout; not an everyday park capacity or permanent room.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://africaoye.com/2026/03/new-wave-of-artists-announced-for-2026-inc-acts-from-mozambique-trinidad-and-senegal/",
+        "additionalSources": [
+          "https://www.africaoye.com/events/"
+        ],
+        "note": "Africa Oyé announced Ghorwane's original-music world tour performance on Saturday 20 June 2026 at Sefton Park. Seasonal outdoor festival use; no routine booking assumption."
+      },
+      "originalMusicEvidence": {
+        "url": "https://africaoye.com/2026/03/new-wave-of-artists-announced-for-2026-inc-acts-from-mozambique-trinidad-and-senegal/",
+        "note": "Africa Oyé announced Ghorwane's original-music world tour performance on Saturday 20 June 2026 at Sefton Park. Seasonal outdoor festival use; no routine booking assumption.",
+        "checkedOn": "2026-12-31",
+        "artist": "Ghorwane",
+        "eventDate": "2026-06-20"
       }
     },
     {
@@ -114875,6 +115528,18 @@
           "url": "https://sgt-peppers.co.uk/contact-sgt-peppers/",
           "checkedOn": "2026-12-16",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/sgt-peppers-liverpool-165858",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Liverpool/SGT-Peppers/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "SGT Peppers Liverpool UK",
@@ -114901,6 +115566,15 @@
         "status": "room-or-programme-source-check",
         "note": "Operator advertises daily live music. Artist submission, original-band repertoire and standing capacity remain unknown.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://camra.org.uk/pubs/sgt-peppers-liverpool-165858",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Liverpool/SGT-Peppers/"
+        ],
+        "note": "Regular live music advertised in Mathew Street; no recent named original-band show established."
       }
     },
     {
@@ -115431,16 +116105,30 @@
           "url": "https://www.alexandrapalace.com/the-park/summer-season/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.alexandrapalace.com/blog/big-names-big-views-and-even-bigger-summer-moments-at-alexandra-palace-park/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/kaleidoscope-festival-london-tickets/artist/5441999",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Alexandra Palace Park London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "N22 7AY",
       "discoveryGenres": [
         "rock",
         "alternative rock",
-        "pop"
+        "pop",
+        "indie rock",
+        "alternative"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -115454,6 +116142,22 @@
         "url": "https://www.alexandrapalace.com/the-park/summer-season/",
         "note": "Official outdoor Summer Season confirms festival usage. Do not transfer indoor Hall capacity or an artist booking route.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.alexandrapalace.com/blog/big-names-big-views-and-even-bigger-summer-moments-at-alexandra-palace-park/",
+        "additionalSources": [
+          "https://www.ticketmaster.co.uk/kaleidoscope-festival-london-tickets/artist/5441999"
+        ],
+        "note": "Palace operator advertised Super Furry Animals with The Beta Band and Badly Drawn Boy in Alexandra Palace Park on 12 July 2026. Outdoor park concert, distinct from indoor palace halls."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.alexandrapalace.com/blog/big-names-big-views-and-even-bigger-summer-moments-at-alexandra-palace-park/",
+        "note": "Palace operator advertised Super Furry Animals with The Beta Band and Badly Drawn Boy in Alexandra Palace Park on 12 July 2026. Outdoor park concert, distinct from indoor palace halls.",
+        "checkedOn": "2026-12-31",
+        "artist": "Super Furry Animals",
+        "eventDate": "2026-07-12"
       }
     },
     {
@@ -115750,15 +116454,23 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://cadoganhall.com/whats-on/colosseum-and-soft-machine-2026/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Cadogan Hall London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SW1X 9DQ",
       "discoveryGenres": [
         "rock",
-        "pop"
+        "pop",
+        "progressive rock",
+        "jazz rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -115775,6 +116487,22 @@
         "additionalSources": [
           "https://cadoganhall.com/about-us/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://cadoganhall.com/whats-on/colosseum-and-soft-machine-2026/",
+        "additionalSources": [
+          "https://cadoganhall.com/about-us/"
+        ],
+        "note": "Cadogan Hall listed progressive jazz-rock double bill Colosseum and Soft Machine on 3 December 2026. Seated hall; no new standing capacity claim."
+      },
+      "originalMusicEvidence": {
+        "url": "https://cadoganhall.com/whats-on/colosseum-and-soft-machine-2026/",
+        "note": "Cadogan Hall listed progressive jazz-rock double bill Colosseum and Soft Machine on 3 December 2026. Seated hall; no new standing capacity claim.",
+        "checkedOn": "2026-12-31",
+        "artist": "Colosseum + Soft Machine",
+        "eventDate": "2026-12-03"
       }
     },
     {
@@ -115893,6 +116621,18 @@
           "url": "https://www.chelseaphysicgarden.co.uk/venue-hire/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.chelseaphysicgarden.co.uk/event-type/live-music/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://chelseaheritagequarter.co.uk/events/ghost-stories-in-the-garden/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Chelsea Physic Garden London UK",
@@ -115919,6 +116659,15 @@
         "url": "https://www.chelseaphysicgarden.co.uk/venue-hire/",
         "note": "Dry hire; music supplied separately by accredited partners. No regular DIY artist pitch or concert-standing allocation.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.chelseaphysicgarden.co.uk/event-type/live-music/",
+        "additionalSources": [
+          "https://chelseaheritagequarter.co.uk/events/ghost-stories-in-the-garden/"
+        ],
+        "note": "Live music archive currently empty; storytelling event does not establish an original band bill."
       }
     },
     {
@@ -116076,10 +116825,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.livenation.com/event/intl_1639983/jimmy-eat-world-bleed-american-25th-anniversary",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/venues/crystal-palace-bowl--2?date=past",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Crystal Palace Bowl London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SE26 6UT",
       "discoveryGenres": [
@@ -116089,7 +116850,10 @@
         "r&b",
         "world music",
         "hip-hop",
-        "rap"
+        "rap",
+        "emo",
+        "pop punk",
+        "punk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -116107,6 +116871,22 @@
           "https://www.crystalpalacebowl.com/newstage",
           "https://www.ticketmaster.co.uk/south-facing"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.livenation.com/event/intl_1639983/jimmy-eat-world-bleed-american-25th-anniversary",
+        "additionalSources": [
+          "https://www.concertarchives.org/venues/crystal-palace-bowl--2?date=past"
+        ],
+        "note": "Palace Bowl Presents hosted Jimmy Eat World with Rise Against, The Get Up Kids and Jay Som on 16 August 2026. Seasonal outdoor concert, not grassroots booking policy."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.livenation.com/event/intl_1639983/jimmy-eat-world-bleed-american-25th-anniversary",
+        "note": "Palace Bowl Presents hosted Jimmy Eat World with Rise Against, The Get Up Kids and Jay Som on 16 August 2026. Seasonal outdoor concert, not grassroots booking policy.",
+        "checkedOn": "2026-12-31",
+        "artist": "Jimmy Eat World / Rise Against / The Get Up Kids",
+        "eventDate": "2026-08-16"
       }
     },
     {
@@ -116141,6 +116921,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.designmynight.com/london/whats-on/new-years-eve-party/new-years-eve-aboard-the-dixie-queen-2",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/venues/dixie-queen",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dixie Queen London UK",
@@ -116167,6 +116959,15 @@
         "additionalSources": [
           "https://www.venuesearchlondon.com/venues/hire-dixie-queen-3/whole-vessel"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.designmynight.com/london/whats-on/new-years-eve-party/new-years-eve-aboard-the-dixie-queen-2",
+        "additionalSources": [
+          "https://www.concertarchives.org/venues/dixie-queen"
+        ],
+        "note": "Current events are dinner, acoustic entertainment and DJs; older 2016 Skints performance is historical. No current original full-band evidence."
       }
     },
     {
@@ -116643,17 +117444,32 @@
           "url": "https://camra.org.uk/pubs/endeavour-deptford-196799",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.eventbrite.co.uk/e/the-outcasted-teens-dutch-punk-in-london-tickets-2006375814070?aff=ebdssbdestsearch",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/108901634-higher-walls-at-endeavour?came_from=253",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Endeavour Deptford London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SE8 4PQ",
       "discoveryGenres": [
         "indie",
         "punk",
         "rock",
-        "experimental"
+        "experimental",
+        "hardcore punk",
+        "punk rock",
+        "crust punk"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -116667,6 +117483,22 @@
         "status": "local-music-evidence",
         "note": "Deptford site at 39 Deptford Broadway corroborated by local venue reference and CAMRA. Independent punk listing points to room; no operator standing limit or stated booking route.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.eventbrite.co.uk/e/the-outcasted-teens-dutch-punk-in-london-tickets-2006375814070?aff=ebdssbdestsearch",
+        "additionalSources": [
+          "https://www.bandsintown.com/e/108901634-higher-walls-at-endeavour?came_from=253"
+        ],
+        "note": "The Local's 30 January 2027 event at 39 Deptford Broadway advertises The Outcasted Teens, RPC, 50 Foot Woman, Phat Problem, Barriers and Zaloba. Original punk bill, promoter-led."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.eventbrite.co.uk/e/the-outcasted-teens-dutch-punk-in-london-tickets-2006375814070?aff=ebdssbdestsearch",
+        "note": "The Local's 30 January 2027 event at 39 Deptford Broadway advertises The Outcasted Teens, RPC, 50 Foot Woman, Phat Problem, Barriers and Zaloba. Original punk bill, promoter-led.",
+        "checkedOn": "2026-12-31",
+        "artist": "The Outcasted Teens + supports",
+        "eventDate": "2027-01-30"
       }
     },
     {
@@ -116707,17 +117539,31 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gotobeat.com/gig/silk-live-in-london-m-/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gotobeat.com/venue/folklore-hoxton-/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Folklore London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "E2 7QL",
       "discoveryGenres": [
         "jazz",
         "indie",
         "folk",
-        "acoustic"
+        "acoustic",
+        "shoegaze",
+        "alternative rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -116732,6 +117578,22 @@
         "url": "https://crickcrackclub.com/whats-on/folklore-hoxton/",
         "status": "reviewed-gaps-remain",
         "additionalSources": []
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://gotobeat.com/gig/silk-live-in-london-m-/",
+        "additionalSources": [
+          "https://gotobeat.com/venue/folklore-hoxton-/"
+        ],
+        "note": "Gotobeat listed Silk's album promotion with Lost Velvet and Carrie Abyss at Folklore Hoxton on 20 June 2026; original shoegaze/alternative live bill."
+      },
+      "originalMusicEvidence": {
+        "url": "https://gotobeat.com/gig/silk-live-in-london-m-/",
+        "note": "Gotobeat listed Silk's album promotion with Lost Velvet and Carrie Abyss at Folklore Hoxton on 20 June 2026; original shoegaze/alternative live bill.",
+        "checkedOn": "2026-12-31",
+        "artist": "Silk / Lost Velvet / Carrie Abyss",
+        "eventDate": "2026-06-20"
       }
     },
     {
@@ -117353,6 +118215,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.inlondontoday.com/event/7BPC1R/traditional-music-session-howl-at-the-moon",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Howl at the Moon London UK",
@@ -117380,6 +118248,15 @@
         "additionalSources": [
           "https://camra.org.uk/pubs/howl-at-the-moon-london-124719"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.howlhoxton.com/",
+        "additionalSources": [
+          "https://www.inlondontoday.com/event/7BPC1R/traditional-music-session-howl-at-the-moon"
+        ],
+        "note": "Irish traditional music sessions listed. No evidence of an original-band concert at the Hoxton pub."
       }
     },
     {
@@ -118474,6 +119351,12 @@
           "url": "https://www.musicroomlondon.com/contact",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.musicroomlondon.com/event-details/bark-presents-mica-bernard-ep-launch",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Music Room London UK",
@@ -118499,6 +119382,15 @@
         "url": "https://www.musicroomlondon.com/whats-on",
         "note": "Music Room London at The Old Library, 116–118 New Cross Road SE14 5BA, not Amersham Arms. Operator showcases live performances and multiple performance areas; use official What's On and contact. Capacity/stage/artist route not verified.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.musicroomlondon.com/event-details/bark-presents-mica-bernard-ep-launch",
+        "additionalSources": [
+          "https://www.musicroomlondon.com/whats-on"
+        ],
+        "note": "BARK series promotes new alternative artists and bands; 2 May 2026 event was an EP launch with solo/uncertain lineup. Hold until a named full band with original repertoire is confirmed."
       }
     },
     {
@@ -118809,6 +119701,18 @@
           "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/music.html",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/ourhistory",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/music",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O'Neill's Wardour Street London UK",
@@ -118832,6 +119736,15 @@
         "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/music.html",
         "note": "Official live programme at 33–37 Wardour Street W1D 6PU includes acoustic/music nights and DJ entertainment. Not evidence of unsolicited originals booking. Confirm band room configuration and capacity before proposing.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/ourhistory",
+        "additionalSources": [
+          "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/music"
+        ],
+        "note": "Venue describes nightly party bands and emerging artist nights, but no current named original-band event or explicit originals programme confirmed."
       }
     },
     {
@@ -119116,6 +120029,12 @@
           "url": "https://www.queenelizabetholympicpark.co.uk/venues/riverside-east",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.riverside-east.co.uk/about-us",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Riverside East London UK",
@@ -119141,6 +120060,15 @@
         "url": "https://www.riverside-east.co.uk/venue-hire",
         "status": "reviewed-gaps-remain",
         "additionalSources": []
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.riverside-east.co.uk/about-us",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/london/riverside-east"
+        ],
+        "note": "Events focus on parties, DJs and sessions; no dated qualifying full-band event verified."
       }
     },
     {
@@ -119193,6 +120121,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slimjimsliquorstore.com/events/1721-live-rock-music-london-bar/?mo=12&yr=2026",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.slimjimsliquorstore.com/venue-rock-music-live-music-stage-n1/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Slim Jim's Liquor Store London UK",
@@ -119220,6 +120160,15 @@
           "https://www.slimjimsliquorstore.com/events/shooting-galleries-rock-music-l/",
           "https://www.slimjimsliquorstore.com/contact-rock-music-live-music-mail/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.slimjimsliquorstore.com/events/1721-live-rock-music-london-bar/?mo=12&yr=2026",
+        "additionalSources": [
+          "https://www.slimjimsliquorstore.com/venue-rock-music-live-music-stage-n1/"
+        ],
+        "note": "Rock bar advertised 1721 on 5 December 2026, but available sources do not establish original repertoire for that band. Hold rather than infer originals from genre."
       }
     },
     {
@@ -119706,6 +120655,18 @@
           "url": "https://camra.org.uk/pubs/boogaloo-highgate-124860",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://feverup.com/m/874807",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://list.co.uk/whats-on/3207767-the-boogaloo-sessions",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Boogaloo London UK",
@@ -119730,6 +120691,15 @@
         "status": "operator-calendar-mixed",
         "note": "Official Highgate what’s-on advertises regular bar activity and entertainment. Distinguish the pub from Boogaloo Radio; no standing cap or general original-band intake verified.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://feverup.com/m/874807",
+        "additionalSources": [
+          "https://list.co.uk/whats-on/3207767-the-boogaloo-sessions"
+        ],
+        "note": "17 December 2026 session featured stripped-back acoustic originals and covers; full-band setup not established. Hold."
       }
     },
     {
@@ -120358,6 +121328,12 @@
           "url": "https://www.lemonrock.com/flowerpotwalthamstowcentral",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lemonrock.com/flowerpotwalthamstowcentral?page=gigs",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Flowerpot London UK",
@@ -120380,6 +121356,15 @@
         "url": "https://www.lemonrock.com/flowerpotwalthamstowcentral",
         "note": "Venue's posted artist brief seeks covers and tributes. Do not prioritise as a pop-punk originals venue; no verified standing figure.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.lemonrock.com/flowerpotwalthamstowcentral",
+        "additionalSources": [
+          "https://www.lemonrock.com/flowerpotwalthamstowcentral?page=gigs"
+        ],
+        "note": "Booking description requests covers from the 1960s–90s; current calendar contains cover acts. No original-band evidence."
       }
     },
     {
@@ -120743,6 +121728,12 @@
           "url": "https://hirespace.com/Venues/London/81413/The-Macbeth",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hackney.moderngov.co.uk/documents/b18725/Supplementary%20Licensing%20Sub%20Committee%20C%20Agenda-%20Additional%20Information%20Wednesday%2024-Sep-2025%2019.00.pdf?T=9#page=35",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Macbeth London UK",
@@ -120766,6 +121757,15 @@
         "status": "licence-vs-directory",
         "note": "Council’s decision discussion reports revised overall capacity 100, against directory standing 150 and historic hire claims 250–300. Comparable current standing and booking terms unresolved.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://hackney.moderngov.co.uk/documents/b18725/Supplementary%20Licensing%20Sub%20Committee%20C%20Agenda-%20Additional%20Information%20Wednesday%2024-Sep-2025%2019.00.pdf?T=9#page=35",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/london/the-macbeth-hoxton"
+        ],
+        "note": "Former music pub closed in March 2025 and reportedly reopened as a pub in August 2025. No current dated original-band bill. Historical venue evidence not proof of current programme."
       }
     },
     {
@@ -120951,15 +121951,28 @@
           "kind": "venue",
           "url": "https://www.liveatchelsea.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liveatchelsea.com/patti-smith",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/live-at-chelsea-patti-smith-quartet-london-13-06-2027/event/1F006541BA8144C1",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Royal Hospital Chelsea London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SW3 4SR",
       "discoveryGenres": [
         "rock",
-        "pop"
+        "pop",
+        "punk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -120973,6 +121986,22 @@
         "url": "https://www.liveatchelsea.com/",
         "note": "Live at Chelsea organiser lists event series in Royal Hospital grounds; authorised seller describes fully seated. No permanent concert standing or DIY artist route.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.liveatchelsea.com/patti-smith",
+        "additionalSources": [
+          "https://www.ticketmaster.co.uk/live-at-chelsea-patti-smith-quartet-london-13-06-2027/event/1F006541BA8144C1"
+        ],
+        "note": "Live at Chelsea confirms Patti Smith Quartet on 13 June 2027 at Royal Hospital Chelsea. Seasonal outdoor concert series, often seated; no standing or grassroots hire inference."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.liveatchelsea.com/patti-smith",
+        "note": "Live at Chelsea confirms Patti Smith Quartet on 13 June 2027 at Royal Hospital Chelsea. Seasonal outdoor concert series, often seated; no standing or grassroots hire inference.",
+        "checkedOn": "2026-12-31",
+        "artist": "Patti Smith Quartet",
+        "eventDate": "2027-06-13"
       }
     },
     {
@@ -121394,6 +122423,18 @@
           "url": "https://gigishoxton.com/underbelly/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://my.lmalloyds.com/WP/WP/Event_display.aspx?EventKey=E26010",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.timeout.com/london/bars-and-pubs/gigis-hoxton",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Underbelly London UK",
@@ -121418,6 +122459,15 @@
         "status": "operator-programme-verified",
         "note": "Operator presents Hoxton Underbelly as the downstairs live-music and DJ space at Gigi’s, with stage. No confirmed standing cap or unsolicited artist route.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://my.lmalloyds.com/WP/WP/Event_display.aspx?EventKey=E26010",
+        "additionalSources": [
+          "https://www.timeout.com/london/bars-and-pubs/gigis-hoxton"
+        ],
+        "note": "October 2026 charity event confirmed live music but no qualifying named original-band programme verified. The Underbelly is the basement at Gigi's Hoxton."
       }
     },
     {
@@ -121598,10 +122648,22 @@
           "url": "https://unionchapel.org.uk/projects/news-views/union-chapel-strengthens-commercial-board-and-events-team-ahead-of-ambitious-live-programme-and-150th-anniversary",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://unionchapel.org.uk/venue/whats-on/darlingside",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://unionchapel.org.uk/venue/about",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Union Chapel Islington London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "N1 2UN",
       "discoveryGenres": [
@@ -121610,7 +122672,9 @@
         "indie",
         "world",
         "comedy",
-        "spoken-word"
+        "spoken-word",
+        "indie folk",
+        "folk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -121624,6 +122688,22 @@
         "status": "seated-only",
         "note": "Operator says auditorium is fully seated in pews; operator 900 room capacity is not standing. Do not transfer third-party standing layouts from other rooms.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://unionchapel.org.uk/venue/whats-on/darlingside",
+        "additionalSources": [
+          "https://unionchapel.org.uk/venue/about"
+        ],
+        "note": "Union Chapel lists original indie-folk trio Darlingside on 2 February 2027. Seating-only layout specified for this event, not a standing capacity."
+      },
+      "originalMusicEvidence": {
+        "url": "https://unionchapel.org.uk/venue/whats-on/darlingside",
+        "note": "Union Chapel lists original indie-folk trio Darlingside on 2 February 2027. Seating-only layout specified for this event, not a standing capacity.",
+        "checkedOn": "2026-12-31",
+        "artist": "Darlingside",
+        "eventDate": "2027-02-02"
       }
     },
     {
@@ -121753,17 +122833,31 @@
           "url": "https://www.towerhamlets.gov.uk/News_events/2026/July/IN-THE-NEIGHBOURHOOD-makes-its-annual-return-to-Victoria-Park.aspx",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.withguitars.com/all-points-east-announce-twenty-one-pilots-support-acts-gang-of-youths-jessie-murph-half-alive-noahfinnce-more/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/concerts/all-points-east-2026--15014960",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Victoria Park London London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "E9 5DU",
       "discoveryGenres": [
         "rock",
         "pop",
         "hip-hop",
-        "rap"
+        "rap",
+        "alternative rock",
+        "pop punk"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -121777,6 +122871,22 @@
         "url": "https://www.towerhamlets.gov.uk/News_events/2026/July/IN-THE-NEIGHBOURHOOD-makes-its-annual-return-to-Victoria-Park.aspx",
         "note": "Tower Hamlets links the park to All Points East and related programming. Capacity and artist contact are event-specific; no interchangeable fixed room limit.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.withguitars.com/all-points-east-announce-twenty-one-pilots-support-acts-gang-of-youths-jessie-murph-half-alive-noahfinnce-more/",
+        "additionalSources": [
+          "https://www.concertarchives.org/concerts/all-points-east-2026--15014960"
+        ],
+        "note": "All Points East on 30 August 2026 featured Twenty One Pilots, Gang of Youths, NOAHFINNCE and Mouth Culture at Victoria Park. Outdoor seasonal festival site."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.withguitars.com/all-points-east-announce-twenty-one-pilots-support-acts-gang-of-youths-jessie-murph-half-alive-noahfinnce-more/",
+        "note": "All Points East on 30 August 2026 featured Twenty One Pilots, Gang of Youths, NOAHFINNCE and Mouth Culture at Victoria Park. Outdoor seasonal festival site.",
+        "checkedOn": "2026-12-31",
+        "artist": "Twenty One Pilots / NOAHFINNCE / Mouth Culture",
+        "eventDate": "2026-08-30"
       }
     },
     {
@@ -121981,17 +123091,30 @@
           "url": "https://crescat.io/venues/west-hampstead-arts-club",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.tickettailor.com/events/westhampsteadartsclub/1995219",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://purchase.seetickets.com/event/john-hackett-band/west-hampstead-arts-club/3705284",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "West Hampstead Arts Club London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "NW6 1NR",
       "discoveryGenres": [
         "indie",
         "rock",
         "folk",
-        "singer-songwriter"
+        "singer-songwriter",
+        "progressive rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -122005,6 +123128,22 @@
         "status": "conflicting-layout-unspecified",
         "note": "Operator ticket shop describes 100 without layout; separate production-directory entry gives 80, also not explicitly standing. No standing cap adopted.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.tickettailor.com/events/westhampsteadartsclub/1995219",
+        "additionalSources": [
+          "https://purchase.seetickets.com/event/john-hackett-band/west-hampstead-arts-club/3705284"
+        ],
+        "note": "John Hackett Band were listed at West Hampstead Arts Club on 10 October 2026, a progressive-rock performance with original-recording history and solo support."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.tickettailor.com/events/westhampsteadartsclub/1995219",
+        "note": "John Hackett Band were listed at West Hampstead Arts Club on 10 October 2026, a progressive-rock performance with original-recording history and solo support.",
+        "checkedOn": "2026-12-31",
+        "artist": "John Hackett Band",
+        "eventDate": "2026-10-10"
       }
     },
     {
@@ -122039,6 +123178,18 @@
           "url": "https://camra.org.uk/pubs/wooden-cross-crouch-end-124953",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thelondonround.co.uk/pubs/wooden-cross/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thruddle.com/pubs/N89QH-TheWoodenCross",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wooden Cross (formerly Harringay Arms) London UK",
@@ -122063,6 +123214,15 @@
         "status": "small-pub-no-private-hire",
         "note": "Operator confirms Crouch Hill pub and does not offer private hire. Local directory lists music; this does not establish an original-band application policy or standing room.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://thelondonround.co.uk/pubs/wooden-cross/",
+        "additionalSources": [
+          "https://thruddle.com/pubs/N89QH-TheWoodenCross"
+        ],
+        "note": "Rebranded pub advertises weekly live music, but no named original-band event. Hold."
       }
     },
     {
@@ -122405,10 +123565,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.culturetrust.com/whats-on/uk-subs-1",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/25631/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hat Factory Arts Centre Luton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LU1 2EY",
       "discoveryGenres": [
@@ -122417,7 +123589,8 @@
         "folk",
         "world",
         "indie",
-        "hip-hop"
+        "hip-hop",
+        "punk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -122471,6 +123644,22 @@
           ],
           "finding": "Operator separates emerging-artist/open mic programming from named touring acts and several tribute events. This page does not establish current open full-band submissions."
         }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.culturetrust.com/whats-on/uk-subs-1",
+        "additionalSources": [
+          "https://wegottickets.com/f/25631/"
+        ],
+        "note": "The Culture Trust and ticket seller list UK Subs at the Hat Factory on 13 November 2026, an established original punk band."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.culturetrust.com/whats-on/uk-subs-1",
+        "note": "The Culture Trust and ticket seller list UK Subs at the Hat Factory on 13 November 2026, an established original punk band.",
+        "checkedOn": "2026-12-31",
+        "artist": "UK Subs",
+        "eventDate": "2026-11-13"
       }
     },
     {
@@ -122697,6 +123886,18 @@
           "url": "https://thelutonian.com/luton-musicians-join-forces-for-foodbank-fundraiser-ahead-of-christmas/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.lemonrock.com/georgeiiluton",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://lutonbid.org/food-and-drink/the-george-ii/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The George II Luton UK",
@@ -122733,6 +123934,15 @@
           ]
         },
         "finding": "Operator current contact confirms 70 Bute Street pub and hours; events page describes weekend live music but no named current original full-band event. Repertoire and standing gig capacity remain unknown."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.lemonrock.com/georgeiiluton",
+        "additionalSources": [
+          "https://lutonbid.org/food-and-drink/the-george-ii/"
+        ],
+        "note": "Live bands advertised but no current qualifying named original band bill established."
       }
     },
     {
@@ -123358,10 +124568,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Manchester/Big-Hands/Painkiller--Annex-Motive-Live-at-Big-Hands/42799289/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://bandfinder.uk/venue/10098.php",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Big Hands Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M13 9NS",
       "discoveryGenres": [
@@ -123369,7 +124591,9 @@
         "rock",
         "punk",
         "garage",
-        "soul"
+        "soul",
+        "alternative rock",
+        "hardcore punk"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -123399,7 +124623,13 @@
         "statedPolicy": {
           "sources": []
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.skiddle.com/whats-on/Manchester/Big-Hands/Painkiller--Annex-Motive-Live-at-Big-Hands/42799289/",
+          "note": "Sour Grapes Records presented Cardiff original rock group Painkiller with local alternative hardcore band Annex Motive on 14 November 2026.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-unconfirmed",
@@ -123410,6 +124640,22 @@
           "https://www.skiddle.com/whats-on/Manchester/Big-Hands/"
         ],
         "note": "Touring original band listings Scott Hepple and The Sun Band/Creepin Jesus February 2027 and Kombynat Robotron April. No current dedicated venue/promoter booking contact established; hold route rather than guessing."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Manchester/Big-Hands/Painkiller--Annex-Motive-Live-at-Big-Hands/42799289/",
+        "additionalSources": [
+          "https://bandfinder.uk/venue/10098.php"
+        ],
+        "note": "Sour Grapes Records presented Cardiff original rock group Painkiller with local alternative hardcore band Annex Motive on 14 November 2026."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Manchester/Big-Hands/Painkiller--Annex-Motive-Live-at-Big-Hands/42799289/",
+        "note": "Sour Grapes Records presented Cardiff original rock group Painkiller with local alternative hardcore band Annex Motive on 14 November 2026.",
+        "checkedOn": "2026-12-31",
+        "artist": "Painkiller / Annex Motive",
+        "eventDate": "2026-11-14"
       }
     },
     {
@@ -123432,10 +124678,22 @@
           "kind": "venue",
           "url": "https://www.cooplive.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.cooplive.com/events/blossoms-mcgx",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/venues/co-op-live?year=2026",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Co-op Live Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M11 3DL",
       "discoveryGenres": [
@@ -123443,7 +124701,8 @@
         "alternative rock",
         "metal",
         "hip-hop",
-        "rap"
+        "rap",
+        "indie rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -123457,6 +124716,22 @@
         "url": "https://www.cooplive.com/about-the-arena-69nb",
         "note": "Arena operator confirms mixed seating and separate rooms; third-party floor estimate is not an operator-confirmed saleable concert layout. No standing figure added.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.cooplive.com/events/blossoms-mcgx",
+        "additionalSources": [
+          "https://www.concertarchives.org/venues/co-op-live?year=2026"
+        ],
+        "note": "Co-op Live listed Blossoms with The Royston Club on 11 December 2026 as part of their original album tour. Arena event, not routine grassroots booking."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.cooplive.com/events/blossoms-mcgx",
+        "note": "Co-op Live listed Blossoms with The Royston Club on 11 December 2026 as part of their original album tour. Arena event, not routine grassroots booking.",
+        "checkedOn": "2026-12-31",
+        "artist": "Blossoms / The Royston Club",
+        "eventDate": "2026-12-11"
       }
     },
     {
@@ -123485,6 +124760,18 @@
           "url": "https://dulcimer-bar.co.uk/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.theskinny.co.uk/whats-on/manchester/pubs-bars/dulcimer-bar",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://dulcimer-bar.co.uk/about-us",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dulcimer Manchester UK",
@@ -123508,6 +124795,15 @@
         "url": "https://dulcimer-bar.co.uk/",
         "note": "Operator homepage identifies Chorlton bar (not Bolton). Do not infer a fixed standing capacity or open route for pop-punk acts from directory/club listings.",
         "checkedOn": "2026-12-17"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.theskinny.co.uk/whats-on/manchester/pubs-bars/dulcimer-bar",
+        "additionalSources": [
+          "https://dulcimer-bar.co.uk/about-us"
+        ],
+        "note": "Upstairs music space reported; no recent named original-band bill established."
       }
     },
     {
@@ -123542,10 +124838,22 @@
           "url": "https://camra.org.uk/pubs/grand-central-manchester-137690",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/108581042-sigils-at-grand-central?came_from=1220",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://metaltravels.com/grand-central/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Grand Central Alt Bar & Live Music Venue Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M1 5NH",
       "discoveryGenres": [
@@ -123553,7 +124861,9 @@
         "goth",
         "metal",
         "punk",
-        "rock"
+        "rock",
+        "post metal",
+        "alternative rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -123570,6 +124880,22 @@
         "additionalSources": [
           "https://camra.org.uk/pubs/grand-central-manchester-137690"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.bandsintown.com/e/108581042-sigils-at-grand-central?came_from=1220",
+        "additionalSources": [
+          "https://metaltravels.com/grand-central/"
+        ],
+        "note": "Macclesfield original post-metal band Sigils listed their Cryptic Sundays show at Grand Central on 13 September 2026, supporting the venue's current metal bill evidence."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/e/108581042-sigils-at-grand-central?came_from=1220",
+        "note": "Macclesfield original post-metal band Sigils listed their Cryptic Sundays show at Grand Central on 13 September 2026, supporting the venue's current metal bill evidence.",
+        "checkedOn": "2026-12-31",
+        "artist": "Sigils",
+        "eventDate": "2026-09-13"
       }
     },
     {
@@ -123598,6 +124924,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-27",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://manchesterfolk.com/news/manchester-folk-festival-celebrates-10-years-with-fionn-regan-pokey-lafarge-spiers-boden-olivia-chaney-leveret-more-announced/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Halle at St Michael's Manchester UK",
@@ -123623,6 +124955,15 @@
         "additionalSources": [
           "https://www.manchestertheatres.com/whats-on/hall%C3%A9-at-st-michael%27s_manchester"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://manchesterfolk.com/news/manchester-folk-festival-celebrates-10-years-with-fionn-regan-pokey-lafarge-spiers-boden-olivia-chaney-leveret-more-announced/",
+        "additionalSources": [
+          "https://halle.co.uk/venues/halle-at-st-michaels/"
+        ],
+        "note": "Folk festival includes Hallé St Michael's among its venues but exact band/date for this particular room is not established."
       }
     },
     {
@@ -123645,10 +124986,22 @@
           "kind": "venue",
           "url": "https://www.manchester.gov.uk/heatonpark",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.livefromheatonpark.co.uk/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://discover.ticketmaster.co.uk/music/parklife-reveals-full-line-up-for-2026-including-massive-headliners-75251/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Heaton Park Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M25 0EQ",
       "discoveryGenres": [
@@ -123657,7 +125010,9 @@
         "indie",
         "rock",
         "hip-hop",
-        "pop"
+        "pop",
+        "post punk",
+        "alternative rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -123671,6 +125026,22 @@
         "url": "https://www.manchester.gov.uk/parks-leisure-and-the-arts/parks-playgrounds-allotments-and-open-spaces/heaton-park/host-your-event-at-heaton-park",
         "note": "Council has an outdoor event application route. Parklife’s risk assessment uses an event-specific licensed capacity and lower sales target; no permanent room capacity or direct band route.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.livefromheatonpark.co.uk/",
+        "additionalSources": [
+          "https://discover.ticketmaster.co.uk/music/parklife-reveals-full-line-up-for-2026-including-massive-headliners-75251/"
+        ],
+        "note": "Promoter confirms Fontaines D.C. at Heaton Park for 3 and 4 July 2027. Outdoor seasonal concert site; no ordinary venue booking inference."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.livefromheatonpark.co.uk/",
+        "note": "Promoter confirms Fontaines D.C. at Heaton Park for 3 and 4 July 2027. Outdoor seasonal concert site; no ordinary venue booking inference.",
+        "checkedOn": "2026-12-31",
+        "artist": "Fontaines D.C.",
+        "eventDate": "2027-07-03"
       }
     },
     {
@@ -123693,6 +125064,18 @@
           "kind": "venue",
           "url": "https://www.facebook.com/hopandhazlewood/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://happeningnext.com/event/the-hop-jam-night-with-xander-andamp-the-peace-pirates-eid3a0efn1t14",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.setlist.fm/venue/hop-and-hazlewood-tyldesley-england-bdecd26.html",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hop and Hazlewood Manchester UK",
@@ -123716,6 +125099,15 @@
         "url": "https://happeningnext.com/event/the-hop-jam-night-with-xander-andamp-the-peace-pirates-eid3a0efn1t14",
         "note": "Evidence points to Elliott Street, Tyldesley, not a Bolton room. Blues jam listings do not establish regular original-band intake; standing and official booking remain unknown.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://happeningnext.com/event/the-hop-jam-night-with-xander-andamp-the-peace-pirates-eid3a0efn1t14",
+        "additionalSources": [
+          "https://www.setlist.fm/venue/hop-and-hazlewood-tyldesley-england-bdecd26.html"
+        ],
+        "note": "December 2026 Xander & The Peace Pirates listing describes recurring jam, separate dated setlist from December 2025 is historical. Hold pending recent original-band concert."
       }
     },
     {
@@ -123738,10 +125130,28 @@
           "kind": "venue",
           "url": "http://www.klangbarmcr.com/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Manchester/Klang/Shimmer-Presents-Airtight-Headline-at-Klang-Bar-Manchester/43124922/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://linktr.ee/airtightuk",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://aatmavenue.co.uk/event/airtight-my-only-solution-head-cloud-hooligan/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Klang Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M14 6LE",
       "discoveryGenres": [
@@ -123749,7 +125159,9 @@
         "alternative",
         "punk",
         "grunge",
-        "hardcore punk"
+        "hardcore punk",
+        "alternative rock",
+        "post hardcore"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -123763,6 +125175,23 @@
         "url": "https://satellite.mmu.ac.uk/northernquota-old/is-this-fallowfields-new-student-gig-hotspot/",
         "note": "Fallowfield venue at 236–238 Wilmslow Road in the former HandleBar. Reports upstairs gigs and vinyl nights; independent source does not establish current standing limit or stated band policy.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Manchester/Klang/Shimmer-Presents-Airtight-Headline-at-Klang-Bar-Manchester/43124922/",
+        "additionalSources": [
+          "https://linktr.ee/airtightuk",
+          "https://aatmavenue.co.uk/event/airtight-my-only-solution-head-cloud-hooligan/"
+        ],
+        "note": "Shimmer presented Airtight with Hooligan, Whtvrmns and Ropeburn at Klang on 26 November 2026; Airtight is an original alt-rock band."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Manchester/Klang/Shimmer-Presents-Airtight-Headline-at-Klang-Bar-Manchester/43124922/",
+        "note": "Shimmer presented Airtight with Hooligan, Whtvrmns and Ropeburn at Klang on 26 November 2026; Airtight is an original alt-rock band.",
+        "checkedOn": "2026-12-31",
+        "artist": "Airtight / Ropeburn / Hooligan",
+        "eventDate": "2026-11-26"
       }
     },
     {
@@ -126195,17 +127624,30 @@
           "kind": "venue",
           "url": "https://livefromwythenshawepark.co.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wearejames.com/news/2026/11/coming-home-to-wythenshaw-park/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.livefromwythenshawepark.co.uk/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wythenshawe Park Manchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "M23 0AB",
       "discoveryGenres": [
         "indie",
         "rock",
         "pop",
-        "alternative"
+        "alternative",
+        "indie rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -126219,6 +127661,22 @@
         "url": "https://tfgm.com/live-from-wythenshawe-park",
         "note": "TfGM and organiser event plan corroborate temporary outdoor concert configurations, not a permanent band room or one reusable standing number.",
         "checkedOn": "2026-12-16"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://wearejames.com/news/2026/11/coming-home-to-wythenshaw-park/",
+        "additionalSources": [
+          "https://www.livefromwythenshawepark.co.uk/"
+        ],
+        "note": "Promoter confirms James with The Charlatans and Razorlight at Wythenshawe Park on 29 August 2027. Seasonal outdoor site, not routine venue hire."
+      },
+      "originalMusicEvidence": {
+        "url": "https://wearejames.com/news/2026/11/coming-home-to-wythenshaw-park/",
+        "note": "Promoter confirms James with The Charlatans and Razorlight at Wythenshawe Park on 29 August 2027. Seasonal outdoor site, not routine venue hire.",
+        "checkedOn": "2026-12-31",
+        "artist": "James / The Charlatans / Razorlight",
+        "eventDate": "2027-08-29"
       }
     },
     {
