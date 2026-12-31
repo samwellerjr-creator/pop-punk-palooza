@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -53276,12 +53276,12 @@
           "unknown"
         ],
         "bookingModel": "self-promoted-hire",
-        "unsolicitedApplications": "yes",
+        "unsolicitedApplications": "no",
         "submissionRoute": {
           "kind": "booking-enquiry",
           "label": "Booking or enquiry information",
           "url": "mailto:hello@soho-social.com",
-          "conditions": "Bands and promoters can contact the venue directly. No room hire charge; published private-hire terms specify a £100 deposit and agreed minimum bar spend, with any shortfall payable. Arrange soundcheck, bring or hire a suitable live-band PA; no tech pack, viewings available. Basement access via stairs."
+          "conditions": "Direct room-hire enquiries from bands and promoters are welcome, but the venue does not independently book bands into this basement. Bring your own live-band PA. No room hire charge; published hire terms specify a £100 deposit and agreed minimum bar spend, with any shortfall payable. Arrange access, soundcheck and viewing (basement stairs)."
         },
         "statedPolicy": {
           "sources": [
@@ -53293,14 +53293,19 @@
               "sourceType": "venue-email-reply",
               "receivedOn": "2026-12-30",
               "checkedOn": "2026-12-31"
+            },
+            {
+              "sourceType": "venue-email-reply",
+              "receivedOn": "2026-12-31",
+              "checkedOn": "2026-12-31"
             }
           ],
           "checkedOn": "2026-12-31",
-          "unsolicitedApplications": "Direct enquiries from bands and promoters accepted; confirmed by operator 30 December 2026.",
-          "bookingModel": "Direct hire enquiries from bands and promoters; no automatic booked slot."
+          "unsolicitedApplications": "No applications for independently venue-booked slots; direct room-hire enquiries accepted.",
+          "bookingModel": "Self-promoted hire only; operator reconfirmed 31 December 2026."
         },
         "checkedOn": "2026-12-31",
-        "bookingModelBasis": "Published enquiry route or observed promoter programme; not an exclusive booking model."
+        "bookingModelBasis": "Confirmed by operator for the downstairs room."
       },
       "nationalBandResearchFollowUp": {
         "status": "operator-confirmed-standing",
@@ -136176,10 +136181,22 @@
           "url": "https://www.eventbrite.co.uk/e/rbl-bitterne-music-night-waldo-salt-charlie-smith-dkenzion-tickets-2004059668416",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/mgrtiwyo/rbl-bitterne-music-night-waldo-salt-charlie-smith-d-kenzion",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/109018775-red-light-spies-at-bitterne-royal-british-legion-club-ltd?came_from=2870",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Bitterne Royal British Legion Club Southampton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SO19 5JR",
       "discoveryGenres": [
@@ -136256,12 +136273,12 @@
           "checkedOn": "2026-12-14"
         },
         "observedProgramming": {
-          "note": "Waldo Salt, Charlie Smith and D’Kenzion were listed for the 4 December 2026 RBL Bitterne Music Night.",
-          "url": "https://www.skiddle.com/whats-on/Southampton/Bitterne-Royal-British-Legion-Club/RBL-Bitterne-Music-Night/43126980/",
-          "checkedOn": "2026-12-21",
+          "url": "https://www.fatsoma.com/e/mgrtiwyo/rbl-bitterne-music-night-waldo-salt-charlie-smith-d-kenzion",
+          "note": "Grassroots RBL Bitterne Music Night on 4 December 2026 advertised two local bands and two acoustic artists, including Waldo Salt; future regular programme not established.",
+          "checkedOn": "2026-12-31",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-14",
+        "checkedOn": "2026-12-31",
         "guidanceSources": [
           {
             "url": "https://www.skiddle.com/whats-on/Southampton/Bitterne-Royal-British-Legion-Club/RBL-Bitterne-Music-Night/43126980/",
@@ -136269,6 +136286,22 @@
             "checkedOn": "2026-12-13"
           }
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fatsoma.com/e/mgrtiwyo/rbl-bitterne-music-night-waldo-salt-charlie-smith-d-kenzion",
+        "additionalSources": [
+          "https://www.bandsintown.com/e/109018775-red-light-spies-at-bitterne-royal-british-legion-club-ltd?came_from=2870"
+        ],
+        "note": "Grassroots RBL Bitterne Music Night on 4 December 2026 advertised two local bands and two acoustic artists, including Waldo Salt; future regular programme not established."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.fatsoma.com/e/mgrtiwyo/rbl-bitterne-music-night-waldo-salt-charlie-smith-d-kenzion",
+        "note": "Grassroots RBL Bitterne Music Night on 4 December 2026 advertised two local bands and two acoustic artists, including Waldo Salt; future regular programme not established.",
+        "checkedOn": "2026-12-31",
+        "artist": "Waldo Salt",
+        "eventDate": "2026-12-04"
       }
     },
     {
@@ -137604,10 +137637,16 @@
           "url": "https://www.warehouseartscentre.com/events-calendar",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://camra.org.uk/pubs/warehouse-arts-centre-southport-200193",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Warehouse Arts Centre Southport UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "PR8 1QN",
       "discoveryGenres": [
@@ -137656,6 +137695,20 @@
         "additionalSources": [
           "https://www.warehouseartscentre.com/events-calendar"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-music-policy-evidence",
+        "url": "https://camra.org.uk/pubs/warehouse-arts-centre-southport-200193",
+        "additionalSources": [
+          "https://www.warehouseartscentre.com/performer-aplication"
+        ],
+        "note": "New West Street venue and its explicit application for original acts; CAMRA confirms it opened in June 2026 for emerging musicians. Room booking is not a guaranteed slot."
+      },
+      "originalMusicEvidence": {
+        "url": "https://camra.org.uk/pubs/warehouse-arts-centre-southport-200193",
+        "note": "New West Street venue and its explicit application for original acts; CAMRA confirms it opened in June 2026 for emerging musicians. Room booking is not a guaranteed slot.",
+        "checkedOn": "2026-12-31"
       }
     },
     {
@@ -139848,10 +139901,22 @@
           "url": "https://hangar18musicvenue.co.uk/venue-hire-large-event-space-swansea/",
           "checkedOn": "2026-12-15",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ticket247.co.uk/Event/black-lakes-broken-idols-tour-at-hangar-18-music-venue-swansea-559062",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hangar18musicvenue.co.uk/whats-on-swansea/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hangar 18 Swansea UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SA1 3QQ",
       "discoveryGenres": [
@@ -139859,7 +139924,9 @@
         "metal",
         "punk",
         "alternative",
-        "indie"
+        "indie",
+        "hard rock",
+        "alternative metal"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -139904,7 +139971,13 @@
           "url": "https://hangar18musicvenue.co.uk/venue-hire-large-event-space-swansea/",
           "conditions": "Official venue explicitly offers paid touring-band hire and free hire for local grassroots bands (confirm current conditions); 300-capacity first-floor room with professional PA, stage and lighting. Current original bill Black/Lakes."
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://ticket247.co.uk/Event/black-lakes-broken-idols-tour-at-hangar-18-music-venue-swansea-559062",
+          "note": "Black Lakes advertise their Broken Idols tour finale on 10 April 2027 at Hangar 18, Swansea; hard rock and alternative metal.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-verified",
@@ -139915,6 +139988,22 @@
           "https://hangar18musicvenue.co.uk/"
         ],
         "note": "Official venue explicitly offers paid touring-band hire and free hire for local grassroots bands (confirm current conditions); 300-capacity first-floor room with professional PA, stage and lighting. Current original bill Black/Lakes."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://ticket247.co.uk/Event/black-lakes-broken-idols-tour-at-hangar-18-music-venue-swansea-559062",
+        "additionalSources": [
+          "https://hangar18musicvenue.co.uk/whats-on-swansea/"
+        ],
+        "note": "Black Lakes advertise their Broken Idols tour finale on 10 April 2027 at Hangar 18, Swansea; hard rock and alternative metal."
+      },
+      "originalMusicEvidence": {
+        "url": "https://ticket247.co.uk/Event/black-lakes-broken-idols-tour-at-hangar-18-music-venue-swansea-559062",
+        "note": "Black Lakes advertise their Broken Idols tour finale on 10 April 2027 at Hangar 18, Swansea; hard rock and alternative metal.",
+        "checkedOn": "2026-12-31",
+        "artist": "Black Lakes",
+        "eventDate": "2027-04-10"
       }
     },
     {
@@ -140398,10 +140487,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://shropshire-events-guide.co.uk/mc-events/pale-fire-music-presents-kornastone-with-special-guest-rachel-mainstone/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://allevents.in/org/pale-fire-music/16044648",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Firefly Telford UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "TF2 6EJ",
       "discoveryGenres": [
@@ -140457,7 +140558,29 @@
           ],
           "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://shropshire-events-guide.co.uk/mc-events/pale-fire-music-presents-kornastone-with-special-guest-rachel-mainstone/",
+          "note": "Pale Fire Music promoted Kornastone at the Firefly on 1 August 2026; locally based original band.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://shropshire-events-guide.co.uk/mc-events/pale-fire-music-presents-kornastone-with-special-guest-rachel-mainstone/",
+        "additionalSources": [
+          "https://allevents.in/org/pale-fire-music/16044648"
+        ],
+        "note": "Pale Fire Music promoted Kornastone at the Firefly on 1 August 2026; locally based original band."
+      },
+      "originalMusicEvidence": {
+        "url": "https://shropshire-events-guide.co.uk/mc-events/pale-fire-music-presents-kornastone-with-special-guest-rachel-mainstone/",
+        "note": "Pale Fire Music promoted Kornastone at the Firefly on 1 August 2026; locally based original band.",
+        "checkedOn": "2026-12-31",
+        "artist": "Kornastone",
+        "eventDate": "2026-08-01"
       }
     },
     {
@@ -140498,10 +140621,16 @@
           "url": "https://www.rosestheatre.org/events/lindisfarne",
           "checkedOn": "2026-12-22",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.bandsintown.com/e/1040515251-lindisfarne-at-the-roses-theatre?came_from=900",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Roses Theatre Tewkesbury UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "GL20 5NX",
       "discoveryGenres": [
@@ -140509,7 +140638,8 @@
         "rock",
         "jazz",
         "comedy",
-        "theatre"
+        "theatre",
+        "folk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -140558,8 +140688,14 @@
           ],
           "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-18",
-        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings."
+        "checkedOn": "2026-12-31",
+        "bookingModelBasis": "The operator publishes a hire route; this does not describe all gig bookings.",
+        "observedProgramming": {
+          "url": "https://www.rosestheatre.org/events/lindisfarne",
+          "note": "Venue advertises original folk-rock five-piece Lindisfarne for 24 April 2027, alongside a wide theatre programme.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "capacityHistory": [
         {
@@ -140569,7 +140705,23 @@
           "capacityNote": "367 theatre seats; not a standing capacity.",
           "replacedOn": "2026-12-18"
         }
-      ]
+      ],
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.rosestheatre.org/events/lindisfarne",
+        "additionalSources": [
+          "https://www.bandsintown.com/e/1040515251-lindisfarne-at-the-roses-theatre?came_from=900"
+        ],
+        "note": "Venue advertises original folk-rock five-piece Lindisfarne for 24 April 2027, alongside a wide theatre programme."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.rosestheatre.org/events/lindisfarne",
+        "note": "Venue advertises original folk-rock five-piece Lindisfarne for 24 April 2027, alongside a wide theatre programme.",
+        "checkedOn": "2026-12-31",
+        "artist": "Lindisfarne",
+        "eventDate": "2027-04-24"
+      }
     },
     {
       "id": "torquay-babbacombe-theatre",
@@ -140615,17 +140767,25 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.skiddle.com/whats-on/Torquay/The-Babbacombe-Theatre/The-Real-Thing/42616356/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Babbacombe Theatre Torquay UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "TQ1 3LU",
       "discoveryGenres": [
         "pop",
         "rock",
         "comedy",
-        "variety"
+        "variety",
+        "soul",
+        "funk"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -140672,7 +140832,27 @@
           ],
           "checkedOn": "2026-12-16"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.skiddle.com/whats-on/Torquay/The-Babbacombe-Theatre/The-Real-Thing/42616356/",
+          "note": "The Real Thing are advertised with original hits and live band on 20 May 2027, distinct from tribute events.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Torquay/The-Babbacombe-Theatre/The-Real-Thing/42616356/",
+        "additionalSources": [],
+        "note": "The Real Thing are advertised with original hits and live band on 20 May 2027, distinct from tribute events."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Torquay/The-Babbacombe-Theatre/The-Real-Thing/42616356/",
+        "note": "The Real Thing are advertised with original hits and live band on 20 May 2027, distinct from tribute events.",
+        "checkedOn": "2026-12-31",
+        "artist": "The Real Thing",
+        "eventDate": "2027-05-20"
       }
     },
     {
@@ -141016,16 +141196,29 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hcpromotions.co.uk/event/starsailor-special-guests-25th-july-2026/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.warrington-worldwide.co.uk/2025/12/08/special-homecoming-gig-for-starsailor-at-golden-square/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Old Market Square, Warrington Warrington UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "WA1 1QB",
       "discoveryGenres": [
         "indie",
         "rock",
-        "pop"
+        "pop",
+        "indie rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -141091,7 +141284,13 @@
           "url": "https://gswarrington.com/community-engagement/",
           "conditions": "Golden Square invites professional community event enquiries. This is its distinct covered open-air concert square, not a year-round indoor room; 2,000-plus general event capacity is not a confirmed standing layout. Contact centre events team for specific promoter and terms."
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://hcpromotions.co.uk/event/starsailor-special-guests-25th-july-2026/",
+          "note": "HC Promotions advertised Starsailor and special guests for 25 July 2026 at Old Market Square, not evidence of a general open artist intake.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-verified",
@@ -141102,6 +141301,15 @@
           "https://gswarrington.com/event/starsailor-special-guests-at-old-market-square/"
         ],
         "note": "Golden Square invites professional community event enquiries. This is its distinct covered open-air concert square, not a year-round indoor room; 2,000-plus general event capacity is not a confirmed standing layout. Contact centre events team for specific promoter and terms."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://hcpromotions.co.uk/event/starsailor-special-guests-25th-july-2026/",
+        "additionalSources": [
+          "https://www.warrington-worldwide.co.uk/2025/12/08/special-homecoming-gig-for-starsailor-at-golden-square/"
+        ],
+        "note": "HC Promotions advertised Starsailor and special guests for 25 July 2026 at Old Market Square, not evidence of a general open artist intake."
       }
     },
     {
@@ -141130,6 +141338,18 @@
           "url": "https://waltonhallgardens.co.uk/weddings-catering/event-hire/",
           "checkedOn": "2026-12-17",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://waltonhallgardens.co.uk/could-be-real-tribute-festival-returns-2026/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://waltonhallgardens.co.uk/events/could-be-real/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Walton Hall and Gardens Warrington UK",
@@ -141176,6 +141396,15 @@
           "checkedOn": "2026-12-17"
         },
         "checkedOn": "2026-12-17"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://waltonhallgardens.co.uk/could-be-real-tribute-festival-returns-2026/",
+        "additionalSources": [
+          "https://waltonhallgardens.co.uk/events/could-be-real/"
+        ],
+        "note": "Tribute festival and private-hire programme confirmed; no current original-band event established."
       }
     },
     {
@@ -141708,17 +141937,32 @@
           "kind": "venue",
           "url": "https://www.arcwinchester.org.uk/",
           "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.arcwinchester.org.uk/event/dodge-brothers",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.winchestergigguide.co.uk/?action=Event&eventAction=display&eventID=17622",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Arc Winchester Winchester UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "SO23 8SB",
       "discoveryGenres": [
         "folk",
         "jazz",
         "world",
-        "indie"
+        "indie",
+        "rockabilly",
+        "blues",
+        "americana"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -141760,12 +142004,12 @@
           "checkedOn": "2026-12-13"
         },
         "observedProgramming": {
-          "note": "The Arc’s Performance Hall can switch from a seated theatre to a standing gig. Brave Rival featured on the February 2026 programme. The stage is nine metres wide and four metres deep.",
-          "url": "https://www.arcwinchester.org.uk/event/brave-rival",
-          "checkedOn": "2026-12-12",
+          "url": "https://www.arcwinchester.org.uk/event/dodge-brothers",
+          "note": "The Dodge Brothers, whose original songs blend early American styles, listed for 3 December 2026 at The Arc.",
+          "checkedOn": "2026-12-31",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2026-12-31",
         "bookingModelBasis": "Published hire or programming route, not a statement about every event."
       },
       "bandReadyResearch": {
@@ -141810,6 +142054,22 @@
         ],
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.arcwinchester.org.uk/event/dodge-brothers",
+        "additionalSources": [
+          "https://www.winchestergigguide.co.uk/?action=Event&eventAction=display&eventID=17622"
+        ],
+        "note": "The Dodge Brothers, whose original songs blend early American styles, listed for 3 December 2026 at The Arc."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.arcwinchester.org.uk/event/dodge-brothers",
+        "note": "The Dodge Brothers, whose original songs blend early American styles, listed for 3 December 2026 at The Arc.",
+        "checkedOn": "2026-12-31",
+        "artist": "The Dodge Brothers",
+        "eventDate": "2026-12-03"
       }
     },
     {
@@ -142134,15 +142394,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-25",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.liift.live/event/toploader-twelve-wolverhampton/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "TWELVE Wolverhampton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "WV1 1HP",
       "discoveryGenres": [
         "rock",
-        "pop"
+        "pop",
+        "pop rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -142197,7 +142464,29 @@
           ],
           "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.liift.live/event/toploader-twelve-wolverhampton/",
+          "note": "Toploader advertised for 8 October 2026 including their own recent material, separate from the venue's club programme.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.liift.live/event/toploader-twelve-wolverhampton/",
+        "additionalSources": [
+          "https://www.twelve12.co.uk/"
+        ],
+        "note": "Toploader advertised for 8 October 2026 including their own recent material, separate from the venue's club programme."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.liift.live/event/toploader-twelve-wolverhampton/",
+        "note": "Toploader advertised for 8 October 2026 including their own recent material, separate from the venue's club programme.",
+        "checkedOn": "2026-12-31",
+        "artist": "Toploader",
+        "eventDate": "2026-10-08"
       }
     },
     {
@@ -142640,6 +142929,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-26",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/pavilion-worthing-tickets-worthing/venue/255756",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pavilion, Worthing Worthing UK",
@@ -142762,7 +143057,16 @@
           "capacitySource": "https://wtm.uk/wp-content/uploads/2022/04/Youth-Ambassador-Trustee-Role-and-Info-Pack_compressed.pdf#page=2"
         }
       ],
-      "capacityStatus": "unconfirmed-standing-estimate"
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.ticketmaster.co.uk/pavilion-worthing-tickets-worthing/venue/255756",
+        "additionalSources": [
+          "https://wtm.uk/news/pavilion-turns-100/"
+        ],
+        "note": "Current listings include alumni and tribute-associated touring shows; no independently verified original full-band current bill on this check."
+      }
     },
     {
       "id": "wrexham-saith-seren",
@@ -143034,10 +143338,16 @@
           "url": "https://www.typawb.wales/about/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.wrexfest.com/event/cyfansoddi-perthyn-composing-belonging-ty-pawb-perfromance-space-am-ddim-free-entry/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Tŷ Pawb Wrexham UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LL13 8BB",
       "discoveryGenres": [
@@ -143045,7 +143355,8 @@
         "acoustic",
         "world",
         "indie",
-        "classical"
+        "classical",
+        "world music"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -143086,7 +143397,27 @@
           ],
           "checkedOn": "2026-12-17"
         },
-        "checkedOn": "2026-12-17"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.wrexfest.com/event/cyfansoddi-perthyn-composing-belonging-ty-pawb-perfromance-space-am-ddim-free-entry/",
+          "note": "Wrexfest programme at Tŷ Pawb Performance Space on 15 August 2026 included Panedeni, whose debut EP features original compositions and reimagined folk traditions.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.wrexfest.com/event/cyfansoddi-perthyn-composing-belonging-ty-pawb-perfromance-space-am-ddim-free-entry/",
+        "additionalSources": [],
+        "note": "Wrexfest programme at Tŷ Pawb Performance Space on 15 August 2026 included Panedeni, whose debut EP features original compositions and reimagined folk traditions."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.wrexfest.com/event/cyfansoddi-perthyn-composing-belonging-ty-pawb-perfromance-space-am-ddim-free-entry/",
+        "note": "Wrexfest programme at Tŷ Pawb Performance Space on 15 August 2026 included Panedeni, whose debut EP features original compositions and reimagined folk traditions.",
+        "checkedOn": "2026-12-31",
+        "artist": "Panedeni",
+        "eventDate": "2026-08-15"
       }
     },
     {
@@ -143145,6 +143476,12 @@
           "url": "https://williamastonwrexham.com/index.php/actions/tools/tools/download-file?id=2053102",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-19"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://williamastonwrexham.com/whats-on/music/rock",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "William Aston Hall Wrexham UK",
@@ -143196,6 +143533,15 @@
           "checkedOn": "2026-12-17"
         },
         "checkedOn": "2026-12-17"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://williamastonwrexham.com/about/about-us",
+        "additionalSources": [
+          "https://williamastonwrexham.com/whats-on/music/rock"
+        ],
+        "note": "Operator confirms past music acts including The Royston Club and Sweet but no dated recent original band established from these pages."
       }
     },
     {
@@ -143242,6 +143588,18 @@
           "url": "https://www.westlandsyeovil.co.uk/contact-us/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-18"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.concertarchives.org/venues/westlands--2",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://westlandsyeovil.co.uk/whats-on/music/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Westlands Entertainment Venue Yeovil UK",
@@ -143311,6 +143669,15 @@
         },
         "checkedOn": "2026-12-18",
         "bookingModelBasis": "Venue hire confirmed; programming preference and unsolicited submissions unknown."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.concertarchives.org/venues/westlands--2",
+        "additionalSources": [
+          "https://westlandsyeovil.co.uk/whats-on/music/"
+        ],
+        "note": "Historical contemporary original-band shows are documented, current programme mainly theatre, tribute and nostalgia; no recent qualifying exact band date established."
       }
     },
     {
@@ -143489,6 +143856,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-24",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fortyfiveuk.com/events/ray-cooper-white-sail-2",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "FortyFive Vinyl Cafe York UK",
@@ -143551,6 +143924,15 @@
           "checkedOn": "2026-12-24"
         },
         "checkedOn": "2026-12-24"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.fortyfiveuk.com/events/ray-cooper-white-sail-2",
+        "additionalSources": [
+          "https://www.fortyfiveuk.com/about"
+        ],
+        "note": "Venue listed folk trio White Sail with Ray Cooper on 12 November 2025; over one year old. Check newer dated band bill rather than treating older event as current."
       }
     },
     {
@@ -143591,16 +143973,30 @@
           "kind": "evidence",
           "checkedOn": "2026-12-24",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.whitesailband.com/gigs.htm",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://stayhappening.com/e/charity-fundraising-gig-for-julias-house-childrens-hospice-at-the-micklegate-social-york-E2ISY0VPGHE",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Micklegate Social York UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "YO1 6JX",
       "discoveryGenres": [
         "jazz",
         "indie",
-        "acoustic"
+        "acoustic",
+        "folk",
+        "americana"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -143648,13 +144044,35 @@
           ],
           "checkedOn": "2026-12-24"
         },
-        "checkedOn": "2026-12-24"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.whitesailband.com/gigs.htm",
+          "note": "White Sail's own gig archive lists the trio at Micklegate Social on 24 May 2026, with Odin Dragonfly and Heather Findlay.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "latestNationalSourceCheck": {
         "pass": "north-yorkshire-teesside-programme-and-rooms-194",
         "url": "https://www.micklegatesocial.co.uk/booking",
         "checkedOn": "2026-12-21",
         "note": "General booking page is separate from room hire; no published unsolicited band application established."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.whitesailband.com/gigs.htm",
+        "additionalSources": [
+          "https://stayhappening.com/e/charity-fundraising-gig-for-julias-house-childrens-hospice-at-the-micklegate-social-york-E2ISY0VPGHE"
+        ],
+        "note": "White Sail's own gig archive lists the trio at Micklegate Social on 24 May 2026, with Odin Dragonfly and Heather Findlay."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.whitesailband.com/gigs.htm",
+        "note": "White Sail's own gig archive lists the trio at Micklegate Social on 24 May 2026, with Odin Dragonfly and Heather Findlay.",
+        "checkedOn": "2026-12-31",
+        "artist": "White Sail",
+        "eventDate": "2026-05-24"
       }
     },
     {
@@ -143706,6 +144124,18 @@
           "url": "https://ncem.co.uk/recording-hire/",
           "kind": "evidence",
           "checkedOn": "2026-12-24",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ncem.co.uk/yemcf-text-reader/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigista.com/venue/yorkuk/ncemyork",
+          "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -143788,6 +144218,15 @@
           "https://workspaces.yorkcreatives.com/?venue-marker=national-centre-for-early-music"
         ],
         "note": "Official concert hire with stage lighting, flexible performance layout, optional ticketing and front of house; programming primarily early, world, jazz and folk. Confirm band sound and genre suitability."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://ncem.co.uk/yemcf-text-reader/",
+        "additionalSources": [
+          "https://www.gigista.com/venue/yorkuk/ncemyork"
+        ],
+        "note": "Current programme includes early music and seasonal folk ensembles; no clear current original full-band bill in these sources."
       }
     },
     {
@@ -143840,10 +144279,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-24",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ticketlab.app/event/36459-Vagabond-at-The-Basement-tickets",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://withjustahintofmayhem.blog/2026/01/26/vagabond-city-screen-basement-york-friday-23rd-january-2026/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Basement York UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "YO1 9QL",
       "discoveryGenres": [
@@ -143853,7 +144304,9 @@
         "singer-songwriter",
         "experimental",
         "jazz",
-        "spoken word"
+        "spoken word",
+        "pop punk",
+        "punk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -143905,13 +144358,35 @@
           ],
           "checkedOn": "2026-12-20"
         },
-        "checkedOn": "2026-12-20"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://ticketlab.app/event/36459-Vagabond-at-The-Basement-tickets",
+          "note": "Ticket listing and review confirm York pop-punk trio Vagabond at City Screen Basement on 23 January 2026.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "latestNationalSourceCheck": {
         "pass": "north-yorkshire-teesside-programme-and-rooms-194",
         "url": "https://www.picturehouses.com/food-and-drink/city-screen-picturehouse/the-basement",
         "checkedOn": "2026-12-21",
         "note": "Operator describes a 100-capacity live-events space below City Screen, layout unspecified; not confirmed standing."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://ticketlab.app/event/36459-Vagabond-at-The-Basement-tickets",
+        "additionalSources": [
+          "https://withjustahintofmayhem.blog/2026/01/26/vagabond-city-screen-basement-york-friday-23rd-january-2026/"
+        ],
+        "note": "Ticket listing and review confirm York pop-punk trio Vagabond at City Screen Basement on 23 January 2026."
+      },
+      "originalMusicEvidence": {
+        "url": "https://ticketlab.app/event/36459-Vagabond-at-The-Basement-tickets",
+        "note": "Ticket listing and review confirm York pop-punk trio Vagabond at City Screen Basement on 23 January 2026.",
+        "checkedOn": "2026-12-31",
+        "artist": "Vagabond",
+        "eventDate": "2026-01-23"
       }
     },
     {
@@ -147151,6 +147626,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://buzznews.shorthandstories.com/for-the-record-website/articles/venues-unplugged/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://gigxchange.app/gigs/open-mics/bournemouth/buffalo",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BH9 2AA",
@@ -147270,6 +147757,15 @@
           "https://www.screamsbythesea.com/event-details-registration/halloween-costume-competition-free-entry",
           "https://camra.org.uk/pubs/buffalo-bar-winton-194262"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://buzznews.shorthandstories.com/for-the-record-website/articles/venues-unplugged/",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/open-mics/bournemouth/buffalo"
+        ],
+        "note": "Current listings and local profile highlight acoustic acts, DJs and open mic; named recent original full-band gig unverified."
       }
     },
     {
@@ -147681,6 +148177,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.livenation.co.uk/brighton-dome-corn-exchange-tickets-vdp1511172",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gigantic.com/venue/brighton/brighton-dome-corn-exchange",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.daltonsbrighton.com/event-details/haywire-support-tba",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 1UG",
@@ -147819,6 +148333,16 @@
           "https://brightondome.org/plan-your-visit/getting-to-brighton-dome/",
           "https://historicengland.org.uk/listing/the-list/list-entry/1380398"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.livenation.co.uk/brighton-dome-corn-exchange-tickets-vdp1511172",
+        "additionalSources": [
+          "https://www.gigantic.com/venue/brighton/brighton-dome-corn-exchange",
+          "https://www.daltonsbrighton.com/event-details/haywire-support-tba"
+        ],
+        "note": "Haywire is at Daltons, not Corn Exchange. Brighton Dome multi-room listings do not establish a qualifying Corn Exchange gig."
       }
     },
     {
@@ -148468,6 +148992,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://quartersbrighton.co.uk/whatson/death-of-guitar-pop-uzghy",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://quartersbrighton.co.uk/whatson",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 1NB",
@@ -148477,9 +149013,11 @@
         "indie",
         "alternative",
         "rock",
-        "pop"
+        "pop",
+        "ska punk",
+        "ska"
       ],
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 700,
       "capacitySource": "https://eventotron.com/brighton-fringe-2026/venues/quarters",
@@ -148514,12 +149052,12 @@
           "checkedOn": "2026-12-13"
         },
         "observedProgramming": {
-          "note": "The live listings include Death Of Guitar Pop in May 2027, bringing ska, punk and indie to the seafront. The calendar also includes club nights.",
-          "url": "https://quartersbrighton.co.uk/whatson",
-          "checkedOn": "2026-12-12",
+          "url": "https://quartersbrighton.co.uk/whatson/death-of-guitar-pop-uzghy",
+          "note": "Venue advertises Death Of Guitar Pop for 7 May 2027, with ska, punk and brass-led original music.",
+          "checkedOn": "2026-12-31",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-31"
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -148597,6 +149135,22 @@
           "https://www.ticketmaster.co.uk/venue/255612",
           "https://whatsonsea.com/venue/quarters-brighton/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://quartersbrighton.co.uk/whatson/death-of-guitar-pop-uzghy",
+        "additionalSources": [
+          "https://quartersbrighton.co.uk/whatson"
+        ],
+        "note": "Venue advertises Death Of Guitar Pop for 7 May 2027, with ska, punk and brass-led original music."
+      },
+      "originalMusicEvidence": {
+        "url": "https://quartersbrighton.co.uk/whatson/death-of-guitar-pop-uzghy",
+        "note": "Venue advertises Death Of Guitar Pop for 7 May 2027, with ska, punk and brass-led original music.",
+        "checkedOn": "2026-12-31",
+        "artist": "Death Of Guitar Pop",
+        "eventDate": "2027-05-07"
       }
     },
     {
@@ -148668,6 +149222,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-29",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.nme.com/news/music/angine-de-poitrine-kick-off-great-escape-2026-opening-party-presented-by-nme-3945392",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brightonandhovenews.org/2026/05/21/the-great-escape-festival-and-beyond-part-1-25-reviews/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": null,
@@ -148675,9 +149241,11 @@
       "discoveryGenres": [
         "rock",
         "pop",
-        "celtic / irish"
+        "celtic / irish",
+        "post punk",
+        "alternative"
       ],
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacityReview": {
         "status": "reviewed-no-standing-figure",
@@ -148761,7 +149329,13 @@
           ],
           "checkedOn": "2026-12-13"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://greatescapefestival.com/festival-venue/tge-beach-the-deep-end/",
+          "note": "Official Great Escape festival room timetable and event announcement identify Angine de Poitrine and Ribbon Skirt on 13 May 2026; festival-only evidence.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "nationalBandResearch": {
         "checkedOn": "2026-12-26",
@@ -148785,6 +149359,24 @@
           "https://greatescapefestival.com/apply-to-play/",
           "https://gigxchange.app/gigs/venues/brighton/tge-beach-the-deep-end"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://greatescapefestival.com/festival-venue/tge-beach-the-deep-end/",
+        "additionalSources": [
+          "https://www.recordoftheday.com/news-and-press/angine-de-poitrineannouncedtoheadline-theopening-beach-partyat-the-great-escape-2026",
+          "https://www.nme.com/news/music/angine-de-poitrine-kick-off-great-escape-2026-opening-party-presented-by-nme-3945392",
+          "https://www.brightonandhovenews.org/2026/05/21/the-great-escape-festival-and-beyond-part-1-25-reviews/"
+        ],
+        "note": "Official Great Escape festival room timetable and event announcement identify Angine de Poitrine and Ribbon Skirt on 13 May 2026; festival-only evidence."
+      },
+      "originalMusicEvidence": {
+        "url": "https://greatescapefestival.com/festival-venue/tge-beach-the-deep-end/",
+        "note": "Official Great Escape festival room timetable and event announcement identify Angine de Poitrine and Ribbon Skirt on 13 May 2026; festival-only evidence.",
+        "checkedOn": "2026-12-31",
+        "artist": "Ribbon Skirt",
+        "eventDate": "2026-05-13"
       }
     },
     {
@@ -148850,6 +149442,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.designmynight.com/brighton/bars/beachfront/the-bootlegger-brighton/rock-n-roll-new-years-eve",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 1AL",
@@ -148972,6 +149570,15 @@
           "https://ratings.food.gov.uk/business/1406815",
           "https://www.visitbrighton.com/things-to-do/the-bootlegger-brighton-p2288281"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.designmynight.com/brighton/bars/beachfront/the-bootlegger-brighton/rock-n-roll-new-years-eve",
+        "additionalSources": [
+          "https://bootleggerbars.com/venues/brighton/"
+        ],
+        "note": "New Year's event promises 1950s and 1960s hits, not original act evidence."
       }
     },
     {
@@ -149031,15 +149638,28 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brightoncentre.co.uk/whats-on/2026/royal-blood/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.brightonandhovenews.org/2026/12/07/royal-blood-from-the-streets-of-worthing-to-the-brighton-centre/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 2GR",
       "ticketSearch": "The Brighton Centre Brighton UK",
       "discoveryGenres": [
         "rock",
-        "pop"
+        "pop",
+        "alternative rock"
       ],
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 5532,
       "capacitySource": "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf#page=4",
@@ -149119,7 +149739,13 @@
           ],
           "checkedOn": "2026-12-13"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://brightoncentre.co.uk/whats-on/2026/royal-blood/",
+          "note": "Venue listing and review confirm Royal Blood and The Xcerts on 4 December 2026.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "nationalBandResearch": {
         "checkedOn": "2026-12-26",
@@ -149158,6 +149784,22 @@
           "https://www.visitbrighton.com/things-to-do/brighton-centre-p1015231",
           "https://brightoncentre.co.uk/media/mescvsae/brighton-centre-access-statement.pdf"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://brightoncentre.co.uk/whats-on/2026/royal-blood/",
+        "additionalSources": [
+          "https://www.brightonandhovenews.org/2026/12/07/royal-blood-from-the-streets-of-worthing-to-the-brighton-centre/"
+        ],
+        "note": "Venue listing and review confirm Royal Blood and The Xcerts on 4 December 2026."
+      },
+      "originalMusicEvidence": {
+        "url": "https://brightoncentre.co.uk/whats-on/2026/royal-blood/",
+        "note": "Venue listing and review confirm Royal Blood and The Xcerts on 4 December 2026.",
+        "checkedOn": "2026-12-31",
+        "artist": "Royal Blood",
+        "eventDate": "2026-12-04"
       }
     },
     {
@@ -149205,6 +149847,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brightonstrangler.com/2025/12/05/lewes-road-inn-gig/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.planomato.com/en/brighton/p/tenderhooks-final-gig-of-the-year-lewes-road-inn",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN2 3LF",
@@ -149328,6 +149982,15 @@
           "https://ratings.food.gov.uk/business/1276579",
           "https://www.visitbrighton.com/food-and-drink/the-lewes-road-inn-p1846851"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://brightonstrangler.com/2025/12/05/lewes-road-inn-gig/",
+        "additionalSources": [
+          "https://www.planomato.com/en/brighton/p/tenderhooks-final-gig-of-the-year-lewes-road-inn"
+        ],
+        "note": "Artist account confirms Brighton Strangler played original album songs in November 2025, but over a year old; current Tenderhooks listing lacks corroborated original repertoire."
       }
     },
     {
@@ -149375,6 +150038,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theloftsouthsea.co.uk/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "PO5 2SE",
@@ -149496,6 +150165,15 @@
           "https://theloftsouthsea.co.uk/menu",
           "https://www.skylinesessions.co.uk/event-details/the-loft"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://theloftsouthsea.co.uk/whats-on",
+        "additionalSources": [
+          "https://theloftsouthsea.co.uk/"
+        ],
+        "note": "Current official programme centres soul brunches, DJ events and unspecified music; check recent original-band show separately."
       }
     },
     {
@@ -164744,6 +165422,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://thecommonroom.org.uk/event/marconi-union-matinee-show/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.getintonewcastle.co.uk/whats-on/the-common-room/janice-burns-jon-doran",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Common Room Of The Great North Newcastle upon Tyne UK",
@@ -164818,6 +165508,15 @@
           "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/directory-approved-ceremony-venues/common-room",
           "https://thecommonroom.org.uk/planning-your-visit/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://thecommonroom.org.uk/event/marconi-union-matinee-show/",
+        "additionalSources": [
+          "https://www.getintonewcastle.co.uk/whats-on/the-common-room/janice-burns-jon-doran"
+        ],
+        "note": "Marconi Union duo in December 2025 and acoustic duo currently not proof of current original full-band show."
       }
     },
     {
@@ -164882,10 +165581,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.gosforthcivictheatre.co.uk/event-details/shonen-knife-osaka-ramones",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.shonenknife.net/live.html",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Gosforth Civic Theatre Newcastle upon Tyne UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
       "promoterEvidence": [
         {
@@ -164938,7 +165649,13 @@
           ],
           "checkedOn": "2026-12-14"
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.gosforthcivictheatre.co.uk/event-details/shonen-knife-osaka-ramones",
+          "note": "Japanese punk band Shonen Knife advertise 30 May 2027 at Gosforth Civic Theatre, including their own music and Ramones tribute set.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "nationalBandResearchFollowUp": {
         "status": "operator-room-technical-detail",
@@ -164987,7 +165704,27 @@
           "https://www.gosforthcivictheatre.co.uk/your-visit",
           "https://ratings.food.gov.uk/business/1049528/gosforth-civic-theatre-newcastle-upon-tyne"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.gosforthcivictheatre.co.uk/event-details/shonen-knife-osaka-ramones",
+        "additionalSources": [
+          "https://www.shonenknife.net/live.html"
+        ],
+        "note": "Japanese punk band Shonen Knife advertise 30 May 2027 at Gosforth Civic Theatre, including their own music and Ramones tribute set."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.gosforthcivictheatre.co.uk/event-details/shonen-knife-osaka-ramones",
+        "note": "Japanese punk band Shonen Knife advertise 30 May 2027 at Gosforth Civic Theatre, including their own music and Ramones tribute set.",
+        "checkedOn": "2026-12-31",
+        "artist": "Shonen Knife",
+        "eventDate": "2027-05-30"
+      },
+      "discoveryGenres": [
+        "punk rock",
+        "pop punk"
+      ]
     },
     {
       "id": "sunderland-pop-recs",
@@ -165051,10 +165788,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://poprecs.co.uk/event/yourcodenameismilo/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://sunderlandcity.live/events/yourcodenameis-milo-pop-recs-2026-12-13",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Pop Recs Sunderland UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Promoter or event source; room identity, capacity and coordinates require checking.",
       "promoterEvidence": [
         {
@@ -165112,7 +165861,13 @@
           ],
           "checkedOn": "2026-12-13"
         },
-        "checkedOn": "2026-12-13"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://poprecs.co.uk/event/yourcodenameismilo/",
+          "note": "Pop Recs advertised original post-hardcore band YOURCODENAMEIS:MILO on 13 December 2026.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "nationalBandResearchFollowUp": {
         "status": "operator-room-technical-detail",
@@ -165141,7 +165896,20 @@
           "https://www.mysunderland.co.uk/article/18823/Pop-Recs-Ltd",
           "https://ratings.food.gov.uk/business/1360821/pop-recs-cic"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://poprecs.co.uk/event/yourcodenameismilo/",
+        "additionalSources": [
+          "https://sunderlandcity.live/events/yourcodenameis-milo-pop-recs-2026-12-13"
+        ],
+        "note": "Pop Recs advertised original post-hardcore band YOURCODENAMEIS:MILO on 13 December 2026."
+      },
+      "discoveryGenres": [
+        "post hardcore",
+        "alternative rock"
+      ]
     },
     {
       "id": "glasgow-galvanizers-swg3",
@@ -173636,6 +174404,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fonfestival.org/new-event/adapt-evening-show/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Full of Noises Barrow-in-Furness UK",
@@ -173711,6 +174485,15 @@
           "https://ratings.food.gov.uk/business/1862514",
           "https://cvannw.co.uk/network/full-of-noises"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.fonfestival.org/about/",
+        "additionalSources": [
+          "https://www.fonfestival.org/new-event/adapt-evening-show/"
+        ],
+        "note": "Experimental performance space; ADAPT is a cross-art production, not proof of a current original-band bill."
       }
     },
     {
@@ -173859,10 +174642,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thedavidhall.com/events/22/tom-toomey-band",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thedavidhall.com/events",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "David Hall South Petherton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Historical IVW sign-up; current operation and genre suitability require independent event evidence.",
       "networkEvidence": [
         {
@@ -173907,7 +174702,13 @@
           ],
           "checkedOn": "2026-12-16"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.thedavidhall.com/events/22/tom-toomey-band",
+          "note": "Venue advertised the Tom Toomey Band on 5 September 2026, featuring the songwriter and his band.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "postcode": "TA13 5AA",
       "address": "Roundwell Street, South Petherton TA13 5AA",
@@ -173930,7 +174731,28 @@
           "https://thedavidhall.com/content/how-to-get-here",
           "https://southpethertonparishcouncil.gov.uk/fri-30-october-the-david-hall-south-petherton-dan-whitehouse/"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.thedavidhall.com/events/22/tom-toomey-band",
+        "additionalSources": [
+          "https://www.thedavidhall.com/events"
+        ],
+        "note": "Venue advertised the Tom Toomey Band on 5 September 2026, featuring the songwriter and his band."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.thedavidhall.com/events/22/tom-toomey-band",
+        "note": "Venue advertised the Tom Toomey Band on 5 September 2026, featuring the songwriter and his band.",
+        "checkedOn": "2026-12-31",
+        "artist": "Tom Toomey Band",
+        "eventDate": "2026-09-05"
+      },
+      "discoveryGenres": [
+        "rock",
+        "folk",
+        "jazz"
+      ]
     },
     {
       "id": "stanley-white-room-music-cafe",
@@ -174171,10 +174993,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://soundbitenortheast.com/marketplace-three-tanners-bank-north-shields-preview/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://narcmagazine.com/preview-polyvinyl-three-tanners-bank-north-shields/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Three Tanners Bank North Shields UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Historical IVW sign-up; current operation and genre suitability require independent event evidence.",
       "networkEvidence": [
         {
@@ -174254,7 +175088,13 @@
           "url": "https://www.northshields800.com/whats-on/live-now-play-later-north-shields",
           "conditions": "Local anniversary programme provides venue email and verified original songwriter showcase; historical 2025 event, not current availability. Confirm future full-band route and public room setup before pitching."
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://soundbitenortheast.com/marketplace-three-tanners-bank-north-shields-preview/",
+          "note": "Marketplace, an indie-pop five-piece with released original music, advertised for 30 January 2027; Polyvinyl listed for October 2026.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-verified",
@@ -174264,7 +175104,27 @@
           "https://crescat.io/venues/three-tanners-bank"
         ],
         "note": "Local anniversary programme provides venue email and verified original songwriter showcase; historical 2025 event, not current availability. Confirm future full-band route and public room setup before pitching."
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://soundbitenortheast.com/marketplace-three-tanners-bank-north-shields-preview/",
+        "additionalSources": [
+          "https://narcmagazine.com/preview-polyvinyl-three-tanners-bank-north-shields/"
+        ],
+        "note": "Marketplace, an indie-pop five-piece with released original music, advertised for 30 January 2027; Polyvinyl listed for October 2026."
+      },
+      "originalMusicEvidence": {
+        "url": "https://soundbitenortheast.com/marketplace-three-tanners-bank-north-shields-preview/",
+        "note": "Marketplace, an indie-pop five-piece with released original music, advertised for 30 January 2027; Polyvinyl listed for October 2026.",
+        "checkedOn": "2026-12-31",
+        "artist": "Marketplace",
+        "eventDate": "2027-01-30"
+      },
+      "discoveryGenres": [
+        "indie pop",
+        "alternative"
+      ]
     },
     {
       "id": "hebden-bridge-wadsworth-community-centre",
@@ -174316,10 +175176,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hebdenbridge.co.uk/news/2026/069.html",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/f/15711",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wadsworth Community Centre Hebden Bridge UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Historical IVW sign-up; current operation and genre suitability require independent event evidence.",
       "networkEvidence": [
         {
@@ -174362,7 +175234,13 @@
           ],
           "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://hebdenbridge.co.uk/news/2026/069.html",
+          "note": "WLDFLWRS original Americana/folk-rock group listed for 16 May 2026 at Wadsworth Community Centre.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "postcode": "HX7 8RY",
       "address": "Billy Lane, Old Town, Hebden Bridge HX7 8RY",
@@ -174385,7 +175263,27 @@
           "https://wegottickets.com/location/30175",
           "https://wadsworthcommunityassociation.org.uk/centre-management/activities/"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://hebdenbridge.co.uk/news/2026/069.html",
+        "additionalSources": [
+          "https://wegottickets.com/f/15711"
+        ],
+        "note": "WLDFLWRS original Americana/folk-rock group listed for 16 May 2026 at Wadsworth Community Centre."
+      },
+      "originalMusicEvidence": {
+        "url": "https://hebdenbridge.co.uk/news/2026/069.html",
+        "note": "WLDFLWRS original Americana/folk-rock group listed for 16 May 2026 at Wadsworth Community Centre.",
+        "checkedOn": "2026-12-31",
+        "artist": "WLDFLWRS",
+        "eventDate": "2026-05-16"
+      },
+      "discoveryGenres": [
+        "americana",
+        "folk rock"
+      ]
     },
     {
       "id": "north-shields-alfie-and-fin-s",
@@ -174737,6 +175635,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://faithinstrangers.co.uk/events/1-800-girls-live",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Faith In Strangers Margate UK",
@@ -174820,6 +175724,15 @@
           "https://faithinstrangers.co.uk/information/how-to-find-us",
           "https://www.visitthanet.co.uk/attractions/faith-in-strangers/"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://faithinstrangers.co.uk/events/1-800-girls-live",
+        "additionalSources": [
+          "https://faithinstrangers.co.uk/events"
+        ],
+        "note": "Album-launch electronic live set and DJ programme; no named dated original full-band evidence."
       }
     },
     {
@@ -175137,10 +176050,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.jumborecords.co.uk/tickets-single.asp?event_id=33211",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oldwoollen.co.uk/terms-of-booking",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Old Woollen Leeds UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Network or event discovery; current booking suitability requires verification.",
       "networkEvidence": [
         {
@@ -175192,7 +176117,13 @@
           ],
           "checkedOn": "2026-12-14"
         },
-        "checkedOn": "2026-12-14"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.jumborecords.co.uk/tickets-single.asp?event_id=33211",
+          "note": "Jumbo Records ticket listing advertises original punk group The Rezillos on 31 October 2026 at Old Woollen.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "postcode": "LS28 5UJ",
       "address": "Sunny Bank Mills, 83–85 Town Street, Farsley, Pudsey LS28 5UJ",
@@ -175233,7 +176164,27 @@
           "https://oldwoollen.co.uk/about",
           "https://www.visitleeds.co.uk/things-to-do/view-all/the-old-woollen/"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.jumborecords.co.uk/tickets-single.asp?event_id=33211",
+        "additionalSources": [
+          "https://oldwoollen.co.uk/terms-of-booking"
+        ],
+        "note": "Jumbo Records ticket listing advertises original punk group The Rezillos on 31 October 2026 at Old Woollen."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.jumborecords.co.uk/tickets-single.asp?event_id=33211",
+        "note": "Jumbo Records ticket listing advertises original punk group The Rezillos on 31 October 2026 at Old Woollen.",
+        "checkedOn": "2026-12-31",
+        "artist": "The Rezillos",
+        "eventDate": "2026-10-31"
+      },
+      "discoveryGenres": [
+        "punk rock",
+        "new wave"
+      ]
     },
     {
       "id": "pocklington-pocklington-arts-centre",
@@ -175415,6 +176366,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/event/689774",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.rosslyncourt.com/about",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rosslyn Court Margate UK",
@@ -175508,6 +176471,15 @@
           "https://www.visitkent.co.uk/businesses/rosslyn-court-music-venue",
           "https://wegottickets.com/location/22511"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://wegottickets.com/event/689774",
+        "additionalSources": [
+          "https://www.rosslyncourt.com/about"
+        ],
+        "note": "Current jazz trio and acoustic programme verified; recent original full-band repertoire unresolved."
       }
     },
     {
@@ -175578,10 +176550,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wegottickets.com/event/682355/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://totalmk.co.uk/music/the-best-artists-the-best-talent-and-all-for-free-in-northampton",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Garibaldi Hotel Northampton UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Network or event discovery; current booking suitability requires verification.",
       "networkEvidence": [
         {
@@ -175668,7 +176652,13 @@
           "url": "mailto:shout@thegaribaldihotel.pub",
           "conditions": "CAMRA confirms the pub and public email. Past basement gigs and current afternoon live bands; ask about full-band originals, booker and current standing layout, not a guaranteed slot."
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://wegottickets.com/event/682355/",
+          "note": "Picky New Promotions listed Brighton original psych-indie group Hutch with The Vandervalls on 1 February 2026.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-verified",
@@ -175679,7 +176669,20 @@
           "https://www.skiddle.com/whats-on/Northampton/The-Garibaldi/"
         ],
         "note": "CAMRA confirms the pub and public email. Past basement gigs and current afternoon live bands; ask about full-band originals, booker and current standing layout, not a guaranteed slot."
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://wegottickets.com/event/682355/",
+        "additionalSources": [
+          "https://totalmk.co.uk/music/the-best-artists-the-best-talent-and-all-for-free-in-northampton"
+        ],
+        "note": "Picky New Promotions listed Brighton original psych-indie group Hutch with The Vandervalls on 1 February 2026."
+      },
+      "discoveryGenres": [
+        "indie",
+        "psychedelic rock"
+      ]
     },
     {
       "id": "barnsley-garrison",
@@ -176193,10 +177196,16 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://queenshallstudio.blogspot.com/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Studio Widnes Widnes UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "Musicians' Union directory listing; genre and booking suitability unverified.",
       "networkEvidence": [
         {
@@ -176264,7 +177273,24 @@
           "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
           "https://visithalton.co.uk/art-and-culture/the-studio/"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-music-policy-evidence",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+        "additionalSources": [
+          "https://queenshallstudio.blogspot.com/"
+        ],
+        "note": "Venue's Fair Play profile says original music nights give young bands a showcase, and accepts callout responses and general enquiries, subject to funding."
+      },
+      "originalMusicEvidence": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-studio-widnes",
+        "note": "Venue's Fair Play profile says original music nights give young bands a showcase, and accepts callout responses and general enquiries, subject to funding.",
+        "checkedOn": "2026-12-31"
+      },
+      "discoveryGenres": [
+        "original music"
+      ]
     },
     {
       "id": "london-chandos-arms",
@@ -176316,10 +177342,16 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://hello198945.wixsite.com/chandosarms",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Chandos Arms London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-music-policy-evidence",
       "notes": "MU network listing; original-band suitability and current operation require verification.",
       "networkEvidence": [
         {
@@ -176386,7 +177418,28 @@
           "https://ratings.food.gov.uk/business/1846779/chandos-arms/online-ratings",
           "https://camra.org.uk/pubs/chandos-arms-colindale-158084"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-music-policy-evidence",
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/chandos-arms",
+        "additionalSources": [
+          "https://hello198945.wixsite.com/chandosarms"
+        ],
+        "note": "Fair Play listing explicitly welcomes bands showcasing new material, focused on acoustic, folk, blues, twee pop, Americana and country. Check current intake before pitching."
+      },
+      "originalMusicEvidence": {
+        "url": "https://musiciansunion.org.uk/find-a-fair-play-music-venue/chandos-arms",
+        "note": "Fair Play listing explicitly welcomes bands showcasing new material, focused on acoustic, folk, blues, twee pop, Americana and country. Check current intake before pitching.",
+        "checkedOn": "2026-12-31"
+      },
+      "discoveryGenres": [
+        "folk",
+        "blues",
+        "americana",
+        "country",
+        "acoustic"
+      ]
     },
     {
       "id": "oakham-platform-one-at-the-railway",
@@ -176545,10 +177598,16 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.useyourlocal.com/pubs/pelton-arms-london-se10-9183/offers-events/bill-saxby-and-the-dan-546569/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Pelton Arms London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "MU network listing; original-band suitability and current operation require verification.",
       "networkEvidence": [
         {
@@ -176587,7 +177646,13 @@
           ],
           "checkedOn": "2026-12-16"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://www.useyourlocal.com/pubs/pelton-arms-london-se10-9183/offers-events/bill-saxby-and-the-dan-546569/",
+          "note": "The Pelton Arms listed Bill, Saxby and the Dan on 14 June 2026, an Americana trio performing originals alongside covers.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "postcode": "SE10 9PQ",
       "address": "23–25 Pelton Road, Greenwich, London SE10 9PQ",
@@ -176609,7 +177674,26 @@
         "additionalSources": [
           "https://camra.org.uk/pubs/pelton-arms-greenwich-158508"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.useyourlocal.com/pubs/pelton-arms-london-se10-9183/offers-events/bill-saxby-and-the-dan-546569/",
+        "additionalSources": [
+          "https://www.peltonarms.com/contact.php"
+        ],
+        "note": "The Pelton Arms listed Bill, Saxby and the Dan on 14 June 2026, an Americana trio performing originals alongside covers."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.useyourlocal.com/pubs/pelton-arms-london-se10-9183/offers-events/bill-saxby-and-the-dan-546569/",
+        "note": "The Pelton Arms listed Bill, Saxby and the Dan on 14 June 2026, an Americana trio performing originals alongside covers.",
+        "checkedOn": "2026-12-31",
+        "artist": "Bill, Saxby and the Dan",
+        "eventDate": "2026-06-14"
+      },
+      "discoveryGenres": [
+        "americana"
+      ]
     },
     {
       "id": "london-vespers",
@@ -176661,10 +177745,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://ra.co/events/2443205",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.stilllisteningmagazine.com/gig-reviews/gig-review-greetings-v-at-vespers",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Vespers London UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "MU network listing; original-band suitability and current operation require verification.",
       "networkEvidence": [
         {
@@ -176703,7 +177799,13 @@
           ],
           "checkedOn": "2026-12-16"
         },
-        "checkedOn": "2026-12-16"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://ra.co/events/2443205",
+          "note": "Promoter listing for Greetings V and performance review identify 21 May 2026 at Vespers Club, Peckham.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "postcode": "SE15 4BQ",
       "address": "Unit 2, 133A Rye Lane, Peckham, London SE15 4BQ",
@@ -176727,7 +177829,26 @@
           "https://musiciansunion.org.uk/find-a-fair-play-music-venue/vespers",
           "https://gotobeat.com/venue/peckham-audio/"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://ra.co/events/2443205",
+        "additionalSources": [
+          "https://www.stilllisteningmagazine.com/gig-reviews/gig-review-greetings-v-at-vespers"
+        ],
+        "note": "Promoter listing for Greetings V and performance review identify 21 May 2026 at Vespers Club, Peckham."
+      },
+      "originalMusicEvidence": {
+        "url": "https://ra.co/events/2443205",
+        "note": "Promoter listing for Greetings V and performance review identify 21 May 2026 at Vespers Club, Peckham.",
+        "checkedOn": "2026-12-31",
+        "artist": "Greetings V",
+        "eventDate": "2026-05-21"
+      },
+      "discoveryGenres": [
+        "alternative"
+      ]
     },
     {
       "id": "north-tyneside-salt-market-social",
@@ -176785,6 +177906,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/nliwrse3/sunday-for-sammy-presents-western-quay-and-friends",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://soundbitenortheast.com/sunday-for-sammy-western-quay-friends-salt-market-social/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Salt Market Social North Tyneside UK",
@@ -176857,6 +177990,15 @@
           "https://musiciansunion.org.uk/find-a-fair-play-music-venue/salt-market-social",
           "https://newcastlegateshead.com/business-directory/shopping/the-salt-market-social"
         ]
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "unresolved",
+        "url": "https://www.fatsoma.com/e/nliwrse3/sunday-for-sammy-presents-western-quay-and-friends",
+        "additionalSources": [
+          "https://soundbitenortheast.com/sunday-for-sammy-western-quay-friends-salt-market-social/"
+        ],
+        "note": "Western Quay fundraiser on 23 December in Loading Bay, a distinct smaller space; avoid attributing that bill or capacity to main warehouse without exact room proof."
       }
     },
     {
@@ -176915,10 +178057,16 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://theliveroom.info/show/9-below-zero-50th-anniversary-tour-59-below-zero/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Live Room Shipley UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "MU network listing; original-band suitability and current operation require verification.",
       "networkEvidence": [
         {
@@ -176981,7 +178129,13 @@
           ],
           "checkedOn": "2026-12-18"
         },
-        "checkedOn": "2026-12-18"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://theliveroom.info/show/9-below-zero-50th-anniversary-tour-59-below-zero/",
+          "note": "Operator advertises Nine Below Zero's anniversary tour for 29 October 2027 at The Live Room in Caroline Street Social Club.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "postcode": "BD18 3JZ",
       "address": "Caroline Street Social Club, Caroline Street, Saltaire, Shipley BD18 3JZ",
@@ -177004,7 +178158,27 @@
           "https://www.carolineclub.co.uk/",
           "https://www.visitbradford.com/things-to-do/the-live-room-saltaire-p1624781"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://theliveroom.info/show/9-below-zero-50th-anniversary-tour-59-below-zero/",
+        "additionalSources": [
+          "https://theliveroom.info/contact/"
+        ],
+        "note": "Operator advertises Nine Below Zero's anniversary tour for 29 October 2027 at The Live Room in Caroline Street Social Club."
+      },
+      "originalMusicEvidence": {
+        "url": "https://theliveroom.info/show/9-below-zero-50th-anniversary-tour-59-below-zero/",
+        "note": "Operator advertises Nine Below Zero's anniversary tour for 29 October 2027 at The Live Room in Caroline Street Social Club.",
+        "checkedOn": "2026-12-31",
+        "artist": "Nine Below Zero",
+        "eventDate": "2027-10-29"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "blues rock"
+      ]
     },
     {
       "id": "cardiff-the-canopi",
@@ -178550,10 +179724,22 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://wiperandtrue.com/products/wiper-and-true-presents-james-humphrys",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.headfirstbristol.co.uk/whats-on/wiper-and-true-brewery-taproom/sat-19-dec-wiper-and-true-presents-james-humphrys-imber-kima-moon-168255",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wiper and True Old Market Taproom Bristol UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Advertised Outer Town Festival host. Room-level original-band bills, capacity and stage fit need verification.",
       "capacity": 290,
       "capacitySource": "https://wiperandtrue.com/pages/private-hire",
@@ -178607,7 +179793,13 @@
           "url": "https://wiperandtrue.com/pages/private-hire",
           "conditions": "Operator offers full venue or private space hire; Old Market taproom is distinct from St Werburghs Barrel Store. Confirm live electric band production and event layout, not generic 500-capacity across the site."
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2026-12-31",
+        "observedProgramming": {
+          "url": "https://wiperandtrue.com/products/wiper-and-true-presents-james-humphrys",
+          "note": "Official taproom programme and Headfirst advertise indie-pop sibling trio Imber on 19 December 2026 with new singles and an upcoming album.",
+          "checkedOn": "2026-12-31",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-verified",
@@ -178617,7 +179809,27 @@
           "https://wiperandtrue.com/pages/the-wiper-and-true-taproom-old-market-bristol"
         ],
         "note": "Operator offers full venue or private space hire; Old Market taproom is distinct from St Werburghs Barrel Store. Confirm live electric band production and event layout, not generic 500-capacity across the site."
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://wiperandtrue.com/products/wiper-and-true-presents-james-humphrys",
+        "additionalSources": [
+          "https://www.headfirstbristol.co.uk/whats-on/wiper-and-true-brewery-taproom/sat-19-dec-wiper-and-true-presents-james-humphrys-imber-kima-moon-168255"
+        ],
+        "note": "Official taproom programme and Headfirst advertise indie-pop sibling trio Imber on 19 December 2026 with new singles and an upcoming album."
+      },
+      "originalMusicEvidence": {
+        "url": "https://wiperandtrue.com/products/wiper-and-true-presents-james-humphrys",
+        "note": "Official taproom programme and Headfirst advertise indie-pop sibling trio Imber on 19 December 2026 with new singles and an upcoming album.",
+        "checkedOn": "2026-12-31",
+        "artist": "Imber",
+        "eventDate": "2026-12-19"
+      },
+      "discoveryGenres": [
+        "indie pop",
+        "alternative"
+      ]
     },
     {
       "id": "torquay-the-attic",
@@ -179042,10 +180254,16 @@
           "kind": "evidence",
           "checkedOn": "2026-12-28",
           "initialAccess": "reviewed"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brightonandsoutheastmusic.uk/port-of-cool-one-day-festival-successfully-regenerates-sussex-port/",
+          "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Sidings Newhaven UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Host site for the advertised Port of Cool festival. Year-round booking and exact performance room unverified.",
       "festivalEvidence": [
         {
@@ -179091,12 +180309,12 @@
           "checkedOn": "2026-12-26"
         },
         "observedProgramming": {
-          "note": "The Port of Cool bill in July 2026 included MEMORIALS, The Baby Seals and Paddy Steer alongside DJs and independent traders.",
-          "url": "https://www.tickettailor.com/events/portofcool/2244032",
-          "checkedOn": "2026-12-12",
+          "url": "https://www.meltingvinyl.co.uk/event/port-of-cool/",
+          "note": "Port of Cool festival on 25 July 2026 at Newhaven Sidings featured original alternative band THE BABY SEALS, among others; festival evidence, no year-round policy.",
+          "checkedOn": "2026-12-31",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-26"
+        "checkedOn": "2026-12-31"
       },
       "bandReadyResearch": {
         "checkedOn": "2026-12-13",
@@ -179178,7 +180396,28 @@
         "additionalSources": [
           "https://www.visitlewes.co.uk/whats-on/every-sort-of-people-party-in-newhaven-p2375731"
         ]
-      }
+      },
+      "originalMusicReview": {
+        "checkedOn": "2026-12-31",
+        "status": "original-band-event-evidence",
+        "url": "https://www.meltingvinyl.co.uk/event/port-of-cool/",
+        "additionalSources": [
+          "https://www.tickettailor.com/events/portofcool/2244032",
+          "https://brightonandsoutheastmusic.uk/port-of-cool-one-day-festival-successfully-regenerates-sussex-port/"
+        ],
+        "note": "Port of Cool festival on 25 July 2026 at Newhaven Sidings featured original alternative band THE BABY SEALS, among others; festival evidence, no year-round policy."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.meltingvinyl.co.uk/event/port-of-cool/",
+        "note": "Port of Cool festival on 25 July 2026 at Newhaven Sidings featured original alternative band THE BABY SEALS, among others; festival evidence, no year-round policy.",
+        "checkedOn": "2026-12-31",
+        "artist": "The Baby Seals",
+        "eventDate": "2026-07-25"
+      },
+      "discoveryGenres": [
+        "alternative",
+        "punk rock"
+      ]
     },
     {
       "id": "pentyrch-acapela-studio",
