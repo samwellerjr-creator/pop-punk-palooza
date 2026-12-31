@@ -13,6 +13,8 @@ SITE = 'https://www.poppunkpalooza.co.uk'
 profiles = json.loads((ROOT / 'data/venue-profiles.json').read_text())
 database = json.loads((ROOT / 'data/gig-venues.json').read_text())
 venues = {v['id']: v for v in database['venues']}
+artwork_file = ROOT / 'data/venue-artwork.json'
+artworks = json.loads(artwork_file.read_text()) if artwork_file.exists() else {}
 import unicodedata
 
 def slug(name):
@@ -162,7 +164,14 @@ def banner(key, info, title):
     photo_id = info.get('photoId', key)
     photo = info.get('photo') or venues[photo_id].get('exteriorPhoto')
     image = credit = ''
-    if photo:
+    if key in artworks:
+        art = artworks[key]
+        src = art['image']
+        if not (DIST / src[1:]).is_file():
+            raise ValueError(src)
+        image = f'<img src="{esc(src)}" alt="Illustrated exterior of {esc(title)} in the Pop Punk Palooza print style" width="1100" height="619">'
+        credit = 'AI-assisted photo collage, adapted from: ' + ' · '.join(link(ref['source'],ref['credit']) + ' (' + link(ref['license'], 'source licence') + ')' for ref in art['sources']) + '. Cropped and stylised; artwork licensed under ' + link(art['license'],'CC BY-SA 4.0') + '. Not a current entrance photograph.'
+    elif photo:
         src = f'/venues/images/{photo_id}.webp'
         if not (DIST / src[1:]).exists():
             raise ValueError(src)
@@ -172,12 +181,15 @@ def banner(key, info, title):
         image = '<img src="/palooza-2026-crowd.jpg" alt="The crowd at Pop Punk Palooza 2026 at Heartbreakers">'
         credit = 'Photo from Pop Punk Palooza 2026 at Heartbreakers.'
     style = 'long' if len(title) > 14 else ''
-    if not image:
+    if key in artworks:
+        style += ' venue-artwork'
+    elif not image:
         style += ' poster'
     location = info['city'] + ' ◆ ' + venues[key]['county']
     if info['city']==venues[key]['county']:
         location = info['city'] + ' ◆ ' + venues[key]['nation']
-    return f'<figure class="{style}">{image}<figcaption><span class="tag">{esc(location)}</span><h1>{esc(title)}</h1></figcaption></figure>', credit
+    label = '<small class="artwork-label">Illustrated exterior · see credits below</small>' if key in artworks else ''
+    return f'<figure class="{style}">{image}<figcaption>{label}<span class="tag">{esc(location)}</span><h1>{esc(title)}</h1></figcaption></figure>', credit
 
 
 def promoters_for(v, info):
@@ -391,8 +403,15 @@ def build_index():
             subtitle += ' · Songwriters'
         elif info.get('national') and info['genres']:
             subtitle += ' · Directory tags'
-        rows.append(f'''<a class="result" href="{paths[key]}" data-nation="{esc(v['nation'])}" data-search="{esc(search)}" data-genre="{esc('|'.join(info['genres']))}" data-size="{size}" data-policy="{'|'.join(policy)}">
-<div><strong>{esc(v['name'])}</strong><span>{esc(subtitle)}</span><span>{esc(info['layout'].format(n=f'{n:,}'))}</span></div><b aria-hidden="true">↗</b></a>''')
+        art = artworks.get(key)
+        thumb = ''
+        if art:
+            if not (DIST / art['thumbnail'][1:]).is_file():
+                raise ValueError(art['thumbnail'])
+            thumb = f'<img class="venue-thumb" src="{esc(art["thumbnail"])}" alt="" loading="lazy" decoding="async" width="360" height="203">'
+        artwork_class = ' has-venue-art' if art else ''
+        rows.append(f'''<a class="result{artwork_class}" href="{paths[key]}" data-nation="{esc(v['nation'])}" data-search="{esc(search)}" data-genre="{esc('|'.join(info['genres']))}" data-size="{size}" data-policy="{'|'.join(policy)}">
+{thumb}<div><strong>{esc(v['name'])}</strong><span>{esc(subtitle)}</span><span>{esc(info['layout'].format(n=f'{n:,}'))}</span></div><b aria-hidden="true">↗</b></a>''')
     # The venue directory owns its pins; the gig calendar can change independently.
     (DIST / 'venues').mkdir(parents=True, exist_ok=True)
     (DIST / 'venues/locations.json').write_text(
