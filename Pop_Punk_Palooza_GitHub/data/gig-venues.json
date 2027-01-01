@@ -1,5 +1,5 @@
 {
-  "version": 100,
+  "version": 101,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -190532,6 +190532,1172 @@
         "status": "premises-verified",
         "url": "https://www.thewelly.co.uk/",
         "sourceUrl": "https://www.openstreetmap.org/way/1028785775",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "wolverhampton-arts-centre",
+      "name": "Wolverhampton Arts Centre (Theatre)",
+      "area": "Wolverhampton",
+      "county": "West Midlands",
+      "nation": "England",
+      "guide": "national",
+      "type": "arts centre",
+      "address": "Dunkley Street, Wolverhampton",
+      "postcode": "WV1 4AN",
+      "sources": [
+        {
+          "url": "https://wolverhamptonartscentre.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wolverhamptonartscentre.co.uk/events/bridge-55/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.wcrfm.com/calendar/event/bridge-55/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wolverhamptonartscentre.co.uk/hire/hire-theatre/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wolverhamptonartscentre.co.uk/about-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/wolverhampton/wolverhampton-arts-centre",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/295050464",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Wolverhampton Arts Centre (Theatre) Wolverhampton UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://wolverhamptonartscentre.co.uk/events/bridge-55/",
+        "note": "Standing theatre show billed the reunited band's own catalogue and new songs, alongside some covers. Operator publishes 250 standing theatre layout, not the seasonal marquee.",
+        "checkedOn": "2027-01-01",
+        "artist": "Bridge 55",
+        "eventDate": "2026-10-03"
+      },
+      "discoveryGenres": [
+        "rock",
+        "indie"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://wolverhamptonartscentre.co.uk/events/bridge-55/",
+        "additionalSources": [
+          "https://wolverhamptonartscentre.co.uk/",
+          "https://www.wcrfm.com/calendar/event/bridge-55/",
+          "https://wolverhamptonartscentre.co.uk/hire/hire-theatre/",
+          "https://wolverhamptonartscentre.co.uk/about-us/"
+        ],
+        "note": "Standing theatre show billed the reunited band's own catalogue and new songs, alongside some covers. Operator publishes 250 standing theatre layout, not the seasonal marquee."
+      },
+      "location": {
+        "lat": 52.5909819,
+        "lng": -2.1345061,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/295050464"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://wolverhamptonartscentre.co.uk/",
+        "sourceUrl": "https://www.openstreetmap.org/way/295050464",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode differs from venue-published postcode; formerly Newhampton Arts Centre, exact building on Dunkley Street matches operator."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://wolverhamptonartscentre.co.uk/hire-enquiries/",
+        "note": "Operator offers theatre hire enquiries; not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://wolverhamptonartscentre.co.uk/hire-enquiries/",
+          "conditions": "Operator offers theatre hire enquiries; not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://wolverhamptonartscentre.co.uk/hire-enquiries/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://wolverhamptonartscentre.co.uk/hire-enquiries/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      },
+      "capacity": 250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://wolverhamptonartscentre.co.uk/hire/hire-theatre/",
+      "capacityNote": "Operator confirms theatre standing layout up to 250; separate outdoor New Horizons stage is not included."
+    },
+    {
+      "id": "clitheroe-old-school-rooms",
+      "name": "Old School Rooms",
+      "area": "Clitheroe",
+      "county": "Lancashire",
+      "nation": "England",
+      "guide": "national",
+      "type": "club",
+      "address": "Lowergate, Clitheroe",
+      "postcode": "BB7 1AD",
+      "sources": [
+        {
+          "url": "https://www.thegrandvenue.co.uk/events/stereo-press-samxemma/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://stayhappening.com/e/live-music-valley-collective-the-pub-crawl-tour-E2IT02Y1U02",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://happeningnext.com/event/live-music-valley-collective-the-pub-crawl-tour-eid3a0eanauxg",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.rvjazzandblues.co.uk/about/communityprojects/montlyjazzjam",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/accrington/clitheroe/old-school-rooms",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/14329753951",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Old School Rooms Clitheroe UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://stayhappening.com/e/live-music-valley-collective-the-pub-crawl-tour-E2IT02Y1U02",
+        "note": "Venue-hosted listing advertises original songs and covers in the main bar. The Grand also lists events at this distinct site; different rooms may have different capacities.",
+        "checkedOn": "2027-01-01",
+        "artist": "Valley Collective",
+        "eventDate": "2027-01-09"
+      },
+      "discoveryGenres": [
+        "indie",
+        "funk",
+        "pop"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://stayhappening.com/e/live-music-valley-collective-the-pub-crawl-tour-E2IT02Y1U02",
+        "additionalSources": [
+          "https://www.thegrandvenue.co.uk/events/stereo-press-samxemma/",
+          "https://happeningnext.com/event/live-music-valley-collective-the-pub-crawl-tour-eid3a0eanauxg",
+          "https://www.rvjazzandblues.co.uk/about/communityprojects/montlyjazzjam"
+        ],
+        "note": "Venue-hosted listing advertises original songs and covers in the main bar. The Grand also lists events at this distinct site; different rooms may have different capacities."
+      },
+      "location": {
+        "lat": 53.8714063,
+        "lng": -2.3906919,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/14329753951"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.thegrandvenue.co.uk/events/stereo-press-samxemma/",
+        "sourceUrl": "https://www.openstreetmap.org/node/14329753951",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "worthing-new-amsterdam",
+      "name": "New Amsterdam",
+      "area": "Worthing",
+      "county": "West Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "pub",
+      "address": "79 High Street, Worthing",
+      "postcode": "BN11 1DN",
+      "sources": [
+        {
+          "url": "https://www.pennygang.co.uk/new-amsterdam",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://happeningnext.com/event/the-stash-family-at-new-amsterdam-eid3a0e73nrn4",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://worthingtowncentre.co.uk/listings/the-new-amsterdam/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/new-amsterdam-worthing-112410",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://happeningnext.com/event/the-banned-rocks-eid3a0ec0nqxh",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/brighton/worthing/new-amsterdam",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/978877579",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "New Amsterdam Worthing UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://happeningnext.com/event/the-stash-family-at-new-amsterdam-eid3a0e73nrn4",
+        "note": "Artist event text explicitly advertises original afrobeat, funk and psychedelic soul by an eight-piece. Other listings conflict on that day's timetable; original-band booking advertised, actual performance not independently confirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Stash Family",
+        "eventDate": "2026-11-28"
+      },
+      "discoveryGenres": [
+        "funk",
+        "psychedelic soul"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://happeningnext.com/event/the-stash-family-at-new-amsterdam-eid3a0e73nrn4",
+        "additionalSources": [
+          "https://www.pennygang.co.uk/new-amsterdam",
+          "https://worthingtowncentre.co.uk/listings/the-new-amsterdam/",
+          "https://camra.org.uk/pubs/new-amsterdam-worthing-112410",
+          "https://happeningnext.com/event/the-banned-rocks-eid3a0ec0nqxh"
+        ],
+        "note": "Artist event text explicitly advertises original afrobeat, funk and psychedelic soul by an eight-piece. Other listings conflict on that day's timetable; original-band booking advertised, actual performance not independently confirmed."
+      },
+      "location": {
+        "lat": 50.8154182,
+        "lng": -0.3687536,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/978877579"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.pennygang.co.uk/new-amsterdam",
+        "sourceUrl": "https://www.openstreetmap.org/way/978877579",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "telford-wrekin-inn",
+      "name": "The Wrekin Inn",
+      "area": "Telford",
+      "county": "Shropshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "pub",
+      "address": "26 Wrekin Road, Wellington, Telford",
+      "postcode": "TF1 1RH",
+      "sources": [
+        {
+          "url": "https://camra.org.uk/pubs/wrekin-inn-telford-131064",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://happeningnext.com/event/watermelon-chronicles-wrekin-inn-wellington-telford-8-00-start-eid3a0e25egmn",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/108973040-two-blank-pages-at-wrekin-inn?came_from=251",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.restaurants10.com/GB/Telford/101426441942308/The-Wrekin-Inn",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/telford/wrekin-inn",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "The Wrekin Inn Telford UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://happeningnext.com/event/watermelon-chronicles-wrekin-inn-wellington-telford-8-00-start-eid3a0e25egmn",
+        "note": "Artist event advertises a band playing its original material plus covers. The pub also advertised a November all-dayer with Two Blank Pages.",
+        "checkedOn": "2027-01-01",
+        "artist": "Watermelon Chronicles",
+        "eventDate": "2026-09-19"
+      },
+      "discoveryGenres": [
+        "rock",
+        "folk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://happeningnext.com/event/watermelon-chronicles-wrekin-inn-wellington-telford-8-00-start-eid3a0e25egmn",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/wrekin-inn-telford-131064",
+          "https://www.bandsintown.com/e/108973040-two-blank-pages-at-wrekin-inn?came_from=251",
+          "https://www.restaurants10.com/GB/Telford/101426441942308/The-Wrekin-Inn"
+        ],
+        "note": "Artist event advertises a band playing its original material plus covers. The pub also advertised a November all-dayer with Two Blank Pages."
+      }
+    },
+    {
+      "id": "middlesbrough-play",
+      "name": "PLAY",
+      "area": "Middlesbrough",
+      "county": "North Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "grassroots",
+      "address": "8 Cannon Park Way, Middlesbrough",
+      "postcode": "TS1 5JU",
+      "sources": [
+        {
+          "url": "https://www.playmiddlesbrough.com/info",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/109045525-set-your-sights-at-play-brew-co?came_from=7030",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.playmiddlesbrough.com/4play",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Middlesbrough/PLAY/Taylor-More-Swiftly---The-Pop-Punk-Tribute-to-Taylor-Swift/42729484/?skcampaign=city_page&sktag=15782",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/middlesbrough/play",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/12061000679",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "PLAY Middlesbrough UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/e/109045525-set-your-sights-at-play-brew-co?came_from=7030",
+        "note": "Teesside original pop-punk band listed as support on the pop-punk tribute bill; venue's recurring dedicated 4Play local-band programme further corroborates original music. Former Play Brew identity at same address merged.",
+        "checkedOn": "2027-01-01",
+        "artist": "Set Your Sights",
+        "eventDate": "2026-12-12"
+      },
+      "discoveryGenres": [
+        "pop punk",
+        "emo",
+        "alternative"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.bandsintown.com/e/109045525-set-your-sights-at-play-brew-co?came_from=7030",
+        "additionalSources": [
+          "https://www.playmiddlesbrough.com/info",
+          "https://www.playmiddlesbrough.com/4play",
+          "https://www.skiddle.com/whats-on/Middlesbrough/PLAY/Taylor-More-Swiftly---The-Pop-Punk-Tribute-to-Taylor-Swift/42729484/?skcampaign=city_page&sktag=15782"
+        ],
+        "note": "Teesside original pop-punk band listed as support on the pop-punk tribute bill; venue's recurring dedicated 4Play local-band programme further corroborates original music. Former Play Brew identity at same address merged."
+      },
+      "location": {
+        "lat": 54.5763183,
+        "lng": -1.2478088,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/12061000679"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.playmiddlesbrough.com/info",
+        "sourceUrl": "https://www.openstreetmap.org/node/12061000679",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "sheffield-the-church-house",
+      "name": "The Church House",
+      "area": "Sheffield",
+      "county": "South Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "pub",
+      "address": "4 St James Street, Sheffield",
+      "postcode": "S1 2EW",
+      "sources": [
+        {
+          "url": "https://camra.org.uk/pubs/church-house-sheffield-147441",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://dogshark.co.uk/pages/tour",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tomkillner.com/about",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Sheffield/The-Church-House/Steel-Pews-Blues/43044385/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.enjoy.ly/uk/activity/42859302/steel-pews-blues-the-church-house-sheffield",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/sheffield/the-church-house",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/118164555",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Church House Sheffield UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://dogshark.co.uk/pages/tour",
+        "note": "Artist tour and organiser listing confirm Steel Pews Blues festival featuring original blues-rock acts including Tom Killner Band. Other weekends include covers; no inference of all-original policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dogshark and Tom Killner Band",
+        "eventDate": "2026-11-21"
+      },
+      "discoveryGenres": [
+        "blues rock",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://dogshark.co.uk/pages/tour",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/church-house-sheffield-147441",
+          "https://www.tomkillner.com/about",
+          "https://www.skiddle.com/whats-on/Sheffield/The-Church-House/Steel-Pews-Blues/43044385/",
+          "https://www.enjoy.ly/uk/activity/42859302/steel-pews-blues-the-church-house-sheffield"
+        ],
+        "note": "Artist tour and organiser listing confirm Steel Pews Blues festival featuring original blues-rock acts including Tom Killner Band. Other weekends include covers; no inference of all-original policy."
+      },
+      "location": {
+        "lat": 53.3829936,
+        "lng": -1.4703072,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/118164555"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://camra.org.uk/pubs/church-house-sheffield-147441",
+        "sourceUrl": "https://www.openstreetmap.org/way/118164555",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "rochester-casino-rooms",
+      "name": "Casino Rooms",
+      "area": "Rochester",
+      "county": "Kent",
+      "nation": "England",
+      "guide": "national",
+      "type": "live venue",
+      "address": "Blue Boar Lane, Rochester",
+      "postcode": "ME1 1PD",
+      "sources": [
+        {
+          "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bandsintown.com/e/108520921-xander-and-the-peace-pirates-at-casino-rooms-events-venue",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/festivals/rochester-rocks/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ents24.com/festival/rochester-rocks-festival-2027/7470786",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/maidstone/rochester/casino-rooms",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/159280620",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Casino Rooms Rochester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.bandsintown.com/e/108520921-xander-and-the-peace-pirates-at-casino-rooms-events-venue",
+        "note": "Artist and festival listings confirm grassroots rock festival; operator offers live music event enquiries. Multiple rooms; no standing room capacity asserted.",
+        "checkedOn": "2027-01-01",
+        "artist": "This House We Built and Rochester Rocks bands",
+        "eventDate": "2027-03-20"
+      },
+      "discoveryGenres": [
+        "rock",
+        "hard rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.bandsintown.com/e/108520921-xander-and-the-peace-pirates-at-casino-rooms-events-venue",
+        "additionalSources": [
+          "https://www.casinoroomsnightclub.net/casino-rooms-live",
+          "https://www.skiddle.com/festivals/rochester-rocks/",
+          "https://www.ents24.com/festival/rochester-rocks-festival-2027/7470786"
+        ],
+        "note": "Artist and festival listings confirm grassroots rock festival; operator offers live music event enquiries. Multiple rooms; no standing room capacity asserted."
+      },
+      "location": {
+        "lat": 51.3877615,
+        "lng": 0.5065673,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/159280620"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
+        "sourceUrl": "https://www.openstreetmap.org/node/159280620",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
+        "note": "Operator explicitly invites live music event enquiries via events team.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
+          "conditions": "Operator explicitly invites live music event enquiries via events team."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "lockerbie-lodge-arts-collective",
+      "name": "The Lodge Arts Collective",
+      "area": "Lockerbie",
+      "county": "Dumfries and Galloway",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "grassroots",
+      "address": "Former Dinwoodie Lodge Hotel, Johnstonebridge, B7076",
+      "postcode": "DG11 2SL",
+      "sources": [
+        {
+          "url": "https://www.thelodgeartscollective.co.uk/find-us",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thelodgeartscollective.co.uk/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Dumfries/The-Lodge-Arts-Collective/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/carlisle/lockerbie/the-lodge-arts-collective",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "The Lodge Arts Collective Lockerbie UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+        "note": "Operator hosts live original artists including its own record-label bands and expressly invites skilled bands of any genre to enquire for a slot. Pop-up dates only, occasional licence; do not assume ordinary bar opening.",
+        "checkedOn": "2027-01-01"
+      },
+      "discoveryGenres": [
+        "prog rock",
+        "indie",
+        "folk",
+        "punk",
+        "metal"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-music-policy-evidence",
+        "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+        "additionalSources": [
+          "https://www.thelodgeartscollective.co.uk/find-us",
+          "https://www.thelodgeartscollective.co.uk/",
+          "https://www.skiddle.com/whats-on/Dumfries/The-Lodge-Arts-Collective/"
+        ],
+        "note": "Operator hosts live original artists including its own record-label bands and expressly invites skilled bands of any genre to enquire for a slot. Pop-up dates only, occasional licence; do not assume ordinary bar opening."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+        "note": "Operator invites skilled bands of any genre, local or touring, to enquire for slots via form.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "both",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "any genre"
+        ],
+        "bookingModel": "in-house-booking",
+        "unsolicitedApplications": "yes",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+          "conditions": "Operator invites skilled bands of any genre, local or touring, to enquire for slots via form."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.thelodgeartscollective.co.uk/live-at-the-lodge",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "huddersfield-smile-bar-and-venue",
+      "name": "Smile Bar & Venue (Main Hall)",
+      "area": "Huddersfield",
+      "county": "West Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "live venue",
+      "address": "38 Wakefield Road, Aspley, Huddersfield",
+      "postcode": "HD1 3AQ",
+      "sources": [
+        {
+          "url": "https://www.smilebarandvenue.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.smilebarandvenue.co.uk/event/roger-davies-birthday-concert/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.smilebarandvenue.co.uk/live-music-huddersfield/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.smilebarandvenue.co.uk/contact/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/bradford/huddersfield/smile-bar-and-venue",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1254710261",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Smile Bar & Venue (Main Hall) Huddersfield UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.smilebarandvenue.co.uk/event/roger-davies-birthday-concert/",
+        "note": "Venue advertises new album material performed by the five-piece and confirms 650 standing main hall; upstairs acoustic room separate, 80 standing; not added as separate original-band room.",
+        "checkedOn": "2027-01-01",
+        "artist": "Roger Davies & His Band",
+        "eventDate": "2026-09-26"
+      },
+      "discoveryGenres": [
+        "folk rock",
+        "indie"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.smilebarandvenue.co.uk/event/roger-davies-birthday-concert/",
+        "additionalSources": [
+          "https://www.smilebarandvenue.co.uk/",
+          "https://www.smilebarandvenue.co.uk/live-music-huddersfield/",
+          "https://www.smilebarandvenue.co.uk/contact/"
+        ],
+        "note": "Venue advertises new album material performed by the five-piece and confirms 650 standing main hall; upstairs acoustic room separate, 80 standing; not added as separate original-band room."
+      },
+      "location": {
+        "lat": 53.6442647,
+        "lng": -1.7750216,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1254710261"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.smilebarandvenue.co.uk/",
+        "sourceUrl": "https://www.openstreetmap.org/way/1254710261",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.smilebarandvenue.co.uk/contact/",
+        "note": "General venue hire and events enquiries; open-mic applications separately; full-band support intake unconfirmed.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.smilebarandvenue.co.uk/contact/",
+          "conditions": "General venue hire and events enquiries; open-mic applications separately; full-band support intake unconfirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.smilebarandvenue.co.uk/contact/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.smilebarandvenue.co.uk/contact/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      },
+      "capacity": 650,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.smilebarandvenue.co.uk/live-music-huddersfield/",
+      "capacityNote": "Operator confirms main hall 650 standing; upstairs cafe bar is 80 standing and separate."
+    },
+    {
+      "id": "pontardawe-arts-centre",
+      "name": "Pontardawe Arts Centre",
+      "area": "Pontardawe",
+      "county": "Neath Port Talbot",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "arts centre",
+      "address": "Herbert Street, Pontardawe",
+      "postcode": "SA8 4ED",
+      "sources": [
+        {
+          "url": "https://pontardaweartscentre.com/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://pontardaweartscentre.com/shows/mishra/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://pontardaweartscentre.com/shows/lindisfarne/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://pontardaweartscentre.com/facilities/technical-specification/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1512216968",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/swansea/pontardawe-arts-centre",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "Pontardawe Arts Centre Pontardawe UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://pontardaweartscentre.com/shows/mishra/",
+        "note": "Operator lists original global folk band performing as a quartet; also books Lindisfarne's original folk-rock catalogue. Theatre hire is occasionally available subject to suitability and availability; cabaret figures are not standing capacities.",
+        "checkedOn": "2027-01-01",
+        "artist": "Mishra",
+        "eventDate": "2027-03-14"
+      },
+      "discoveryGenres": [
+        "folk rock",
+        "folk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://pontardaweartscentre.com/shows/mishra/",
+        "additionalSources": [
+          "https://pontardaweartscentre.com/",
+          "https://pontardaweartscentre.com/shows/lindisfarne/",
+          "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
+          "https://pontardaweartscentre.com/facilities/technical-specification/"
+        ],
+        "note": "Operator lists original global folk band performing as a quartet; also books Lindisfarne's original folk-rock catalogue. Theatre hire is occasionally available subject to suitability and availability; cabaret figures are not standing capacities."
+      },
+      "location": {
+        "lat": 51.7198548,
+        "lng": -3.8502485,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/1512216968"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://pontardaweartscentre.com/",
+        "sourceUrl": "https://www.openstreetmap.org/node/1512216968",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
+        "note": "Occasional theatre hire by external groups subject to suitability and availability.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "venue-hire",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
+          "conditions": "Occasional theatre hire by external groups subject to suitability and availability."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "mexborough-gorilla-beer-hall",
+      "name": "Gorilla Beer Hall",
+      "area": "Mexborough",
+      "county": "South Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "grassroots",
+      "address": "Unit 3 Canalside Industrial Estate, Cliff Street, Mexborough",
+      "postcode": "S64 9HU",
+      "sources": [
+        {
+          "url": "https://www.visitmexborough.uk/directory/gorilla-beer-hall",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ferocious-dog.co.uk/gorilla-beer-hall-mexborough-thursday-12th-november-2026__trashed/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/gorilla-beer-hall-mexborough-195381",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://leadmill.co.uk/event/sam-scherdel-gorilla-beer-hall-mexborough-2/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1302243045",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/doncaster/mexborough/mexborough-gorilla-beer-hall",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "Gorilla Beer Hall Mexborough UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://ferocious-dog.co.uk/gorilla-beer-hall-mexborough-thursday-12th-november-2026__trashed/",
+        "note": "Original folk-punk band's tour listing identifies the venue, supported by current CAMRA and tourism listing, plus Leadmill-promoted Sam Scherdel show. Brewery liquidation does not imply closure of the continuing beer hall.",
+        "checkedOn": "2027-01-01",
+        "artist": "Ferocious Dog",
+        "eventDate": "2026-11-12"
+      },
+      "discoveryGenres": [
+        "folk punk",
+        "punk",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://ferocious-dog.co.uk/gorilla-beer-hall-mexborough-thursday-12th-november-2026__trashed/",
+        "additionalSources": [
+          "https://www.visitmexborough.uk/directory/gorilla-beer-hall",
+          "https://camra.org.uk/pubs/gorilla-beer-hall-mexborough-195381",
+          "https://leadmill.co.uk/event/sam-scherdel-gorilla-beer-hall-mexborough-2/"
+        ],
+        "note": "Original folk-punk band's tour listing identifies the venue, supported by current CAMRA and tourism listing, plus Leadmill-promoted Sam Scherdel show. Brewery liquidation does not imply closure of the continuing beer hall."
+      },
+      "location": {
+        "lat": 53.4920035,
+        "lng": -1.2914338,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1302243045"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.visitmexborough.uk/directory/gorilla-beer-hall",
+        "sourceUrl": "https://www.openstreetmap.org/way/1302243045",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
       }
     }
