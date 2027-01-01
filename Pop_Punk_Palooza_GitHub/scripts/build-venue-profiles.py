@@ -164,7 +164,14 @@ def banner(key, info, title):
     photo_id = info.get('photoId', key)
     photo = info.get('photo') or venues[photo_id].get('exteriorPhoto')
     image = credit = ''
-    if key in artworks:
+    if info.get('approvedVenuePhoto'):
+        approved = info['approvedVenuePhoto']
+        src = approved['path']
+        if not (DIST / src[1:]).is_file():
+            raise ValueError(src)
+        image = f'<img src="{esc(src)}" alt="{esc(approved["alt"])}">'
+        credit = 'Photo by ' + link(approved['creditUrl'], approved['credit']) + ' · Supplied by the venue; used with permission.'
+    elif key in artworks:
         art = artworks[key]
         src = art['image']
         if not (DIST / src[1:]).is_file():
@@ -215,7 +222,7 @@ def show_list(info, room_names):
 </section>'''
 
 
-def booking_facts(venue):
+def booking_facts(venue, info=None):
     suitability = venue.get('bookingSuitability')
     if not suitability:
         return ''
@@ -242,7 +249,7 @@ def booking_facts(venue):
     genres = suitability.get('preferredGenresOrTypes') or ['unknown']
     genres_text = 'Unknown' if genres == ['unknown'] else ', '.join(genres)
     rows = [
-        ('Artist origin', value('preferredArtistOrigin')),
+        ('Artist origin', (info or {}).get('artistOriginLabel') or value('preferredArtistOrigin')),
         ('Act type', value('preferredActType')),
         ('Preferred music', genres_text),
         ('Booking model', value('bookingModel')),
@@ -283,6 +290,10 @@ def build_page(key, info):
     if info.get('songwriters'):
         facts.insert(0, ('Original music', 'Yes · songwriter shows'))
     details = ''.join(f'<div><dt>{label}</dt><dd class="{"unknown" if val=="Unknown" else ""}">{esc(val)}</dd></div>' for label, val in facts)
+    if info.get('stageLink'):
+        label, url = info['stageLink']
+        stage_text = esc(info.get('stage', 'Unknown'))
+        details = details.replace(stage_text + '</dd>', stage_text + ' · ' + link(url, label) + '</dd>', 1)
     history = info.get('history')
     previous = ''
     if history:
@@ -295,8 +306,9 @@ def build_page(key, info):
             previous = '<p><strong>On the bill</strong> · ' + esc(', '.join(artists[:4])) + '</p>'
     contact = info['contact']
     action = link(contact, info.get('contactLabel', contact[7:] if contact.startswith('mailto:') else 'Venue enquiries ↗')) if contact else 'Booking contact unknown'
-    articles = f'<article><h3>Getting a gig</h3><p>{esc(info["enquiry"])}</p>{action}</article>'
-    suitability = booking_facts(venue)
+    booking_links = ''.join('<p>' + link(url, label) + '</p>' for label, url in info.get('bookingLinks', []))
+    articles = f'<article><h3>Getting a gig</h3><p>{esc(info["enquiry"])}</p>{action}{booking_links}</article>'
+    suitability = booking_facts(venue, info)
     if suitability:
         articles += f'<article>{suitability}</article>'
     promoters = promoters_for(venue, info)
@@ -340,10 +352,12 @@ def build_page(key, info):
         details = details.replace('Genres</dt>', 'Genres<br><small>Directory tags · unverified</small></dt>')
     if info.get('logo') == 'logo.png':
         hero += '<img src="logo.png" alt="The Underground" width="1013" height="474" style="display:block;width:min(68%,320px);height:auto;margin:1rem auto">'
+    profile_links = ' · '.join(link(url, label) for label, url in info.get('profileLinks', []))
     content = f'''{hero}
 <div class="row address"><address>{esc(info['address'])}</address>{link(info.get('directionsUrl') or 'https://www.google.com/maps/dir/?'+query,'Directions ↗')}</div>
 <nav aria-label="On this page"><a href="#music">The music</a><a href="#play">Play here</a><a href="#gigs">Gigs</a></nav>
 {caveat}<p class="intro">{esc(info['overview'])}</p>
+{f'<p>{profile_links}</p>' if profile_links else ''}
 <div class="columns">
 <section id="music"><h2>What’s on here?</h2><dl>{details}</dl>{previous}</section>
 <section id="play"><h2>Want to play here?</h2>{articles}</section>
