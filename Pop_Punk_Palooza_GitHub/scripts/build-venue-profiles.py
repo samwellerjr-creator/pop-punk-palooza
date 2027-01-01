@@ -177,7 +177,7 @@ def banner(key, info, title):
         if not (DIST / src[1:]).is_file():
             raise ValueError(src)
         image = f'<img src="{esc(src)}" alt="Illustrated exterior of {esc(title)} in the Pop Punk Palooza print style" width="1100" height="619">'
-        credit = 'AI-assisted photo collage, adapted from: ' + ' · '.join(link(ref['source'],ref['credit']) + ' (' + link(ref['license'], 'source licence') + ')' for ref in art['sources']) + '. Cropped and stylised; artwork licensed under ' + link(art['license'],'CC BY-SA 4.0') + '. Not a current entrance photograph.'
+        credit = ('AI-assisted scratchboard illustration, adapted from: ' if art.get('style') == 'ppp-scratchboard' else 'AI-assisted photo collage, adapted from: ') + ' · '.join(link(ref['source'],ref['credit']) + ' (' + link(ref['license'], 'source licence') + ')' for ref in art['sources']) + '. Cropped and stylised; artwork licensed under ' + link(art['license'],'CC BY-SA 4.0') + '. Not a current entrance photograph.' + (' ' + esc(art['note']) if art.get('note') else '')
     elif photo:
         src = f'/venues/images/{photo_id}.webp'
         if not (DIST / src[1:]).exists():
