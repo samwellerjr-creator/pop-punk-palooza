@@ -1,5 +1,5 @@
 {
-  "version": 103,
+  "version": 104,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -189023,6 +189023,24 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://stageosapp.com/venue/3150",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://cobaltstudios.co.uk/hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://crescat.io/venues/cobalt",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Cobalt Studios Newcastle upon Tyne UK",
@@ -189062,6 +189080,16 @@
         "url": "https://cobaltstudios.co.uk/",
         "sourceUrl": "https://www.openstreetmap.org/way/730307302",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode differs from venue-published postcode; exact named premises and Boyd Street match."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://stageosapp.com/venue/3150",
+        "additionalSources": [
+          "https://cobaltstudios.co.uk/hire/",
+          "https://crescat.io/venues/cobalt"
+        ],
+        "note": "StageOS 220 standing is explicitly whole venue, not performance room; venue hire page confirms limited promoter/event hires but no room-specific standing cap."
       }
     },
     {
@@ -189872,6 +189900,24 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thesussextw.co.uk/live-music-at-the-forum-basement/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://fonthillbrewing.co.uk/venue-hire-tunbridge-wells/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bandsintown.com/v/10024479-the-sussex-arms",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Forum Basement (Sussex Arms) Tunbridge Wells UK",
@@ -189912,6 +189958,16 @@
         "url": "https://thesussextw.co.uk/",
         "sourceUrl": "https://www.openstreetmap.org/node/2340574198",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://thesussextw.co.uk/live-music-at-the-forum-basement/",
+        "additionalSources": [
+          "https://fonthillbrewing.co.uk/venue-hire-tunbridge-wells/",
+          "https://www.bandsintown.com/v/10024479-the-sussex-arms"
+        ],
+        "note": "Operator says basement 50 capacity, promoter directory says 60; both unspecified layouts. Keep apart from 250-standing Forum main venue."
       }
     },
     {
@@ -190356,6 +190412,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.telfordswarehousechester.com/about-telfords-warehouse/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Telford’s Warehouse Chester UK",
@@ -190433,7 +190495,21 @@
         "url": "https://www.telfordswarehousechester.com/faqs-page/",
         "checkedOn": "2027-01-01",
         "status": "verified"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/wrexham/chester/telfords-warehouse",
+        "additionalSources": [
+          "https://www.telfordswarehousechester.com/faqs-page/",
+          "https://www.telfordswarehousechester.com/about-telfords-warehouse/"
+        ],
+        "note": "Unconfirmed standing estimate: GigXchange specifies about 250 standing in the venue; operator confirms its longstanding music programme, but has not published a standing limit. Verify before booking."
+      },
+      "capacity": 250,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/wrexham/chester/telfords-warehouse",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange specifies about 250 standing in the venue; operator confirms its longstanding music programme, but has not published a standing limit. Verify before booking."
     },
     {
       "id": "york-cat-in-the-wall",
@@ -191729,6 +191805,12 @@
           "initialAccess": "reviewed-search-excerpt",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.visitdoncaster.com/eat-and-drink/restaurants/gorilla-beer-hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Gorilla Beer Hall Mexborough UK",
@@ -191769,6 +191851,16 @@
         "url": "https://www.visitmexborough.uk/directory/gorilla-beer-hall",
         "sourceUrl": "https://www.openstreetmap.org/way/1302243045",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "capacity-hold",
+        "url": "https://www.visitdoncaster.com/eat-and-drink/restaurants/gorilla-beer-hall",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/gorilla-beer-hall-mexborough-195381",
+          "https://gigxchange.app/gigs/venues/doncaster/mexborough/mexborough-gorilla-beer-hall"
+        ],
+        "note": "Tourism and CAMRA identify beer hall live stage, specialist listing explicitly has no capacity; no room-specific standing number."
       }
     },
     {
@@ -192864,6 +192956,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://skiddle.com/whats-on/Crewe/Civic-Hall%20In%20Nantwich/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://rory-gallagher.uk/civic-hall/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Nantwich Civic Hall Nantwich UK",
@@ -192905,6 +193009,32 @@
         "url": "https://www.civiccomedy.co.uk/venue",
         "sourceUrl": "https://www.openstreetmap.org/way/160124988",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/stoke-on-trent/nantwich/civic-hall",
+        "additionalSources": [
+          "https://skiddle.com/whats-on/Crewe/Civic-Hall%20In%20Nantwich/",
+          "https://rory-gallagher.uk/civic-hall/"
+        ],
+        "note": "Unconfirmed standing estimate: GigXchange specifies approximately 500 standing for Main Hall; Skiddle identifies the same 500-person main hall with stage, not Peggy Killick Suite. Confirm exact standing arrangement."
+      },
+      "capacity": 500,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/stoke-on-trent/nantwich/civic-hall",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange specifies approximately 500 standing for Main Hall; Skiddle identifies the same 500-person main hall with stage, not Peggy Killick Suite. Confirm exact standing arrangement.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://gigxchange.app/gigs/venues/stoke-on-trent/nantwich/civic-hall",
+          "https://skiddle.com/whats-on/Crewe/Civic-Hall%20In%20Nantwich/",
+          "https://rory-gallagher.uk/civic-hall/"
+        ],
+        "details": {
+          "stage": "Large stage; dimensions unknown",
+          "pa": "Professional sound and lighting technicians available; confirm equipment"
+        }
       }
     },
     {
@@ -192958,6 +193088,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/241634887",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.argyll-bute.gov.uk/moderngov/documents/g16615/Public%20reports%20pack%20Thursday%2004-Dec-2025%2010.30%20Policy%20and%20Resources%20Committee.pdf?T=10#page=141",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://liveargyll.co.uk/wp-content/uploads/2025/06/Corran-Halls.pdf#page=1",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -193038,7 +193180,20 @@
         "url": "https://liveargyll.co.uk/facility-bookings/",
         "checkedOn": "2027-01-01",
         "status": "verified"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "confirmed-standing",
+        "url": "https://www.argyll-bute.gov.uk/moderngov/documents/g16615/Public%20reports%20pack%20Thursday%2004-Dec-2025%2010.30%20Policy%20and%20Resources%20Committee.pdf?T=10#page=141",
+        "additionalSources": [
+          "https://liveargyll.co.uk/wp-content/uploads/2025/06/Corran-Halls.pdf#page=1"
+        ],
+        "note": "Argyll and Bute Council's Royal National Mòd venue assessment specifies 900 standing-only in the Main Hall, 508 seated; separate studio seats 105."
+      },
+      "capacity": 900,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.argyll-bute.gov.uk/moderngov/documents/g16615/Public%20reports%20pack%20Thursday%2004-Dec-2025%2010.30%20Policy%20and%20Resources%20Committee.pdf?T=10#page=141",
+      "capacityNote": "Argyll and Bute Council's Royal National Mòd venue assessment specifies 900 standing-only in the Main Hall, 508 seated; separate studio seats 105."
     },
     {
       "id": "peterborough-charters-bar",
@@ -193191,6 +193346,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thetees.org.uk/news/redcar-boxing-club-coatham-memorial-hall-refurbishment-2026",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Coatham Memorial Hall Redcar UK",
@@ -193231,6 +193392,15 @@
         "url": "https://www.skiddle.com/whats-on/Middlesbrough/The-Coatham-Memorial-Hall/",
         "sourceUrl": "https://www.openstreetmap.org/way/626927966",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "capacity-hold",
+        "url": "https://thetees.org.uk/news/redcar-boxing-club-coatham-memorial-hall-refurbishment-2026",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/middlesbrough/redcar/coatham-memorial-hall"
+        ],
+        "note": "Recent community refurbishment concerns separate boxing annex; specialist venue listing has no room capacity. Main event standing limit remains unknown."
       }
     },
     {
@@ -193521,6 +193691,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://parrhall.culturewarrington.org/visit-us/accessibility/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Parr Hall Warrington UK",
@@ -193599,6 +193775,15 @@
         "url": "https://parrhall.culturewarrington.org/hire-us/performance/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://parrhall.culturewarrington.org/hire-us/performance/",
+        "additionalSources": [
+          "https://parrhall.culturewarrington.org/visit-us/accessibility/"
+        ],
+        "note": "Operator advertises 1000 performance attendees and separate 500 reception; access page confirms stalls-standing events plus separate circle seats. No standing-only allocation."
       }
     },
     {
@@ -193738,6 +193923,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.dudley.gov.uk/things-to-do/entertainment/halls-for-hire/standard-terms-of-hire-for-the-halls/dudley-council-halls-for-hire",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cvent.com/venues/dudley/entertainment-venue/dudley-town-hall/venue-9ce4b176-aa46-4cc6-afe8-8b91f1b4f63c",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dudley Town Hall Dudley UK",
@@ -193813,6 +194010,28 @@
         "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/dudley-town-hall-overview-of-rooms/",
+        "additionalSources": [
+          "https://www.dudley.gov.uk/things-to-do/entertainment/halls-for-hire/standard-terms-of-hire-for-the-halls/dudley-council-halls-for-hire",
+          "https://www.cvent.com/venues/dudley/entertainment-venue/dudley-town-hall/venue-9ce4b176-aa46-4cc6-afe8-8b91f1b4f63c"
+        ],
+        "note": "Council terms list 912–1008 close-seated; Cvent labels same 1008 standing without corroboration. Council room overview confirms sound, lighting and large tiered stage. Hold standing figure."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/dudley-town-hall-overview-of-rooms/",
+          "https://www.dudley.gov.uk/things-to-do/entertainment/halls-for-hire/standard-terms-of-hire-for-the-halls/dudley-council-halls-for-hire",
+          "https://www.cvent.com/venues/dudley/entertainment-venue/dudley-town-hall/venue-9ce4b176-aa46-4cc6-afe8-8b91f1b4f63c"
+        ],
+        "details": {
+          "stage": "Large tiered stage",
+          "pa": "Yes · full sound and lighting systems"
+        }
       }
     },
     {
@@ -193863,6 +194082,18 @@
           "initialAccess": "reviewed-search-excerpt",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.emsworthssclub.co.uk/booking/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://emsworthonline.co.uk/Wems%20Fest.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Emsworth Sports & Social Club Emsworth UK",
@@ -193934,6 +194165,15 @@
         "url": "https://www.emsworthssclub.co.uk/booking/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.emsworthssclub.co.uk/booking/",
+        "additionalSources": [
+          "https://emsworthonline.co.uk/Wems%20Fest.html"
+        ],
+        "note": "Club hire confirms room hire for events including live music; local WemsFest venue list says 140 seats, not standing. Address discrepancy remains from prior pass."
       }
     },
     {
@@ -193984,6 +194224,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.kingstreetsocialclub.co.uk/venue-hire",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Are You Affiliated (King Street Social Club) North Shields UK",
@@ -194024,7 +194270,20 @@
         "url": "https://www.kingstreetsocialclub.co.uk/home",
         "sourceUrl": "https://www.openstreetmap.org/way/457214026",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance. Parent premises pin, studio entrance not independently confirmed."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "confirmed-standing",
+        "url": "https://www.kingstreetsocialclub.co.uk/venue-hire",
+        "additionalSources": [
+          "https://www.kingstreetsocialclub.co.uk/venue-hire-1"
+        ],
+        "note": "Operator specifies 450 sellable standing tickets, 500 total standing. Use the saleable figure for gig planning, not the total limit."
+      },
+      "capacity": 450,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.kingstreetsocialclub.co.uk/venue-hire",
+      "capacityNote": "Operator specifies 450 sellable standing tickets, 500 total standing. Use the saleable figure for gig planning, not the total limit."
     },
     {
       "id": "radlett-the-radlett-centre",
@@ -194065,6 +194324,30 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/1056902593",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/London/268829/The-Radlett-Centre/Auditorium/Events",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cvent.com/venues/radlett/entertainment-venue/the-radlett-centre/venue-39f04b14-37d8-4643-a151-771556833492",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.radlettcentre.co.uk/content/download/4475/file/Tech%20Specs%202024_5.pdf?inLanguage=eng-GB&version=2#page=1",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.radlettcentre.co.uk/Hire/Function-Hire",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -194142,6 +194425,34 @@
         "url": "https://www.radlettcentre.co.uk/Contact-Us",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://hirespace.com/Spaces/London/268829/The-Radlett-Centre/Auditorium/Events",
+        "additionalSources": [
+          "https://www.cvent.com/venues/radlett/entertainment-venue/the-radlett-centre/venue-39f04b14-37d8-4643-a151-771556833492",
+          "https://www.radlettcentre.co.uk/content/download/4475/file/Tech%20Specs%202024_5.pdf?inLanguage=eng-GB&version=2#page=1",
+          "https://www.radlettcentre.co.uk/Hire/Function-Hire"
+        ],
+        "note": "Unconfirmed standing estimate: Hire Space explicitly lists the auditorium as up to 300 standing; Cvent agrees. Venue confirms flexible seating and dance-floor function layout, but confirm the standing allocation with the operator."
+      },
+      "capacity": 300,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://hirespace.com/Spaces/London/268829/The-Radlett-Centre/Auditorium/Events",
+      "capacityNote": "Unconfirmed standing estimate: Hire Space explicitly lists the auditorium as up to 300 standing; Cvent agrees. Venue confirms flexible seating and dance-floor function layout, but confirm the standing allocation with the operator.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://hirespace.com/Spaces/London/268829/The-Radlett-Centre/Auditorium/Events",
+          "https://www.cvent.com/venues/radlett/entertainment-venue/the-radlett-centre/venue-39f04b14-37d8-4643-a151-771556833492",
+          "https://www.radlettcentre.co.uk/content/download/4475/file/Tech%20Specs%202024_5.pdf?inLanguage=eng-GB&version=2#page=1",
+          "https://www.radlettcentre.co.uk/Hire/Function-Hire"
+        ],
+        "details": {
+          "pa": "Yes · active Meyer PA, Yamaha QL5, two 16-channel XLR patch bays",
+          "reference": "https://www.radlettcentre.co.uk/content/download/4475/file/Tech%20Specs%202024_5.pdf?inLanguage=eng-GB&version=2#page=1"
+        }
       }
     },
     {
@@ -194195,6 +194506,12 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/150398060",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.dudley.gov.uk/things-to-do/entertainment/halls-for-hire/standard-terms-of-hire-for-the-halls/dudley-council-halls-for-hire/",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -194275,6 +194592,15 @@
         "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+        "additionalSources": [
+          "https://www.dudley.gov.uk/things-to-do/entertainment/halls-for-hire/standard-terms-of-hire-for-the-halls/dudley-council-halls-for-hire/"
+        ],
+        "note": "Council terms list Studio 176 close-seated and 120 tables/chairs with dance floor; room overview lists 120 concert seats. Main Theatre Hall 800 standing does not apply to Studio."
       }
     },
     {
@@ -194319,6 +194645,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.assemblyhalltheatre.co.uk/community/venue-hire.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.assemblyhalltheatre.co.uk/whats-on/martin-kemp-back-to-the-80s.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Assembly Hall Theatre Tunbridge Wells UK",
@@ -194356,6 +194694,15 @@
         "url": "https://www.assemblyhalltheatre.co.uk/whats-on/lindisfarne.html",
         "sourceUrl": "https://www.openstreetmap.org/way/56112162",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.assemblyhalltheatre.co.uk/community/venue-hire.html",
+        "additionalSources": [
+          "https://www.assemblyhalltheatre.co.uk/whats-on/martin-kemp-back-to-the-80s.html"
+        ],
+        "note": "Operator says seating can be removed and event listing specifies stalls standing with circle seats; no standing-only ticket number."
       }
     },
     {
@@ -194409,6 +194756,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/274082573",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lavenhamvillagehall.com/our-rooms/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lavenhamvillagehall.com/business-events/",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -194489,6 +194848,26 @@
         "url": "https://lavenhamvillagehall.com/hire-costs-from-april-1st-2019/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://lavenhamvillagehall.com/our-rooms/",
+        "additionalSources": [
+          "https://lavenhamvillagehall.com/business-events/"
+        ],
+        "note": "Main hall 195 m², 180 theatre seats or 150 at tables; conference page says up to 200 seated. Flexible stage and AV, but no credible standing-only number."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://lavenhamvillagehall.com/our-rooms/",
+          "https://lavenhamvillagehall.com/business-events/"
+        ],
+        "details": {
+          "stage": "Flexible staging · confirm dimensions",
+          "pa": "AV and microphones available; live-band PA unconfirmed"
+        }
       }
     },
     {
@@ -194522,6 +194901,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/41283715",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hangerfarm.co.uk/wp-content/uploads/sites/4/2024/09/HF-Tech-Spec-Aug-2024-Update.pdf#page=10",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -194599,6 +194990,27 @@
         "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "technical-evidence",
+        "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+        "additionalSources": [
+          "https://www.hangerfarm.co.uk/wp-content/uploads/sites/4/2024/09/HF-Tech-Spec-Aug-2024-Update.pdf#page=10"
+        ],
+        "note": "Venue confirms 163 seats with retractable seating; no standing cap. Floor-level performance space, X32 full-size, SD16 and SD8 stage boxes, house sound/lighting included subject to technician arrangements."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+          "https://www.hangerfarm.co.uk/wp-content/uploads/sites/4/2024/09/HF-Tech-Spec-Aug-2024-Update.pdf#page=10"
+        ],
+        "details": {
+          "stage": "Floor-level performance space",
+          "pa": "Yes · X32, SD16 + SD8 stage boxes; house technician arrangements",
+          "reference": "https://www.hangerfarm.co.uk/wp-content/uploads/sites/4/2024/09/HF-Tech-Spec-Aug-2024-Update.pdf#page=10"
+        }
       }
     },
     {
@@ -194649,6 +195061,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Doncaster/Wroot-Village-Hall/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wroot Village Hall (Wroot Rocks) Wroot UK",
@@ -194687,6 +195105,16 @@
         "url": "https://www.wrootrocks.com/",
         "sourceUrl": "https://www.openstreetmap.org/way/1378951558",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode DN9 2BZ and street High Street; operator-published address retained."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "conflicting-capacity-hold",
+        "url": "https://gigxchange.app/gigs/venues/doncaster/wroot-village-hall",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Doncaster/Wroot-Village-Hall/",
+          "https://www.wrootrocks.com/"
+        ],
+        "note": "GigXchange estimates 60 standing, while Skiddle lists 300 unspecified and promoter site has no matching room number. Exact standing allocation remains unresolved."
       }
     },
     {
@@ -194720,6 +195148,24 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/124907649",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.settlevictoriahall.org.uk/facilities",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.settlevictoriahall.org.uk/shows",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cvent.com/venues/settle/entertainment-venue/settle-victoria-hall/venue-fec46d42-182f-4e45-bb82-101be85f706c",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -194797,6 +195243,28 @@
         "url": "https://www.settlevictoriahall.org.uk/new-page",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.settlevictoriahall.org.uk/facilities",
+        "additionalSources": [
+          "https://www.settlevictoriahall.org.uk/shows",
+          "https://www.cvent.com/venues/settle/entertainment-venue/settle-victoria-hall/venue-fec46d42-182f-4e45-bb82-101be85f706c"
+        ],
+        "note": "Venue publishes 150 flexible floor seats and 70 fixed balcony seats, and confirms standing gigs with balcony seating. Cvent's 220 standing may include balcony allocation. Standing-only unclear."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.settlevictoriahall.org.uk/facilities",
+          "https://www.settlevictoriahall.org.uk/shows",
+          "https://www.cvent.com/venues/settle/entertainment-venue/settle-victoria-hall/venue-fec46d42-182f-4e45-bb82-101be85f706c"
+        ],
+        "details": {
+          "pa": "Yes · FOH PA and full lighting rig available for hire",
+          "reference": "https://www.settlevictoriahall.org.uk/facilities"
+        }
       }
     },
     {
@@ -194836,6 +195304,24 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/54683416",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.taliesinartscentre.co.uk/en/hiring-taliesin.php",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.taliesinartscentre.co.uk/cy/getfile/site_documents/FAQ_Bilingual.pdf#page=4",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.physics.swan.ac.uk/music/facilities-for-music-making/",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -194914,6 +195400,16 @@
         "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.taliesinartscentre.co.uk/en/hiring-taliesin.php",
+        "additionalSources": [
+          "https://www.taliesinartscentre.co.uk/cy/getfile/site_documents/FAQ_Bilingual.pdf#page=4",
+          "https://www.physics.swan.ac.uk/music/facilities-for-music-making/"
+        ],
+        "note": "Taliesin hire information and university FAQ list a seated auditorium; 326 and 366 figures differ; Great Hall is a distinct site, not Taliesin capacity."
       }
     },
     {
@@ -194955,6 +195451,12 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/278216115",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.exetercornexchange.co.uk/venue-hire/conditions-of-hire/",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -195032,7 +195534,20 @@
         "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
         "checkedOn": "2027-01-01",
         "status": "verified"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "confirmed-standing",
+        "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+        "additionalSources": [
+          "https://www.exetercornexchange.co.uk/venue-hire/conditions-of-hire/"
+        ],
+        "note": "Operator lists 500 standing in the auditorium; 500 seated and about 300 cabaret are separate layouts. Conditions of hire allow lower event-specific limits."
+      },
+      "capacity": 500,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+      "capacityNote": "Operator lists 500 standing in the auditorium; 500 seated and about 300 cabaret are separate layouts. Conditions of hire allow lower event-specific limits."
     },
     {
       "id": "bath-the-forum",
@@ -195082,6 +195597,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bathforum.co.uk/faqs-yblx",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bathforum.co.uk/venue-hire-x26q",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Forum Bath UK",
@@ -195120,6 +195647,15 @@
         "url": "https://www.bathforum.co.uk/whats-on/fairport-convention-q2ct",
         "sourceUrl": "https://www.openstreetmap.org/way/39333606",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode BA1 1UG and street Saint James's Parade; operator-published address retained."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.bathforum.co.uk/faqs-yblx",
+        "additionalSources": [
+          "https://www.bathforum.co.uk/venue-hire-x26q"
+        ],
+        "note": "House FAQ confirms fixed seats remain; GA allows standing or sitting in stalls and small stage-front pit. 864 stalls, 1642 combined seats not a standing-only cap."
       }
     },
     {
@@ -195270,6 +195806,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://keytheatre-peterborough.com/venue-hire/studio-auditorium/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://landmarktheatres.co.uk/our-venues/key-theatre-peterborough/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Key Theatre Peterborough UK",
@@ -195307,6 +195855,15 @@
         "url": "https://keytheatre-peterborough.com/your-visit/getting-here/",
         "sourceUrl": "https://www.openstreetmap.org/way/77920270",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://keytheatre-peterborough.com/venue-hire/studio-auditorium/",
+        "additionalSources": [
+          "https://landmarktheatres.co.uk/our-venues/key-theatre-peterborough/"
+        ],
+        "note": "Separate studio has retractable seats, but original full-band event is not proven in that room; main theatre seated and no clear standing capacity."
       }
     },
     {
@@ -195351,6 +195908,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lowtherpavilion.co.uk/api3/wp-content/uploads/2023/02/Technical-Specification-2024-Compressed.pdf#page=3",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lowtherpavilion.co.uk/about-lowther-pavilion/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Lowther Pavilion Lytham UK",
@@ -195388,6 +195957,31 @@
         "url": "https://lowtherpavilion.co.uk/plan-your-visit-to-lowther-pavilion/getting-here/",
         "sourceUrl": "https://www.openstreetmap.org/way/282093798",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "confirmed-standing",
+        "url": "https://lowtherpavilion.co.uk/api3/wp-content/uploads/2023/02/Technical-Specification-2024-Compressed.pdf#page=3",
+        "additionalSources": [
+          "https://lowtherpavilion.co.uk/about-lowther-pavilion/"
+        ],
+        "note": "2024 venue technical pack states 900 standing or 450 seated in the main auditorium. Separate studio is not included."
+      },
+      "capacity": 900,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://lowtherpavilion.co.uk/api3/wp-content/uploads/2023/02/Technical-Specification-2024-Compressed.pdf#page=3",
+      "capacityNote": "2024 venue technical pack states 900 standing or 450 seated in the main auditorium. Separate studio is not included.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://lowtherpavilion.co.uk/api3/wp-content/uploads/2023/02/Technical-Specification-2024-Compressed.pdf#page=3",
+          "https://lowtherpavilion.co.uk/about-lowther-pavilion/"
+        ],
+        "details": {
+          "stage": "9 × 8 m, 4° rake",
+          "pa": "Yes · Allen & Heath QU32, Turbosound/Coda PA, 6 RCF wedges",
+          "reference": "https://lowtherpavilion.co.uk/api3/wp-content/uploads/2023/02/Technical-Specification-2024-Compressed.pdf#page=3"
+        }
       }
     },
     {
@@ -195834,6 +196428,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.warwickdc.gov.uk/royalspacentre/info/40/main_auditorium",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.warwickdc.gov.uk/royalspacentre/info/58/seating_plans",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Royal Spa Centre Leamington Spa UK",
@@ -195907,6 +196513,26 @@
         "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.warwickdc.gov.uk/royalspacentre/info/40/main_auditorium",
+        "additionalSources": [
+          "https://www.warwickdc.gov.uk/royalspacentre/info/58/seating_plans"
+        ],
+        "note": "Council gives 599 for the flat-floor stalls-standing configuration, but the auditorium has a separate balcony; no standing-only allocation. Standard 667 seats; retain distinction."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.warwickdc.gov.uk/royalspacentre/info/40/main_auditorium",
+          "https://www.warwickdc.gov.uk/royalspacentre/info/58/seating_plans"
+        ],
+        "details": {
+          "stage": "Proscenium stage",
+          "pa": "Yes · professional sound and lighting"
+        }
       }
     },
     {
@@ -195940,6 +196566,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/266378188",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.chequermead.co.uk/hire/theatre-hire//",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.chequermead.co.uk/hire/room-hire/",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -195980,6 +196618,25 @@
         "url": "https://www.chequermead.co.uk/how-to-find-us/",
         "sourceUrl": "https://www.openstreetmap.org/way/266378188",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "technical-evidence",
+        "url": "https://www.chequermead.co.uk/hire/theatre-hire//",
+        "additionalSources": [
+          "https://www.chequermead.co.uk/hire/room-hire/"
+        ],
+        "note": "Venue hire page confirms 336 seated, full technical facilities, dressing rooms, scene dock and orchestra pit; no separate standing capacity."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.chequermead.co.uk/hire/theatre-hire//",
+          "https://www.chequermead.co.uk/hire/room-hire/"
+        ],
+        "details": {
+          "pa": "Full technical facilities · confirm house PA details"
+        }
       }
     },
     {
@@ -196089,6 +196746,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.saffronhall.com/what-we-do/hire-for-performance",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitessex.com/things-to-do/saffron-hall-p1269361",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Saffron Hall Saffron Walden UK",
@@ -196126,6 +196795,15 @@
         "url": "https://www.saffronhall.com/whats-on?page=3",
         "sourceUrl": "https://www.openstreetmap.org/node/8977504829",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.saffronhall.com/what-we-do/hire-for-performance",
+        "additionalSources": [
+          "https://www.visitessex.com/things-to-do/saffron-hall-p1269361"
+        ],
+        "note": "Performance hire offers 740 guests; tourist authority identifies 740-seat performance space. No standing-only cap for concert format."
       }
     },
     {
@@ -196228,6 +196906,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thecut.org.uk/about/visit-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thecut.org.uk/facilities/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Cut Arts Centre Halesworth UK",
@@ -196266,6 +196956,26 @@
         "url": "https://thecut.org.uk/contact/",
         "sourceUrl": "https://www.openstreetmap.org/way/107297796",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "technical-evidence",
+        "url": "https://thecut.org.uk/about/visit-us/",
+        "additionalSources": [
+          "https://thecut.org.uk/facilities/"
+        ],
+        "note": "Operator confirms professional PA/lighting and flexible staging with tiered seating; 208 and 220 seated descriptions differ, standing limit not given."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://thecut.org.uk/about/visit-us/",
+          "https://thecut.org.uk/facilities/"
+        ],
+        "details": {
+          "stage": "Flexible staging",
+          "pa": "Yes · professional sound and lighting"
+        }
       }
     },
     {
@@ -196308,6 +197018,18 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://justbeverley.co.uk/articles/east-riding-theatre-goes-wireless-thanks-to-beverley-chamber-of-trade",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Hull/East-Riding%20Theatre%20Ltd/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "East Riding Theatre Beverley UK",
@@ -196347,6 +197069,15 @@
         "url": "https://www.eastridingtheatre.co.uk/",
         "sourceUrl": "https://www.openstreetmap.org/way/1021499215",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://justbeverley.co.uk/articles/east-riding-theatre-goes-wireless-thanks-to-beverley-chamber-of-trade",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Hull/East-Riding%20Theatre%20Ltd/"
+        ],
+        "note": "Published material refers to 192 seats and thrust stage; recent local report confirms technical upgrades, but no operator standing cap."
       }
     },
     {
@@ -196380,6 +197111,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/1097397066",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.stamfordcornexchange.co.uk/wp-content/uploads/2024/09/Theatre-Tech-Spec-2024.pdf#page=2",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.stamfordcornexchange.co.uk/theatre-hire/",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -196421,6 +197164,26 @@
         "url": "https://www.stamfordcornexchange.co.uk/contact/",
         "sourceUrl": "https://www.openstreetmap.org/way/1097397066",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "technical-evidence",
+        "url": "https://www.stamfordcornexchange.co.uk/wp-content/uploads/2024/09/Theatre-Tech-Spec-2024.pdf#page=2",
+        "additionalSources": [
+          "https://www.stamfordcornexchange.co.uk/theatre-hire/"
+        ],
+        "note": "2024 operator pack lists 399 seats full, 395 with sound desk; hire page says 387 seated. Separate Theatre Lounge is not the main theatre. No standing-only cap."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.stamfordcornexchange.co.uk/wp-content/uploads/2024/09/Theatre-Tech-Spec-2024.pdf#page=2",
+          "https://www.stamfordcornexchange.co.uk/theatre-hire/"
+        ],
+        "details": {
+          "pa": "Yes · in-house PA (see tech pack)",
+          "reference": "https://www.stamfordcornexchange.co.uk/wp-content/uploads/2024/09/Theatre-Tech-Spec-2024.pdf#page=2"
+        }
       }
     },
     {
@@ -196649,6 +197412,24 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.redarrowmusicclub.com/about",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://good-show.co.uk/events/dr-feelgood-at-red-arrow-music-club-jxttyj",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitthanet.co.uk/attractions/red-arrows-music-club/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Red Arrow Music Club Ramsgate UK",
@@ -196687,6 +197468,16 @@
         "url": "https://www.redarrowmusicclub.com/venue-access",
         "sourceUrl": "https://www.openstreetmap.org/way/791440940",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance. Parent premises pin, studio entrance not independently confirmed."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.redarrowmusicclub.com/about",
+        "additionalSources": [
+          "https://good-show.co.uk/events/dr-feelgood-at-red-arrow-music-club-jxttyj",
+          "https://www.visitthanet.co.uk/attractions/red-arrows-music-club/"
+        ],
+        "note": "Operator describes 200 maximum across flexible seating and standing; Dr Feelgood event is standing with limited seating. No standing-only allocation."
       }
     },
     {
@@ -196720,6 +197511,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/way/246207441",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tivoliwimborne.co.uk/technical-information/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tivoliwimborne.co.uk/wp-content/uploads/2024/04/Tivoli-Theatre-Tech-Spec.pdf#page=1",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -196798,6 +197601,27 @@
         "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "technical-evidence",
+        "url": "https://www.tivoliwimborne.co.uk/technical-information/",
+        "additionalSources": [
+          "https://www.tivoliwimborne.co.uk/wp-content/uploads/2024/04/Tivoli-Theatre-Tech-Spec.pdf#page=1"
+        ],
+        "note": "2023 operator tech pack gives 8.4 m depth including apron and 12.94 m width including wings; Nexo GEO S12 with two RS18 subs, EM front fills. No standing allocation verified."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.tivoliwimborne.co.uk/technical-information/",
+          "https://www.tivoliwimborne.co.uk/wp-content/uploads/2024/04/Tivoli-Theatre-Tech-Spec.pdf#page=1"
+        ],
+        "details": {
+          "stage": "12.94 m including wings × 8.4 m including apron",
+          "pa": "Yes · Nexo GEO S12, RS18 subs, EM front fills",
+          "reference": "https://www.tivoliwimborne.co.uk/wp-content/uploads/2024/04/Tivoli-Theatre-Tech-Spec.pdf#page=1"
+        }
       }
     },
     {
@@ -196831,6 +197655,18 @@
         },
         {
           "url": "https://www.openstreetmap.org/node/435199535",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://crescat.io/venues/the-plough-arts-centre",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.theploughartscentre.org.uk/files/downloads/plough-programme-apr-jun-2025-web.pdf#page=4",
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
@@ -196872,7 +197708,20 @@
         "url": "https://www.theploughartscentre.org.uk/contact",
         "sourceUrl": "https://www.openstreetmap.org/node/435199535",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://crescat.io/venues/the-plough-arts-centre",
+        "additionalSources": [
+          "https://www.theploughartscentre.org.uk/files/downloads/plough-programme-apr-jun-2025-web.pdf#page=4"
+        ],
+        "note": "Unconfirmed standing estimate: Crescat specifies up to 240 standing in the auditorium; operator's 2025 programme lists max 240 at the Plough for live events, but the standing allocation is not operator-confirmed."
+      },
+      "capacity": 240,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://crescat.io/venues/the-plough-arts-centre",
+      "capacityNote": "Unconfirmed standing estimate: Crescat specifies up to 240 standing in the auditorium; operator's 2025 programme lists max 240 at the Plough for live events, but the standing allocation is not operator-confirmed."
     },
     {
       "id": "wolverhampton-brookfields-leisure-club",
