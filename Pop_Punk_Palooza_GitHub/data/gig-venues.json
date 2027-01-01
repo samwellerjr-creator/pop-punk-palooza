@@ -1,5 +1,5 @@
 {
-  "version": 106,
+  "version": 107,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -51004,6 +51004,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://static1.squarespace.com/static/66793cc11e78b803bcbeaa6d/t/69d63e1728fe475023964244/1775648282383/FGP%2BTech%2BSpec%2BV2.pdf#page=4",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Old Bus Depot Nottingham UK",
@@ -51100,6 +51106,26 @@
         "checkedOn": "2026-12-31",
         "artist": "Visions of Disfigurement / Bonefest",
         "eventDate": "2027-04-23"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://static1.squarespace.com/static/66793cc11e78b803bcbeaa6d/t/69d63e1728fe475023964244/1775648282383/FGP%2BTech%2BSpec%2BV2.pdf#page=4",
+        "additionalSources": [
+          "https://www.fishergatepoint.com/theoldbusdepot"
+        ],
+        "note": "Venue brochure lists 120 total for Old Bus Depot first-floor main room without standing-specific allocation; separate gallery 60 closed/120 open. Do not treat as standing."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://static1.squarespace.com/static/66793cc11e78b803bcbeaa6d/t/69d63e1728fe475023964244/1775648282383/FGP%2BTech%2BSpec%2BV2.pdf#page=4",
+          "https://www.fishergatepoint.com/theoldbusdepot"
+        ],
+        "details": {
+          "stage": "First floor, stairs only, load through Fisher Gate double doors.",
+          "pa": "Main room Power Dynamics active tops/subs, X32 Compact and Yamaha MG20 desks, amps, mics and Yamaha drum kit listed in venue brochure."
+        }
       }
     },
     {
@@ -57572,6 +57598,30 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thepiecehall.co.uk/record-ticket-sales/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/14113453401245-Frequently-Asked-Questions-Live-at-The-Piece-Hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.fast-and-wide.com/faw-news/fast-news/18663-yorkshire-s-piece-hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://discover.ticketmaster.co.uk/vip/halifax-piece-hall-vip-everything-you-need-to-know-66491/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Piece Hall Halifax UK",
@@ -57656,6 +57706,33 @@
         "checkedOn": "2026-12-31",
         "artist": "The Cult / New Model Army",
         "eventDate": "2027-08-20"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.thepiecehall.co.uk/record-ticket-sales/",
+        "additionalSources": [
+          "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/14113453401245-Frequently-Asked-Questions-Live-at-The-Piece-Hall",
+          "https://www.fast-and-wide.com/faw-news/fast-news/18663-yorkshire-s-piece-hall",
+          "https://discover.ticketmaster.co.uk/vip/halifax-piece-hall-vip-everything-you-need-to-know-66491/"
+        ],
+        "note": "Operator reported 5,500-capacity outdoor concert arena for its ticketed summer series; promoter states standing outdoor concert, 2023 production supplier confirms 5,500 audience configuration. Provisional standing estimate for that format; 7,500 general piazza event maximum is not guaranteed and 2027 layout must be confirmed."
+      },
+      "capacity": 5500,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.thepiecehall.co.uk/record-ticket-sales/",
+      "capacityNote": "Operator reported 5,500-capacity outdoor concert arena for its ticketed summer series; promoter states standing outdoor concert, 2023 production supplier confirms 5,500 audience configuration. Provisional standing estimate for that format; 7,500 general piazza event maximum is not guaranteed and 2027 layout must be confirmed.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.thepiecehall.co.uk/record-ticket-sales/",
+          "https://cuffeandtaylorhelp.zendesk.com/hc/en-gb/articles/14113453401245-Frequently-Asked-Questions-Live-at-The-Piece-Hall",
+          "https://www.fast-and-wide.com/faw-news/fast-news/18663-yorkshire-s-piece-hall",
+          "https://discover.ticketmaster.co.uk/vip/halifax-piece-hall-vip-everything-you-need-to-know-66491/"
+        ],
+        "details": {
+          "pa": "Production supplier describes 2023 outdoor summer system L-Acoustics K2 mains, KS28 subs and X15 HiQ monitors. Artist-specific current production to confirm."
+        }
       }
     },
     {
@@ -72184,6 +72261,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thejazzmann.com/features/article/friday-at-wall2wall-jazz-festival-melville-centre-abergavenny-26-09-2025",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Melville Centre Abergavenny UK",
@@ -72274,7 +72357,16 @@
       "discoveryGenres": [
         "jazz",
         "brass"
-      ]
+      ],
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.thejazzmann.com/features/article/friday-at-wall2wall-jazz-festival-melville-centre-abergavenny-26-09-2025",
+        "additionalSources": [
+          "https://melvillecentre.org.uk/room-hire/"
+        ],
+        "note": "Theatre/room hire and jazz review describe theatre programming with seats; standing room size not established."
+      }
     },
     {
       "id": "chepstow-the-drill-hall",
@@ -77198,6 +77290,18 @@
           "url": "https://louderthanwar.com/psychobilly-legends-guana-batz/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hallshire.com/halls/view/6434/windsor-hotel-function-hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Kirkcaldy/The-Windsor-Hotel/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Windsor Hotel Kirkcaldy UK",
@@ -77254,7 +77358,16 @@
       "discoveryGenres": [
         "psychobilly",
         "punk"
-      ]
+      ],
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.hallshire.com/halls/view/6434/windsor-hotel-function-hall",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Kirkcaldy/The-Windsor-Hotel/"
+        ],
+        "note": "Hallshire describes split-level function hall seating up to 170; no verified standing allocation for band room."
+      }
     },
     {
       "id": "stirling-the-tolbooth",
@@ -81501,6 +81614,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://struleartscentre.co.uk/about-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Strule Arts Centre Omagh UK",
@@ -81597,6 +81716,16 @@
         "checkedOn": "2026-12-31",
         "artist": "The Whistlin’ Donkeys",
         "eventDate": "2027-04-30"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://struleartscentre.co.uk/about-us/",
+        "additionalSources": [
+          "https://www.fermanaghomagh.com/services/arts-and-culture/event-or-meeting-space-hire/",
+          "https://gigxchange.app/gigs/venues/derry/omagh/strule-arts"
+        ],
+        "note": "Council 342–384 seated retractable auditorium; 300 standing in third-party generic directory cannot be associated safely with room layout. Sound and lighting offered."
       }
     },
     {
@@ -81799,6 +81928,18 @@
           "url": "https://www.otherspacearts.com/artist-event-info",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.otherspacearts.com/_files/ugd/d1a436_01928f0e963c4e80807d7a858ca14e72.pdf",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.tagvenue.com/venues/london/60455/other-space-arts",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Other Space Arts Windsor UK",
@@ -81854,6 +81995,32 @@
         "finding": "The operator lists distinct layouts: 60 upstairs; 80 or 100+ downstairs with doors open. None is explicitly labelled standing. Upstairs is not wheelchair accessible; check arrangements with the operator.",
         "showAvailability": "unknown",
         "stageFit": "unknown"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "confirmed-standing",
+        "url": "https://www.otherspacearts.com/_files/ugd/d1a436_01928f0e963c4e80807d7a858ca14e72.pdf",
+        "additionalSources": [
+          "https://www.otherspacearts.com/artist-event-info",
+          "https://www.tagvenue.com/venues/london/60455/other-space-arts"
+        ],
+        "note": "Operator's upstairs venue hire pack expressly gives 60 standing and theatre-style, about 40 cabaret; separate downstairs 80/100+ is not the upstairs live-room limit."
+      },
+      "capacity": 60,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.otherspacearts.com/_files/ugd/d1a436_01928f0e963c4e80807d7a858ca14e72.pdf",
+      "capacityNote": "Operator's upstairs venue hire pack expressly gives 60 standing and theatre-style, about 40 cabaret; separate downstairs 80/100+ is not the upstairs live-room limit.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.otherspacearts.com/_files/ugd/d1a436_01928f0e963c4e80807d7a858ca14e72.pdf",
+          "https://www.otherspacearts.com/artist-event-info",
+          "https://www.tagvenue.com/venues/london/60455/other-space-arts"
+        ],
+        "details": {
+          "stage": "Upstairs performance room; stairs only. Pre-arrange curbside load-in.",
+          "pa": "Turbosound IQ15 tops and Behringer DR18 subs, three Mackie monitors; Yamaha Stage Custom, Fender bass and Roland combo by arrangement. Operator offers aligned grassroots event hire with technical support at cost."
+        }
       }
     },
     {
@@ -87424,6 +87591,12 @@
           "url": "https://www.thehumdrumexpress.com/past-gigs",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Birmingham/Rock-N-Roll-Brewhouse,-Birmingham/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Rock N Roll Brewhouse Birmingham UK",
@@ -87473,7 +87646,20 @@
         "checkedOn": "2026-12-31",
         "artist": "The Humdrum Express",
         "eventDate": "2026-02-12"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/birmingham/rock-n-roll-brewhouse",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Birmingham/Rock-N-Roll-Brewhouse,-Birmingham/"
+        ],
+        "note": "GigXchange reports about 70 standing for this first-floor brewery tap room; unconfirmed standing estimate, operator has not claimed the directory profile. Skiddle exact premises listing corroborates venue, not capacity."
+      },
+      "capacity": 70,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/birmingham/rock-n-roll-brewhouse",
+      "capacityNote": "GigXchange reports about 70 standing for this first-floor brewery tap room; unconfirmed standing estimate, operator has not claimed the directory profile. Skiddle exact premises listing corroborates venue, not capacity."
     },
     {
       "id": "birmingham-scruffy-murphy-s",
@@ -94585,6 +94771,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thebristolfringe.co.uk/the-riff-corner",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Riff Corner Clevedon UK",
@@ -94633,12 +94825,21 @@
       },
       "capacityReview": {
         "checkedOn": "2027-01-01",
-        "status": "standing-unresolved",
-        "url": "https://www.theriffcorner.co.uk/about-5",
+        "status": "layout-hold",
+        "url": "https://www.thebristolfringe.co.uk/the-riff-corner",
         "additionalSources": [
           "https://www.theriffcorner.co.uk/events"
         ],
-        "note": "Operator's upstairs function room has 40 total, not standing; main gig room remains unspecified."
+        "note": "Affiliated Bristol Fringe confirms varied live bands on stage, but the 40-person hire room is a separate unspecified seated/social configuration and no standing number for main venue.",
+        "previousResearch": {
+          "checkedOn": "2027-01-01",
+          "status": "standing-unresolved",
+          "url": "https://www.theriffcorner.co.uk/about-5",
+          "additionalSources": [
+            "https://www.theriffcorner.co.uk/events"
+          ],
+          "note": "Operator's upstairs function room has 40 total, not standing; main gig room remains unspecified."
+        }
       }
     },
     {
@@ -105147,6 +105348,18 @@
           "url": "https://alanpowerandtheaftershocks.com/home",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/Glasgow/274523/The-Howlin-Wolf/Basement-Function-Space/Events",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.designmynight.com/glasgow/bars/city-centre/the-howlin-wolf",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Howlin' Wolf Glasgow UK",
@@ -105191,6 +105404,16 @@
         "checkedOn": "2026-12-31",
         "artist": "Alan Power & The Aftershocks",
         "eventDate": "2026-12-29"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://hirespace.com/Spaces/Glasgow/274523/The-Howlin-Wolf/Basement-Function-Space/Events",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/glasgow/the-howlin-wolf",
+          "https://www.designmynight.com/glasgow/bars/city-centre/the-howlin-wolf"
+        ],
+        "note": "Hire Space advertises private Basement Function Space 80 standing, GigXchange whole venue 300. Venue live music room not verified as private basement; no comparable main room figure."
       }
     },
     {
@@ -106007,6 +106230,12 @@
           "url": "https://stayhappening.com/e/the-keepsakes-live-at-caf%C3%A9-ren%C3%A9-E2ISYXA4047",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.caferene.co.uk/restaurant",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Cafe René Gloucester UK",
@@ -106050,7 +106279,20 @@
         "checkedOn": "2026-12-31",
         "artist": "The Keepsakes",
         "eventDate": "2026-10-09"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/gloucester/cafe-rene",
+        "additionalSources": [
+          "https://www.caferene.co.uk/restaurant"
+        ],
+        "note": "GigXchange explicitly describes an approximately 100-standing underground cellar live room with PA, distinct from restaurant operator's separate 60 seated. Unconfirmed standing estimate for cellar, not restaurant or outdoor festival."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/gloucester/cafe-rene",
+      "capacityNote": "GigXchange explicitly describes an approximately 100-standing underground cellar live room with PA, distinct from restaurant operator's separate 60 seated. Unconfirmed standing estimate for cellar, not restaurant or outdoor festival."
     },
     {
       "id": "gloucester-guildhall-gloucester",
@@ -107482,6 +107724,12 @@
           "url": "https://www.universe.com/events/china-crisis-boxmoor-playhouse-tickets-F384SP",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.creativehertfordshire.com/hhtheatreco/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Boxmoor Playhouse Hemel Hempstead UK",
@@ -107532,6 +107780,15 @@
         "checkedOn": "2026-12-31",
         "artist": "China Crisis",
         "eventDate": "2026-09-26"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.creativehertfordshire.com/hhtheatreco/",
+        "additionalSources": [
+          "https://www.hhtheatreco.com/private-hire"
+        ],
+        "note": "Creative Hertfordshire theatre company listing and primary hire page give performance venue identity without explicit standing layout."
       }
     },
     {
@@ -111530,6 +111787,12 @@
           "url": "https://duckndrake.co.uk/event/the-mick-mcconnell-band/2026-03-13/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://duckndrake.co.uk/about-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Duck & Drake Leeds UK",
@@ -111573,6 +111836,15 @@
         "checkedOn": "2026-12-31",
         "artist": "Mick McConnell and Blue Thunder",
         "eventDate": "2027-02-05"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "standing-unresolved",
+        "url": "https://duckndrake.co.uk/about-us/",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/duck-drake-leeds-177699"
+        ],
+        "note": "Venue about page and CAMRA checked; no standing figure established."
       }
     },
     {
@@ -114738,6 +115010,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://crescat.io/venues/the-crooked-crow-bar",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.crookedcrowbar.com/post/a-sorry-tale-of-corvid-and-covid",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Crooked Crow Bar Leighton Buzzard UK",
@@ -114840,6 +115124,15 @@
         "url": "https://www.crookedcrowbar.com/post/ready-to-wrap-up-for-2026",
         "note": "Venue 2026 review documents three-day festival featuring original bands and operator gigs page explicitly welcomes emerging original acts through OSP.",
         "checkedOn": "2026-12-31"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "standing-unresolved",
+        "url": "https://crescat.io/venues/the-crooked-crow-bar",
+        "additionalSources": [
+          "https://www.crookedcrowbar.com/post/a-sorry-tale-of-corvid-and-covid"
+        ],
+        "note": "Crescat lists named venue but not capacity; operator's historic pandemic report gives percentage rather than a current standing number."
       }
     },
     {
@@ -116218,6 +116511,18 @@
           "url": "https://www.skiddle.com/whats-on/Liverpool/Heebies-Tunnel/JohnsysShots-Presents/43223080/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://crescat.io/venues/heebie-jeebies-ebgbs",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Heebie Jeebies Liverpool UK",
@@ -116260,6 +116565,32 @@
         "checkedOn": "2026-12-31",
         "artist": "Sundown Marathon",
         "eventDate": "2026-04-25"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "confirmed-standing",
+        "url": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf",
+        "additionalSources": [
+          "https://heebiejeebiesliverpool.com/tunnel/",
+          "https://crescat.io/venues/heebie-jeebies-ebgbs"
+        ],
+        "note": "Tunnel basement (formerly EBGBs) production guide, June 2026, p5: 150 saleable live-show tickets plus 25 guest-list places; use saleable 150, not the total Heebie Jeebies premises."
+      },
+      "capacity": 150,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf",
+      "capacityNote": "Tunnel basement (formerly EBGBs) production guide, June 2026, p5: 150 saleable live-show tickets plus 25 guest-list places; use saleable 150, not the total Heebie Jeebies premises.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://heebiejeebiesliverpool.com/wp-content/uploads/2026/07/Tunnel-Guide-Doc.pdf",
+          "https://heebiejeebiesliverpool.com/tunnel/",
+          "https://crescat.io/venues/heebie-jeebies-ebgbs"
+        ],
+        "details": {
+          "stage": "Tunnel: 4.4 m wide × 3 m deep, about 3 m centre clearance. Stair-only load-in normally 4pm; no step-free access.",
+          "pa": "In-house engineer, concert PA, monitors and full backline included in published hire pack. Music curfew 11pm except Thursdays 10pm; confirm dates and terms."
+        }
       }
     },
     {
@@ -119520,6 +119851,12 @@
           "url": "https://www.bandsintown.com/e/108901634-higher-walls-at-endeavour?came_from=253",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/London/Endeavour-Deptford/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Endeavour Deptford London UK",
@@ -119563,6 +119900,13 @@
         "checkedOn": "2026-12-31",
         "artist": "The Outcasted Teens + supports",
         "eventDate": "2027-01-30"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "standing-unresolved",
+        "url": "https://www.skiddle.com/whats-on/London/Endeavour-Deptford/",
+        "additionalSources": [],
+        "note": "Skiddle exact venue listing reached; no credible standing capacity in listing."
       }
     },
     {
@@ -119615,6 +119959,18 @@
           "url": "https://gotobeat.com/venue/folklore-hoxton-/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.headbox.com/spaces/427-book-folklore-folklore-london",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://s3.eu-west-1.amazonaws.com/media.headbox.com/spaces/427/documents/fd1ebd13-84f9-4571-97f6-051f900d0e56_FOLKLORE%20TECH%20SPEC%20JUNE%202022%20UPDATED%20.pdf",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Folklore London UK",
@@ -119658,6 +120014,32 @@
         "checkedOn": "2026-12-31",
         "artist": "Silk / Lost Velvet / Carrie Abyss",
         "eventDate": "2026-06-20"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.headbox.com/spaces/427-book-folklore-folklore-london",
+        "additionalSources": [
+          "https://www.canvas-events.co.uk/venues/1156/folklore",
+          "https://s3.eu-west-1.amazonaws.com/media.headbox.com/spaces/427/documents/fd1ebd13-84f9-4571-97f6-051f900d0e56_FOLKLORE%20TECH%20SPEC%20JUNE%202022%20UPDATED%20.pdf"
+        ],
+        "note": "HeadBox listing for the live music space and separate front bar gives 90 standing, 60 theatre/cabaret; unconfirmed standing estimate for performance room only, not the 150 whole-venue figure in Canvas. Canvas search excerpt reports 100 for rear room, so confirm exact current layout."
+      },
+      "capacity": 90,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.headbox.com/spaces/427-book-folklore-folklore-london",
+      "capacityNote": "HeadBox listing for the live music space and separate front bar gives 90 standing, 60 theatre/cabaret; unconfirmed standing estimate for performance room only, not the 150 whole-venue figure in Canvas. Canvas search excerpt reports 100 for rear room, so confirm exact current layout.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.headbox.com/spaces/427-book-folklore-folklore-london",
+          "https://www.canvas-events.co.uk/venues/1156/folklore",
+          "https://s3.eu-west-1.amazonaws.com/media.headbox.com/spaces/427/documents/fd1ebd13-84f9-4571-97f6-051f900d0e56_FOLKLORE%20TECH%20SPEC%20JUNE%202022%20UPDATED%20.pdf"
+        ],
+        "details": {
+          "stage": "Rear live room, separate front bar; side exit for loading.",
+          "pa": "2022 tech pack specifies Meyer active PA, Allen & Heath SQ5, four stage monitor mixes, Yamaha Rydeen drum kit and bass/guitar amps. Confirm current stock; bring cables and drum breakables."
+        }
       }
     },
     {
@@ -122455,6 +122837,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://realsounds.com/venue/london/st-pancras-old-church",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "St Pancras Old Church London UK",
@@ -122531,6 +122919,16 @@
         "checkedOn": "2026-12-31",
         "artist": "MEMORIALS",
         "eventDate": "2027-04-17"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://realsounds.com/venue/london/st-pancras-old-church",
+        "additionalSources": [
+          "https://www.laurelcanyonuk.com/music-venues-blog/2018/1/11/st-pancras-old-church-kings-cross-london",
+          "https://gigxchange.app/gigs/venues/london/st-pancras-old-church"
+        ],
+        "note": "Real Sounds promoter general 150 figure corroborates historical mixed 150 (100 fully seated), not stand-only; no standing-only figure verified."
       }
     },
     {
@@ -122584,6 +122982,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/London/268016/The-Betsey-Trotwood/Upstairs-Bar-And-Acoustic-Room/Arts",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://loudwomen.org/2019/06/21/helen-mccookerybook-live-and-almost-unplugged-the-betsey-trotwood-20-6-19/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Betsey Trotswood London UK",
@@ -122661,6 +123071,16 @@
         "checkedOn": "2026-12-31",
         "artist": "Golden Spike",
         "eventDate": "2026-11-14"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://hirespace.com/Spaces/London/268016/The-Betsey-Trotwood/Upstairs-Bar-And-Acoustic-Room/Arts",
+        "additionalSources": [
+          "https://loudwomen.org/2019/06/21/helen-mccookerybook-live-and-almost-unplugged-the-betsey-trotwood-20-6-19/",
+          "https://www.thebetsey.com/private-hire"
+        ],
+        "note": "Hire Space advertises upstairs acoustic room up to 60 standing/50 seated, older live review describes 40 packed; separate cellar live room has no standing-only capacity. Do not assign upstairs to cellar."
       }
     },
     {
@@ -125243,6 +125663,18 @@
           "url": "https://purchase.seetickets.com/event/john-hackett-band/west-hampstead-arts-club/3705284",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.countrymusic.co.uk/locations/west-hampstead-arts-club-london/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.tickettailor.com/events/westhampsteadartsclub",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "West Hampstead Arts Club London UK",
@@ -125284,7 +125716,21 @@
         "checkedOn": "2026-12-31",
         "artist": "John Hackett Band",
         "eventDate": "2026-10-10"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.countrymusic.co.uk/locations/west-hampstead-arts-club-london/",
+        "additionalSources": [
+          "https://www.tickettailor.com/events/westhampsteadartsclub",
+          "https://crescat.io/venues/west-hampstead-arts-club"
+        ],
+        "note": "CountryMusic identifies standing type and 100 capacity; venue Ticket Tailor describes 100, Crescat 80 general and another directory 110. Provisional standing estimate for the speakeasy performance room, confirm layout."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.countrymusic.co.uk/locations/west-hampstead-arts-club-london/",
+      "capacityNote": "CountryMusic identifies standing type and 100 capacity; venue Ticket Tailor describes 100, Crescat 80 general and another directory 110. Provisional standing estimate for the speakeasy performance room, confirm layout."
     },
     {
       "id": "london-wooden-cross-formerly-harringay-arms",
@@ -128354,6 +128800,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://dotlive.live/manchester/off-the-square",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Off The Square Manchester Manchester UK",
@@ -128432,6 +128884,15 @@
         "checkedOn": "2026-12-31",
         "artist": "Atlas / TURVEY / Silent Victory / The Paul Austin Band",
         "eventDate": "2027-02-28"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://dotlive.live/manchester/off-the-square",
+        "additionalSources": [
+          "https://offthesquaremcr.co.uk/book-our-venue/"
+        ],
+        "note": "DotLive 150 generic capacity not explicitly standing; current operator offers venue bookings without verified standing allocation."
       }
     },
     {
@@ -129554,6 +130015,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.countrymusic.co.uk/locations/the-snug-coffee-house-manchester/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Snug Coffee House Manchester UK",
@@ -129644,7 +130111,22 @@
         "checkedOn": "2026-12-31",
         "artist": "Madame Claude",
         "eventDate": "2027-02-27"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.countrymusic.co.uk/locations/the-snug-coffee-house-manchester/",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/manchester/the-snug-coffee-house",
+          "https://www.musicvenueproperties.com/thesnug",
+          "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-snug-coffee-house"
+        ],
+        "note": "CountryMusic listing identifies Atherton live venue as standing and capacity 80, corroborated by GigXchange's 80 standing; unconfirmed standing estimate. Music Venue Properties and MU list general capacity 100, layout not specified."
+      },
+      "capacity": 80,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.countrymusic.co.uk/locations/the-snug-coffee-house-manchester/",
+      "capacityNote": "CountryMusic listing identifies Atherton live venue as standing and capacity 80, corroborated by GigXchange's 80 standing; unconfirmed standing estimate. Music Venue Properties and MU list general capacity 100, layout not specified."
     },
     {
       "id": "manchester-the-soup-kitchen",
@@ -137684,6 +138166,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.needadisco.com/venue-70417-The-Green-Rooms-Pontypridd.php",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Greenrooms Treforest Pontypridd UK",
@@ -137759,6 +138247,16 @@
         "url": "https://www.greenroomswales.co.uk/event-details/tgr17-the-green-rooms-anniversary-open-air-festival",
         "note": "Operator explicitly programmes grassroots and emerging bands on both stages, with named November and December bills; preserve distinction between outdoor festival and indoor room.",
         "checkedOn": "2026-12-31"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://gigxchange.app/gigs/venues/cardiff/pontypridd/greenrooms-treforest",
+        "additionalSources": [
+          "https://www.needadisco.com/venue-70417-The-Green-Rooms-Pontypridd.php",
+          "https://www.greenroomswales.co.uk/booking"
+        ],
+        "note": "GigXchange 130 standing is venue-level estimate across indoor and outdoor stages, NeedADisco cites 100 seated private events; no specific indoor room standing allocation verified."
       }
     },
     {
@@ -137805,6 +138303,12 @@
           "url": "https://happeningnext.com/event/yard-sessions-live-music-at-chew%E2%80%99s-yard-eid3a0e4umwnr",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.onthesesh.com/venue/chews-yard/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Chew's Yard Preston UK",
@@ -137855,6 +138359,28 @@
         "checkedOn": "2027-01-01",
         "artist": "The Chess Club; Caroline '95; The Colins; Ohms",
         "eventDate": "2026-11-08"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.installation-international.com/case-studies/array-of-technology-installed-at-chews-yard-creative-hub",
+        "additionalSources": [
+          "https://www.chewsyard.info/faqs",
+          "https://www.onthesesh.com/venue/chews-yard/"
+        ],
+        "note": "Installation case study describes events space fitting in around 200, separate 150-capacity food hall, without standing specification; do not substitute. A fresh secondary listing gives 100 without room or layout, another reason to hold."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.installation-international.com/case-studies/array-of-technology-installed-at-chews-yard-creative-hub",
+          "https://www.chewsyard.info/faqs",
+          "https://www.onthesesh.com/venue/chews-yard/"
+        ],
+        "details": {
+          "stage": "Temporary movable events stage; acoustic stage in eatery and outdoor space separate.",
+          "pa": "Installer described Midas Venice analogue desk, stage monitoring and mics/stands; distributed d&b, Outline, Tannoy and Martin Audio system."
+        }
       }
     },
     {
@@ -140389,6 +140915,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.musicvenueproperties.com/gutlevel",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://gutlevel.co.uk/venue-accessibility",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.boxofficehero.com/venue/89983-gut-level-sheffield",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Gut Level Sheffield Sheffield UK",
@@ -140461,6 +141005,16 @@
         "checkedOn": "2026-12-31",
         "artist": "Bathing Suits",
         "eventDate": "2027-01-29"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.musicvenueproperties.com/gutlevel",
+        "additionalSources": [
+          "https://gutlevel.co.uk/venue-accessibility",
+          "https://www.boxofficehero.com/venue/89983-gut-level-sheffield"
+        ],
+        "note": "Music Venue Properties lists 100 capacity but not standing, other listing incorrectly attaches theatre seating; member-based club only confirmed at this point."
       }
     },
     {
@@ -141265,6 +141819,12 @@
           "url": "https://whatnightout.uk/sheffield/events/the-mourning-after-2191314",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sheffieldpub.co.uk/pubs/west-bar/shakespeare%27s/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Shakespeare's Sheffield UK",
@@ -141306,6 +141866,15 @@
         "checkedOn": "2027-01-01",
         "artist": "The Mourning After",
         "eventDate": "2026-11-14"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "standing-unresolved",
+        "url": "https://www.sheffieldpub.co.uk/pubs/west-bar/shakespeare%27s/",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/sheffield/shakespeares"
+        ],
+        "note": "Pub guide identifies venue/live music but no credible standing room number."
       }
     },
     {
@@ -141588,6 +142157,12 @@
           "url": "https://www.concertarchives.org/venues/the-harlequin",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sheffieldpub.co.uk/pubs/kelham-island/harlequin/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Harlequin Sheffield UK",
@@ -141627,6 +142202,15 @@
         "checkedOn": "2027-01-01",
         "artist": "Captain Wilberforce; Ferret; Jonk",
         "eventDate": "2026-02-28"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "standing-unresolved",
+        "url": "https://www.sheffieldpub.co.uk/pubs/kelham-island/harlequin/",
+        "additionalSources": [
+          "https://gigxchange.app/gigs/venues/sheffield/the-harlequin"
+        ],
+        "note": "Pub guide and directory checked; no specific performance room standing figure."
       }
     },
     {
@@ -141906,6 +142490,12 @@
           "url": "https://www.ents24.com/sheffield-events/the-white-lion/speared-art/7537260",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sheffieldpub.co.uk/pubs/heeley/white-lion/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The White Lion Sheffield UK",
@@ -141946,6 +142536,15 @@
         "checkedOn": "2027-01-01",
         "artist": "Speared Art",
         "eventDate": "2027-02-06"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "standing-unresolved",
+        "url": "https://www.sheffieldpub.co.uk/pubs/heeley/white-lion/",
+        "additionalSources": [
+          "https://camra.org.uk/pubs/white-lion-sheffield-147581"
+        ],
+        "note": "Pub guide and CAMRA describe premises, standing layout unresolved."
       }
     },
     {
@@ -143945,6 +144544,12 @@
           "url": "https://camra.org.uk/pubs/warehouse-arts-centre-southport-200193",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.spacehive.com/wacsouthportkitchenappeal",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Warehouse Arts Centre Southport UK",
@@ -144011,6 +144616,15 @@
         "url": "https://camra.org.uk/pubs/warehouse-arts-centre-southport-200193",
         "note": "New West Street venue and its explicit application for original acts; CAMRA confirms it opened in June 2026 for emerging musicians. Room booking is not a guaranteed slot.",
         "checkedOn": "2026-12-31"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.spacehive.com/wacsouthportkitchenappeal",
+        "additionalSources": [
+          "https://www.warehouseartscentre.com/coopers-venue-bar"
+        ],
+        "note": "Venue fundraising page describes intended 200-capacity live venue in conversion but does not specify standing or operating room layout."
       }
     },
     {
@@ -144520,6 +145134,24 @@
           "url": "https://www.skiddle.com/whats-on/Stockport/Bask./",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://stopinstockport.com/bask-stockport/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://dotlive.live/manchester/bask",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://gigwhere.com/en/gb/venues/bask-manchester",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Bask Stockport UK",
@@ -144560,6 +145192,16 @@
         "checkedOn": "2027-01-01",
         "artist": "Spin Klass; BILLOBUCKERS",
         "eventDate": "2027-01-17"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://stopinstockport.com/bask-stockport/",
+        "additionalSources": [
+          "https://dotlive.live/manchester/bask",
+          "https://gigwhere.com/en/gb/venues/bask-manchester"
+        ],
+        "note": "Stop in Stockport confirms live music venue; DotLive 150 and artist event blurb 250 are unspecified layouts; no standing figure."
       }
     },
     {
@@ -148541,6 +149183,24 @@
           "url": "https://www.theoldcourts.com/shows/nowt-without-artists-neil-jarvis-k-maiden-giddy-kipper/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://dukeslancaster.org/files/documents/Routes-In-2022.pdf#page=90",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://venues4hire.org/venue/details/31652/the-old-courts",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.theoldcourts.com/whats-on/bailiff-bar/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Old Courts Wigan UK",
@@ -148584,6 +149244,17 @@
         "checkedOn": "2027-01-01",
         "artist": "Katie and The Cowgirls",
         "eventDate": "2026-08-21"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://dukeslancaster.org/files/documents/Routes-In-2022.pdf#page=90",
+        "additionalSources": [
+          "https://venues4hire.org/venue/details/31652/the-old-courts",
+          "https://www.theoldcourts.com/visit/",
+          "https://www.theoldcourts.com/whats-on/bailiff-bar/"
+        ],
+        "note": "Grand Vault historically listed 300 standing (2022 directory), another hire listing 275, but current active Bailiff Bar is separate; current live room availability and standing size not verified. Do not substitute historical Vault numbers."
       }
     },
     {
@@ -149413,6 +150084,12 @@
           "url": "https://www.worcestermusicfestival.co.uk/bands/counterpoint/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.worcestermusicfestival.co.uk/venues/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Oil Basin Brewhouse Worcester UK",
@@ -149459,6 +150136,25 @@
         "checkedOn": "2027-01-01",
         "artist": "Counterpoint",
         "eventDate": "2026-09-13"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.worcestermusicfestival.co.uk/venues/",
+        "additionalSources": [
+          "https://www.worcestermusicfestival.co.uk/venues/oil-basin-brewhouse/"
+        ],
+        "note": "Worcester Music Festival lists downstairs and upstairs stages, latter inaccessible. Neither specific standing capacity established."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://www.worcestermusicfestival.co.uk/venues/",
+          "https://www.worcestermusicfestival.co.uk/venues/oil-basin-brewhouse/"
+        ],
+        "details": {
+          "stage": "Festival venue listing identifies accessible downstairs stage; upstairs stage is not accessible."
+        }
       }
     },
     {
@@ -150134,6 +150830,12 @@
           "url": "https://www.wrexfest.com/event/cyfansoddi-perthyn-composing-belonging-ty-pawb-perfromance-space-am-ddim-free-entry/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hallshire.com/halls/view/7971/ty-pawb",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Tŷ Pawb Wrexham UK",
@@ -150208,6 +150910,15 @@
         "checkedOn": "2026-12-31",
         "artist": "Panedeni",
         "eventDate": "2026-08-15"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.hallshire.com/halls/view/7971/ty-pawb",
+        "additionalSources": [
+          "https://www.typawb.wales/venue-hire/"
+        ],
+        "note": "Operator 109 theatre seats in Performance Space; Hallshire advertises 750 venue-level capacity (not performance-room standing). No standing number."
       }
     },
     {
@@ -150788,6 +151499,12 @@
           "url": "https://stayhappening.com/e/charity-fundraising-gig-for-julias-house-childrens-hospice-at-the-micklegate-social-york-E2ISY0VPGHE",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://workspaces.yorkcreatives.com/?venue-marker=micklegate-social",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Micklegate Social York UK",
@@ -150876,6 +151593,25 @@
         "checkedOn": "2026-12-31",
         "artist": "White Sail",
         "eventDate": "2026-05-24"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://workspaces.yorkcreatives.com/?venue-marker=micklegate-social",
+        "additionalSources": [
+          "https://www.micklegatesocial.co.uk/room-hire"
+        ],
+        "note": "Operator The Den 65 capacity with mixed tables/sofas, York Creatives 60 unspecified. No standing-only allocation."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://workspaces.yorkcreatives.com/?venue-marker=micklegate-social",
+          "https://www.micklegatesocial.co.uk/room-hire"
+        ],
+        "details": {
+          "pa": "Operator describes enhanced sound system and staff for live bands plus stage lighting."
+        }
       }
     },
     {
@@ -151790,6 +152526,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.cvent.com/venues/lymington/special-event-venue/forest-arts-centre/venue-1e070399-2a54-406a-a93a-36477a3ebbe8",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Forest Arts Centre New Milton UK",
@@ -151919,7 +152661,16 @@
           "reason": "Prior figure belongs to another layout or an unspecified maximum."
         }
       ],
-      "capacityStatus": "standing-not-confirmed"
+      "capacityStatus": "standing-not-confirmed",
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.cvent.com/venues/lymington/special-event-venue/forest-arts-centre/venue-1e070399-2a54-406a-a93a-36477a3ebbe8",
+        "additionalSources": [
+          "https://www.forest-arts.co.uk/about-us/venue-hire"
+        ],
+        "note": "Operator theatre 127 seated, Art Workshop 30 standing and dance studio 20 standing are different rooms. Cvent 140 generic standing not identified as theatre."
+      }
     },
     {
       "id": "cowes-sounds-grounds",
@@ -184074,6 +184825,12 @@
           "url": "https://pocklingtonartscentre.co.uk/music/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://pocklingtonartscentre.co.uk/venue-hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Pocklington Arts Centre Pocklington UK",
@@ -184142,7 +184899,26 @@
       "discoveryGenres": [
         "folk-rock",
         "pop-rock"
-      ]
+      ],
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://pocklingtonartscentre.co.uk/venue-hire/",
+        "additionalSources": [
+          "https://pocklingtonartscentre.co.uk/accessibility/"
+        ],
+        "note": "Operator hire page lists four rooms and seating-oriented performance space; no explicit standing live room figure."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://pocklingtonartscentre.co.uk/venue-hire/",
+          "https://pocklingtonartscentre.co.uk/accessibility/"
+        ],
+        "details": {
+          "stage": "Venue hire notes stage, lighting, dressing rooms and staff; room configuration to confirm."
+        }
+      }
     },
     {
       "id": "margate-rosslyn-court",
@@ -184604,6 +185380,14 @@
           "url": "https://www.sheffieldforum.co.uk/events/event/1435-the-serenades-live-at-the-garrison-barnsley/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/sheffield/barnsley/the-garrison",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
         }
       ],
       "ticketSearch": "Garrison Barnsley UK",
@@ -184664,7 +185448,20 @@
       },
       "discoveryGenres": [
         "indie rock"
-      ]
+      ],
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/sheffield/barnsley/the-garrison",
+        "additionalSources": [
+          "https://www.sheffieldforum.co.uk/events/venue/45-the-garrison/"
+        ],
+        "note": "GigXchange gives 70 standing at Hanson Street, unconfirmed standing estimate for the listed venue; venue's own stage kit and standing limit still to be confirmed."
+      },
+      "capacity": 70,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/sheffield/barnsley/the-garrison",
+      "capacityNote": "GigXchange gives 70 standing at Hanson Street, unconfirmed standing estimate for the listed venue; venue's own stage kit and standing limit still to be confirmed."
     },
     {
       "id": "shipley-triangle",
@@ -189966,6 +190763,18 @@
           "initialAccess": "reviewed-search-excerpt",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://hallmatch.co.uk/venues/the-printworks-tn34",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.hastingscomedyfestival.com/the-printworks",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Printworks Hastings UK",
@@ -189991,6 +190800,32 @@
           "https://www.hiddenbea.ch/events/samaki-live-afrobeat"
         ],
         "note": "Hidden Beach listed Hastings' own Message From The Ravens on 4 December 2026, noting their independently funded original album."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://hallmatch.co.uk/venues/the-printworks-tn34",
+        "additionalSources": [
+          "https://www.hastingscomedyfestival.com/the-printworks",
+          "https://gigxchange.app/gigs/venues/hastings/printworks"
+        ],
+        "note": "HallMatch lists main performance space 100 standing and 70 seated, same 18-foot raised stage as Hastings Comedy Festival's 70-seated description. Unconfirmed standing estimate; GigXchange's generic 300 not a verified room configuration."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://hallmatch.co.uk/venues/the-printworks-tn34",
+      "capacityNote": "HallMatch lists main performance space 100 standing and 70 seated, same 18-foot raised stage as Hastings Comedy Festival's 70-seated description. Unconfirmed standing estimate; GigXchange's generic 300 not a verified room configuration.",
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://hallmatch.co.uk/venues/the-printworks-tn34",
+          "https://www.hastingscomedyfestival.com/the-printworks",
+          "https://gigxchange.app/gigs/venues/hastings/printworks"
+        ],
+        "details": {
+          "stage": "18-foot raised stage described by festival.",
+          "pa": "HallMatch lists audio/lighting rig and green room, operator confirmation still needed."
+        }
       }
     },
     {
@@ -190469,6 +191304,18 @@
           "initialAccess": "reviewed-search-excerpt",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://rhodesvansales.co.uk/the-rhodehouse/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://dotlive.live/birmingham/the-rhodehouse",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Rhodehouse Sutton Coldfield UK",
@@ -190494,6 +191341,16 @@
           "https://www.skiddle.com/whats-on/Sutton-Coldfield/The-Rhodehouse/"
         ],
         "note": "The Furious Flame reunion gig on 21 November 2026 was advertised with a handful of the band's own songs alongside covers; mixed programming, not an exclusively original venue."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://rhodesvansales.co.uk/the-rhodehouse/",
+        "additionalSources": [
+          "https://dotlive.live/birmingham/the-rhodehouse",
+          "https://gigxchange.app/gigs/venues/birmingham/sutton-coldfield/the-rhodehouse-birmingham"
+        ],
+        "note": "GigXchange 250 standing, DotLive 200 unspecified; operator promo confirms small live-stage programme but neither figure linked to confirmed standing room or layout. Hold."
       }
     },
     {
@@ -190645,6 +191502,24 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://assets-global.website-files.com/6617b25a4f50910edf4b79e5/663cd73dca8a6379e35627ce_Newgate%20social%20venue%20info%20%289%29.pdf",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.getintonewcastle.co.uk/news/ex-catfish-and-bottlemen-to-launch-battle-of-the-bands",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://venuelive.co.uk/listing/wonderbar-venue-hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "WonderBar (formerly Newgate Social) Newcastle upon Tyne UK",
@@ -190671,6 +191546,28 @@
           "https://www.getintonewcastle.co.uk/whats-on/newgate-social/the-real-people"
         ],
         "note": "Venue's own article lists The Real People on 7 November 2026. The operator says from 2027 the same stage, team and equipment are branded WonderBar; no separate duplicate venue."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://assets-global.website-files.com/6617b25a4f50910edf4b79e5/663cd73dca8a6379e35627ce_Newgate%20social%20venue%20info%20%289%29.pdf",
+        "additionalSources": [
+          "https://www.getintonewcastle.co.uk/news/ex-catfish-and-bottlemen-to-launch-battle-of-the-bands",
+          "https://venuelive.co.uk/listing/wonderbar-venue-hire/"
+        ],
+        "note": "Newgate Social official 2024 pack lists 450 general live-space capacity (not standing). Earlier WonderBar hire listing 550 combined / 350 upstairs not comparable and rebranding may change arrangement."
+      },
+      "technicalDetails": {
+        "checkedOn": "2027-01-01",
+        "sourceUrls": [
+          "https://assets-global.website-files.com/6617b25a4f50910edf4b79e5/663cd73dca8a6379e35627ce_Newgate%20social%20venue%20info%20%289%29.pdf",
+          "https://www.getintonewcastle.co.uk/news/ex-catfish-and-bottlemen-to-launch-battle-of-the-bands",
+          "https://venuelive.co.uk/listing/wonderbar-venue-hire/"
+        ],
+        "details": {
+          "stage": "Venue guide shows stage with video walls and lighting.",
+          "pa": "2024 production guide lists stage monitors, Behringer S32 stage box, mics and DIs; recheck current tech under present operator."
+        }
       }
     },
     {
@@ -192139,6 +193036,12 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.useyourlocal.com/pubs/swan-worthing-321/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "New Amsterdam Worthing UK",
@@ -192179,7 +193082,20 @@
         "url": "https://www.pennygang.co.uk/new-amsterdam",
         "sourceUrl": "https://www.openstreetmap.org/way/978877579",
         "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/brighton/worthing/new-amsterdam",
+        "additionalSources": [
+          "https://www.useyourlocal.com/pubs/swan-worthing-321/"
+        ],
+        "note": "GigXchange describes intimate indoor room around 60 and 60 standing; venue also has distinct beer garden. Treat 60 as unconfirmed standing estimate for indoors, not garden."
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/brighton/worthing/new-amsterdam",
+      "capacityNote": "GigXchange describes intimate indoor room around 60 and 60 standing; venue also has distinct beer garden. Treat 60 as unconfirmed standing estimate for indoors, not garden."
     },
     {
       "id": "telford-wrekin-inn",
@@ -192223,6 +193139,12 @@
           "initialAccess": "reviewed-search-excerpt",
           "licence": "CC BY 4.0",
           "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.westmidlands.camra.org.uk/viewnode.php?id=77230",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "The Wrekin Inn Telford UK",
@@ -192249,7 +193171,20 @@
           "https://www.restaurants10.com/GB/Telford/101426441942308/The-Wrekin-Inn"
         ],
         "note": "Artist event advertises a band playing its original material plus covers. The pub also advertised a November all-dayer with Two Blank Pages."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/telford/wrekin-inn",
+        "additionalSources": [
+          "https://www.westmidlands.camra.org.uk/viewnode.php?id=77230"
+        ],
+        "note": "GigXchange explicitly gives 80 standing for Wellington pub with PA. CAMRA regional listing corroborates exact premises but not figure. Unconfirmed standing estimate; check house equipment."
+      },
+      "capacity": 80,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/telford/wrekin-inn",
+      "capacityNote": "GigXchange explicitly gives 80 standing for Wellington pub with PA. CAMRA regional listing corroborates exact premises but not figure. Unconfirmed standing estimate; check house equipment."
     },
     {
       "id": "middlesbrough-play",
@@ -192526,6 +193461,24 @@
           "kind": "evidence",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.medway.gov.uk/directory_record/1025/casino_rooms",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.cvent.com/venues/rochester/bar-club/the-casino-rooms/venue-a2dc92a7-853c-4fc5-b0f4-b8cceea5a465",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
+        },
+        {
+          "url": "https://www.countrymusic.co.uk/locations/casino-rooms-rochester/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-source"
         }
       ],
       "ticketSearch": "Casino Rooms Rochester UK",
@@ -192602,6 +193555,16 @@
         "url": "https://www.casinoroomsnightclub.net/casino-rooms-live",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-01",
+        "status": "layout-hold",
+        "url": "https://www.medway.gov.uk/directory_record/1025/casino_rooms",
+        "additionalSources": [
+          "https://www.cvent.com/venues/rochester/bar-club/the-casino-rooms/venue-a2dc92a7-853c-4fc5-b0f4-b8cceea5a465",
+          "https://www.countrymusic.co.uk/locations/casino-rooms-rochester/"
+        ],
+        "note": "Medway Council and CountryMusic list 100–1650 across event formats; Cvent 1650 standing for three meeting rooms/site, not a single live-room capacity. Hold."
       }
     },
     {
