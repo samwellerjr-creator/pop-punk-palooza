@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -2794,6 +2794,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Portsmouth/The-Deco/neu-waves-157-Autofiction--Wide-Awake-Ape--Chris-Holland/43230918/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Portsmouth/The-Deco/152-GETNER--BADSTUNT--Sweet-Gene/42734902/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Deco Portsmouth and Southsea",
@@ -2897,6 +2909,23 @@
           "https://connectsmusic.com/listing/the-deco/"
         ],
         "note": "CAMRA publishes venue email. The neu waves promoter page invited emerging/local original artists, but currently has no events listed; check it is still booking before sending a pitch. Rock, metal and alternative venue; no guaranteed intake."
+      },
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Portsmouth/The-Deco/neu-waves-157-Autofiction--Wide-Awake-Ape--Chris-Holland/43230918/",
+        "note": "Neu Waves listed original alternative bands Autofiction and Wide Awake Ape on 10 December 2026. Other recent bills include GETNER and BADSTUNT. No assumption of general booking preference.",
+        "checkedOn": "2027-01-01",
+        "artist": "Autofiction and Wide Awake Ape",
+        "eventDate": "2026-12-10"
+      },
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Portsmouth/The-Deco/neu-waves-157-Autofiction--Wide-Awake-Ape--Chris-Holland/43230918/",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Portsmouth/The-Deco/152-GETNER--BADSTUNT--Sweet-Gene/42734902/"
+        ],
+        "note": "Neu Waves listed original alternative bands Autofiction and Wide Awake Ape on 10 December 2026. Other recent bills include GETNER and BADSTUNT. No assumption of general booking preference."
       }
     },
     {
@@ -63588,119 +63617,6 @@
           ],
           "checkedOn": "2026-12-20"
         }
-      }
-    },
-    {
-      "id": "lancaster-kanteena",
-      "name": "Kanteena",
-      "area": "Lancaster",
-      "type": "unclassified",
-      "guide": "national",
-      "sources": [
-        {
-          "kind": "directory",
-          "url": "https://gigxchange.app/gigs/venues/blackpool/lancaster/kanteena",
-          "initialAccess": "pending",
-          "licence": "CC BY 4.0",
-          "credit": "GigXchange"
-        },
-        {
-          "kind": "venue",
-          "url": "https://www.thisiskanteena.co.uk/",
-          "initialAccess": "pending"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.thisiskanteena.co.uk/about/",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-12"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/",
-          "initialAccess": "reviewed",
-          "checkedOn": "2026-12-14"
-        },
-        {
-          "url": "https://www.beyond.radio/news/local-news/lancaster-music-venues-heartfelt-message-ahead-of-final-night-on-new-years-eve/",
-          "kind": "evidence",
-          "checkedOn": "2026-12-30",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://goldenpints.co.uk/events/gd-ev-kanteena-lancaster-nye-26-2026-12-31-1800",
-          "checkedOn": "2027-01-01",
-          "initialAccess": "reviewed-search-excerpt"
-        },
-        {
-          "kind": "evidence",
-          "url": "https://www.fatsoma.com/e/ja8y9ds3/tv-face-slab-succulents",
-          "checkedOn": "2027-01-01",
-          "initialAccess": "reviewed-search-excerpt"
-        }
-      ],
-      "ticketSearch": "Kanteena Lancaster UK",
-      "verificationStatus": "research-lead",
-      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
-      "discoveryUrl": "https://www.google.com/search?q=Kanteena%20Lancaster%20UK%20live%20music%20upcoming%20events",
-      "county": "Lancashire",
-      "nation": "England",
-      "postcode": "LA1 1QL",
-      "discoveryGenres": [],
-      "sourceVerification": "verified",
-      "location": {
-        "lat": 54.049731,
-        "lng": -2.795852,
-        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
-        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
-      },
-      "nationalBandResearch": {
-        "url": "https://www.thisiskanteena.co.uk/event/black-parade-the-final-kanteena-emo-night/",
-        "status": "operator-announced-future-closure",
-        "note": "Brewery Lane doors are due to close after New Year’s Eve 2026, according to the venue’s published final events. The venue is still trading through its final programme; do not treat it as a booking lead for 2027.",
-        "checkedOn": "2026-12-20",
-        "additionalSources": [
-          "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/"
-        ],
-        "previousResearch": {
-          "url": "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/",
-          "status": "operator-announced-future-closure",
-          "note": "Venue-hosted promoter listing states Kanteena will close after its New Year's Eve 2026 events. Still trading now; do not transfer capacity or booking evidence to the proposed replacement.",
-          "checkedOn": "2026-12-14"
-        }
-      },
-      "bookingSuitability": {
-        "preferredArtistOrigin": "unknown",
-        "preferredActType": "unknown",
-        "preferredGenresOrTypes": [
-          "unknown"
-        ],
-        "bookingModel": "unknown",
-        "unsolicitedApplications": "unknown",
-        "statedPolicy": {
-          "sources": []
-        },
-        "checkedOn": "2026-12-30"
-      },
-      "bookingRouteReview": {
-        "status": "route-unconfirmed",
-        "checkedOn": "2026-12-30",
-        "url": "https://www.beyond.radio/news/local-news/lancaster-music-venues-heartfelt-message-ahead-of-final-night-on-new-years-eve/",
-        "additionalSources": [
-          "https://www.thisiskanteena.co.uk/"
-        ],
-        "note": "Operator statement carried by local radio says final event 31 Dec 2026 before closure at current location. Not yet closed on check date; hold future enquiries and verify next pass before archive."
-      },
-      "originalMusicReview": {
-        "checkedOn": "2027-01-01",
-        "status": "unresolved",
-        "url": "https://www.beyond.radio/news/local-news/lancaster-music-venues-heartfelt-message-ahead-of-final-night-on-new-years-eve/",
-        "additionalSources": [
-          "https://goldenpints.co.uk/events/gd-ev-kanteena-lancaster-nye-26-2026-12-31-1800",
-          "https://www.fatsoma.com/e/ja8y9ds3/tv-face-slab-succulents"
-        ],
-        "note": "Venue announced final event NYE, reported ending 06:00 on 1 January. Recheck after event has finished before archiving."
       }
     },
     {
@@ -137814,6 +137730,24 @@
           "url": "https://www.songkick.com/concerts/43404415-tony-morris-at-white-hotel",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://mixmag.net/read/manchesters-white-hotel-pushes-back-closure-will-remain-open-until-end-of-february-2027-news",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.manchestersfinest.com/music/white-hotel-salford-club-extends-its-closing-parties-into-february/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/events/2587360",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The White Hotel Salford UK",
@@ -137837,18 +137771,19 @@
       },
       "nationalBandResearch": {
         "status": "operator-transition-hold",
-        "url": "https://ra.co/events/2592529",
-        "note": "Closure announced for January 2027; authorised promoter listings still name The White Hotel for Factory Floor on 28 and 29 January. BASTION is a separately announced successor in the same building. Do not archive, rename or assume cancellation before clarification.",
-        "checkedOn": "2026-12-16"
+        "url": "https://mixmag.net/read/manchesters-white-hotel-pushes-back-closure-will-remain-open-until-end-of-february-2027-news",
+        "note": "Closure postponed to the end of February 2027; Factory Floor on 29 January remains advertised. Hold future booking leads pending final closure and distinct BASTION operator verification.",
+        "checkedOn": "2027-01-01"
       },
       "originalMusicReview": {
         "checkedOn": "2027-01-01",
         "status": "unresolved",
-        "url": "https://thequietus.com/news/salford-club-the-white-hotel-to-close/",
+        "url": "https://mixmag.net/read/manchesters-white-hotel-pushes-back-closure-will-remain-open-until-end-of-february-2027-news",
         "additionalSources": [
-          "https://www.songkick.com/concerts/43404415-tony-morris-at-white-hotel"
+          "https://www.manchestersfinest.com/music/white-hotel-salford-club-extends-its-closing-parties-into-february/",
+          "https://ra.co/events/2587360"
         ],
-        "note": "November 28 original acts listed but closure announced for January 2027; hold for exact final date and archive review rather than upgrade as current."
+        "note": "Closure postponed to the end of February 2027; Factory Floor on 29 January remains advertised. Hold future booking leads pending final closure and distinct BASTION operator verification."
       }
     },
     {
@@ -188379,9 +188314,1201 @@
           "https://www.boston.ac.uk/app/uploads/2024/11/Text-Version-of-2025-26-Course-Guide.pdf#page=8"
         ]
       }
+    },
+    {
+      "id": "belfast-laverys",
+      "name": "Lavery's",
+      "area": "Belfast",
+      "county": "Antrim",
+      "nation": "Northern Ireland",
+      "guide": "national",
+      "type": "pub",
+      "address": "12–18 Bradbury Place, Belfast",
+      "postcode": "BT7 1RS",
+      "sources": [
+        {
+          "url": "https://laverys.com/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://laverys.com/events/week/2026-03-08/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://laverys.com/event/donal-scullion-the-house-band-laverys-live-2/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/belfast/laverys",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/1301116351",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Lavery's Belfast UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://laverys.com/events/week/2026-03-08/",
+        "note": "The venue's March programme lists Donal Scullion and his house band, who play a mixture of their own songs and covers.",
+        "checkedOn": "2027-01-01",
+        "artist": "Donal Scullion & The House Band",
+        "eventDate": "2026-03-07"
+      },
+      "discoveryGenres": [
+        "soul",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://laverys.com/events/week/2026-03-08/",
+        "additionalSources": [
+          "https://laverys.com/",
+          "https://laverys.com/event/donal-scullion-the-house-band-laverys-live-2/"
+        ],
+        "note": "The venue's March programme lists Donal Scullion and his house band, who play a mixture of their own songs and covers."
+      },
+      "location": {
+        "lat": 54.5890182,
+        "lng": -5.9343848,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/1301116351"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://laverys.com/",
+        "sourceUrl": "https://www.openstreetmap.org/node/1301116351",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "brentwood-the-essex-arms",
+      "name": "The Essex Arms",
+      "area": "Brentwood",
+      "county": "Essex",
+      "nation": "England",
+      "guide": "national",
+      "type": "pub",
+      "address": "10 Warley Hill, Brentwood",
+      "postcode": "CM14 5HA",
+      "sources": [
+        {
+          "url": "https://www.essexarmsbrentwood.com/home",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://musicliveeast.com/gigs/park-drive-kerosene-viktor-wynd-morbid-chicks",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://musicliveeast.com/venues/the-essex-arms",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://allourbars.squarespace.com/press/2025/11/1/the-essex-arms-reopens-after-refurbishment",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.yell.com/biz/the-essex-arms-brentwood-1343126/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/billericay/brentwood/the-essex-arms",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "The Essex Arms Brentwood UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://musicliveeast.com/gigs/park-drive-kerosene-viktor-wynd-morbid-chicks",
+        "note": "Music Live East listed this rock and surf-punk bill, including Kerosene's independent music, on 27 February 2026.",
+        "checkedOn": "2027-01-01",
+        "artist": "Park Drive, Kerosene, Viktor Wynd & Morbid Chicks",
+        "eventDate": "2026-02-27"
+      },
+      "discoveryGenres": [
+        "rock",
+        "surf punk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://musicliveeast.com/gigs/park-drive-kerosene-viktor-wynd-morbid-chicks",
+        "additionalSources": [
+          "https://www.essexarmsbrentwood.com/home",
+          "https://musicliveeast.com/venues/the-essex-arms",
+          "https://allourbars.squarespace.com/press/2025/11/1/the-essex-arms-reopens-after-refurbishment",
+          "https://www.yell.com/biz/the-essex-arms-brentwood-1343126/"
+        ],
+        "note": "Music Live East listed this rock and surf-punk bill, including Kerosene's independent music, on 27 February 2026."
+      }
+    },
+    {
+      "id": "guildford-city-club",
+      "name": "Guildford City Club",
+      "area": "Guildford",
+      "county": "Surrey",
+      "nation": "England",
+      "guide": "national",
+      "type": "social-club",
+      "address": "73 Joseph's Road, Guildford",
+      "postcode": "GU1 1DN",
+      "sources": [
+        {
+          "url": "https://www.lemonrock.com/cityclubguildford",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.punx.co.uk/gigs/undercover-alternative-unsung-heroes-2026/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fatsoma.com/e/fuz8fb35/undercover-alternative-unsung-heroes-back-for-2027",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fatsoma.com/p/undercover-promotions",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/woking/guildford/guildford-city-club",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/62191763",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Guildford City Club Guildford UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.punx.co.uk/gigs/undercover-alternative-unsung-heroes-2026/",
+        "note": "Undercover's 30 May original alternative bill included The Papashangos and Our Lives In Cinema. Undercover returns with another showcase on 29 May 2027.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Papashangos, Our Lives In Cinema and others",
+        "eventDate": "2026-05-30"
+      },
+      "discoveryGenres": [
+        "punk",
+        "pop punk",
+        "alternative"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.punx.co.uk/gigs/undercover-alternative-unsung-heroes-2026/",
+        "additionalSources": [
+          "https://www.lemonrock.com/cityclubguildford",
+          "https://www.fatsoma.com/e/fuz8fb35/undercover-alternative-unsung-heroes-back-for-2027",
+          "https://www.fatsoma.com/p/undercover-promotions"
+        ],
+        "note": "Undercover's 30 May original alternative bill included The Papashangos and Our Lives In Cinema. Undercover returns with another showcase on 29 May 2027."
+      },
+      "location": {
+        "lat": 51.247502,
+        "lng": -0.5759509,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/62191763"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.lemonrock.com/cityclubguildford",
+        "sourceUrl": "https://www.openstreetmap.org/way/62191763",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "hyde-elevation13",
+      "name": "Elevation13",
+      "area": "Hyde",
+      "county": "Greater Manchester",
+      "nation": "England",
+      "guide": "national",
+      "type": "music-venue",
+      "address": "13 Manchester Road, Hyde",
+      "postcode": "SK14 1BA",
+      "sources": [
+        {
+          "url": "https://bandfinder.uk/venue/34800.php",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Stockport/Elevation13/The-maritime-county/42300647/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.evepla.com/GB/Hyde/947439238447451/Elevation13",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/manchester/hyde/elevation13",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "Elevation13 Hyde UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Stockport/Elevation13/The-maritime-county/42300647/",
+        "note": "The organiser listed original indie-rock four-piece The Maritime County on 9 May 2026.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Maritime County",
+        "eventDate": "2026-05-09"
+      },
+      "discoveryGenres": [
+        "indie rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Stockport/Elevation13/The-maritime-county/42300647/",
+        "additionalSources": [
+          "https://bandfinder.uk/venue/34800.php",
+          "https://www.evepla.com/GB/Hyde/947439238447451/Elevation13"
+        ],
+        "note": "The organiser listed original indie-rock four-piece The Maritime County on 9 May 2026."
+      }
+    },
+    {
+      "id": "paisley-the-keg",
+      "name": "The Keg",
+      "area": "Paisley",
+      "county": "Renfrewshire",
+      "nation": "Scotland",
+      "guide": "national",
+      "type": "pub",
+      "address": "15B Gilmour Street, Paisley",
+      "postcode": "PA1 1DD",
+      "sources": [
+        {
+          "url": "https://www.kegpaisley.com/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.kegpaisley.com/events/keg-sessions-2026-10-29-21-00",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.kegpaisley.com/venue",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.findglocal.com/GB/Paisley/107281472450901/Keg-Sessions",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://kegsessions.bigcartel.com/what-is-keg-sessions",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.kegpaisley.com/contact",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/glasgow/paisley/the-keg",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/8000345985",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Keg Paisley UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.kegpaisley.com/events/keg-sessions-2026-10-29-21-00",
+        "note": "Operator's regular Keg Sessions showcases emerging musicians and bands; the sessions explicitly promote original grassroots music. Venue confirms a house PA and backline.",
+        "checkedOn": "2027-01-01"
+      },
+      "discoveryGenres": [
+        "rock",
+        "alternative"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-music-policy-evidence",
+        "url": "https://www.kegpaisley.com/events/keg-sessions-2026-10-29-21-00",
+        "additionalSources": [
+          "https://www.kegpaisley.com/",
+          "https://www.kegpaisley.com/venue",
+          "https://www.findglocal.com/GB/Paisley/107281472450901/Keg-Sessions",
+          "https://kegsessions.bigcartel.com/what-is-keg-sessions",
+          "https://www.kegpaisley.com/contact"
+        ],
+        "note": "Operator's regular Keg Sessions showcases emerging musicians and bands; the sessions explicitly promote original grassroots music. Venue confirms a house PA and backline."
+      },
+      "location": {
+        "lat": 55.8464446,
+        "lng": -4.4240104,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/8000345985"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.kegpaisley.com/",
+        "sourceUrl": "https://www.openstreetmap.org/node/8000345985",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.kegpaisley.com/contact",
+        "note": "Venue publishes band booking enquiries.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.kegpaisley.com/contact",
+          "conditions": "Venue publishes band booking enquiries."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.kegpaisley.com/contact",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.kegpaisley.com/contact",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "worthing-soundcheck",
+      "name": "Soundcheck Rock and Metal Bar",
+      "area": "Worthing",
+      "county": "West Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "pub",
+      "address": "40 Marine Parade, Worthing",
+      "postcode": "BN11 3QA",
+      "sources": [
+        {
+          "url": "https://soundcheckbars.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://worthingwave.com/event/2300-live-wrex-w-one-last-day-soundcheck/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wearewrex.bandcamp.com/music",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.totalntertainment.com/music/wrex-release-their-new-single-consume/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.adur-worthing.gov.uk/media/Media%2C125412%2Csmxx.pdf#page=27",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/brighton/worthing/soundcheck-bar",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "Soundcheck Rock and Metal Bar Worthing UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://worthingwave.com/event/2300-live-wrex-w-one-last-day-soundcheck/",
+        "note": "Worthing Wave listed Brighton original alternative-rock act WREX with One Last Day on 29 August 2026. WREX's artist releases and interviews confirm original material.",
+        "checkedOn": "2027-01-01",
+        "artist": "WREX and One Last Day",
+        "eventDate": "2026-08-29"
+      },
+      "discoveryGenres": [
+        "alternative rock",
+        "metal",
+        "punk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://worthingwave.com/event/2300-live-wrex-w-one-last-day-soundcheck/",
+        "additionalSources": [
+          "https://soundcheckbars.co.uk/",
+          "https://wearewrex.bandcamp.com/music",
+          "https://www.totalntertainment.com/music/wrex-release-their-new-single-consume/",
+          "https://www.adur-worthing.gov.uk/media/Media%2C125412%2Csmxx.pdf#page=27"
+        ],
+        "note": "Worthing Wave listed Brighton original alternative-rock act WREX with One Last Day on 29 August 2026. WREX's artist releases and interviews confirm original material."
+      }
+    },
+    {
+      "id": "hastings-the-printworks",
+      "name": "The Printworks",
+      "area": "Hastings",
+      "county": "East Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "arts-centre",
+      "address": "14 Claremont, Hastings",
+      "postcode": "TN34 1HA",
+      "sources": [
+        {
+          "url": "https://hiddenbea.ch/events/message-from-the-ravens-printworks",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1353250",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hiddenbea.ch/events/samaki-live-afrobeat",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/hastings/printworks",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "The Printworks Hastings UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://hiddenbea.ch/events/message-from-the-ravens-printworks",
+        "note": "Hidden Beach listed Hastings' own Message From The Ravens on 4 December 2026, noting their independently funded original album.",
+        "checkedOn": "2027-01-01",
+        "artist": "Message From The Ravens",
+        "eventDate": "2026-12-04"
+      },
+      "discoveryGenres": [
+        "alternative",
+        "folk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://hiddenbea.ch/events/message-from-the-ravens-printworks",
+        "additionalSources": [
+          "https://historicengland.org.uk/listing/the-list/list-entry/1353250",
+          "https://www.hiddenbea.ch/events/samaki-live-afrobeat"
+        ],
+        "note": "Hidden Beach listed Hastings' own Message From The Ravens on 4 December 2026, noting their independently funded original album."
+      }
+    },
+    {
+      "id": "newcastle-cobalt-studios",
+      "name": "Cobalt Studios",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "arts-centre",
+      "address": "10–16 Boyd Street, Newcastle upon Tyne",
+      "postcode": "NE2 1AP",
+      "sources": [
+        {
+          "url": "https://cobaltstudios.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://cobaltstudios.co.uk/about-us/our-programme/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://cobaltstudios.co.uk/events/spafford-campbell-watersmeet/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://cobaltstudios.co.uk/events/fresh-thursday-ubunye-look-left/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/newcastle/cobalt-studios",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/730307302",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Cobalt Studios Newcastle upon Tyne UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://cobaltstudios.co.uk/about-us/our-programme/",
+        "note": "The operator explicitly focusses on original and experimental music, with diverse live genres. The November Spafford Campbell and Watersmeet event also features original recorded music.",
+        "checkedOn": "2027-01-01"
+      },
+      "discoveryGenres": [
+        "experimental",
+        "jazz",
+        "folk",
+        "alternative"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-music-policy-evidence",
+        "url": "https://cobaltstudios.co.uk/about-us/our-programme/",
+        "additionalSources": [
+          "https://cobaltstudios.co.uk/",
+          "https://cobaltstudios.co.uk/events/spafford-campbell-watersmeet/",
+          "https://cobaltstudios.co.uk/events/fresh-thursday-ubunye-look-left/"
+        ],
+        "note": "The operator explicitly focusses on original and experimental music, with diverse live genres. The November Spafford Campbell and Watersmeet event also features original recorded music."
+      },
+      "location": {
+        "lat": 54.9760639,
+        "lng": -1.5956791,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/730307302"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://cobaltstudios.co.uk/",
+        "sourceUrl": "https://www.openstreetmap.org/way/730307302",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode differs from venue-published postcode; exact named premises and Boyd Street match."
+      }
+    },
+    {
+      "id": "horsham-the-brolly-fermentarium",
+      "name": "The Brolly Fermentarium",
+      "area": "Horsham",
+      "county": "West Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "music-venue",
+      "address": "Unit 12, Redkiln Close, Horsham",
+      "postcode": "RH13 5QL",
+      "sources": [
+        {
+          "url": "https://www.brollybrewing.co.uk/fermentarium",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tickettailor.com/events/thebrollyfermentarium/2490206",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.therattlebacks.co.uk/about",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://horshamrocks.co.uk/location/the-brolly-fermentarium/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.horsham.gov.uk/news/2026/07/council-visits-family-run-microbrewery-and-taproom%2C-brolly-brewing",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/crawley/horsham/the-brolly-fermentarium-horsham",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/372583360",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Brolly Fermentarium Horsham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.tickettailor.com/events/thebrollyfermentarium/2490206",
+        "note": "The venue lists The Rattlebacks' hometown hard-rock tour show on 23 April 2027; the artist's site confirms their original album and releases.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Rattlebacks",
+        "eventDate": "2027-04-23"
+      },
+      "discoveryGenres": [
+        "hard rock",
+        "grunge"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.tickettailor.com/events/thebrollyfermentarium/2490206",
+        "additionalSources": [
+          "https://www.brollybrewing.co.uk/fermentarium",
+          "https://www.therattlebacks.co.uk/about",
+          "https://horshamrocks.co.uk/location/the-brolly-fermentarium/",
+          "https://www.horsham.gov.uk/news/2026/07/council-visits-family-run-microbrewery-and-taproom%2C-brolly-brewing"
+        ],
+        "note": "The venue lists The Rattlebacks' hometown hard-rock tour show on 23 April 2027; the artist's site confirms their original album and releases."
+      },
+      "location": {
+        "lat": 51.0706936,
+        "lng": -0.3077425,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/372583360"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.brollybrewing.co.uk/fermentarium",
+        "sourceUrl": "https://www.openstreetmap.org/way/372583360",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "rotherham-the-cutlers-arms",
+      "name": "The Cutlers Arms",
+      "area": "Rotherham",
+      "county": "South Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "pub",
+      "address": "29 Westgate, Rotherham",
+      "postcode": "S60 1BQ",
+      "sources": [
+        {
+          "url": "https://www.chantrybrewery.co.uk/the-cutlers-arms/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Rotherham/The-Cutlers-Arms/Towhead-Cabrons--Dont-Shoot-the-Messenger/42701008/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.enjoy.ly/uk/activity/55750472/towhead-cabrons-don-t-shoot-the-messenger-cutlers-arms-rotherham",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sheffieldforum.co.uk/events/event/1545-towhead-cabrons-dont-shoot-the-messenger/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bandsintown.com/v/10017593-cutlers-arms",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/sheffield/rotherham/the-cutlers-arms",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1128067713",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Cutlers Arms Rotherham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Rotherham/The-Cutlers-Arms/Towhead-Cabrons--Dont-Shoot-the-Messenger/42701008/",
+        "note": "The 21 November 2026 ticketed bill showcased three South Yorkshire bands playing original rock; the brewery confirms indoor and outdoor stages. Confirm exact stage and capacity before booking.",
+        "checkedOn": "2027-01-01",
+        "artist": "Towhead, Cabrons and Don't Shoot the Messenger",
+        "eventDate": "2026-11-21"
+      },
+      "discoveryGenres": [
+        "indie rock",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Rotherham/The-Cutlers-Arms/Towhead-Cabrons--Dont-Shoot-the-Messenger/42701008/",
+        "additionalSources": [
+          "https://www.chantrybrewery.co.uk/the-cutlers-arms/",
+          "https://www.enjoy.ly/uk/activity/55750472/towhead-cabrons-don-t-shoot-the-messenger-cutlers-arms-rotherham",
+          "https://www.sheffieldforum.co.uk/events/event/1545-towhead-cabrons-dont-shoot-the-messenger/",
+          "https://www.bandsintown.com/v/10017593-cutlers-arms"
+        ],
+        "note": "The 21 November 2026 ticketed bill showcased three South Yorkshire bands playing original rock; the brewery confirms indoor and outdoor stages. Confirm exact stage and capacity before booking."
+      },
+      "location": {
+        "lat": 53.4283144,
+        "lng": -1.3578754,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1128067713"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.chantrybrewery.co.uk/the-cutlers-arms/",
+        "sourceUrl": "https://www.openstreetmap.org/way/1128067713",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "hexham-the-vault",
+      "name": "The Vault",
+      "area": "Hexham",
+      "county": "Northumberland",
+      "nation": "England",
+      "guide": "national",
+      "type": "arts-centre",
+      "address": "22–24 Hallgate, Hexham",
+      "postcode": "NE46 1XD",
+      "sources": [
+        {
+          "url": "https://www.lemonrock.com/vaulthexham",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Vault/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Vault-Hexham/Thursday-Session---Kim-Oehme/43244937/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/newcastle/hexham/the-vault",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/9501121315",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Vault Hexham UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.lemonrock.com/vaulthexham",
+        "note": "The venue's profile explicitly describes its purpose as supporting original performers and bands across genres, with seated table service; not a confirmed standing room.",
+        "checkedOn": "2027-01-01"
+      },
+      "discoveryGenres": [
+        "folk",
+        "americana",
+        "acoustic"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-music-policy-evidence",
+        "url": "https://www.lemonrock.com/vaulthexham",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Vault/",
+          "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Vault-Hexham/Thursday-Session---Kim-Oehme/43244937/"
+        ],
+        "note": "The venue's profile explicitly describes its purpose as supporting original performers and bands across genres, with seated table service; not a confirmed standing room."
+      },
+      "location": {
+        "lat": 54.9710384,
+        "lng": -2.0995392,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/9501121315"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.lemonrock.com/vaulthexham",
+        "sourceUrl": "https://www.openstreetmap.org/node/9501121315",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "sutton-coldfield-the-rhodehouse",
+      "name": "The Rhodehouse",
+      "area": "Sutton Coldfield",
+      "county": "West Midlands",
+      "nation": "England",
+      "guide": "national",
+      "type": "music-venue",
+      "address": "123 The Parade, Sutton Coldfield",
+      "postcode": "B72 1PU",
+      "sources": [
+        {
+          "url": "https://www.therhodehouse.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Sutton-Coldfield/The-Rhodehouse/The-Furious-Flame/43048714/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Sutton-Coldfield/The-Rhodehouse/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/birmingham/sutton-coldfield/the-rhodehouse-birmingham",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "The Rhodehouse Sutton Coldfield UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.skiddle.com/whats-on/Sutton-Coldfield/The-Rhodehouse/The-Furious-Flame/43048714/",
+        "note": "The Furious Flame reunion gig on 21 November 2026 was advertised with a handful of the band's own songs alongside covers; mixed programming, not an exclusively original venue.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Furious Flame",
+        "eventDate": "2026-11-21"
+      },
+      "discoveryGenres": [
+        "rock",
+        "pop"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.skiddle.com/whats-on/Sutton-Coldfield/The-Rhodehouse/The-Furious-Flame/43048714/",
+        "additionalSources": [
+          "https://www.therhodehouse.co.uk/",
+          "https://www.skiddle.com/whats-on/Sutton-Coldfield/The-Rhodehouse/"
+        ],
+        "note": "The Furious Flame reunion gig on 21 November 2026 was advertised with a handful of the band's own songs alongside covers; mixed programming, not an exclusively original venue."
+      }
+    },
+    {
+      "id": "sittingbourne-the-swale-assembly",
+      "name": "The Swale Assembly",
+      "area": "Sittingbourne",
+      "county": "Kent",
+      "nation": "England",
+      "guide": "national",
+      "type": "music-venue",
+      "address": "76A High Street, Sittingbourne",
+      "postcode": "ME10 4PB",
+      "sources": [
+        {
+          "url": "https://www.theswaleassembly.com/venue-hire",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sittingbourne.me/sittingbourne-blog/the-swale-assembly-launches-next-week",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.theswaleassembly.com/technical",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.theswaleassembly.com/faq",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://good-show.co.uk/events/pop-punk-revolution-at-the-swale-assembly-sy4n86",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/maidstone/sittingbourne/the-swale-assembly",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "The Swale Assembly Sittingbourne UK",
+      "verificationStatus": "original-music-policy-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.sittingbourne.me/sittingbourne-blog/the-swale-assembly-launches-next-week",
+        "note": "Launch coverage quotes the operator's plans for touring original acts and emerging grassroots performers alongside tributes. The venue's technical specification confirms 230 standing and a house PA. Current named pop-punk listings are tributes, not original-band evidence.",
+        "checkedOn": "2027-01-01"
+      },
+      "discoveryGenres": [
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-music-policy-evidence",
+        "url": "https://www.sittingbourne.me/sittingbourne-blog/the-swale-assembly-launches-next-week",
+        "additionalSources": [
+          "https://www.theswaleassembly.com/venue-hire",
+          "https://www.theswaleassembly.com/technical",
+          "https://www.theswaleassembly.com/faq",
+          "https://good-show.co.uk/events/pop-punk-revolution-at-the-swale-assembly-sy4n86"
+        ],
+        "note": "Launch coverage quotes the operator's plans for touring original acts and emerging grassroots performers alongside tributes. The venue's technical specification confirms 230 standing and a house PA. Current named pop-punk listings are tributes, not original-band evidence."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.theswaleassembly.com/venue-hire",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.theswaleassembly.com/venue-hire",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.theswaleassembly.com/venue-hire",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.theswaleassembly.com/venue-hire",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      },
+      "capacity": 230,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.theswaleassembly.com/technical",
+      "capacityNote": "Operator technical specification states 230 standing."
+    },
+    {
+      "id": "newcastle-wonderbar-newgate-social",
+      "name": "WonderBar (formerly Newgate Social)",
+      "area": "Newcastle upon Tyne",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "music-venue",
+      "address": "The Gate, Newgate Street, Newcastle upon Tyne",
+      "postcode": "NE1 5TG",
+      "sources": [
+        {
+          "url": "https://www.newgatesocial.co.uk/whatis-on",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.newgatesocial.co.uk/the-social-script",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thegatenewcastle.co.uk/venues/newgate-social",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.getintonewcastle.co.uk/whats-on/newgate-social/the-real-people",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "WonderBar (formerly Newgate Social) Newcastle upon Tyne UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.newgatesocial.co.uk/the-social-script",
+        "note": "Venue's own article lists The Real People on 7 November 2026. The operator says from 2027 the same stage, team and equipment are branded WonderBar; no separate duplicate venue.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Real People",
+        "eventDate": "2026-11-07"
+      },
+      "discoveryGenres": [
+        "britpop",
+        "indie rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.newgatesocial.co.uk/the-social-script",
+        "additionalSources": [
+          "https://www.newgatesocial.co.uk/whatis-on",
+          "https://www.thegatenewcastle.co.uk/venues/newgate-social",
+          "https://www.getintonewcastle.co.uk/whats-on/newgate-social/the-real-people"
+        ],
+        "note": "Venue's own article lists The Real People on 7 November 2026. The operator says from 2027 the same stage, team and equipment are branded WonderBar; no separate duplicate venue."
+      }
     }
   ],
-  "updatedOn": "2026-12-31",
+  "updatedOn": "2027-01-01",
   "coverage": [
     {
       "nation": "England",
@@ -202059,6 +203186,139 @@
         "note": "Former public live music venue. Operator posts reproduced on 16 December cancelled the planned 19 December event; a 19 December farewell thanked bands after the final live show on 18 December. Local reporting confirms the decision to close. Possible private functions do not establish a continuing public programme.",
         "checkedOn": "2026-12-30"
       }
+    },
+    {
+      "id": "lancaster-kanteena",
+      "name": "Kanteena",
+      "area": "Lancaster",
+      "type": "unclassified",
+      "guide": "national",
+      "sources": [
+        {
+          "kind": "directory",
+          "url": "https://gigxchange.app/gigs/venues/blackpool/lancaster/kanteena",
+          "initialAccess": "pending",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "kind": "venue",
+          "url": "https://www.thisiskanteena.co.uk/",
+          "initialAccess": "pending"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thisiskanteena.co.uk/about/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-12"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/",
+          "initialAccess": "reviewed",
+          "checkedOn": "2026-12-14"
+        },
+        {
+          "url": "https://www.beyond.radio/news/local-news/lancaster-music-venues-heartfelt-message-ahead-of-final-night-on-new-years-eve/",
+          "kind": "evidence",
+          "checkedOn": "2026-12-30",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://goldenpints.co.uk/events/gd-ev-kanteena-lancaster-nye-26-2026-12-31-1800",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fatsoma.com/e/ja8y9ds3/tv-face-slab-succulents",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thetab.com/2026/11/11/lancaster-live-music-venue-releases-statement-ahead-of-closure-later-this-year",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://nearhere.events/events/84e2f9bbd0618e03/nye-26",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thisiskanteena.co.uk/event/black-parade-the-final-kanteena-emo-night/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Kanteena Lancaster UK",
+      "verificationStatus": "research-lead",
+      "notes": "Potential original-music venue; verify recent original-band bills, trading status and official source.",
+      "discoveryUrl": "https://www.google.com/search?q=Kanteena%20Lancaster%20UK%20live%20music%20upcoming%20events",
+      "county": "Lancashire",
+      "nation": "England",
+      "postcode": "LA1 1QL",
+      "discoveryGenres": [],
+      "sourceVerification": "verified",
+      "location": {
+        "lat": 54.049731,
+        "lng": -2.795852,
+        "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
+        "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
+      },
+      "nationalBandResearch": {
+        "url": "https://www.thisiskanteena.co.uk/event/black-parade-the-final-kanteena-emo-night/",
+        "status": "operator-announced-future-closure",
+        "note": "Brewery Lane doors are due to close after New Year’s Eve 2026, according to the venue’s published final events. The venue is still trading through its final programme; do not treat it as a booking lead for 2027.",
+        "checkedOn": "2026-12-20",
+        "additionalSources": [
+          "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/"
+        ],
+        "previousResearch": {
+          "url": "https://www.thisiskanteena.co.uk/event/tv-face-slab-succulents/",
+          "status": "operator-announced-future-closure",
+          "note": "Venue-hosted promoter listing states Kanteena will close after its New Year's Eve 2026 events. Still trading now; do not transfer capacity or booking evidence to the proposed replacement.",
+          "checkedOn": "2026-12-14"
+        }
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "statedPolicy": {
+          "sources": []
+        },
+        "checkedOn": "2026-12-30"
+      },
+      "bookingRouteReview": {
+        "status": "route-unconfirmed",
+        "checkedOn": "2026-12-30",
+        "url": "https://www.beyond.radio/news/local-news/lancaster-music-venues-heartfelt-message-ahead-of-final-night-on-new-years-eve/",
+        "additionalSources": [
+          "https://www.thisiskanteena.co.uk/"
+        ],
+        "note": "Operator statement carried by local radio says final event 31 Dec 2026 before closure at current location. Not yet closed on check date; hold future enquiries and verify next pass before archive."
+      },
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "archived-announced-closure",
+        "url": "https://thetab.com/2026/11/11/lancaster-live-music-venue-releases-statement-ahead-of-closure-later-this-year",
+        "additionalSources": [
+          "https://nearhere.events/events/84e2f9bbd0618e03/nye-26",
+          "https://www.thisiskanteena.co.uk/event/black-parade-the-final-kanteena-emo-night/"
+        ],
+        "note": "The operator announced closure after its final New Year’s Eve event, scheduled to finish 06:00 on 1 January 2027. That time has passed. Archived on the published closure schedule; no assumption of a replacement venue or further booking."
+      },
+      "tradingStatus": "closed-former-venue",
+      "archiveReason": "closed-former-venue"
     }
   ]
 }
