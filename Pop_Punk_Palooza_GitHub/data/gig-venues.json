@@ -1,5 +1,5 @@
 {
-  "version": 102,
+  "version": 103,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -30698,11 +30698,23 @@
           "url": "https://happeningnext.com/event/live-in-banbury-eid3a0e7ooea7",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://oxfordshireguardian.co.uk/fairport-convention-announce-cropredy-2027-anniversary-celebrations-and-ticket-dates",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Mill Arts Centre Banbury UK",
       "notes": "Original-music venue research lead; current trading status, genre fit, stage and official listings URL require verification.",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "discoveryUrl": "https://www.google.com/search?q=The%20Mill%20Arts%20Centre%20Banbury%20UK%20live%20music%20upcoming%20events",
       "county": "Oxfordshire",
       "nation": "England",
@@ -30755,7 +30767,13 @@
         "statedPolicy": {
           "sources": []
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2027-01-01",
+        "observedProgramming": {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "note": "Fairport Convention's band tour announces Cropredy warm-up shows on 9 and 10 August 2027 in the Mill Arts Centre.",
+          "checkedOn": "2027-01-01",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-unconfirmed",
@@ -30768,13 +30786,23 @@
       },
       "originalMusicReview": {
         "checkedOn": "2027-01-01",
-        "status": "unresolved",
-        "url": "https://www.ents24.com/banbury-events/the-mill-arts-centre/",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
         "additionalSources": [
-          "https://happeningnext.com/event/live-in-banbury-eid3a0e7ooea7"
+          "https://oxfordshireguardian.co.uk/fairport-convention-announce-cropredy-2027-anniversary-celebrations-and-ticket-dates"
         ],
-        "note": "Recent music calendar includes solo Beth Nielsen Chapman and tribute bills; no verified recent original full-band show in this source set."
-      }
+        "note": "Fairport Convention's band tour announces Cropredy warm-up shows on 9 and 10 August 2027 in the Mill Arts Centre."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's band tour announces Cropredy warm-up shows on 9 and 10 August 2027 in the Mill Arts Centre.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-08-09"
+      },
+      "discoveryGenres": [
+        "Folk rock"
+      ]
     },
     {
       "id": "witney-fat-lil-s",
@@ -124454,10 +124482,16 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Loughborough Town Hall Loughborough UK",
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Genre-based discovery lead; verify recent original-band bills independently.",
       "postcode": "LE11 3EB",
       "discoveryGenres": [
@@ -124465,7 +124499,8 @@
         "folk",
         "jazz",
         "comedy",
-        "theatre"
+        "theatre",
+        "Folk rock"
       ],
       "sourceVerification": "verified",
       "location": {
@@ -124515,7 +124550,13 @@
           "url": "https://www.discovercharnwood.co.uk/things-to-do/loughborough-town-hall",
           "conditions": "Council tourism site directs event hire enquiries to 01509 634775; main hall technical pack current 2026. Verify standing configuration and live concert programmer, not wedding/ballroom terms."
         },
-        "checkedOn": "2026-12-30"
+        "checkedOn": "2027-01-01",
+        "observedProgramming": {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "note": "Fairport Convention's official five-piece tour lists Loughborough Town Hall on 21 March 2027; current venue technical pack specifies standing show capacity of 650.",
+          "checkedOn": "2027-01-01",
+          "notBookingPolicy": true
+        }
       },
       "bookingRouteReview": {
         "status": "route-verified",
@@ -124528,13 +124569,20 @@
         "note": "Council tourism site directs event hire enquiries to 01509 634775; main hall technical pack current 2026. Verify standing configuration and live concert programmer, not wedding/ballroom terms."
       },
       "originalMusicReview": {
-        "checkedOn": "2026-12-31",
-        "status": "unresolved",
-        "url": "https://www.ents24.com/loughborough-events/loughborough-town-hall/frankie-the-concert/7567902",
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
         "additionalSources": [
-          "https://goleicestershire.com/events/frankie-the-concert-loughborough-town-hall"
+          "https://www.loughboroughtownhall.co.uk/wp-content/uploads/2026/05/LTH-Main-Hall-Tech-Spec-Feb-2026.pdf#page=4"
         ],
-        "note": "Current concert evidence is a Frankie Valli repertoire tribute show; no clear original-band date."
+        "note": "Fairport Convention's official five-piece tour lists Loughborough Town Hall on 21 March 2027; current venue technical pack specifies standing show capacity of 650."
+      },
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's official five-piece tour lists Loughborough Town Hall on 21 March 2027; current venue technical pack specifies standing show capacity of 650.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-21"
       }
     },
     {
@@ -154167,14 +154215,29 @@
           "url": "https://www.daltonsbrighton.com/event-details/haywire-support-tba",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://brightondome.org/whats-on/bVz-fat-freddys-drop/",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "kind": "evidence",
+          "url": "https://www.ticketmaster.co.uk/brighton-corn-exchange-tickets-brighton/venue/434786?language=en-gb",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "postcode": "BN1 1UG",
       "ticketSearch": "Corn Exchange, Brighton Brighton UK",
       "discoveryGenres": [
-        "metal"
+        "metal",
+        "Dub",
+        "Soul",
+        "Reggae"
       ],
-      "verificationStatus": "research-lead",
+      "verificationStatus": "original-band-event-evidence",
       "notes": "Bulk-source town alias corrected; original-band relevance not independently verified.",
       "capacity": 1000,
       "capacitySource": "https://brightondome.org/download/file/VlRvcm4zNTBxV1lGVTc2OSs0RXRlZz09/Bars-Duty-Manager-JD/#page=3",
@@ -154204,12 +154267,12 @@
           "checkedOn": "2026-12-13"
         },
         "observedProgramming": {
-          "note": "This is the Corn Exchange at Brighton Dome, a separate room from the Concert Hall. Les Amazones d’Afrique headlined the October 2026 African Soul Rebels bill here.",
-          "url": "https://brightondome.org/news/contemporary-music-brighton-dome-autumn-2026/",
-          "checkedOn": "2026-12-12",
+          "url": "https://brightondome.org/whats-on/bVz-fat-freddys-drop/",
+          "note": "The official venue lists Fat Freddy's Drop on 28 June 2027 in the Corn Exchange. This is a distinct hall from the main Concert Hall; concert capacity differs from reception layout.",
+          "checkedOn": "2027-01-01",
           "notBookingPolicy": true
         },
-        "checkedOn": "2026-12-13",
+        "checkedOn": "2027-01-01",
         "bookingModelBasis": "Hire is one documented route. Other bookings may follow different arrangements."
       },
       "bandReadyResearch": {
@@ -154307,14 +154370,21 @@
         ]
       },
       "originalMusicReview": {
-        "checkedOn": "2026-12-31",
-        "status": "unresolved",
-        "url": "https://www.livenation.co.uk/brighton-dome-corn-exchange-tickets-vdp1511172",
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://brightondome.org/whats-on/bVz-fat-freddys-drop/",
         "additionalSources": [
-          "https://www.gigantic.com/venue/brighton/brighton-dome-corn-exchange",
-          "https://www.daltonsbrighton.com/event-details/haywire-support-tba"
+          "https://brightondome.org/corn-exchange/",
+          "https://www.ticketmaster.co.uk/brighton-corn-exchange-tickets-brighton/venue/434786?language=en-gb"
         ],
-        "note": "Haywire is at Daltons, not Corn Exchange. Brighton Dome multi-room listings do not establish a qualifying Corn Exchange gig."
+        "note": "The official venue lists Fat Freddy's Drop on 28 June 2027 in the Corn Exchange. This is a distinct hall from the main Concert Hall; concert capacity differs from reception layout."
+      },
+      "originalMusicEvidence": {
+        "url": "https://brightondome.org/whats-on/bVz-fat-freddys-drop/",
+        "note": "The official venue lists Fat Freddy's Drop on 28 June 2027 in the Corn Exchange. This is a distinct hall from the main Concert Hall; concert capacity differs from reception layout.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fat Freddy's Drop",
+        "eventDate": "2027-06-28"
       }
     },
     {
@@ -193529,6 +193599,3340 @@
         "url": "https://parrhall.culturewarrington.org/hire-us/performance/",
         "checkedOn": "2027-01-01",
         "status": "verified"
+      }
+    },
+    {
+      "id": "bethesda-bethesda-rugby-club",
+      "name": "Bethesda Rugby Club",
+      "area": "Bethesda",
+      "county": "Gwynedd",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "Sports club / event space",
+      "address": "Old Station Yard, Station Road",
+      "postcode": "LL57 3NE",
+      "sources": [
+        {
+          "url": "https://ticket247.co.uk/Venue/10713",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitsnowdonia.info/roc-y-ddol",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bwncath.com/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Bangor-Wales/Bethesda-Rugby-Club/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/wrexham/bangor/bethesda-rugby-club",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/47439654",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Bethesda Rugby Club Bethesda UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.visitsnowdonia.info/roc-y-ddol",
+        "note": "Roc y Ddol advertised Welsh group Bwncath among its festival lineup; their own site confirms original albums and songwriting. Festival use, not evidence of regular venue bookings. Map identifies the rugby grounds, not an individual stage or exact entrance.",
+        "checkedOn": "2027-01-01",
+        "artist": "Bwncath",
+        "eventDate": "2026-06-20"
+      },
+      "discoveryGenres": [
+        "folk pop",
+        "welsh language"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.visitsnowdonia.info/roc-y-ddol",
+        "additionalSources": [
+          "https://ticket247.co.uk/Venue/10713",
+          "https://www.bwncath.com/",
+          "https://www.skiddle.com/whats-on/Bangor-Wales/Bethesda-Rugby-Club/"
+        ],
+        "note": "Roc y Ddol advertised Welsh group Bwncath among its festival lineup; their own site confirms original albums and songwriting. Festival use, not evidence of regular venue bookings. Map identifies the rugby grounds, not an individual stage or exact entrance."
+      },
+      "location": {
+        "lat": 53.1812502,
+        "lng": -4.0714104,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/47439654"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://ticket247.co.uk/Venue/10713",
+        "sourceUrl": "https://www.openstreetmap.org/way/47439654",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode unlisted and street unlisted; operator-published address retained."
+      }
+    },
+    {
+      "id": "dudley-dudley-town-hall",
+      "name": "Dudley Town Hall",
+      "area": "Dudley",
+      "county": "West Midlands",
+      "nation": "England",
+      "guide": "national",
+      "type": "Civic hall",
+      "address": "St James's Road",
+      "postcode": "DY1 1HP",
+      "sources": [
+        {
+          "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.boroughhalls.co.uk/dave-pegg-80.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/dudley-town-hall-overview-of-rooms/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/wolverhampton/dudley/dudley-town-hall",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/672429571",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Dudley Town Hall Dudley UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.boroughhalls.co.uk/dave-pegg-80.html",
+        "note": "Fairport Convention are billed for Dave Pegg's birthday concert; council confirms main hall sound and lighting system, 288 table-and-chair layout only.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-11-02"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.boroughhalls.co.uk/dave-pegg-80.html",
+        "additionalSources": [
+          "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+          "https://www.fairportconvention.com/gigs-tours/",
+          "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/dudley-town-hall-overview-of-rooms/"
+        ],
+        "note": "Fairport Convention are billed for Dave Pegg's birthday concert; council confirms main hall sound and lighting system, 288 table-and-chair layout only."
+      },
+      "location": {
+        "lat": 52.5117559,
+        "lng": -2.0846484,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/672429571"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+        "sourceUrl": "https://www.openstreetmap.org/way/672429571",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode DY1 1HR and street St James's Road; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://dudley.gov.uk/things-to-do/entertainment/halls-for-hire/dudley-town-hall/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "emsworth-sports-and-social-club",
+      "name": "Emsworth Sports & Social Club",
+      "area": "Emsworth",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Social club",
+      "address": "43–45 Havant Road",
+      "postcode": "PO10 7JF",
+      "sources": [
+        {
+          "url": "https://www.emsworthssclub.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wegottickets.com/f/33086",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.emsworthmusic.club/copy-of-about-vip",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://eddysmithmusic.bandcamp.com/album/right-up-til-now",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.emsworthssclub.co.uk/contact-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/waterlooville/emsworth/emsworth-sports-and-social-club-emsworth",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        }
+      ],
+      "ticketSearch": "Emsworth Sports & Social Club Emsworth UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://wegottickets.com/f/33086",
+        "note": "Emsworth Music Club has booked the original blues/soul band Eddy Smith & the 507; the promoter supplies professional sound and lighting at this address.",
+        "checkedOn": "2027-01-01",
+        "artist": "Eddy Smith & the 507",
+        "eventDate": "2027-01-08"
+      },
+      "discoveryGenres": [
+        "blues",
+        "soul",
+        "roots"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://wegottickets.com/f/33086",
+        "additionalSources": [
+          "https://www.emsworthssclub.co.uk/",
+          "https://www.emsworthmusic.club/copy-of-about-vip",
+          "https://eddysmithmusic.bandcamp.com/album/right-up-til-now",
+          "https://www.emsworthssclub.co.uk/contact-us/"
+        ],
+        "note": "Emsworth Music Club has booked the original blues/soul band Eddy Smith & the 507; the promoter supplies professional sound and lighting at this address."
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unresolved",
+        "url": "https://www.emsworthssclub.co.uk/",
+        "note": "OSM has conflicting Highland Road address and PO10 7JN; operator and promoter publish Havant Road PO10 7JF."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.emsworthssclub.co.uk/booking/",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.emsworthssclub.co.uk/booking/",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.emsworthssclub.co.uk/booking/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.emsworthssclub.co.uk/booking/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "north-shields-are-you-affiliated-king-street-social-club",
+      "name": "Are You Affiliated (King Street Social Club)",
+      "area": "North Shields",
+      "county": "Tyne and Wear",
+      "nation": "England",
+      "guide": "national",
+      "type": "Social club concert hall",
+      "address": "Phoenix House, 27 King Street",
+      "postcode": "NE30 1BZ",
+      "sources": [
+        {
+          "url": "https://www.kingstreetsocialclub.co.uk/home",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/events/2577393",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://discoverblackburn.co.uk/event/liam-fender/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.kingstreetsocialclub.co.uk/venue-hire-1",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/newcastle/north-shields/king-street-social-club",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/457214026",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Are You Affiliated (King Street Social Club) North Shields UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://ra.co/events/2577393",
+        "note": "The concert hall hosted a billed full-band performance by original songwriter Liam Fender; Are You Affiliated runs the music room, also used for club nights.",
+        "checkedOn": "2027-01-01",
+        "artist": "Liam Fender & Band",
+        "eventDate": "2026-12-12"
+      },
+      "discoveryGenres": [
+        "indie",
+        "alternative rock",
+        "americana"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://ra.co/events/2577393",
+        "additionalSources": [
+          "https://www.kingstreetsocialclub.co.uk/home",
+          "https://discoverblackburn.co.uk/event/liam-fender/",
+          "https://www.kingstreetsocialclub.co.uk/venue-hire-1"
+        ],
+        "note": "The concert hall hosted a billed full-band performance by original songwriter Liam Fender; Are You Affiliated runs the music room, also used for club nights."
+      },
+      "location": {
+        "lat": 55.0118681,
+        "lng": -1.4404476,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/457214026"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.kingstreetsocialclub.co.uk/home",
+        "sourceUrl": "https://www.openstreetmap.org/way/457214026",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. Parent premises pin, studio entrance not independently confirmed."
+      }
+    },
+    {
+      "id": "radlett-the-radlett-centre",
+      "name": "The Radlett Centre",
+      "area": "Radlett",
+      "county": "Hertfordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre",
+      "address": "1 Aldenham Avenue",
+      "postcode": "WD7 8HL",
+      "sources": [
+        {
+          "url": "https://www.radlettcentre.co.uk/Contact-Us",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.radlettcentre.co.uk/What-s-On/Music/Marty-Wilde",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://martywilde.com/events/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/watford/radlett/the-radlett-centre",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1056902593",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Radlett Centre Radlett UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.radlettcentre.co.uk/What-s-On/Music/Marty-Wilde",
+        "note": "The centre lists songwriter and recording artist Marty Wilde with his live band, alongside his own catalogue and other classics.",
+        "checkedOn": "2027-01-01",
+        "artist": "Marty Wilde & The Wildcats",
+        "eventDate": "2027-01-17"
+      },
+      "discoveryGenres": [
+        "rock and roll"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.radlettcentre.co.uk/What-s-On/Music/Marty-Wilde",
+        "additionalSources": [
+          "https://www.radlettcentre.co.uk/Contact-Us",
+          "https://martywilde.com/events/"
+        ],
+        "note": "The centre lists songwriter and recording artist Marty Wilde with his live band, alongside his own catalogue and other classics."
+      },
+      "location": {
+        "lat": 51.68216,
+        "lng": -0.3169395,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1056902593"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.radlettcentre.co.uk/Contact-Us",
+        "sourceUrl": "https://www.openstreetmap.org/way/1056902593",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode WD7 8HL and street Watling Street; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.radlettcentre.co.uk/Contact-Us",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.radlettcentre.co.uk/Contact-Us",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.radlettcentre.co.uk/Contact-Us",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.radlettcentre.co.uk/Contact-Us",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "stourbridge-wollaston-studio-town-hall",
+      "name": "Wollaston Studio (Stourbridge Town Hall)",
+      "area": "Stourbridge",
+      "county": "West Midlands",
+      "nation": "England",
+      "guide": "national",
+      "type": "Studio / civic hall",
+      "address": "Crown Centre, Crown Lane (Market Street building)",
+      "postcode": "DY8 1YE",
+      "sources": [
+        {
+          "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://boroughhalls.co.uk/the-dunwells.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://stourbridgebid.com/upcoming_events/the-dunwells/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://dudleyci.co.uk/services/stourbridge-town-hall-halls-for-hire",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://visitbirmingham.com/listing/stourbridge-town-hall/140461101/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/wolverhampton/stourbridge/stourbridge-town-hall",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/150398060",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Wollaston Studio (Stourbridge Town Hall) Stourbridge UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://boroughhalls.co.uk/the-dunwells.html",
+        "note": "Midnight Mango bills indie-folk group The Dunwells in the named Wollaston Studio, first floor. Council states 120 concert or cabaret seats, not standing.",
+        "checkedOn": "2027-01-01",
+        "artist": "The Dunwells",
+        "eventDate": "2027-01-30"
+      },
+      "discoveryGenres": [
+        "indie folk",
+        "americana"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://boroughhalls.co.uk/the-dunwells.html",
+        "additionalSources": [
+          "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+          "https://stourbridgebid.com/upcoming_events/the-dunwells/",
+          "https://dudleyci.co.uk/services/stourbridge-town-hall-halls-for-hire",
+          "https://visitbirmingham.com/listing/stourbridge-town-hall/140461101/"
+        ],
+        "note": "Midnight Mango bills indie-folk group The Dunwells in the named Wollaston Studio, first floor. Council states 120 concert or cabaret seats, not standing."
+      },
+      "location": {
+        "lat": 52.4571177,
+        "lng": -2.1476467,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/150398060"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+        "sourceUrl": "https://www.openstreetmap.org/way/150398060",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode DY8 1YE and street Smith Fields Market; operator-published address retained. Parent premises pin, studio entrance not independently confirmed."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.dudley.gov.uk/see-and-do/entertainment-live/halls-for-hire/stourbridge-town-hall/stourbridge-town-hall---overview-of-rooms/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "tunbridge-wells-assembly-hall-theatre",
+      "name": "Assembly Hall Theatre",
+      "area": "Tunbridge Wells",
+      "county": "Kent",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre",
+      "address": "Crescent Road",
+      "postcode": "TN1 2LU",
+      "sources": [
+        {
+          "url": "https://www.assemblyhalltheatre.co.uk/whats-on/lindisfarne.html",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tunbridgewellsevents.co.uk/venue.php?vid=2",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.livenation.co.uk/assembly-hall-theatre-tickets-vdp1515107",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/tunbridge-wells/tunbridge-wells-assembly-hall-maidstone",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/56112162",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Assembly Hall Theatre Tunbridge Wells UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.tunbridgewellsevents.co.uk/venue.php?vid=2",
+        "note": "Lindisfarne is listed as a five-piece folk-rock band fronted by founding member Rod Clements for 30 April.",
+        "checkedOn": "2027-01-01",
+        "artist": "Lindisfarne",
+        "eventDate": "2027-04-30"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.tunbridgewellsevents.co.uk/venue.php?vid=2",
+        "additionalSources": [
+          "https://www.assemblyhalltheatre.co.uk/whats-on/lindisfarne.html",
+          "https://www.livenation.co.uk/assembly-hall-theatre-tickets-vdp1515107"
+        ],
+        "note": "Lindisfarne is listed as a five-piece folk-rock band fronted by founding member Rod Clements for 30 April."
+      },
+      "location": {
+        "lat": 51.1325729,
+        "lng": 0.2645546,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/56112162"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.assemblyhalltheatre.co.uk/whats-on/lindisfarne.html",
+        "sourceUrl": "https://www.openstreetmap.org/way/56112162",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "lavenham-lavenham-village-hall",
+      "name": "Lavenham Village Hall",
+      "area": "Lavenham",
+      "county": "Suffolk",
+      "nation": "England",
+      "guide": "national",
+      "type": "Village hall",
+      "address": "Church Street",
+      "postcode": "CO10 9QT",
+      "sources": [
+        {
+          "url": "https://lavenhamvillagehall.com/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.gigantic.com/the-buster-james-band-tickets/suffolk-lavenham-village-hall/2027-02-13-18-45",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://bandfinder.uk/gigguide/onegigTM.php?entry=LvZ18QYkBdFRM9cneFzV4",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketsource.com/leosredlion/buster-james-band/e-yalejm",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lavenhamvillagehall.com/contact-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/ipswich/sudbury/lavenham-village-hall",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/274082573",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Lavenham Village Hall Lavenham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.gigantic.com/the-buster-james-band-tickets/suffolk-lavenham-village-hall/2027-02-13-18-45",
+        "note": "Ticket listing and Bandfinder identify the standing rock-blues concert with Buster James Band; earlier promoter listing confirms mainly self-written recordings.",
+        "checkedOn": "2027-01-01",
+        "artist": "Buster James Band",
+        "eventDate": "2027-02-13"
+      },
+      "discoveryGenres": [
+        "rock",
+        "blues"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.gigantic.com/the-buster-james-band-tickets/suffolk-lavenham-village-hall/2027-02-13-18-45",
+        "additionalSources": [
+          "https://lavenhamvillagehall.com/",
+          "https://bandfinder.uk/gigguide/onegigTM.php?entry=LvZ18QYkBdFRM9cneFzV4",
+          "https://www.ticketsource.com/leosredlion/buster-james-band/e-yalejm",
+          "https://lavenhamvillagehall.com/contact-us/"
+        ],
+        "note": "Ticket listing and Bandfinder identify the standing rock-blues concert with Buster James Band; earlier promoter listing confirms mainly self-written recordings."
+      },
+      "location": {
+        "lat": 52.1053113,
+        "lng": 0.7934356,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/274082573"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://lavenhamvillagehall.com/",
+        "sourceUrl": "https://www.openstreetmap.org/way/274082573",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://lavenhamvillagehall.com/hire-costs-from-april-1st-2019/",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://lavenhamvillagehall.com/hire-costs-from-april-1st-2019/",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://lavenhamvillagehall.com/hire-costs-from-april-1st-2019/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://lavenhamvillagehall.com/hire-costs-from-april-1st-2019/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "totton-hanger-farm-arts-centre",
+      "name": "Hanger Farm Arts Centre",
+      "area": "Totton",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Arts centre",
+      "address": "Aikman Lane",
+      "postcode": "SO40 8FT",
+      "sources": [
+        {
+          "url": "https://www.hangerfarm.co.uk/contact-us/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hangerfarm.co.uk/whats-on/roving-crows/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.minsteadtrust.org.uk/theatre-hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/41283715",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Hanger Farm Arts Centre Totton UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.hangerfarm.co.uk/whats-on/roving-crows/",
+        "note": "Venue advertises the four-piece original Celtic folk-rock band on 17 April; theatre seating 163, not standing.",
+        "checkedOn": "2027-01-01",
+        "artist": "Roving Crows",
+        "eventDate": "2027-04-17"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.hangerfarm.co.uk/whats-on/roving-crows/",
+        "additionalSources": [
+          "https://www.hangerfarm.co.uk/contact-us/",
+          "https://www.minsteadtrust.org.uk/theatre-hire/"
+        ],
+        "note": "Venue advertises the four-piece original Celtic folk-rock band on 17 April; theatre seating 163, not standing."
+      },
+      "location": {
+        "lat": 50.9200732,
+        "lng": -1.5208405,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/41283715"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.hangerfarm.co.uk/contact-us/",
+        "sourceUrl": "https://www.openstreetmap.org/way/41283715",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode SO40 8FT and street The Droveway; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+        "note": "Venue lists a programming/performance enquiry route; unsolicited applications and pop punk preferences are unconfirmed.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+          "conditions": "Venue lists a programming/performance enquiry route; unsolicited applications and pop punk preferences are unconfirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.hangerfarm.co.uk/hire-hanger/perform-here/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "wroot-wroot-village-hall",
+      "name": "Wroot Village Hall (Wroot Rocks)",
+      "area": "Wroot",
+      "county": "Lincolnshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Village hall",
+      "address": "High Street",
+      "postcode": "DN9 2BT",
+      "sources": [
+        {
+          "url": "https://www.wrootrocks.com/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.wrootrocks.com/village-hall-shows",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/213667",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hangerfarm.co.uk/whats-on/roving-crows/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/doncaster/wroot-village-hall",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1378951558",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Wroot Village Hall (Wroot Rocks) Wroot UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.wrootrocks.com/village-hall-shows",
+        "note": "Wroot Rocks explicitly advertises full-band concerts and Roving Crows at the village hall on 24 April. All-ages event policy; seating varies.",
+        "checkedOn": "2027-01-01",
+        "artist": "Roving Crows",
+        "eventDate": "2027-04-24"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.wrootrocks.com/village-hall-shows",
+        "additionalSources": [
+          "https://www.wrootrocks.com/",
+          "https://ratings.food.gov.uk/business/213667",
+          "https://www.hangerfarm.co.uk/whats-on/roving-crows/"
+        ],
+        "note": "Wroot Rocks explicitly advertises full-band concerts and Roving Crows at the village hall on 24 April. All-ages event policy; seating varies."
+      },
+      "location": {
+        "lat": 53.519062,
+        "lng": -0.9239042,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1378951558"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.wrootrocks.com/",
+        "sourceUrl": "https://www.openstreetmap.org/way/1378951558",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode DN9 2BZ and street High Street; operator-published address retained."
+      }
+    },
+    {
+      "id": "settle-settle-victoria-hall",
+      "name": "Settle Victoria Hall",
+      "area": "Settle",
+      "county": "North Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Arts centre",
+      "address": "Kirkgate",
+      "postcode": "BD24 9DZ",
+      "sources": [
+        {
+          "url": "https://www.settlevictoriahall.org.uk/new-page",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://settlehall.squarespace.com/eventsandshows/roving-crows-230427",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.settlevictoriahall.org.uk/eventsandshows",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/124907649",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Settle Victoria Hall Settle UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://settlehall.squarespace.com/eventsandshows/roving-crows-230427",
+        "note": "The hall advertises Roving Crows, cabaret layout with dancing space; 150 main-hall seats and 70 balcony seats are not a standing capacity.",
+        "checkedOn": "2027-01-01",
+        "artist": "Roving Crows",
+        "eventDate": "2027-04-23"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://settlehall.squarespace.com/eventsandshows/roving-crows-230427",
+        "additionalSources": [
+          "https://www.settlevictoriahall.org.uk/new-page",
+          "https://www.settlevictoriahall.org.uk/eventsandshows"
+        ],
+        "note": "The hall advertises Roving Crows, cabaret layout with dancing space; 150 main-hall seats and 70 balcony seats are not a standing capacity."
+      },
+      "location": {
+        "lat": 54.0688495,
+        "lng": -2.2789553,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/124907649"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.settlevictoriahall.org.uk/new-page",
+        "sourceUrl": "https://www.openstreetmap.org/way/124907649",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.settlevictoriahall.org.uk/new-page",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.settlevictoriahall.org.uk/new-page",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.settlevictoriahall.org.uk/new-page",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.settlevictoriahall.org.uk/new-page",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "swansea-taliesin-arts-centre",
+      "name": "Taliesin Arts Centre",
+      "area": "Swansea",
+      "county": "Swansea",
+      "nation": "Wales",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Singleton Campus, Swansea University",
+      "postcode": "SA2 8PZ",
+      "sources": [
+        {
+          "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.taliesinartscentre.co.uk/en/all-events?id=61047&returnURL=%2Fen%2Fall-events%3Fpage%3D6",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.taliesinartscentre.co.uk/en/getting-here.htm",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/54683416",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Taliesin Arts Centre Swansea UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.taliesinartscentre.co.uk/en/all-events?id=61047&returnURL=%2Fen%2Fall-events%3Fpage%3D6",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 24/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-02-24"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.taliesinartscentre.co.uk/en/all-events?id=61047&returnURL=%2Fen%2Fall-events%3Fpage%3D6",
+        "additionalSources": [
+          "https://www.taliesinartscentre.co.uk/en/contact-us",
+          "https://www.fairportconvention.com/gigs-tours/",
+          "https://www.taliesinartscentre.co.uk/en/getting-here.htm"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 24/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 51.6102281,
+        "lng": -3.9789751,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/54683416"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
+        "sourceUrl": "https://www.openstreetmap.org/way/54683416",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode SA2 0AX and street Mumbles Road; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
+        "note": "Venue lists a programming/performance enquiry route; unsolicited applications and pop punk preferences are unconfirmed.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
+          "conditions": "Venue lists a programming/performance enquiry route; unsolicited applications and pop punk preferences are unconfirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.taliesinartscentre.co.uk/en/contact-us",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "exeter-exeter-corn-exchange",
+      "name": "Exeter Corn Exchange",
+      "area": "Exeter",
+      "county": "Devon",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Market Street",
+      "postcode": "EX1 1BW",
+      "sources": [
+        {
+          "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://exetercornexchange.co.uk/whats-on/fairport-convention/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/exeter/exeter-corn-exchange",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/278216115",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Exeter Corn Exchange Exeter UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://exetercornexchange.co.uk/whats-on/fairport-convention/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 25/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-02-25"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://exetercornexchange.co.uk/whats-on/fairport-convention/",
+        "additionalSources": [
+          "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+          "https://www.fairportconvention.com/gigs-tours/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 25/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 50.7216409,
+        "lng": -3.5327809,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/278216115"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+        "sourceUrl": "https://www.openstreetmap.org/way/278216115",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode EX4 3HX and street Market Street; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.exetercornexchange.co.uk/venue-hire/conference-venue-hire/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "bath-the-forum",
+      "name": "The Forum",
+      "area": "Bath",
+      "county": "Somerset",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "1A Forum Buildings, St James Parade",
+      "postcode": "BA1 1UG",
+      "sources": [
+        {
+          "url": "https://www.bathforum.co.uk/whats-on/fairport-convention-q2ct",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.bathboxoffice.org.uk/whats-on/fairport-convention-l4yg",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.eventim.co.uk/event/fairport-convention-bath-forum-22191801/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/bath/bath-forum-bristol",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/39333606",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Forum Bath UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 26/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-02-26"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.bathforum.co.uk/whats-on/fairport-convention-q2ct",
+          "https://www.bathboxoffice.org.uk/whats-on/fairport-convention-l4yg",
+          "https://www.eventim.co.uk/event/fairport-convention-bath-forum-22191801/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 26/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 51.3786509,
+        "lng": -2.3607395,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/39333606"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.bathforum.co.uk/whats-on/fairport-convention-q2ct",
+        "sourceUrl": "https://www.openstreetmap.org/way/39333606",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode BA1 1UG and street Saint James's Parade; operator-published address retained."
+      }
+    },
+    {
+      "id": "kidderminster-kidderminster-town-hall",
+      "name": "Kidderminster Town Hall",
+      "area": "Kidderminster",
+      "county": "Worcestershire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Vicar Street",
+      "postcode": "DY10 1DB",
+      "sources": [
+        {
+          "url": "https://www.kidderminstertownhall.org.uk/venue/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.kidderminstertownhall.org.uk/contact/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/426551069",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Kidderminster Town Hall Kidderminster UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 28/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-02-28"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.kidderminstertownhall.org.uk/venue/",
+          "https://www.kidderminstertownhall.org.uk/contact/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 28/02 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 52.38686,
+        "lng": -2.248758,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/426551069"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.kidderminstertownhall.org.uk/venue/",
+        "sourceUrl": "https://www.openstreetmap.org/way/426551069",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode DY10 1DE and street Vicar Street; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.kidderminstertownhall.org.uk/hire/",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.kidderminstertownhall.org.uk/hire/",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.kidderminstertownhall.org.uk/hire/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.kidderminstertownhall.org.uk/hire/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      },
+      "capacity": 650,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.kidderminstertownhall.org.uk/venue/",
+      "capacityNote": "Operator confirms up to 650 standing in main performance space, over 400 seated separately."
+    },
+    {
+      "id": "peterborough-key-theatre",
+      "name": "Key Theatre",
+      "area": "Peterborough",
+      "county": "Cambridgeshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Embankment Road",
+      "postcode": "PE1 1EF",
+      "sources": [
+        {
+          "url": "https://keytheatre-peterborough.com/your-visit/getting-here/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://keytheatre-peterborough.com/events/fairport-convention-60th-anniversary/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/77920270",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Key Theatre Peterborough UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://keytheatre-peterborough.com/events/fairport-convention-60th-anniversary/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 02/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-02"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://keytheatre-peterborough.com/events/fairport-convention-60th-anniversary/",
+        "additionalSources": [
+          "https://keytheatre-peterborough.com/your-visit/getting-here/",
+          "https://www.fairportconvention.com/gigs-tours/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 02/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 52.568704,
+        "lng": -0.2384935,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/77920270"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://keytheatre-peterborough.com/your-visit/getting-here/",
+        "sourceUrl": "https://www.openstreetmap.org/way/77920270",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "lytham-lowther-pavilion",
+      "name": "Lowther Pavilion",
+      "area": "Lytham",
+      "county": "Lancashire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "West Beach",
+      "postcode": "FY8 5QQ",
+      "sources": [
+        {
+          "url": "https://lowtherpavilion.co.uk/plan-your-visit-to-lowther-pavilion/getting-here/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://lowtherpavilion.co.uk/shows/fairport-convention-60th-anniversary-tour/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://gigxchange.app/gigs/venues/blackpool/lytham-saint-annes/lowther-pavilion",
+          "kind": "directory",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt",
+          "licence": "CC BY 4.0",
+          "credit": "GigXchange"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/282093798",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Lowther Pavilion Lytham UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://lowtherpavilion.co.uk/shows/fairport-convention-60th-anniversary-tour/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 06/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-06"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://lowtherpavilion.co.uk/shows/fairport-convention-60th-anniversary-tour/",
+        "additionalSources": [
+          "https://lowtherpavilion.co.uk/plan-your-visit-to-lowther-pavilion/getting-here/",
+          "https://www.fairportconvention.com/gigs-tours/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 06/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 53.7354273,
+        "lng": -2.9718845,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/282093798"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://lowtherpavilion.co.uk/plan-your-visit-to-lowther-pavilion/getting-here/",
+        "sourceUrl": "https://www.openstreetmap.org/way/282093798",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "stafford-gatehouse-theatre",
+      "name": "Gatehouse Theatre",
+      "area": "Stafford",
+      "county": "Staffordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Eastgate Street",
+      "postcode": "ST16 2LT",
+      "sources": [
+        {
+          "url": "https://www.gatehousetheatre.co.uk/your-visit/about/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.gatehousetheatre.co.uk/whatson-event/fairport-convention-2027-60th-anniversary/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/127091712",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Gatehouse Theatre Stafford UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.gatehousetheatre.co.uk/whatson-event/fairport-convention-2027-60th-anniversary/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 07/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-07"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.gatehousetheatre.co.uk/whatson-event/fairport-convention-2027-60th-anniversary/",
+        "additionalSources": [
+          "https://www.gatehousetheatre.co.uk/your-visit/about/",
+          "https://www.fairportconvention.com/gigs-tours/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 07/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 52.8072309,
+        "lng": -2.1157455,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/127091712"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.gatehousetheatre.co.uk/your-visit/about/",
+        "sourceUrl": "https://www.openstreetmap.org/way/127091712",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "canterbury-gulbenkian-arts-centre",
+      "name": "Gulbenkian Arts Centre",
+      "area": "Canterbury",
+      "county": "Kent",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "University of Kent, Giles Lane",
+      "postcode": "CT2 7NB",
+      "sources": [
+        {
+          "url": "https://thegulbenkian.co.uk/about-us/contact/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.enjoy.ly/uk/activity/31334458/fairport-convention-the-gulbenkian-canterbury",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/221495617",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Gulbenkian Arts Centre Canterbury UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 09/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-09"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://thegulbenkian.co.uk/about-us/contact/",
+          "https://www.enjoy.ly/uk/activity/31334458/fairport-convention-the-gulbenkian-canterbury"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 09/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 51.2983775,
+        "lng": 1.0693957,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/221495617"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://thegulbenkian.co.uk/about-us/contact/",
+        "sourceUrl": "https://www.openstreetmap.org/way/221495617",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "harpenden-eric-morecambe-centre",
+      "name": "Eric Morecambe Centre",
+      "area": "Harpenden",
+      "county": "Hertfordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Rothamsted Park",
+      "postcode": "AL5 2FR",
+      "sources": [
+        {
+          "url": "https://everyonetheatres.com/theatres/the-eric-morecambe-centre/contact-us/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://everyonetheatres.com/theatres/the-eric-morecambe-centre/plan-your-visit/find-us/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/167167237",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Eric Morecambe Centre Harpenden UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 10/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-10"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://everyonetheatres.com/theatres/the-eric-morecambe-centre/contact-us/",
+          "https://everyonetheatres.com/theatres/the-eric-morecambe-centre/plan-your-visit/find-us/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 10/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 51.8128862,
+        "lng": -0.35647,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/167167237"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://everyonetheatres.com/theatres/the-eric-morecambe-centre/contact-us/",
+        "sourceUrl": "https://www.openstreetmap.org/way/167167237",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode AL5 2FR and street Hay Lane; operator-published address retained."
+      }
+    },
+    {
+      "id": "worthing-connaught-theatre",
+      "name": "Connaught Theatre",
+      "area": "Worthing",
+      "county": "West Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Theatre / arts centre",
+      "address": "Union Place",
+      "postcode": "BN11 1LG",
+      "sources": [
+        {
+          "url": "https://wtm.uk/visit/our-venues/connaught-theatre-studio/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wtm.uk/events/fairport-convention-60th-anniversary-tour/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://wtm.uk/visit/getting-here/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/91020434",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Connaught Theatre Worthing UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://wtm.uk/events/fairport-convention-60th-anniversary-tour/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 11/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-11"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://wtm.uk/events/fairport-convention-60th-anniversary-tour/",
+        "additionalSources": [
+          "https://wtm.uk/visit/our-venues/connaught-theatre-studio/",
+          "https://www.fairportconvention.com/gigs-tours/",
+          "https://wtm.uk/visit/getting-here/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 11/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 50.8135545,
+        "lng": -0.3702871,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/91020434"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://wtm.uk/visit/our-venues/connaught-theatre-studio/",
+        "sourceUrl": "https://www.openstreetmap.org/way/91020434",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode BN11 1AA and street Union Place; operator-published address retained."
+      }
+    },
+    {
+      "id": "winchester-theatre-royal-winchester",
+      "name": "Theatre Royal Winchester",
+      "area": "Winchester",
+      "county": "Hampshire",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Theatre / arts centre",
+      "address": "21–23 Jewry Street",
+      "postcode": "SO23 8SB",
+      "sources": [
+        {
+          "url": "https://www.theatreroyalwinchester.co.uk/events/fairport-convention-60th-anniversary-tour/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitwinchester.co.uk/events/fairport-convention-60th-anniversary-winter-tour",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitwinchester.co.uk/business-directory/theatre-royal-winchester",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/779414438",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Theatre Royal Winchester Winchester UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 12/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy. The neighbouring Arc is a separate venue sharing its postcode.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-12"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.theatreroyalwinchester.co.uk/events/fairport-convention-60th-anniversary-tour/",
+          "https://www.visitwinchester.co.uk/events/fairport-convention-60th-anniversary-winter-tour",
+          "https://www.visitwinchester.co.uk/business-directory/theatre-royal-winchester"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 12/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy. The neighbouring Arc is a separate venue sharing its postcode."
+      },
+      "location": {
+        "lat": 51.0657386,
+        "lng": -1.3161525,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/779414438"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.theatreroyalwinchester.co.uk/events/fairport-convention-60th-anniversary-tour/",
+        "sourceUrl": "https://www.openstreetmap.org/way/779414438",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.visitwinchester.co.uk/business-directory/theatre-royal-winchester-venue",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.visitwinchester.co.uk/business-directory/theatre-royal-winchester-venue",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.visitwinchester.co.uk/business-directory/theatre-royal-winchester-venue",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.visitwinchester.co.uk/business-directory/theatre-royal-winchester-venue",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "leamington-spa-royal-spa-centre",
+      "name": "Royal Spa Centre",
+      "area": "Leamington Spa",
+      "county": "Warwickshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Newbold Terrace",
+      "postcode": "CV32 4HN",
+      "sources": [
+        {
+          "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/308137823",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Royal Spa Centre Leamington Spa UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 16/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-16"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 16/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 52.2888438,
+        "lng": -1.5318928,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/308137823"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
+        "sourceUrl": "https://www.openstreetmap.org/way/308137823",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode CV32 4EA and street Newbold Terrace; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.warwickdc.gov.uk/royalspacentre/info/5/hire_us",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "east-grinstead-chequer-mead-theatre",
+      "name": "Chequer Mead Theatre",
+      "area": "East Grinstead",
+      "county": "West Sussex",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Theatre / arts centre",
+      "address": "De La Warr Road",
+      "postcode": "RH19 3BS",
+      "sources": [
+        {
+          "url": "https://www.chequermead.co.uk/how-to-find-us/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://egba.co.uk/member/chequer-mead/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/266378188",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Chequer Mead Theatre East Grinstead UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 17/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-17"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.chequermead.co.uk/how-to-find-us/",
+          "https://egba.co.uk/member/chequer-mead/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 17/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 51.1261571,
+        "lng": -0.0040635,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/266378188"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.chequermead.co.uk/how-to-find-us/",
+        "sourceUrl": "https://www.openstreetmap.org/way/266378188",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "southend-on-sea-palace-theatre",
+      "name": "Palace Theatre",
+      "area": "Southend-on-Sea",
+      "county": "Essex",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "430 London Road, Westcliff-on-Sea",
+      "postcode": "SS0 9LA",
+      "sources": [
+        {
+          "url": "https://trafalgartickets.com/southend-theatres/en-GB/your-visit/palace-theatre",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/89598454",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Palace Theatre Southend-on-Sea UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 18/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-18"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://trafalgartickets.com/southend-theatres/en-GB/your-visit/palace-theatre",
+          "https://drfeelgood.org/tour-dates/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 18/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 51.5437559,
+        "lng": 0.6917948,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/89598454"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://trafalgartickets.com/southend-theatres/en-GB/your-visit/palace-theatre",
+        "sourceUrl": "https://www.openstreetmap.org/way/89598454",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode SS0 9PE and street London Road; operator-published address retained."
+      }
+    },
+    {
+      "id": "saffron-walden-saffron-hall",
+      "name": "Saffron Hall",
+      "area": "Saffron Walden",
+      "county": "Essex",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Audley End Road",
+      "postcode": "CB11 4UH",
+      "sources": [
+        {
+          "url": "https://www.saffronhall.com/whats-on?page=3",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitessex.com/whats-on/fairport-convention-60th-anniversary-p2737841",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/8977504829",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Saffron Hall Saffron Walden UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 19/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-19"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.saffronhall.com/whats-on?page=3",
+          "https://www.visitessex.com/whats-on/fairport-convention-60th-anniversary-p2737841"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 19/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 52.0174976,
+        "lng": 0.230212,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/8977504829"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.saffronhall.com/whats-on?page=3",
+        "sourceUrl": "https://www.openstreetmap.org/node/8977504829",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "hunstanton-princess-theatre",
+      "name": "Princess Theatre",
+      "area": "Hunstanton",
+      "county": "Norfolk",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "The Green",
+      "postcode": "PE36 5AH",
+      "sources": [
+        {
+          "url": "https://www.visitwestnorfolk.com/entertainment/theatre/princess-theatre-1476911/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.fairportconvention.com/gigs-tours/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/7706882981",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Princess Theatre Hunstanton UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 20/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy.",
+        "checkedOn": "2027-01-01",
+        "artist": "Fairport Convention",
+        "eventDate": "2027-03-20"
+      },
+      "discoveryGenres": [
+        "folk rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.fairportconvention.com/gigs-tours/",
+        "additionalSources": [
+          "https://www.visitwestnorfolk.com/entertainment/theatre/princess-theatre-1476911/"
+        ],
+        "note": "Fairport Convention's five-piece anniversary tour lists this venue for 20/03 2027. This is original folk-rock programming evidence, not confirmation of pop-punk booking policy."
+      },
+      "location": {
+        "lat": 52.9393147,
+        "lng": 0.4883592,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/7706882981"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.visitwestnorfolk.com/entertainment/theatre/princess-theatre-1476911/",
+        "sourceUrl": "https://www.openstreetmap.org/node/7706882981",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "halesworth-the-cut",
+      "name": "The Cut Arts Centre",
+      "area": "Halesworth",
+      "county": "Suffolk",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "8 New Cut",
+      "postcode": "IP19 8BY",
+      "sources": [
+        {
+          "url": "https://thecut.org.uk/contact/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://maximumvolumemusic.com/dr-feelgood-celebrating/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/107297796",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Cut Arts Centre Halesworth UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-02-06. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-02-06"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://thecut.org.uk/contact/",
+          "https://maximumvolumemusic.com/dr-feelgood-celebrating/"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-02-06. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "location": {
+        "lat": 52.3461641,
+        "lng": 1.5040453,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/107297796"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://thecut.org.uk/contact/",
+        "sourceUrl": "https://www.openstreetmap.org/way/107297796",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "beverley-east-riding-theatre",
+      "name": "East Riding Theatre",
+      "area": "Beverley",
+      "county": "East Riding of Yorkshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "10 Lord Roberts Road",
+      "postcode": "HU17 9BE",
+      "sources": [
+        {
+          "url": "https://www.eastridingtheatre.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.eastriding.gov.uk/local-offer/young-people/activities-and-connecting-with-others/cinemas-and-theatres/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://maximumvolumemusic.com/dr-feelgood-celebrating/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1021499215",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "East Riding Theatre Beverley UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-01-29. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-01-29"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://www.eastridingtheatre.co.uk/",
+          "https://www.eastriding.gov.uk/local-offer/young-people/activities-and-connecting-with-others/cinemas-and-theatres/",
+          "https://maximumvolumemusic.com/dr-feelgood-celebrating/"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-01-29. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "location": {
+        "lat": 53.8401358,
+        "lng": -0.4279995,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1021499215"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.eastridingtheatre.co.uk/",
+        "sourceUrl": "https://www.openstreetmap.org/way/1021499215",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "stamford-corn-exchange-theatre",
+      "name": "Stamford Corn Exchange Theatre",
+      "area": "Stamford",
+      "county": "Lincolnshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "Broad Street",
+      "postcode": "PE9 1PX",
+      "sources": [
+        {
+          "url": "https://www.stamfordcornexchange.co.uk/contact/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.stamfordcornexchange.co.uk/dr-feelgood/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/1097397066",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Stamford Corn Exchange Theatre Stamford UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-01-28. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-01-28"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://www.stamfordcornexchange.co.uk/contact/",
+          "https://www.stamfordcornexchange.co.uk/dr-feelgood/"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-01-28. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "location": {
+        "lat": 52.6530158,
+        "lng": -0.4788636,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/1097397066"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.stamfordcornexchange.co.uk/contact/",
+        "sourceUrl": "https://www.openstreetmap.org/way/1097397066",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "langton-matravers-village-hall",
+      "name": "Langton Matravers Village Hall",
+      "area": "Langton Matravers",
+      "county": "Dorset",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Village hall",
+      "address": "59 High Street",
+      "postcode": "BH19 3HA",
+      "sources": [
+        {
+          "url": "https://www.langtonvillagehall.co.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketsource.com/artsreach/t-oezrxxy",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://counterscreekmusic.com/press-kit",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://artsreach.co.uk/venue/langton-matravers-village-hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://list.co.uk/venues/92325-langton-matravers-village-hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Langton Matravers Village Hall Langton Matravers UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.ticketsource.com/artsreach/t-oezrxxy",
+        "note": "Artsreach advertises an original folk quartet touring their second album; listed hall address independently confirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Counter's Creek",
+        "eventDate": "2027-02-13"
+      },
+      "discoveryGenres": [
+        "folk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.ticketsource.com/artsreach/t-oezrxxy",
+        "additionalSources": [
+          "https://www.langtonvillagehall.co.uk/",
+          "https://counterscreekmusic.com/press-kit",
+          "https://artsreach.co.uk/venue/langton-matravers-village-hall",
+          "https://list.co.uk/venues/92325-langton-matravers-village-hall"
+        ],
+        "note": "Artsreach advertises an original folk quartet touring their second album; listed hall address independently confirmed."
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unresolved",
+        "url": "https://www.langtonvillagehall.co.uk/",
+        "note": "Photon returns other villages, not named Langton Matravers hall."
+      }
+    },
+    {
+      "id": "stalbridge-stalbridge-hall",
+      "name": "Stalbridge Hall",
+      "area": "Stalbridge",
+      "county": "Dorset",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Village hall",
+      "address": "Lower Road",
+      "postcode": "DT10 2NF",
+      "sources": [
+        {
+          "url": "https://www.stalbridgehall.uk/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.ticketsource.com/artsreach/t-yzpljjn",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://list.co.uk/whats-on/3196607-counter-s-creek",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.stalbridgehall.uk/contact-us",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://counterscreekmusic.com/press-kit",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.stalbridgehall.uk/hire-stalbridge-hall",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Stalbridge Hall Stalbridge UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://www.ticketsource.com/artsreach/t-yzpljjn",
+        "note": "Artsreach promotes the album tour of the original folk quartet. Hall documents 200 seats and 300 other-event limit (not a verified standing concert layout).",
+        "checkedOn": "2027-01-01",
+        "artist": "Counter's Creek",
+        "eventDate": "2027-02-14"
+      },
+      "discoveryGenres": [
+        "folk"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://www.ticketsource.com/artsreach/t-yzpljjn",
+        "additionalSources": [
+          "https://www.stalbridgehall.uk/",
+          "https://list.co.uk/whats-on/3196607-counter-s-creek",
+          "https://www.stalbridgehall.uk/contact-us",
+          "https://counterscreekmusic.com/press-kit",
+          "https://www.stalbridgehall.uk/hire-stalbridge-hall"
+        ],
+        "note": "Artsreach promotes the album tour of the original folk quartet. Hall documents 200 seats and 300 other-event limit (not a verified standing concert layout)."
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unresolved",
+        "url": "https://www.stalbridgehall.uk/",
+        "note": "OSM named hall differs on both street and postcode; exact identity requires further check."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.stalbridgehall.uk/hire-stalbridge-hall",
+        "note": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.stalbridgehall.uk/hire-stalbridge-hall",
+          "conditions": "Venue invites hire enquiries, not a confirmed unsolicited support-slot route."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.stalbridgehall.uk/hire-stalbridge-hall",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.stalbridgehall.uk/hire-stalbridge-hall",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "ramsgate-red-arrow-music-club",
+      "name": "Red Arrow Music Club",
+      "area": "Ramsgate",
+      "county": "Kent",
+      "nation": "England",
+      "guide": "national",
+      "type": "Music club",
+      "address": "19 Newington Road",
+      "postcode": "CT11 0QX",
+      "sources": [
+        {
+          "url": "https://www.redarrowmusicclub.com/venue-access",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.visitthanet.co.uk/events/dr-feelgood-may-2027/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/791440940",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Red Arrow Music Club Ramsgate UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-05-06. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-05-06"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://www.redarrowmusicclub.com/venue-access",
+          "https://www.visitthanet.co.uk/events/dr-feelgood-may-2027/"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-05-06. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "location": {
+        "lat": 51.3400724,
+        "lng": 1.402077,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/791440940"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.redarrowmusicclub.com/venue-access",
+        "sourceUrl": "https://www.openstreetmap.org/way/791440940",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. Parent premises pin, studio entrance not independently confirmed."
+      }
+    },
+    {
+      "id": "wimborne-minster-tivoli-theatre",
+      "name": "Tivoli Theatre",
+      "area": "Wimborne Minster",
+      "county": "Dorset",
+      "nation": "England",
+      "guide": "south-coast",
+      "type": "Theatre / arts centre",
+      "address": "West Borough",
+      "postcode": "BH21 1LT",
+      "sources": [
+        {
+          "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tivoliwimborne.co.uk/events/dr-feelgood/?pskip=7103",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/246207441",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Tivoli Theatre Wimborne Minster UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-09-18. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-09-18"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+          "https://www.tivoliwimborne.co.uk/events/dr-feelgood/?pskip=7103"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-09-18. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "location": {
+        "lat": 50.8014315,
+        "lng": -1.9890815,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/way/246207441"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+        "sourceUrl": "https://www.openstreetmap.org/way/246207441",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance. OSM postcode BH21 1LT and street Redcotts Lane; operator-published address retained."
+      },
+      "bookingRouteReview": {
+        "status": "route-verified",
+        "checkedOn": "2027-01-01",
+        "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+        "note": "Venue lists a programming/performance enquiry route; unsolicited applications and pop punk preferences are unconfirmed.",
+        "additionalSources": []
+      },
+      "bookingSuitability": {
+        "preferredArtistOrigin": "unknown",
+        "preferredActType": "unknown",
+        "preferredGenresOrTypes": [
+          "unknown"
+        ],
+        "bookingModel": "unknown",
+        "unsolicitedApplications": "unknown",
+        "submissionRoute": {
+          "kind": "general-enquiry",
+          "label": "Booking or hire enquiries",
+          "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+          "conditions": "Venue lists a programming/performance enquiry route; unsolicited applications and pop punk preferences are unconfirmed."
+        },
+        "statedPolicy": {
+          "sources": [
+            {
+              "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+              "checkedOn": "2027-01-01"
+            }
+          ],
+          "checkedOn": "2027-01-01"
+        },
+        "checkedOn": "2027-01-01"
+      },
+      "bookingResearch": {
+        "url": "https://www.tivoliwimborne.co.uk/your-visit/how-to-find-us/",
+        "checkedOn": "2027-01-01",
+        "status": "verified"
+      }
+    },
+    {
+      "id": "great-torrington-plough-arts-centre",
+      "name": "The Plough Arts Centre",
+      "area": "Great Torrington",
+      "county": "Devon",
+      "nation": "England",
+      "guide": "national",
+      "type": "Theatre / arts centre",
+      "address": "9–11 Fore Street",
+      "postcode": "EX38 8HQ",
+      "sources": [
+        {
+          "url": "https://www.theploughartscentre.org.uk/contact",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://maximumvolumemusic.com/dr-feelgood-celebrating/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.openstreetmap.org/node/435199535",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "The Plough Arts Centre Great Torrington UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-11-19. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-11-19"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://www.theploughartscentre.org.uk/contact",
+          "https://maximumvolumemusic.com/dr-feelgood-celebrating/"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-11-19. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "location": {
+        "lat": 50.952433,
+        "lng": -4.1429548,
+        "source": "OpenStreetMap via Photon",
+        "sourceUrl": "https://www.openstreetmap.org/node/435199535"
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "premises-verified",
+        "url": "https://www.theploughartscentre.org.uk/contact",
+        "sourceUrl": "https://www.openstreetmap.org/node/435199535",
+        "note": "Named premises or matching operator and street; map pin is not necessarily entrance."
+      }
+    },
+    {
+      "id": "wolverhampton-brookfields-leisure-club",
+      "name": "Brookfields Leisure Club",
+      "area": "Wolverhampton",
+      "county": "Staffordshire",
+      "nation": "England",
+      "guide": "national",
+      "type": "Social club",
+      "address": "Brookfield Farm, Cannock Road, Shareshill",
+      "postcode": "WV10 7LZ",
+      "sources": [
+        {
+          "url": "https://www.skiddle.com/whats-on/Wolverhampton/Brookfields-Leisure-Club-Wolverhampton/",
+          "kind": "venue",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://drfeelgood.org/tour-dates/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://visitstaffordshire-ws.newmindmedia.com/whats-on/dr-feelgood-with-special-guests-eddy-and-the-hot-rods-p2736531",
+          "kind": "evidence",
+          "checkedOn": "2027-01-01",
+          "initialAccess": "reviewed-search-excerpt"
+        }
+      ],
+      "ticketSearch": "Brookfields Leisure Club Wolverhampton UK",
+      "verificationStatus": "original-band-event-evidence",
+      "originalMusicEvidence": {
+        "url": "https://drfeelgood.org/tour-dates/",
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-11-20. This supports original-band repertoire programming; booking preferences are unconfirmed.",
+        "checkedOn": "2027-01-01",
+        "artist": "Dr Feelgood",
+        "eventDate": "2027-11-20"
+      },
+      "discoveryGenres": [
+        "rhythm and blues",
+        "rock"
+      ],
+      "sourceVerification": "verified",
+      "originalMusicReview": {
+        "checkedOn": "2027-01-01",
+        "status": "original-band-event-evidence",
+        "url": "https://drfeelgood.org/tour-dates/",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Wolverhampton/Brookfields-Leisure-Club-Wolverhampton/",
+          "https://visitstaffordshire-ws.newmindmedia.com/whats-on/dr-feelgood-with-special-guests-eddy-and-the-hot-rods-p2736531"
+        ],
+        "note": "The continuing touring rhythm and blues band Dr Feelgood lists a concert here on 2027-11-20. This supports original-band repertoire programming; booking preferences are unconfirmed."
+      },
+      "locationReview": {
+        "checkedOn": "2027-01-01",
+        "status": "unresolved",
+        "url": "https://www.skiddle.com/whats-on/Wolverhampton/Brookfields-Leisure-Club-Wolverhampton/",
+        "note": "No named premises returned; do not map postcode centroid."
       }
     }
   ],
