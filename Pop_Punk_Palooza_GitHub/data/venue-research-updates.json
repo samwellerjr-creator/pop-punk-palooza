@@ -19405,10 +19405,10 @@
   },
   "milton-keynes-the-stables": {
     "overview": "Wavendon music charity with main auditorium and intimate Stage 2 for emerging artists across genres. Cats in Space advertised for 19 March 2027 performing new album and catalogue tracks. Also Bywater Call on 1 February, seven-piece original roots rock with horns.",
-    "layout": "Main auditorium 398 seats + 40 standing; Stage 2 80 for most gigs",
+    "layout": "Stage 2: {n} standing (main auditorium 398 seated + 40 standing)",
     "enquiry": "Programming department explicitly handles concert hire. Ask which room, layout, costs and appropriate live concert fit; not the box office.",
     "contact": "mailto:alison.young@stables.org",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Research source",
@@ -19437,12 +19437,28 @@
       [
         "Original music evidence",
         "https://stables.org/event/bywater-call"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://stables.org/index.php/actions/supercoolTools/downloadFile?id=43766"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.beds.ac.uk/arts-and-culture-projects/arts-culture-projects-resources/lcep-resources/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://stables.org/your-visit/new-to-the-stables/"
       ]
     ],
     "contactLabel": "Booking or enquiry information ↗",
     "originals": "Yes",
     "lead": false,
-    "programme": "https://stables.org/event/cats-in-space-1"
+    "programme": "https://stables.org/event/cats-in-space-1",
+    "uncertain": false,
+    "reference": "https://stables.org/index.php/actions/supercoolTools/downloadFile?id=43766",
+    "stage": "Stage 2: 5m × 14.5m room, standard modular stage 5m × 2m.",
+    "pa": "Stage 2 Yamaha CL1/RIO 3224-D2, L-Acoustics ARC Wide/X8/SB18i, four X12 wedges; mic stock shared with auditorium."
   },
   "milton-keynes-marshall-studios": {
     "layout": "Operator and suppliers quote 250-person live room, but configuration not stated; hire/showcase/recording space, confirm standing layout before gig use.",
@@ -22490,7 +22506,7 @@
     "overview": "Blues Bar at 4 Montpellier hosts live music, with Yorkshire Tapas restaurant upstairs. Capacity of the live music room still requires confirmation. The Blues Bar listed Leeds blues band Dog House Derelicts on 20 December 2026; the event describes a mixture of original and classic material. Yorkshire Tapas is upstairs at the same bar, not an additional stage.",
     "enquiry": "Check live music calendar; ask about original full-band bookings and small-stage capacity.",
     "contact": "https://www.bluesbar.co.uk/live-music-calendar/",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Research source",
@@ -22523,12 +22539,19 @@
       [
         "Original music evidence",
         "https://townwild.com/harrogate/dog-house-derelicts-dec-20"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.morningadvertiser.co.uk/Article/2016/09/30/Pub-Awards-Best-Live-Entertainment-finalist-Blues-Bar-Harrogate/"
       ]
     ],
     "slug": "yorkshire-tapas-the-blues-bar",
     "originals": "Yes",
     "lead": false,
-    "programme": "https://www.bluesbar.co.uk/event/dog-house-derelicts/2026-12-20/"
+    "programme": "https://www.bluesbar.co.uk/event/dog-house-derelicts/2026-12-20/",
+    "uncertain": true,
+    "layout": "Historical 120 unspecified maximum; current standing limit unconfirmed.",
+    "stage": "2016 trade feature described raised window-area stage downstairs; recheck current floor plan."
   },
   "york-the-stone-roses-bar": {
     "overview": "Indie-themed bar with history of live original acts; current calendar has no scheduled bands.",
@@ -23215,7 +23238,7 @@
     "overview": "Outdoor Crystal Palace performance site with temporary event production. Palace Bowl Presents hosted Jimmy Eat World with Rise Against, The Get Up Kids and Jay Som on 16 August 2026. Seasonal outdoor concert, not grassroots booking policy.",
     "enquiry": "Approach named festival/concert promoter; stage and capacity event-specific.",
     "contact": "https://www.crystalpalacebowl.com/",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Research source",
@@ -23236,11 +23259,22 @@
       [
         "Original music evidence",
         "https://www.concertarchives.org/venues/crystal-palace-bowl--2?date=past"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://thevendry.com/venue/180210/crystal-palace-bowl-greater-london-united-kingdom/space/131814"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://thevendry.com/venue/180210/crystal-palace-bowl-greater-london-united-kingdom"
       ]
     ],
     "originals": "Yes",
     "lead": false,
-    "programme": "https://www.livenation.com/event/intl_1639983/jimmy-eat-world-bleed-american-25th-anniversary"
+    "programme": "https://www.livenation.com/event/intl_1639983/jimmy-eat-world-bleed-american-25th-anniversary",
+    "layout": "Amphitheatre: about {n} standing (unconfirmed estimate; event-specific)",
+    "uncertain": true,
+    "reference": "https://thevendry.com/venue/180210/crystal-palace-bowl-greater-london-united-kingdom/space/131814"
   },
   "london-dixie-queen": {
     "overview": "Private Thames charter vessel, not a conventional gig room.",
@@ -23449,10 +23483,10 @@
     ]
   },
   "london-london-the-old-church-stoke-newington": {
-    "layout": "Hire listings quote 120–150 standing in different configurations; concert limit unconfirmed",
+    "layout": "About {n} standing in the nave (unconfirmed estimate)",
     "enquiry": "Use performance hire route; check acoustic/amplified band format, exact stage and audience layout.",
     "contact": "https://www.theoldchurch.org.uk/venue-hire-london-live-music-performance",
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Research source",
@@ -23473,12 +23507,26 @@
       [
         "Original music evidence",
         "https://www.theoldchurch.org.uk/past-performances"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://theoldchurchweddingreceptions.co.uk/hire"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.canvas-events.co.uk/venues/481/the-old-church"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://hirespace.com/Spaces/London/267361/The-Old-Church/Main-Space/Weddings"
       ]
     ],
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.theoldchurch.org.uk/event-details/evolution-of-fishermen-presents-christmas-at-the-old-church",
-    "overview": "Venue identifies Evolution of Fishermen six-piece contemporary folk band performing original songs alongside trad/carols on 7 December 2026 in Stoke Newington."
+    "overview": "Venue identifies Evolution of Fishermen six-piece contemporary folk band performing original songs alongside trad/carols on 7 December 2026 in Stoke Newington.",
+    "uncertain": true,
+    "reference": "https://theoldchurchweddingreceptions.co.uk/hire"
   },
   "london-morocco-bound-bermondsey": {
     "overview": "Bermondsey bookshop, bar and intimate grassroots music venue; distinct from Wandsworth branch.",
@@ -29720,7 +29768,7 @@
   },
   "medway-the-ship-inn-gillingham": {
     "address": "Court Lodge Road, Gillingham, Kent ME7 2QX",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Venue address",
@@ -29745,12 +29793,18 @@
       [
         "Original music evidence",
         "https://www.bandsintown.com/e/108994355-shared-space-at-the-ship-inn?came_from=281"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://myglobalmind.com/2025/03/10/all-the-above-lead-a-fantastic-line-up-on-a-cold-kent-night/"
       ]
     ],
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.bandsintown.com/e/109011620-pool-club-at-the-ship-inn?came_from=267",
-    "overview": "Pool Club explicitly advertised their originals at Ship Inn Gillingham, Court Lodge Road, on 18 November 2026, alongside Shared Space."
+    "overview": "Pool Club explicitly advertised their originals at Ship Inn Gillingham, Court Lodge Road, on 18 November 2026, alongside Shared Space.",
+    "uncertain": true,
+    "layout": "150 general live-event capacity reported in 2025; standing limit unconfirmed."
   },
   "sudbury-sudbury-sessions": {
     "address": "Long Gallery, The Watering Place, Gainsborough’s House, 46 Gainsborough Street, Sudbury CO10 2EU",
@@ -31099,7 +31153,7 @@
   },
   "liverpool-handyman-bar-and-brewery": {
     "address": "461 Smithdown Road, Liverpool L15 3JL",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Venue address",
@@ -31128,12 +31182,22 @@
       [
         "Original music evidence",
         "https://www.skiddle.com/whats-on/Liverpool/Handyman-Supermarket/Smithdown-Festival-X-Handyman-for-IVW27/43016169/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.skiddle.com/whats-on/Liverpool/Handyman-Supermarket/"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/venues/liverpool/handyman-supermarket"
       ]
     ],
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.deadraze.com/tour-dates",
-    "overview": "Artist tour dates and venue setlist archive corroborate Dead Raze at Handyman's Smithdown Festival on 3 May 2026; 2027 IVW showcase on sale."
+    "overview": "Artist tour dates and venue setlist archive corroborate Dead Raze at Handyman's Smithdown Festival on 3 May 2026; 2027 IVW showcase on sale.",
+    "uncertain": true,
+    "stage": "Multi-use back room, separate from front bar; dimensions and stage equipment unknown."
   },
   "leeds-old-woollen": {
     "address": "Sunny Bank Mills, 83–85 Town Street, Farsley, Pudsey LS28 5UJ",
@@ -31526,7 +31590,7 @@
   },
   "torquay-the-apple-parrot": {
     "address": "17 The Strand, Torquay TQ1 2AA",
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "extraSources": [
       [
         "Venue address",
@@ -31551,12 +31615,18 @@
       [
         "Original music evidence",
         "https://www.lemonrock.com/appleandparrottorquay"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.southdevon.camra.org.uk/viewnode.php?id=56699"
       ]
     ],
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.bandsintown.com/e/109029113-lonelylife-at-apple-and-parrot?came_from=297",
-    "overview": "Bristol pop-punk band lonelylife listed at Apple & Parrot on 13 November 2026; venue accepts grassroots touring acts alongside covers."
+    "overview": "Bristol pop-punk band lonelylife listed at Apple & Parrot on 13 November 2026; venue accepts grassroots touring acts alongside covers.",
+    "uncertain": true,
+    "stage": "Stage on lower level, bars on two upper levels; no room standing number."
   },
   "hastings-the-piper": {
     "checked": "2026-12-31",
@@ -35643,7 +35713,7 @@
     ]
   },
   "cheltenham-cheltenham-town-hall": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://hothouseflowers.com/event/hothouse-flowers-cheltenham-town-hall-cheltenham-4-june-2027-greatest-hits-tour-2027/",
@@ -35656,8 +35726,28 @@
       [
         "Original music evidence",
         "https://cheltenhamtownhall.org.uk/event/hothouse-flowers-the-greatest-hits-tour/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://cheltenhamtrust.org.uk/weddings/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://democracy.cheltenham.gov.uk/documents/s8637/Cheltenham%2520Town%2520Hall%2520Feasibility%2520Study.pdf"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.venuescanner.com/gb/venues/cheltenham/book/cheltenham-town-hall/main-hall"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.cheltenhamfestivals.org/venues/cheltenham-town-hall-standing"
       ]
-    ]
+    ],
+    "layout": "Main Hall: about {n} standing (unconfirmed estimate; concert layout)",
+    "uncertain": true,
+    "reference": "https://cheltenhamtrust.org.uk/weddings/",
+    "stage": "Main Hall fixed stage and choir bleachers per council feasibility record; verify current dimensions/house tech."
   },
   "edinburgh-cabaret-voltaire": {
     "checked": "2027-01-01",
@@ -35755,7 +35845,7 @@
     ]
   },
   "gateshead-the-glasshouse-international-centre-for-music": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://theglasshouseicm.org/whats-on/page/12/?id=20296",
@@ -35768,8 +35858,25 @@
       [
         "Original music evidence",
         "https://theglasshouseicm.org/press/27-for-2027-from-beethoven-to-bugg-a-year-of-unmissable-music-at-the-glasshouse/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.prosoundweb.com/nitelites-equips-sage-gatesheads-sage-two-with-rcf/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://bachtrack.com/fr_FR/feature-glasshouse-beyond-newcastle-gateshead-culture-september-2025"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://theglasshouseicm.org/conferences-events/hire-spaces/"
       ]
-    ]
+    ],
+    "layout": "Sage Two: about {n} standing (unconfirmed estimate)",
+    "uncertain": true,
+    "reference": "https://www.prosoundweb.com/nitelites-equips-sage-gatesheads-sage-two-with-rcf/",
+    "stage": "Sage Two ten-sided auditorium with adaptable stage/in-the-round, private balcony bar and dressing rooms.",
+    "pa": "Published 2017-era installation: RCF TTL6-A, eight SUB 8004-AS subs, HDL6-A balcony coverage/lip fills; confirm current spec."
   },
   "hawick-hawick-town-hall": {
     "checked": "2026-12-31",
@@ -35933,7 +36040,7 @@
     ]
   },
   "manchester-projekts-skate-park": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://northernexposuremagazine.co.uk/shame-at-manchesters-projekts-skatepark-in-pictures/",
@@ -35946,8 +36053,16 @@
       [
         "Original music evidence",
         "https://projektsmcr.com/hire/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://democracy.manchester.gov.uk/mgAi.aspx?ID=20247"
       ]
-    ]
+    ],
+    "layout": "Street Plaza: {n} standing; Flat Ground: 250 standing (event layout)",
+    "uncertain": false,
+    "reference": "https://projektsmcr.com/hire/",
+    "stage": "Street Plaza is event area with stepped ledges and murals; Flat Ground has three-phase supply and lighting; confirm temporary stage, power and PA for specific event."
   },
   "manchester-the-lodge-manchester": {
     "checked": "2026-12-31",
@@ -36082,7 +36197,7 @@
     ]
   },
   "belfast-custom-house-square-belfast": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.xsnoize.com/in-focus-stiff-little-fingers-putting-the-fast-in-belfast-8/",
@@ -36095,11 +36210,26 @@
       [
         "Original music evidence",
         "https://rocknloadmag.com/stiff-little-fingers-announce-putting-the-fast-in-belfast-8-live-at-chsq-belfast-on-sat-22nd-august/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.gigtotem.com/venue/chsq-belfast"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.customhousesquare.com/information.php"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/venues/belfast/custom-house-square"
       ]
-    ]
+    ],
+    "layout": "About {n} standing (unconfirmed estimate; outdoor concert configuration)",
+    "uncertain": true,
+    "reference": "https://www.gigtotem.com/venue/chsq-belfast"
   },
   "blackburn-king-george-s-hall": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://purchase.seetickets.com/event/the-k-s/king-george-s-hall/3700447",
@@ -36112,8 +36242,28 @@
       [
         "Original music evidence",
         "https://www.gigshack.co.uk/news/the-ks-king-georges-hall-blackburn-26-september-2026"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://bwdvenues.com/about/hire-us/king-georges-hall-windsor-suite/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://bwdvenues.com/whats-on/oliver-wakeman-band-2027/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://bwdvenues.com/whats-on/steve-cradock-2027/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://bwdvenues.com/about/hire-us/king-georges-hall-concert-hall/"
       ]
-    ]
+    ],
+    "layout": "Windsor Suite: {n} standing; Concert Hall is separate",
+    "uncertain": false,
+    "reference": "https://bwdvenues.com/about/hire-us/king-georges-hall-windsor-suite/",
+    "stage": "Windsor Suite: flat-floored flexible live room; main Concert Hall separate."
   },
   "blackpool-rhythm-brew-room": {
     "checked": "2027-01-01",
@@ -36161,7 +36311,7 @@
     ]
   },
   "doncaster-vintage-bar": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.fatsoma.com/e/15tmy1oz/fever-dream-kills-doncaster-xmas-show",
@@ -36174,8 +36324,19 @@
       [
         "Original music evidence",
         "https://moshville.co.uk/news/2026/06/doncaster-alternative-rock-outfit-fever-dream-kills-announce-new-single-and-autumn-uk-tour/"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/open-mics/doncaster/vintage-bar"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/venues/doncaster/vintage-bar"
       ]
-    ]
+    ],
+    "uncertain": true,
+    "stage": "Dedicated stage reported in open mic directory.",
+    "pa": "Directory reports PA, mics, guitar and bass amps and drums; verify what is included for bands."
   },
   "dunfermline-pittencrieff-park": {
     "checked": "2026-12-31",
@@ -36286,7 +36447,7 @@
     ]
   },
   "kirkcaldy-the-kings-theatre": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.kingstheatrekirkcaldy.com/event-details/alans-big-bus-pass-birthday-bash",
@@ -36299,8 +36460,20 @@
       [
         "Original music evidence",
         "https://www.kingstheatrekirkcaldy.com/about"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://crescat.io/venues/kings-live-lounge"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://fliphtml5.com/bscrq/rxbi/"
       ]
-    ]
+    ],
+    "layout": "Live Room: {n} standing / 65 cabaret",
+    "uncertain": false,
+    "reference": "https://www.kingstheatrekirkcaldy.com/about",
+    "stage": "Main Live Room; separate bar, lounge and other bookable spaces."
   },
   "leeds-the-attic": {
     "checked": "2027-01-01",
@@ -36516,7 +36689,7 @@
     "reference": "https://www.countrymusic.co.uk/locations/west-hampstead-arts-club-london/"
   },
   "manchester-co-op-live": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.cooplive.com/events/blossoms-mcgx",
@@ -36529,8 +36702,23 @@
       [
         "Original music evidence",
         "https://www.concertarchives.org/venues/co-op-live?year=2026"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://populous.com/showcases/coop-live-arena"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.cooplive.com/about-the-arena-69nb"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://discover.ticketmaster.co.uk/music/step-inside-co-op-live-65903/"
       ]
-    ]
+    ],
+    "layout": "Standing floor: about {n} maximum (unconfirmed estimate; event-specific)",
+    "uncertain": true,
+    "reference": "https://populous.com/showcases/coop-live-arena"
   },
   "manchester-heaton-park": {
     "checked": "2026-12-31",
@@ -36626,7 +36814,7 @@
     ]
   },
   "manchester-the-soup-kitchen": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.scruffoftheneck.com/event/pomona-park-manchester-soup/",
@@ -36639,11 +36827,27 @@
       [
         "Original music evidence",
         "https://www.fatsoma.com/e/joqbkzyl/pomona-park-manchester-soup"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://crescat.io/venues/soup"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://baggingarea.wordpress.com/2024/06/25/live-at-soup-marconi-union-contours-and-the-flightpath-estate/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://soupmanchester.com/wp-content/uploads/2026/03/SOUP-Access-Doc-March-2026.pdf"
       ]
-    ]
+    ],
+    "layout": "About {n} standing in basement live room (unconfirmed estimate)",
+    "uncertain": true,
+    "reference": "https://crescat.io/venues/soup",
+    "stage": "Basement event room accessed by two flights of stairs or shared lift; confirm lift and equipment access in advance."
   },
   "merthyr-tydfil-merthyr-labour-club": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.themartyrsband.com/",
@@ -36656,8 +36860,20 @@
       [
         "Original music evidence",
         "https://www.uk.coop/directory/merthyr-tydfil-labour-club"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/venues/cardiff/merthyr-tydfil/merthyr-labour-club"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.ticketebo.co.uk/merthyr-labour-club"
       ]
-    ]
+    ],
+    "layout": "About {n} standing in main concert hall (unconfirmed estimate)",
+    "uncertain": true,
+    "reference": "https://gigxchange.app/gigs/venues/cardiff/merthyr-tydfil/merthyr-labour-club",
+    "stage": "Main concert hall separately from smaller lounge; stage dimensions and house equipment unconfirmed."
   },
   "oxford-the-wheatsheaf": {
     "checked": "2027-01-01",
@@ -36795,7 +37011,7 @@
     ]
   },
   "manchester-the-abbey": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://www.eventhestars.co.uk/2026/07/getner-brickhouse-dennis-beach-merlo.html?hl=en&m=1",
@@ -36808,8 +37024,16 @@
       [
         "Original music evidence",
         "https://bruntwood.co.uk/news/the-abbey-officially-opens-its-doors-at-manchester-science-park-with-free-weekend-of-live-music-and-community-events/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://hirespace.com/Spaces/Manchester/324959/The-Abbey/Live-Music-Room/Events"
       ]
-    ]
+    ],
+    "layout": "About {n} standing in rear live room (unconfirmed estimate)",
+    "uncertain": true,
+    "reference": "https://hirespace.com/Spaces/Manchester/324959/The-Abbey/Live-Music-Room/Events",
+    "stage": "Purpose-built rear live room run by Now Wave; separate pub spaces."
   },
   "sheffield-the-white-lion": {
     "checked": "2027-01-01",
@@ -36850,7 +37074,7 @@
     ]
   },
   "stockport-the-blossoms": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "programme": "https://happeningnext.com/event/thorns-the-high-committee-bad-penny-andamp-matt-fryers-eid3a0eghbbnt",
@@ -36863,8 +37087,19 @@
       [
         "Original music evidence",
         "https://stayhappening.com/e/thorns-the-high-committee-bad-penny-andamp-matt-fryers-E2IT080DJES"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.robinsonsbrewery.com/pubs/the-blossoms-heaviley/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://davenportbeat.wordpress.com/2026/02/26/__trashed/"
       ]
-    ]
+    ],
+    "uncertain": true,
+    "stage": "Open jam uses a stage; separate upstairs function room.",
+    "pa": "Operator's open jam advert says guitars, bass, drums and microphones available for the jam; touring-band availability not confirmed."
   },
   "taunton-vivary-park": {
     "checked": "2027-01-01",
@@ -36935,7 +37170,7 @@
     ]
   },
   "belfast-laverys": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "national": false,
@@ -36964,8 +37199,25 @@
       [
         "Original music or venue evidence",
         "https://www.openstreetmap.org/node/1301116351"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://laverys.com/areas"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://laverys.com/event/new-years-eve-2025/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://laverys.com/christmas/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.designmynight.com/belfast/pubs/laverys"
       ]
-    ]
+    ],
+    "stage": "Back Bar hosts live performances; Works space has production AV per operator, but not same room."
   },
   "brentwood-the-essex-arms": {
     "checked": "2027-01-01",
@@ -37080,7 +37332,7 @@
     ]
   },
   "paisley-the-keg": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "national": false,
@@ -37121,15 +37373,23 @@
       [
         "Original music or venue evidence",
         "https://www.openstreetmap.org/node/8000345985"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://onlicence.uk/premises/the-keg-pa1-1342b97090"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.kegpaisley.com/festival"
       ]
     ],
     "contact": "https://www.kegpaisley.com/contact",
     "enquiry": "Venue publishes band booking enquiries.",
-    "pa": "Yes · venue confirms",
+    "pa": "RCF ART315 pair, Crown XTi 1000, RCF 705-AS II sub, A&H QU-16, three HeadRush 108 monitors. Mapex V kit (bring breakables), two guitar combos, Hartke HD150 bass amp, DIs and mics.",
     "backline": "Yes · venue confirms"
   },
   "worthing-soundcheck": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "national": false,
@@ -37141,7 +37401,7 @@
       "Metal",
       "Punk"
     ],
-    "layout": "Standing capacity unknown",
+    "layout": "100 event-specific ticket capacity advertised; standing room limit unconfirmed.",
     "uncertain": true,
     "extraSources": [
       [
@@ -37163,6 +37423,18 @@
       [
         "Original music or venue evidence",
         "https://www.adur-worthing.gov.uk/media/Media%2C125412%2Csmxx.pdf#page=27"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.skiddle.com/whats-on/Worthing/Soundcheck-Bar/BritallicaBritney-Spears-Metal-TributeSoundcheck-Bar-Worthing/41312381/"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://independentworthing.co.uk/venues/soundcheck"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/venues/brighton/worthing/soundcheck-bar"
       ]
     ]
   },
@@ -37583,7 +37855,7 @@
     ]
   },
   "thornton-cleveleys-backstage": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "national": false,
@@ -37616,8 +37888,17 @@
       [
         "Original music or venue evidence",
         "https://www.openstreetmap.org/node/6027561985"
+      ],
+      [
+        "Capacity / technical evidence · GigXchange (CC BY 4.0)",
+        "https://gigxchange.app/gigs/venues/blackpool/thornton-cleveleys/backstage-cleveleys-blackpool"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://wyre.moderngov.co.uk/mgAi.aspx?ID=19027"
       ]
-    ]
+    ],
+    "pa": "Directory reports house PA; exact specification to confirm."
   },
   "tunbridge-wells-forum-basement": {
     "checked": "2027-01-01",
@@ -38388,7 +38669,7 @@
     "reference": "https://www.smilebarandvenue.co.uk/live-music-huddersfield/"
   },
   "pontardawe-arts-centre": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "national": false,
@@ -38399,7 +38680,7 @@
       "folk rock",
       "folk"
     ],
-    "layout": "Standing capacity unknown",
+    "layout": "500 maximum across stalls/fixed balcony, standing-only floor unknown.",
     "uncertain": true,
     "extraSources": [
       [
@@ -38425,11 +38706,21 @@
       [
         "Original music or venue evidence",
         "https://www.openstreetmap.org/node/1512216968"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://pontardaweartscentre.com/wp-content/uploads/2025/02/Pontardawe-Arts-Centre-Technical-Specification2024.odt.pdf"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.cvent.com/venues/swansea/entertainment-venue/pontardawe-arts-centre/venue-30c7ff5a-2db4-4558-8be1-fda2de20b738"
       ]
     ],
     "contact": "https://pontardaweartscentre.com/facilities/hire-of-facilities/",
     "enquiry": "Occasional theatre hire by external groups subject to suitability and availability.",
-    "reference": "https://pontardaweartscentre.com/facilities/technical-specification/"
+    "reference": "https://pontardaweartscentre.com/facilities/technical-specification/",
+    "stage": "Raised proscenium stage with flexible unraked stalls and removable seating.",
+    "pa": "Current published tech pack lists EAW JFX290 stalls PA, separate balcony system; confirm specific production requirements."
   },
   "mexborough-gorilla-beer-hall": {
     "checked": "2027-01-01",
@@ -39003,7 +39294,7 @@
     "reference": "https://www.argyll-bute.gov.uk/moderngov/documents/g16615/Public%20reports%20pack%20Thursday%2004-Dec-2025%2010.30%20Policy%20and%20Resources%20Committee.pdf?T=10#page=141"
   },
   "peterborough-charters-bar": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "originals": "Yes",
     "lead": false,
     "national": false,
@@ -39015,7 +39306,7 @@
       "indie",
       "funk"
     ],
-    "layout": "Standing capacity unknown",
+    "layout": "Top Deck private viewing allocation 150 standing/80 seated; indoor live bar and garden stage standing limit unconfirmed.",
     "uncertain": true,
     "extraSources": [
       [
@@ -39045,8 +39336,17 @@
       [
         "Original music or venue evidence",
         "https://www.openstreetmap.org/node/288482668"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.charters-bar.com/wp-content/uploads/sites/6/2023/07/230705_Top-Deck-2023-customer-information_V9.pdf"
+      ],
+      [
+        "Capacity / technical evidence",
+        "https://www.charters-bar.com/the-bar/top-deck-hire/"
       ]
-    ]
+    ],
+    "stage": "Lower-deck music bar and separate bespoke beer-garden stage; Top Deck is a viewing space, not the stage."
   },
   "redcar-coatham-memorial-hall": {
     "checked": "2027-01-01",
