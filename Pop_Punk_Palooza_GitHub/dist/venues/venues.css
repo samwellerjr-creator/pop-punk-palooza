@@ -87,3 +87,10 @@ figure.venue-artwork .artwork-label{display:block;color:#c8c7c2;font:600 .72rem/
 figure.venue-artwork img,
 .result.has-venue-art .venue-thumb{mix-blend-mode:lighten}
 .result.has-venue-art{isolation:isolate}
+
+/* Venue-supplied room photography: show the full stage and keep credit visible. */
+figure.venue-approved-photo{display:block;padding:0;min-height:0;background:var(--ink)}
+figure.venue-approved-photo img{position:static;display:block;width:100%;height:auto;object-fit:contain;filter:grayscale(1)}
+figure.venue-approved-photo::after{display:none}
+figure.venue-approved-photo figcaption{position:relative;left:auto;bottom:auto;padding:12px 4% 22px}
+figure.venue-approved-photo .approved-photo-credit{display:block;color:#c8c7c2;font:600 .78rem/1.4 system-ui,sans-serif;margin-bottom:16px}

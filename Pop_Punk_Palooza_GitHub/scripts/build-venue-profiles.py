@@ -188,7 +188,9 @@ def banner(key, info, title):
         image = '<img src="/palooza-2026-crowd.jpg" alt="The crowd at Pop Punk Palooza 2026 at Heartbreakers">'
         credit = 'Photo from Pop Punk Palooza 2026 at Heartbreakers.'
     style = 'long' if len(title) > 14 else ''
-    if key in artworks:
+    if info.get('approvedVenuePhoto'):
+        style += ' venue-approved-photo'
+    elif key in artworks:
         style += ' venue-artwork'
     elif not image:
         style += ' poster'
@@ -196,6 +198,8 @@ def banner(key, info, title):
     if info['city']==venues[key]['county']:
         location = info['city'] + ' ◆ ' + venues[key]['nation']
     label = '<small class="artwork-label">Illustrated exterior · see credits below</small>' if key in artworks else ''
+    if info.get('approvedVenuePhoto'):
+        label = '<small class="approved-photo-credit">' + credit + '</small>'
     return f'<figure class="{style}">{image}<figcaption>{label}<span class="tag">{esc(location)}</span><h1>{esc(title)}</h1></figcaption></figure>', credit
 
 
