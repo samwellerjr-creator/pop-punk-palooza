@@ -1,5 +1,5 @@
 {
-  "version": 110,
+  "version": 111,
   "seededOn": "2026-12-07",
   "accessNote": "Initial access is a URL reachability or index check, not a complete calendar check. A failed or blocked request does not imply no events. New research leads are not confirmed active; empty sources require official listings research. discoveryUrl is a manual search, not an event source. National expansion includes candidate venues, not independently confirmed active original-band venues. Capacity sources are published figures and room configurations may vary.",
   "ticketing": [
@@ -78543,6 +78543,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thestove.org/Blog/page/2/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Stove Dumfries UK",
@@ -78630,6 +78636,15 @@
           "https://thestove.org/tag/music/"
         ],
         "note": "Community arts café advertises live music and open mic; dated original full-band event in this exact space not verified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://thestove.org/Blog/page/2/",
+        "additionalSources": [
+          "https://thestove.org/the-stove-cafe/"
+        ],
+        "note": "Operator reports 2026 layout refresh and second performance area, but no current standing limit."
       }
     },
     {
@@ -91987,6 +92002,24 @@
           "url": "https://thejukeboxbars.com/",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-14"
+        },
+        {
+          "url": "https://thejukeboxbars.com/groups-corporate-hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/bristol/112223/the-juke-box-bristol/basement-bar",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thejukeboxbars.com/christmas-2026/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Jukebox Bristol UK",
@@ -92008,7 +92041,21 @@
         "url": "https://thejukeboxbars.com/",
         "note": "Operator presents late cocktail venue; separate from similarly named party offerings. No confirmed original-band intake.",
         "checkedOn": "2026-12-14"
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://thejukeboxbars.com/groups-corporate-hire/",
+        "additionalSources": [
+          "https://www.tagvenue.com/rooms/bristol/112223/the-juke-box-bristol/basement-bar",
+          "https://thejukeboxbars.com/christmas-2026/"
+        ],
+        "note": "Unconfirmed standing estimate: operator specifies 60 for flexible basement hire with separate soundsystem and DJ/live option; Tagvenue 80 standing is higher, use operator's conservative 60 pending specific standing setup."
+      },
+      "capacity": 60,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://thejukeboxbars.com/groups-corporate-hire/",
+      "capacityNote": "Unconfirmed standing estimate: operator specifies 60 for flexible basement hire with separate soundsystem and DJ/live option; Tagvenue 80 standing is higher, use operator's conservative 60 pending specific standing setup."
     },
     {
       "id": "bristol-the-stable",
@@ -92042,6 +92089,12 @@
           "url": "https://www.skiddle.com/whats-on/Bristol/The-Stable-Bristol/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://stablepizza.com/wp-content/uploads/2022/12/The-Stable-Pubs-Restaurants_Events-Brochure_2023.pdf#page=6",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Stable Bristol UK",
@@ -92074,6 +92127,15 @@
           "https://www.skiddle.com/whats-on/Bristol/The-Stable-Bristol/"
         ],
         "note": "Directory describes local cover acts; no recent original band verified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://stablepizza.com/bristol/events-bristol/",
+        "additionalSources": [
+          "https://stablepizza.com/wp-content/uploads/2022/12/The-Stable-Pubs-Restaurants_Events-Brochure_2023.pdf#page=6"
+        ],
+        "note": "Official 250 standing across whole bar, restaurant, semi-private corner and outdoor terrace; no dedicated live-music room figure. PA is present but room capacity unresolved."
       }
     },
     {
@@ -98401,6 +98463,18 @@
           "url": "https://ti.to/clarks-on-lindsay-street/05122026",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://sltn.co.uk/2015/09/03/songs-can-be-music-to-a-publicans-ears/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://songkick.com/concerts/43109423-tom-mcrae-at-clarks-on-lindsay-street",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Clark's On Lindsay Street Dundee UK",
@@ -98422,8 +98496,8 @@
         "source": "GigXchange UK Grassroots Venue Directory (CC BY 4.0)",
         "sourceUrl": "https://huggingface.co/datasets/gigxchange/uk-grassroots-venue-directory"
       },
-      "capacity": null,
-      "capacityNote": "Standing capacity unresolved following a room change. Operator says the venue is now smaller and shares with Captain’s Cabin; historical 280 estimate is not used.",
+      "capacity": 280,
+      "capacityNote": "Unconfirmed standing estimate: current GigXchange lists 280; older 2015 trade source 250 precedes closure/reopening, and recent artist ticketing corroborates activity, not standing limit.",
       "nationalBandResearch": {
         "url": "https://www.clarksonlindsaystreet.co.uk/whats-on",
         "status": "room-or-programme-source-check",
@@ -98451,7 +98525,19 @@
           "https://ti.to/clarks-on-lindsay-street/05122026"
         ],
         "note": "Current Clarks sharing Captain's Cabin space, 5 December Parka Life cover set; named original-band current event unverified."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/dundee/clark-s-on-lindsay-street",
+        "additionalSources": [
+          "https://sltn.co.uk/2015/09/03/songs-can-be-music-to-a-publicans-ears/",
+          "https://songkick.com/concerts/43109423-tom-mcrae-at-clarks-on-lindsay-street"
+        ],
+        "note": "Unconfirmed standing estimate: current GigXchange lists 280; older 2015 trade source 250 precedes closure/reopening, and recent artist ticketing corroborates activity, not standing limit."
+      },
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/dundee/clark-s-on-lindsay-street"
     },
     {
       "id": "dundee-duke-s-corner",
@@ -99949,6 +100035,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.eventplanner.co.uk/directory/28124_central-hall.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Central Hall Edinburgh UK",
@@ -100006,6 +100098,16 @@
         "url": "https://www.setlist.fm/venue/central-hall-edinburgh-scotland-13d5b1ad.html",
         "additionalSources": [],
         "note": "2026 Tom Smith and Jaz Riley listings and older Hedrons/Lung Leg concert; current full original band not corroborated."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://centralvenues.org/spaces",
+        "additionalSources": [
+          "https://centralvenues.org/festival",
+          "https://www.eventplanner.co.uk/directory/28124_central-hall.html"
+        ],
+        "note": "Operator lists 675 seated and 200 banquet; standing concerts available but no separate standing audience figure."
       }
     },
     {
@@ -100197,6 +100299,12 @@
           "url": "https://www.georgeivbar.com/find-us/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.meetingedinburgh.com/George-IV-Bar-4599",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "George IV Bar Edinburgh UK",
@@ -100237,6 +100345,15 @@
           "https://www.georgeivbar.com/find-us/"
         ],
         "note": "Operator welcomes live acts across genres; original repertoire and exact event not established."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.georgeivbar.com/entertainment/",
+        "additionalSources": [
+          "https://www.meetingedinburgh.com/George-IV-Bar-4599"
+        ],
+        "note": "Official entertainment and visitor trade profile confirm bar activity; no event standing number."
       }
     },
     {
@@ -100413,6 +100530,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/Edinburgh/324892/The-Raglan-Room-At-Malones-Edinburgh/The-Raglan-Room/Events",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Malones Edinburgh Edinburgh UK",
@@ -100472,7 +100595,20 @@
           "https://www.whatsoninedinburgh.co.uk/event/166849-hogmanay-party-at-malones-edinburgh/"
         ],
         "note": "Current Irish traditional, country, singer and New Year programme; explicit original full-band bill unverified."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "confirmed-standing",
+        "url": "https://malonesedinburgh.com/function-room/",
+        "additionalSources": [
+          "https://hirespace.com/Spaces/Edinburgh/324892/The-Raglan-Room-At-Malones-Edinburgh/The-Raglan-Room/Events"
+        ],
+        "note": "Operator specifies 250 standing in the Upstairs Bar with stage and sound system; separate Raglan Room 150 standing; combined 400+ is not the room figure."
+      },
+      "capacity": 250,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://malonesedinburgh.com/function-room/",
+      "capacityNote": "Operator specifies 250 standing in the Upstairs Bar with stage and sound system; separate Raglan Room 150 standing; combined 400+ is not the room figure."
     },
     {
       "id": "edinburgh-people-s-leisure-club-edinburgh",
@@ -100636,6 +100772,18 @@
           "url": "https://www.oldtownpubco.com/events/roadhouse-121/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.meetingedinburgh.com/Royal-Mile-Tavern-4609",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.royalmiletavern.com/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Royal Mile Tavern Edinburgh UK",
@@ -100697,6 +100845,15 @@
           "https://www.oldtownpubco.com/events/roadhouse-121/"
         ],
         "note": "Resident two-piece acts and Scottish pub entertainment; original full-band show not verified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.meetingedinburgh.com/Royal-Mile-Tavern-4609",
+        "additionalSources": [
+          "https://www.royalmiletavern.com/"
+        ],
+        "note": "Tourism trade listing confirms traditional pub; no standing layout data."
       }
     },
     {
@@ -101048,6 +101205,12 @@
           "url": "https://www.blackrosetavern.com/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.blackrosetavern.com/faqs/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Black Rose Tavern Edinburgh UK",
@@ -101084,6 +101247,15 @@
           "https://www.blackrosetavern.com/"
         ],
         "note": "Independent rock bar, no verified recent named original full-band bill."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.blackrosetavern.com/about/",
+        "additionalSources": [
+          "https://www.blackrosetavern.com/faqs/"
+        ],
+        "note": "Operator information and FAQ confirm venue but no standing number."
       }
     },
     {
@@ -101124,6 +101296,12 @@
           "url": "https://www.theskinny.co.uk/music/interviews/edinburgh-band-sociograss-on-music-and-community",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/events/2302652",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Bowlers Rest Edinburgh UK",
@@ -101160,7 +101338,21 @@
           "https://ra.co/clubs/279123"
         ],
         "note": "Grassroots bluegrass activity and event listings, dated original-band event not established."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://ra.co/events/2302652",
+        "additionalSources": [
+          "https://ra.co/clubs/279123",
+          "https://bowlersrest.com/"
+        ],
+        "note": "Unconfirmed standing estimate: promoter's limited-capacity 40-person live electronic event aligns with RA venue capacity 40; no operator standing limit established."
+      },
+      "capacity": 40,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://ra.co/events/2302652",
+      "capacityNote": "Unconfirmed standing estimate: promoter's limited-capacity 40-person live electronic event aligns with RA venue capacity 40; no operator standing limit established."
     },
     {
       "id": "edinburgh-the-caves",
@@ -101341,6 +101533,12 @@
           "url": "https://soundcheck.club/edinburgh/club/the-outhouse/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/1925/pbh-s-free-fringe-the-outhouse-bar",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Outhouse Edinburgh UK",
@@ -101377,6 +101575,15 @@
           "https://soundcheck.club/edinburgh/club/the-outhouse/"
         ],
         "note": "Fringe/event venue and club listings, original band evidence unresolved."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/2498/outhouse-bar",
+        "additionalSources": [
+          "https://www.edfringe.com/for-artists-and-industry/venue-search/spaces/1925/pbh-s-free-fringe-the-outhouse-bar"
+        ],
+        "note": "Fringe lists The Loft as a 60-person empty bar performance space, without standing layout; no sound or lighting supplied in Fringe spec."
       }
     },
     {
@@ -101553,6 +101760,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/Safari-Lounge/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/events/2488253",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Safari Lounge Edinburgh UK",
@@ -101614,7 +101833,21 @@
           "https://thesafarilounge.co.uk/"
         ],
         "note": "Out of the Bedroom regularly organises original-song open mic downstairs, explicitly inviting originals with house guitar and keyboard. Not equivalent to a full-band gig; no original band date confirmed."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://ra.co/clubs/112185",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Edinburgh/Safari-Lounge/",
+          "https://ra.co/events/2488253"
+        ],
+        "note": "Unconfirmed standing estimate: RA and Skiddle both give 100 for venue; promoter explicitly uses basement for DJ events, but venue has other rooms and operator must confirm basement allocation."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://ra.co/clubs/112185",
+      "capacityNote": "Unconfirmed standing estimate: RA and Skiddle both give 100 for venue; promoter explicitly uses basement for DJ events, but venue has other rooms and operator must confirm basement allocation."
     },
     {
       "id": "edinburgh-the-usher-hall",
@@ -101911,6 +102144,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Edinburgh/West-Port-Oracle/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.edfringe.com/for-artists-and-industry/venue-search/overview/2411/laughing-horse-west-port-oracle",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "West Port Oracle Edinburgh UK",
@@ -101972,7 +102217,22 @@
           "https://aaronmmain.wixsite.com/west-port-oracle"
         ],
         "note": "New Year DJ event and cocktail venue; dated original full-band programme unverified."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/edinburgh/west-port-oracle",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Edinburgh/West-Port-Oracle/",
+          "https://ra.co/clubs/217805",
+          "https://www.edfringe.com/for-artists-and-industry/venue-search/overview/2411/laughing-horse-west-port-oracle"
+        ],
+        "note": "Unconfirmed standing estimate: GigXchange and Skiddle give 65; RA venue figure 90 and Fringe 75 may reflect different arrangements. Use conservative 65 only as guide, verify specific event room."
+      },
+      "capacity": 65,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/edinburgh/west-port-oracle",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange and Skiddle give 65; RA venue figure 90 and Fringe 75 may reflect different arrangements. Use conservative 65 only as guide, verify specific event room."
     },
     {
       "id": "exeter-bomba-exeter",
@@ -105240,6 +105500,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.countrymusic.co.uk/locations/macsorleys-glasgow/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.glasgowist.com/macsorleys-music-bar-to-close/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "MacSorley's Glasgow UK",
@@ -105300,6 +105572,16 @@
           "https://camra.org.uk/pubs/macsorleys-glasgow-168813"
         ],
         "note": "Six-night live programme and named December acts listed; original repertoire not established."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.countrymusic.co.uk/locations/macsorleys-glasgow/",
+        "additionalSources": [
+          "https://macsorleys.co.uk/",
+          "https://www.glasgowist.com/macsorleys-music-bar-to-close/"
+        ],
+        "note": "Current operator lists live music; 2016 closure story is historical, not current. Country music directory says standing without numeric limit."
       }
     },
     {
@@ -105357,6 +105639,18 @@
           "url": "https://www.whatsonglasgow.co.uk/event/185166-maggie%E2%80%99s-rock-%E2%80%98n%E2%80%99-rodeo-big-ol-hogmanay/",
           "kind": "evidence",
           "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://pubandbar.com/story.php?s=2024-09-12-pub-of-the-future-how-maggies-rock-n-rodeo-is-pushing-the-boundaries-in-bar-entertainment",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.designmynight.com/glasgow/bars/merchant-city/maggies",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -105419,6 +105713,15 @@
           "https://www.whatsonglasgow.co.uk/event/185166-maggie%E2%80%99s-rock-%E2%80%98n%E2%80%99-rodeo-big-ol-hogmanay/"
         ],
         "note": "Country evenings focus on familiar repertoire, NYE live music and DJs; original band named date unresolved."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://pubandbar.com/story.php?s=2024-09-12-pub-of-the-future-how-maggies-rock-n-rodeo-is-pushing-the-boundaries-in-bar-entertainment",
+        "additionalSources": [
+          "https://www.designmynight.com/glasgow/bars/merchant-city/maggies"
+        ],
+        "note": "Trade interview mentions attendance across a rodeo competition, not simultaneous room limit; private hire outdoor space differs from live band area."
       }
     },
     {
@@ -105470,6 +105773,12 @@
           "url": "https://www.eventbrite.com/e/hogmanay-at-malones-glasgow-tickets-2002560774183?aff=website",
           "kind": "evidence",
           "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.designmynight.com/glasgow/bars/sauchiehall-street/malones-glasgow",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -105538,7 +105847,21 @@
           "https://malonesbarglasgow.com/live-music/"
         ],
         "note": "Operator welcomes artist hire enquiries and hosts nightly music including trad sessions; named original full-band concert not verified."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://malonesbarglasgow.com/hire-band-space/",
+        "additionalSources": [
+          "https://www.designmynight.com/glasgow/bars/sauchiehall-street/malones-glasgow",
+          "https://malonesbarglasgow.com/function-room/"
+        ],
+        "note": "Unconfirmed standing estimate: operator gives maximum 100 attendees with gig-room doors closed; doors open 220 with obstructed sightlines, 550 combined building. Operator supplies limited PA, mini drum kit, mics and stage lights; clarify standing arrangement."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://malonesbarglasgow.com/hire-band-space/",
+      "capacityNote": "Unconfirmed standing estimate: operator gives maximum 100 attendees with gig-room doors closed; doors open 220 with obstructed sightlines, 550 combined building. Operator supplies limited PA, mini drum kit, mics and stage lights; clarify standing arrangement."
     },
     {
       "id": "glasgow-mcneills",
@@ -106046,6 +106369,18 @@
           "url": "https://www.belhaven.co.uk/pubs/glasgow/scotia-bar/whats-on?category=entertainment",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://onlicence.uk/premises/scotia-bar-g1-16a176828e",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.belhaven.co.uk/pubs/glasgow/scotia-bar/find-us",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Scotia Bar Glasgow UK",
@@ -106082,6 +106417,15 @@
           "https://www.belhaven.co.uk/pubs/glasgow/scotia-bar/whats-on?category=entertainment"
         ],
         "note": "Weekly band programme, exact recent original-band repertoire not verified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://onlicence.uk/premises/scotia-bar-g1-16a176828e",
+        "additionalSources": [
+          "https://www.belhaven.co.uk/pubs/glasgow/scotia-bar/find-us"
+        ],
+        "note": "Licensing record and operator confirm premises; standing room capacity not specified."
       }
     },
     {
@@ -106116,6 +106460,12 @@
           "url": "https://www.songkick.com/venues/1273091-slouch",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.designmynight.com/glasgow/bars/city-centre/slouch",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Slouch Glasgow UK",
@@ -106149,6 +106499,15 @@
           "https://www.songkick.com/venues/1273091-slouch"
         ],
         "note": "Venue general live music listings; artist named Slouch is unrelated. Original-band current show unknown."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.slouch-bar.co.uk/bookings/",
+        "additionalSources": [
+          "https://www.designmynight.com/glasgow/bars/city-centre/slouch"
+        ],
+        "note": "Operator bookings page restricts bar to walk-ins and larger parties by enquiry; no numeric standing live-room limit."
       }
     },
     {
@@ -106602,6 +106961,18 @@
           "url": "https://glasgowguardian.co.uk/2026/09/11/gigs-worth-going-to-in-your-first-week-at-uni/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/clutha-bar-glasgow-168738",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.whatsonglasgow.co.uk/listings/the-clutha-bar",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Clutha Glasgow UK",
@@ -106635,7 +107006,22 @@
           "https://glasgowguardian.co.uk/2026/09/11/gigs-worth-going-to-in-your-first-week-at-uni/"
         ],
         "note": "Band named Clutha at McChuills is not venue evidence; current room original-band bill unresolved."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/glasgow/the-clutha",
+        "additionalSources": [
+          "https://www.cluthatrust.org/clutha-bar/",
+          "https://camra.org.uk/pubs/clutha-bar-glasgow-168738",
+          "https://www.whatsonglasgow.co.uk/listings/the-clutha-bar"
+        ],
+        "note": "Unconfirmed standing estimate: GigXchange gives circa 100 for the live-music pub; operator confirms gigs, yet no direct standing figure. Adjoining Vaults not assumed included."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/glasgow/the-clutha",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange gives circa 100 for the live-music pub; operator confirms gigs, yet no direct standing figure. Adjoining Vaults not assumed included."
     },
     {
       "id": "glasgow-the-howlin-wolf",
@@ -107261,6 +107647,18 @@
           "url": "https://www.skiddle.com/whats-on/Glasgow/The-Record-Factory/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thevendry.com/venue/222650/record-factory-partick-united-kingdom/space/111619",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.countrymusic.co.uk/locations/the-record-factory-glasgow/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Record Factory Glasgow UK",
@@ -107294,6 +107692,16 @@
           "https://www.skiddle.com/whats-on/Glasgow/The-Record-Factory/"
         ],
         "note": "Current club and party listings, no verified named original-band show."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://recordfactory.co.uk/party/",
+        "additionalSources": [
+          "https://thevendry.com/venue/222650/record-factory-partick-united-kingdom/space/111619",
+          "https://www.countrymusic.co.uk/locations/the-record-factory-glasgow/"
+        ],
+        "note": "Operator whole venue 300 across areas, stage/dancefloor hire Sunday-Thursday; separate main bar listing 200 seated, no stage-room standing figure."
       }
     },
     {
@@ -108568,6 +108976,18 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hallmatch.co.uk/venues/stade-hall-tn34",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://eventotron.com/applause-indoors-202627/venues/stade-hall-spun-glass-theatre",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Stade Hall, Hastings Hastings UK",
@@ -108695,6 +109115,17 @@
           "https://hastings.moderngov.co.uk/documents/g5752/Public%20reports%20pack%2005th-Nov-2025%2018.30%20Charity%20Committee.pdf?T=10#page=12"
         ],
         "note": "Community venue under Spun Glass operation; listings labelled The Stade may refer to outdoor space rather than hall, so exact original-band room/date unverified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://hallmatch.co.uk/venues/stade-hall-tn34",
+        "additionalSources": [
+          "https://stadehall.com/about-us/venue/",
+          "https://gigxchange.app/gigs/venues/hastings/the-stade-hall",
+          "https://eventotron.com/applause-indoors-202627/venues/stade-hall-spun-glass-theatre"
+        ],
+        "note": "Venue-managed hire listing specifies 100 seated in rows, conflicting directory 100 standing and council building total 130; no clear standing room number, no assumption."
       }
     },
     {
@@ -118398,6 +118829,12 @@
           "url": "https://www.artinliverpool.com/locations/hobo-kiosk/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://camra.org.uk/pubs/hobo-kiosk-liverpool-166368",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Hobo Kiosk Liverpool UK",
@@ -118429,6 +118866,15 @@
           "https://www.artinliverpool.com/locations/hobo-kiosk/"
         ],
         "note": "November 2025 report describes acoustic performance; no current dated full-band originals confirmed."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://camra.org.uk/pubs/hobo-kiosk-liverpool-166368",
+        "additionalSources": [
+          "https://www.hobokiosk.com/"
+        ],
+        "note": "CAMRA and official venue information confirm bar, no standing room figure."
       }
     },
     {
@@ -119060,6 +119506,30 @@
           "url": "https://explore-liverpool.com/phase-one-officially-re-opens-its-doors-after-refurbishment/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thegazette.co.uk/London/issue/64346#page=50",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.jacarandarecords.com/news/liverpools-iconic-jacaranda-announces-new-record-store-and-400-capacity-performance-space-in-the-baltic-triangle",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Liverpool/Phase-One/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://thepubdirect.com/pub/phase-one-liverpool/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Phase One Liverpool UK",
@@ -119101,6 +119571,17 @@
           "https://explore-liverpool.com/phase-one-officially-re-opens-its-doors-after-refurbishment/"
         ],
         "note": "Historic venue and one setlist lead, but current venue status and exact recent dated original band bill are uncertain. Check whether Phase One is distinct/current rather than conflating Jacaranda Baltic and Jacaranda."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.thegazette.co.uk/London/issue/64346#page=50",
+        "additionalSources": [
+          "https://www.jacarandarecords.com/news/liverpools-iconic-jacaranda-announces-new-record-store-and-400-capacity-performance-space-in-the-baltic-triangle",
+          "https://www.skiddle.com/whats-on/Liverpool/Phase-One/",
+          "https://thepubdirect.com/pub/phase-one-liverpool/"
+        ],
+        "note": "Old ticket listings 300; historical figures 180–500. Former company liquidation 2024 and operator relocation to Baltic, no current original-band listings for 40 Seel Street. Hold current status and capacity pending precise operating venue evidence."
       }
     },
     {
@@ -119267,6 +119748,18 @@
           "url": "https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/New-Years-Eve/43205417/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://s3.eu-west-1.amazonaws.com/media.headbox.com/spaces/53948/documents/d5c21950-747b-402f-a021-0607c2279c6d_PINS%20Private%20Hire%20Brochure%202026.pdf#page=12",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/England-v-Argentina-World-Cup-Semi-Final-at-PINS-Social-Club/42589374/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "PINS Social Club Liverpool UK",
@@ -119302,7 +119795,21 @@
           "https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/New-Years-Eve/43205417/"
         ],
         "note": "No Play NYE rooftop bill expressly features cover sets and DJ music; separate brass party is not confirmed original material. Hold."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://s3.eu-west-1.amazonaws.com/media.headbox.com/spaces/53948/documents/d5c21950-747b-402f-a021-0607c2279c6d_PINS%20Private%20Hire%20Brochure%202026.pdf#page=12",
+        "additionalSources": [
+          "https://www.headbox.com/spaces/53948-book-pins-rooftop-pins-social-club-liverpool",
+          "https://www.skiddle.com/whats-on/Liverpool/PINS-Social-Club/England-v-Argentina-World-Cup-Semi-Final-at-PINS-Social-Club/42589374/"
+        ],
+        "note": "Unconfirmed standing estimate: operator brochure rooftop stage and capacity 300 guests, hire directory specifies 300 standing; rooftop only, not the 750 multiroom takeover."
+      },
+      "capacity": 300,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://s3.eu-west-1.amazonaws.com/media.headbox.com/spaces/53948/documents/d5c21950-747b-402f-a021-0607c2279c6d_PINS%20Private%20Hire%20Brochure%202026.pdf#page=12",
+      "capacityNote": "Unconfirmed standing estimate: operator brochure rooftop stage and capacity 300 guests, hire directory specifies 300 standing; rooftop only, not the 750 multiroom takeover."
     },
     {
       "id": "liverpool-quarry-liverpool",
@@ -119507,6 +120014,24 @@
           "url": "https://www.skiddle.com/whats-on/Liverpool/Red-Dog-Saloon---Liverpool-Restaurant/Nashville-Nights-Liverpool/42624927/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/liverpool/104342/red-dog-saloon-liverpool/whole-venue",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.squaremeal.co.uk/event-party-venues/red-dog-saloon-liverpool_5168",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/liverpool/88465/red-dog-saloon-liverpool/mezzanine-private-spaces",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Red Dog Saloon Liverpool Restaurant Liverpool UK",
@@ -119540,6 +120065,16 @@
           "https://www.reddogsaloon.co.uk/red-dog-live"
         ],
         "note": "Nashville Nights advertise live country classics and late-night entertainment; no qualifying original-band set established."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.tagvenue.com/rooms/liverpool/104342/red-dog-saloon-liverpool/whole-venue",
+        "additionalSources": [
+          "https://www.squaremeal.co.uk/event-party-venues/red-dog-saloon-liverpool_5168",
+          "https://www.tagvenue.com/rooms/liverpool/88465/red-dog-saloon-liverpool/mezzanine-private-spaces"
+        ],
+        "note": "Hire sources give 300 standing for exclusive whole restaurant, including mezzanine dining; separate 100 mezzanine is not the stage area. Dedicated stage and PA verified but no stage-room-only figure."
       }
     },
     {
@@ -119769,6 +120304,12 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://theguideliverpool.com/liverpool-cocktail-bar-sister-ray-launches-its-first-ever-food-menu/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Sister Ray, Liverpool Liverpool UK",
@@ -119824,6 +120365,15 @@
         "url": "https://www.skiddle.com/whats-on/Liverpool/Sister-Ray/SISTER-RAYS-New-Years-Eve-House-Party/43249437/",
         "additionalSources": [],
         "note": "Current NYE house party, no evidence of original full-band programme."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.sisterray.bar/contact",
+        "additionalSources": [
+          "https://theguideliverpool.com/liverpool-cocktail-bar-sister-ray-launches-its-first-ever-food-menu/"
+        ],
+        "note": "Operator accepts private parties up to 130 guests; reports refurbishment with seated and standing areas, without a standing-only gig layout."
       }
     },
     {
@@ -119869,6 +120419,18 @@
           "url": "https://www.songkick.com/venues/508561-bombed-out-church",
           "kind": "evidence",
           "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://uk.linkedin.com/company/st-luke-s-bombed-out-church",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.elite-marquees.co.uk/bombed-church-liverpool/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -119930,6 +120492,15 @@
           "https://www.songkick.com/venues/508561-bombed-out-church"
         ],
         "note": "Outdoor arts venue with broad music programme; named recent original full-band event not confirmed."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://uk.linkedin.com/company/st-luke-s-bombed-out-church",
+        "additionalSources": [
+          "https://www.elite-marquees.co.uk/bombed-church-liverpool/"
+        ],
+        "note": "Operator profile gives 750 for outdoor venue plus garden bar; no specific standing concert allocation separated from grounds/tented configuration."
       }
     },
     {
@@ -119987,6 +120558,12 @@
           "url": "https://www.whatsonstage.com/venue/epstein-theatre/",
           "kind": "evidence",
           "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/Liverpool/Epstein-Theatre/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -120050,6 +120627,15 @@
           "https://www.whatsonstage.com/venue/epstein-theatre/"
         ],
         "note": "Theatres Trust confirms reopened after 2023 closure with programme into July 2027; original full-band current date unresolved; do not infer closure from outdated listing."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.theatrestrust.org.uk/how-we-help/theatres-at-risk/2249-epstein-theatre",
+        "additionalSources": [
+          "https://www.skiddle.com/whats-on/Liverpool/Epstein-Theatre/"
+        ],
+        "note": "Historic 380-seat theatre and generic ticketing 400; not a standing concert figure."
       }
     },
     {
@@ -120779,6 +121365,12 @@
           "url": "https://bandgroupeez.com/venues/charter-hall",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thecharterhouse.org/venue-hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Charter Hall London UK",
@@ -120832,6 +121424,15 @@
           "https://bandgroupeez.com/venues/charter-hall"
         ],
         "note": "Search results refer to Charter Hall Colchester, not a verified separate London room. Hold identity."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.thecharterhouse.org/venue-hire/",
+        "additionalSources": [
+          "https://colchester-venues.co.uk/venues/charter-hall/"
+        ],
+        "note": "Identity remains unresolved: Charterhouse venue and Charter Hall Colchester are different sites. No count or pin."
       }
     },
     {
@@ -120872,6 +121473,24 @@
           "url": "https://chelseaheritagequarter.co.uk/events/ghost-stories-in-the-garden/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.chelseaphysicgarden.co.uk/venue-hire/private-events/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.chelseaphysicgarden.co.uk/venue-hire/corporate-events/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.functionfixers.co.uk/venue/chelsea-physic-garden/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Chelsea Physic Garden London UK",
@@ -120907,6 +121526,16 @@
           "https://chelseaheritagequarter.co.uk/events/ghost-stories-in-the-garden/"
         ],
         "note": "Live music archive currently empty; storytelling event does not establish an original band bill."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.chelseaphysicgarden.co.uk/venue-hire/private-events/",
+        "additionalSources": [
+          "https://www.chelseaphysicgarden.co.uk/venue-hire/corporate-events/",
+          "https://www.functionfixers.co.uk/venue/chelsea-physic-garden/"
+        ],
+        "note": "Operator lists outdoor garden and multiple spaces; no distinct original-band performance room with standing allocation identified."
       }
     },
     {
@@ -121198,6 +121827,24 @@
           "url": "https://www.concertarchives.org/venues/dixie-queen",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thamesluxurycharters.co.uk/index.php/news/guide-to-the-dixie-queen-london-charter-vessel/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thamesluxurycharters.co.uk/index.php/news/how-to-plan-corporate-event-thames-london/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://simplonpc.co.uk/Thames_Luxury/BoatsofDistinction.pdf#page=24",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Dixie Queen London UK",
@@ -121233,6 +121880,16 @@
           "https://www.concertarchives.org/venues/dixie-queen"
         ],
         "note": "Current events are dinner, acoustic entertainment and DJs; older 2016 Skints performance is historical. No current original full-band evidence."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.thamesluxurycharters.co.uk/index.php/news/guide-to-the-dixie-queen-london-charter-vessel/",
+        "additionalSources": [
+          "https://www.thamesluxurycharters.co.uk/index.php/news/how-to-plan-corporate-event-thames-london/",
+          "https://simplonpc.co.uk/Thames_Luxury/BoatsofDistinction.pdf#page=24"
+        ],
+        "note": "Operator 620 maximum across decks and 400 standing canapes reception; no distinct concert deck capacity, older top-deck conference figure not comparable."
       }
     },
     {
@@ -122537,6 +123194,18 @@
           "url": "https://www.inlondontoday.com/event/7BPC1R/traditional-music-session-howl-at-the-moon",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hackney.moderngov.co.uk/ieDecisionDetails.aspx?ID=8745",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hackney.moderngov.co.uk/mgAi.aspx?ID=23751",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Howl at the Moon London UK",
@@ -122573,7 +123242,21 @@
           "https://www.inlondontoday.com/event/7BPC1R/traditional-music-session-howl-at-the-moon"
         ],
         "note": "Irish traditional music sessions listed. No evidence of an original-band concert at the Hoxton pub."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/london/the-howl-at-the-moon-shoreditch",
+        "additionalSources": [
+          "https://hackney.moderngov.co.uk/ieDecisionDetails.aspx?ID=8745",
+          "https://hackney.moderngov.co.uk/mgAi.aspx?ID=23751"
+        ],
+        "note": "Unconfirmed standing estimate: GigXchange reports around 120 in basement; current licence history relates to noise restriction, not standing capacity. Confirm room and conditions before booking."
+      },
+      "capacity": 120,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/london/the-howl-at-the-moon-shoreditch",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange reports around 120 in basement; current licence history relates to noise restriction, not standing capacity. Confirm room and conditions before booking."
     },
     {
       "id": "london-hoxton-hall",
@@ -123706,6 +124389,18 @@
           "url": "https://www.musicroomlondon.com/event-details/bark-presents-mica-bernard-ep-launch",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://crescat.io/venues/music-room-london",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.musicroomlondon.com/about-us",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Music Room London UK",
@@ -123740,6 +124435,15 @@
           "https://www.musicroomlondon.com/whats-on"
         ],
         "note": "BARK series promotes new alternative artists and bands; 2 May 2026 event was an EP launch with solo/uncertain lineup. Hold until a named full band with original repertoire is confirmed."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://crescat.io/venues/music-room-london",
+        "additionalSources": [
+          "https://www.musicroomlondon.com/about-us"
+        ],
+        "note": "New Cross Old Library bar and gig space, actual capacity not published by operator; do not confuse with unrelated event room named Music Room."
       }
     },
     {
@@ -124096,6 +124800,18 @@
           "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/music",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/private-events",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.headbox.com/spaces/53568-book-the-flamingo-room-oneills-wardour-street-london",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "O'Neill's Wardour Street London UK",
@@ -124128,7 +124844,20 @@
           "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/music"
         ],
         "note": "Venue describes nightly party bands and emerging artist nights, but no current named original-band event or explicit originals programme confirmed."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "confirmed-standing",
+        "url": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/private-events",
+        "additionalSources": [
+          "https://www.headbox.com/spaces/53568-book-the-flamingo-room-oneills-wardour-street-london"
+        ],
+        "note": "Operator current room spec 350 standing, 180 seated, full backline and lighting; directory 400 older or discrepant. First floor 285 and 835 whole venue are different configurations."
+      },
+      "capacity": 350,
+      "capacityStatus": "confirmed-standing",
+      "capacitySource": "https://www.oneills.co.uk/national-search/london/oneillswardourstreet/private-events",
+      "capacityNote": "Operator current room spec 350 standing, 180 seated, full backline and lighting; directory 400 older or discrepant. First floor 285 and 835 whole venue are different configurations."
     },
     {
       "id": "london-old-street-records",
@@ -124531,6 +125260,18 @@
           "url": "https://www.slimjimsliquorstore.com/venue-rock-music-live-music-stage-n1/",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.useyourlocal.com/pubs/slim-jims-liquor-store-london-n1-98930/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://crescat.io/venues/slim-jims-liquor-store",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Slim Jim's Liquor Store London UK",
@@ -124567,6 +125308,16 @@
           "https://www.slimjimsliquorstore.com/venue-rock-music-live-music-stage-n1/"
         ],
         "note": "Rock bar advertised 1721 on 5 December 2026, but available sources do not establish original repertoire for that band. Hold rather than infer originals from genre."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.slimjimsliquorstore.com/venue-rock-music-live-music-stage-n1/",
+        "additionalSources": [
+          "https://www.useyourlocal.com/pubs/slim-jims-liquor-store-london-n1-98930/",
+          "https://crescat.io/venues/slim-jims-liquor-store"
+        ],
+        "note": "Operator confirms live stage; 40 group reservation is not whole standing-room limit, no current venue limit."
       }
     },
     {
@@ -125045,6 +125796,30 @@
           "url": "https://www.planomato.com/en/london/v/blues-kitchen-camden-368",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLUES%20KITCHEN/Blues%20Kitchen%20NEW_Redacted.pdf#page=10",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.thecnj.com/camden/2009/090309/news090309_15.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://theblueskitchen.com/camden/karaoke/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://theblueskitchen.com/camden/contact/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Blues Kitchen Camden London UK",
@@ -125078,6 +125853,17 @@
           "https://www.planomato.com/en/london/v/blues-kitchen-camden-368"
         ],
         "note": "House soul band, Bowie celebration and blues jam programme; named current original-band bill remains unverified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://registers.camden.gov.uk/RegisterFiles/Licensing/CC/PREMISES%20LICENCE/BLUES%20KITCHEN/Blues%20Kitchen%20NEW_Redacted.pdf#page=10",
+        "additionalSources": [
+          "https://www.thecnj.com/camden/2009/090309/news090309_15.html",
+          "https://theblueskitchen.com/camden/karaoke/",
+          "https://theblueskitchen.com/camden/contact/"
+        ],
+        "note": "Camden premises licence permits 230, increasing to 265 when furniture removed, but current operator publishes separate Playroom and karaoke rooms. Licence figure covers premises, not standalone stage-side standing audience. Current room-only standing allocation remains unverified."
       }
     },
     {
@@ -125124,6 +125910,24 @@
           "url": "https://list.co.uk/whats-on/3207767-the-boogaloo-sessions",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/London/201780/The-Boogaloo/The-Boogaloo-Pub/Events",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://theboogaloo.co.uk/booking-enquiry/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/clubs/15659",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Boogaloo London UK",
@@ -125157,7 +125961,21 @@
           "https://list.co.uk/whats-on/3207767-the-boogaloo-sessions"
         ],
         "note": "17 December 2026 session featured stripped-back acoustic originals and covers; full-band setup not established. Hold."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://hirespace.com/Spaces/London/201780/The-Boogaloo/The-Boogaloo-Pub/Events",
+        "additionalSources": [
+          "https://theboogaloo.co.uk/booking-enquiry/",
+          "https://ra.co/clubs/15659"
+        ],
+        "note": "Unconfirmed standing estimate: room configuration table gives 100 standing, though same listing headline says 150; operator lists seats for courtyard lounges only. Use lower room-specific figure until confirmed."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://hirespace.com/Spaces/London/201780/The-Boogaloo/The-Boogaloo-Pub/Events",
+      "capacityNote": "Unconfirmed standing estimate: room configuration table gives 100 standing, though same listing headline says 150; operator lists seats for courtyard lounges only. Use lower room-specific figure until confirmed."
     },
     {
       "id": "london-the-cart-and-horses",
@@ -126437,6 +127255,18 @@
           "url": "https://bandfinder.uk/gigguide/onegigWGT.php?entry=15934215",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/London/Ye-Olde-Rose-And-Crown/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://walthamstowfolk.co.uk/guests/17-01-2027/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Rose & Crown London UK",
@@ -126470,6 +127300,16 @@
           "https://bandfinder.uk/gigguide/onegigWGT.php?entry=15934215"
         ],
         "note": "Walthamstow theatre pub has cover and folk bookings; January 2027 London Lasses listing does not establish original full-band programme."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.skiddle.com/whats-on/London/Ye-Olde-Rose-And-Crown/",
+        "additionalSources": [
+          "https://yeolderoseandcrowntheatrepub.co.uk/",
+          "https://walthamstowfolk.co.uk/guests/17-01-2027/"
+        ],
+        "note": "Exact Walthamstow theatre pub at 53 Hoe Street, no standing allocation; similarly named Rose & Crown elsewhere has unrelated hire numbers."
       }
     },
     {
@@ -127381,6 +128221,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tagvenue.com/venues/london/26066/venn-st-records",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.headbox.com/spaces/41727-book-full-venue-venn-street-records-london",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.vennstreetrecords.com/private-hire/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Venn Street Records London UK",
@@ -127442,7 +128300,21 @@
           "https://www.designmynight.com/london/bars/clapham/venn-st-records/xmas-hits-live-venn-st-records"
         ],
         "note": "Recent programme focuses on familiar hits, themed cover sets and DJ sessions; no verified original full-band gig."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://www.tagvenue.com/venues/london/26066/venn-st-records",
+        "additionalSources": [
+          "https://www.headbox.com/spaces/41727-book-full-venue-venn-street-records-london",
+          "https://www.vennstreetrecords.com/private-hire/"
+        ],
+        "note": "Unconfirmed standing estimate: indoor hire listing gives 150 standing; operator describes 180 total guests without explicit standing layout; garden is separate and excluded."
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://www.tagvenue.com/venues/london/26066/venn-st-records",
+      "capacityNote": "Unconfirmed standing estimate: indoor hire listing gives 150 standing; operator describes 180 total guests without explicit standing layout; garden is separate and excluded."
     },
     {
       "id": "london-victoria-park-london",
@@ -127885,6 +128757,12 @@
           "url": "https://thruddle.com/pubs/N89QH-TheWoodenCross",
           "checkedOn": "2026-12-31",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.pubsgalore.co.uk/pubs/25536/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Wooden Cross (formerly Harringay Arms) London UK",
@@ -127918,6 +128796,13 @@
           "https://thruddle.com/pubs/N89QH-TheWoodenCross"
         ],
         "note": "Rebranded pub advertises weekly live music, but no named original-band event. Hold."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.pubsgalore.co.uk/pubs/25536/",
+        "additionalSources": [],
+        "note": "Pub listing corroborates current name; standing event capacity not located."
       }
     },
     {
@@ -143489,6 +144374,18 @@
           "url": "https://www.sheffieldforum.co.uk/events/venue/115-factory-floor/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/events/2007083",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://raveessentials.co.uk/clubs/factory-floor-sheffield/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Factory Floor Sheffield UK",
@@ -143529,7 +144426,21 @@
           "https://www.factoryfloor.bar/events/"
         ],
         "note": "Multiple rooms and live music noted, but dated original full-band event not established."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://ra.co/events/2007083",
+        "additionalSources": [
+          "https://raveessentials.co.uk/clubs/factory-floor-sheffield/",
+          "https://www.sheffieldforum.co.uk/events/venue/115-factory-floor/"
+        ],
+        "note": "Unconfirmed standing estimate: promoter specifically describes 120-person DJ event, corroborated by club directory; Sheffield Forum cites around 100. Two-room venue, confirm exact performance setup before booking."
+      },
+      "capacity": 120,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://ra.co/events/2007083",
+      "capacityNote": "Unconfirmed standing estimate: promoter specifically describes 120-person DJ event, corroborated by club directory; Sheffield Forum cites around 100. Two-room venue, confirm exact performance setup before booking."
     },
     {
       "id": "sheffield-green-room-bar",
@@ -143575,6 +144486,18 @@
           "url": "https://camra.org.uk/pubs/waterbear-green-room-sheffield-147395",
           "kind": "evidence",
           "checkedOn": "2026-12-31",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/3632/Detail?LIC_ID=39273",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.hellorayo.co.uk/greatest-hits/south-yorkshire/news/sheffield-music-college-expansion",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
           "initialAccess": "reviewed-search-excerpt"
         }
       ],
@@ -143652,6 +144575,18 @@
           "https://camra.org.uk/pubs/waterbear-green-room-sheffield-147395"
         ],
         "note": "WaterBear has taken over and currently markets venue hire and grassroots showcases; old bar closure is not permanent. Named original-band bill required before upgrading."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://gigxchange.app/gigs/venues/sheffield/green-room-bar",
+        "additionalSources": [
+          "https://ra.co/clubs/306744",
+          "https://waterbear.org.uk/sheffield/facilities/waterbear-green-room/",
+          "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/3632/Detail?LIC_ID=39273",
+          "https://www.hellorayo.co.uk/greatest-hits/south-yorkshire/news/sheffield-music-college-expansion"
+        ],
+        "note": "Current WaterBear takeover confirmed. Directory 70 standing versus RA 180; premises licence requires seating for at least half the maximum number set by fire/environmental officers. No verified current cleared or standing audience allowance; hold."
       }
     },
     {
@@ -144173,6 +145108,12 @@
           "url": "https://www.sheffieldpub.co.uk/pubs/hillsborough/new-barrack-tavern",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/clubs/144808",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "New Barrack Tavern Sheffield UK",
@@ -144210,6 +145151,16 @@
           "https://www.sheffieldpub.co.uk/pubs/hillsborough/new-barrack-tavern"
         ],
         "note": "Regular live bands in front room; no named recent original-band bill verified."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "standing-unresolved",
+        "url": "https://www.castlerockbrewery.co.uk/pubs/new-barrack-tavern/",
+        "additionalSources": [
+          "https://www.sheffieldpub.co.uk/pubs/hillsborough/new-barrack-tavern",
+          "https://ra.co/clubs/144808"
+        ],
+        "note": "Pub listings and RA do not publish a standing music-room capacity."
       }
     },
     {
@@ -144511,6 +145462,18 @@
           "url": "https://songkick.com/venues/1290546-rutland-arms",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.rutlandarmssheffield.co.uk/function-room",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://party-venue.co.uk/Rutland-Arms-At-Sheffield-Hire.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Rutland Arms Sheffield UK",
@@ -144544,6 +145507,16 @@
           "https://songkick.com/venues/1290546-rutland-arms"
         ],
         "note": "Current pub operator and concerts directory do not establish recent original-band event."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://gigxchange.app/gigs/venues/sheffield/the-rutland-arms",
+        "additionalSources": [
+          "https://www.rutlandarmssheffield.co.uk/function-room",
+          "https://party-venue.co.uk/Rutland-Arms-At-Sheffield-Hire.html"
+        ],
+        "note": "Directory approximate 70 for pub and open mic, separate upstairs private function room has no operator standing limit; no precise stage-room allocation."
       }
     },
     {
@@ -144793,6 +145766,24 @@
           "url": "https://thebotanist.uk.com/live-music",
           "initialAccess": "reviewed",
           "checkedOn": "2026-12-16"
+        },
+        {
+          "url": "https://www.tagvenue.com/rooms/sheffield/73280/the-botanist-sheffield/full-venue-hire",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://flavoursearch.com/listings/5876/the-botanist-sheffield/private-dining-area",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sheffdocfest.com/botanist",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Botanist Sheffield UK",
@@ -144820,6 +145811,16 @@
         "status": "operator-hospitality-music",
         "note": "Operator confirms live music as restaurant programming. No local unsolicited original-band policy or standing music capacity, and a restaurant hire enquiry is not a booker.",
         "checkedOn": "2026-12-16"
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.tagvenue.com/rooms/sheffield/73280/the-botanist-sheffield/full-venue-hire",
+        "additionalSources": [
+          "https://flavoursearch.com/listings/5876/the-botanist-sheffield/private-dining-area",
+          "https://www.sheffdocfest.com/botanist"
+        ],
+        "note": "Venue hire 400 standing across two floors, lower private dining 70 reception, not stage room. Hold exact live-music stage capacity."
       }
     },
     {
@@ -144860,6 +145861,18 @@
           "url": "https://sheffieldcitycentre.com/experiences/focus-on-the-fringe",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.greeneking.co.uk/pubs/south-yorkshire/frog-and-parrot/book",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.tripadvisor.co.uk/Restaurant_Review-g186364-d2515618-Reviews-Frog_Parrot-Sheffield_South_Yorkshire_England.html",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Frog & Parrot Sheffield UK",
@@ -144898,7 +145911,21 @@
           "https://sheffieldcitycentre.com/experiences/focus-on-the-fringe"
         ],
         "note": "Historic live music pub; recent named original band at exact room not established."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://gigxchange.app/gigs/venues/sheffield/frog-and-parrot",
+        "additionalSources": [
+          "https://www.greeneking.co.uk/pubs/south-yorkshire/frog-and-parrot/book",
+          "https://www.tripadvisor.co.uk/Restaurant_Review-g186364-d2515618-Reviews-Frog_Parrot-Sheffield_South_Yorkshire_England.html"
+        ],
+        "note": "Unconfirmed standing estimate: GigXchange lists approximately 100 standing and PA; operator confirms active pub, but no direct figure."
+      },
+      "capacity": 100,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://gigxchange.app/gigs/venues/sheffield/frog-and-parrot",
+      "capacityNote": "Unconfirmed standing estimate: GigXchange lists approximately 100 standing and PA; operator confirms active pub, but no direct figure."
     },
     {
       "id": "sheffield-the-harlequin",
@@ -145040,6 +146067,24 @@
           "kind": "evidence",
           "checkedOn": "2026-12-30",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.pubsgalore.co.uk/pubs/43207/",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.sheffieldpub.co.uk/pubs/city-centre/harley",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/3675/Detail?APP_ID=1222248",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "The Harley Sheffield UK",
@@ -145094,6 +146139,16 @@
           "https://musiciansunion.org.uk/find-a-fair-play-music-venue/the-harley"
         ],
         "note": "RA describes late-2021 reopening, current council licence corroborates premises; historical MU application guidance is from previous live operation. Recent programming focuses on open mic/club nights; current original-band promoter and standing room not established."
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "layout-hold",
+        "url": "https://www.pubsgalore.co.uk/pubs/43207/",
+        "additionalSources": [
+          "https://www.sheffieldpub.co.uk/pubs/city-centre/harley",
+          "https://licensing.sheffield.gov.uk/1/LicensingActPremises/Search/3675/Detail?APP_ID=1222248"
+        ],
+        "note": "CAMRA marks closed long-term since April 2025, independently corroborated by local pub guide; 2026 public register includes historical licence applications, not trading proof. Older 200/220 capacities not current; keep status hold rather than claim permanent closure."
       }
     },
     {
@@ -186977,6 +188032,18 @@
           "url": "https://hirespace.com/Spaces/Liverpool/331137/Arties/Main-Bar/Events",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Spaces/Liverpool/331139/Arties/Main-Bar/Dining",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://hirespace.com/Venues/Liverpool/124715/Arties",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "Arts Bar Hope Street Liverpool UK",
@@ -187029,7 +188096,21 @@
           "https://hirespace.com/Spaces/Liverpool/331137/Arties/Main-Bar/Events"
         ],
         "note": "March songwriter showcase at former Hope Street Arts Bar, premises reopened as Artie's in September; verify new identity and current named band bill before upgrading."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://hirespace.com/Spaces/Liverpool/331137/Arties/Main-Bar/Events",
+        "additionalSources": [
+          "https://hirespace.com/Spaces/Liverpool/331139/Arties/Main-Bar/Dining",
+          "https://hirespace.com/Venues/Liverpool/124715/Arties"
+        ],
+        "note": "Unconfirmed standing estimate: current Artie's at 22 Hope Street, former Arts Bar; hire listing gives 80 standing main bar with live music, separate 72-seat studio not included."
+      },
+      "capacity": 80,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://hirespace.com/Spaces/Liverpool/331137/Arties/Main-Bar/Events",
+      "capacityNote": "Unconfirmed standing estimate: current Artie's at 22 Hope Street, former Arts Bar; hire listing gives 80 standing main bar with live music, separate 72-seat studio not included."
     },
     {
       "id": "worcester-drummonds",
@@ -191568,6 +192649,24 @@
           "url": "https://epigram.org.uk/review-outer-town-festival-2026/",
           "checkedOn": "2027-01-01",
           "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://ra.co/clubs/129552",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://songkick.com/venues/3478394-to-the-moon",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
+        },
+        {
+          "url": "https://www.headfirstbristol.co.uk/whats-on/tothemoon/fri-2-sep-education-sessions-jungle-drum-bass-78012",
+          "kind": "evidence",
+          "checkedOn": "2027-01-02",
+          "initialAccess": "reviewed-search-excerpt"
         }
       ],
       "ticketSearch": "To The Moon Bristol UK",
@@ -191608,7 +192707,21 @@
           "https://epigram.org.uk/review-outer-town-festival-2026/"
         ],
         "note": "New-music acoustic shows and Outer Town works-in-progress stage supported, but named original full-band gig at the exact room not established."
-      }
+      },
+      "capacityReview": {
+        "checkedOn": "2027-01-02",
+        "status": "unconfirmed-standing-estimate",
+        "url": "https://ra.co/clubs/129552",
+        "additionalSources": [
+          "https://songkick.com/venues/3478394-to-the-moon",
+          "https://www.headfirstbristol.co.uk/whats-on/tothemoon/fri-2-sep-education-sessions-jungle-drum-bass-78012"
+        ],
+        "note": "Unconfirmed standing estimate: RA and Songkick both list 150 for named bar, recent DJ nights corroborate audience use; event producer notes limited capacity. Confirm actual gig layout."
+      },
+      "capacity": 150,
+      "capacityStatus": "unconfirmed-standing-estimate",
+      "capacitySource": "https://ra.co/clubs/129552",
+      "capacityNote": "Unconfirmed standing estimate: RA and Songkick both list 150 for named bar, recent DJ nights corroborate audience use; event producer notes limited capacity. Confirm actual gig layout."
     },
     {
       "id": "bristol-wiper-and-true-old-market-taproom",
